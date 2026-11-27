@@ -11,7 +11,7 @@ REPO_ROOT="$(pwd)"
 cd ../wgsg/app
 
 # Run the build script.
-yarn run build
+npm run build
 
 # Return to the original directory.
 cd "$REPO_ROOT"

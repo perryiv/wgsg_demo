@@ -8,7 +8,15 @@ var __accessCheck = (obj, member, msg) => member.has(obj) || __typeError("Cannot
 var __privateGet = (obj, member, getter) => (__accessCheck(obj, member, "read from private field"), getter ? getter.call(obj) : member.get(obj));
 var __privateAdd = (obj, member, value) => member.has(obj) ? __typeError("Cannot add the same private member more than once") : member instanceof WeakSet ? member.add(obj) : member.set(obj, value);
 var __privateSet = (obj, member, value, setter) => (__accessCheck(obj, member, "write to private field"), setter ? setter.call(obj, value) : member.set(obj, value), value);
-var _a, _black, _blue, _gray, _green, _magenta, _orange, _red, _transparent, _white, _yellow, _min, _max, _p0, _p1, _point, _normal, _c2, _r, _b, _id, _c, _instance, _isInitializing, _device, _preferredFormat, _values, _buffer, _state, _shapes, _matrix, _stateGroupMap, _matrix2, _viewMatrixMap, _shader, _topology, _projMatrixMap, _pipelines, _bins, _layers, _viewMatrix, _projMatrix, _state2, _parents, _flags, _userData, _children, _sphere, _matrix3, _topology2, _first, _count, _indices, _points, _normals, _colors, _texCoords, _primitives, _box, _center, _radius, _numSubdivisions, _color, _value, _name, _layer, _bin, _shader2, _topology3, _apply, _reset, _attributes, _code, _module, _data, _device2, _projMatrix2, _viewMatrix2, _instance2, _color2, _twoSidedLight, _lightDir, _uniforms, _bindGroup, _instance3, _color3, _uniforms2, _bindGroup2, _root, _defaultState, _currentState, _info, _context, _depthTexture, _clearColor, _renderPassEncoder, _commandEncoder, _geometry, _info2, _device3, _wasDirty, _indices2, _points2, _colors2, _geom, _boxes, _scene, _current, _color4, _scene2, _viewer, _dirty, _data2, _progress, _color5, _point1, _point2, _point3, _edge1, _edge2, _near, _far, _onUpdateNearFar, _fov, _aspect, _matrix4, _inverse, _mode, _localUp, _state3, _fun, _name2, _startTime, _duration, _axis, _angle, _space, _resetRotation, _scaleIn, _scaleOut, _scale, _scale2, _canvas, _context2, _observer, _viewport, _scene3, _projection, _handles, _frame, _visitors, _root2, _defaultState2, _clearColor2, _info3, _flags2, _eventListeners, _d, _mouse, _navBase, _eventHandlers, _keyboardListeners, _mouseListeners, _clientListeners, _branches, _keysDown, _animations, _options, _decorators, _e, _commands, _inputToCommand;
+var __privateWrapper = (obj, member, setter, getter) => ({
+  set _(value) {
+    __privateSet(obj, member, value, setter);
+  },
+  get _() {
+    return __privateGet(obj, member, getter);
+  }
+});
+var _a, _id, _refCount, _b, _instance, _isInitializing, _options, _onLost, _autoRecover, _recovering, _recoveredCallbacks, _destroyedOnPurpose, _device, _preferredFormat, _adapterInfo, _totalBufferBytes, _values, _buffer, _device2, _min, _max, _c2, _planes, _p0, _p1, _c3, _r, _c, _d, _black, _blue, _gray, _green, _magenta, _orange, _red, _transparent, _white, _yellow, _device3, _querySet, _resolveBuffer, _freeBuffers, _numBuffers, _current, _destroyed, _state, _shapes, _matrices, _matrix, _stateGroupMap, _shader, _options2, _projMatrixMap, _code, _module, _pipelines, _device4, _buffer2, _bindGroup, _values2, _capacity, _count, _stride, _device5, _purgeFrames, _label, _layout, _size, _items, _index, _frame, _recent, _projMatrix, _camera, _material, _pipelineLayout, _color, _twoSidedLight, _lightDir, _camera2, _material2, _edgeColor, _edgeWidth, _verticesLayout, _pulled, _warned, _state2, _parents, _flags, _userData, _e, _children, _sphere, _outsideBounds, _matrix2, _topology, _first, _count2, _indices, _points, _normals, _colors, _texCoords, _primitives, _box, _center, _radius, _numSubdivisions, _color2, _mode, _value, _name, _layer, _bin, _shader2, _topology2, _apply, _reset, _attributes, _instance2, _instance3, _instance4, _instance5, _instance6, _color3, _camera3, _material3, _pipelines2, _bins, _layers, _matrices2, _numMatrices, _viewMatrix, _projMatrix2, _projMatrixKey, _root, _defaultState, _currentState, _info, _matrix3, _frustum, _topFrustum, _frustums, _depth, _allInside, _context, _texture, _depthTexture, _clearColor, _renderPassEncoder, _commandEncoder, _geometry, _shader3, _info2, _device6, _frame2, _gpuTimer, _onGpuTime, _objects, _offsets, _boundMatrix, _wasDirty, _indices2, _points2, _colors2, _geom, _boxes, _scene, _viewer, _dirty, _data, _progress, _data2, _onProgress, _nodes, _meshes, _floats, _indices3, _flipped, _states, _building, _numPrimitives, _numPrimitivesDone, _lastYield, _meshesDone, _skipped, _maxVerticesPerGeometry, _points3, _normals2, _numVertices, _maxVertices, _maxTriangles, _localPoints, _localNormals, _localIndices, _localToGlobal, _numLocalVertices, _numLocalIndices, _globalToLocal, _scene2, _hasNormals, _state3, _color4, _near, _far, _onUpdateNearFar, _fov, _aspect, _matrix4, _inverse, _mode2, _localUp, _state4, _fun, _name2, _startTime, _duration, _axis, _angle, _space, _resetRotation, _scaleIn, _scaleOut, _scale, _scale2, _firstStart, _lastStart, _interval, _update, _cull, _draw, _cpu, _gpu, _gpuMethod, _samples, _window, _maxInterval, _lastStart2, _gpuMethod2, _update2, _cull2, _draw2, _cpu2, _gpu2, _interval2, _canvas, _context2, _observer, _viewport, _scene3, _projection, _handles, _frame3, _visitors, _root2, _defaultState2, _clearColor2, _info3, _flags2, _frameTimes, _renderContinuously, _frustumCulling, _device7, _onDeviceRecovered, _measurement, _recorder, _eventListeners, _f, _mouse, _navBase, _eventHandlers, _keyboardListeners, _mouseListeners, _clientListeners, _branches, _keysDown, _animations, _options3, _decorators, _g, _commands, _inputToCommand;
 function _mergeNamespaces(n, m) {
   for (var i = 0; i < m.length; i++) {
     const e = m[i];
@@ -132,7 +140,7 @@ var hasRequiredReact_production;
 function requireReact_production() {
   if (hasRequiredReact_production) return react_production;
   hasRequiredReact_production = 1;
-  var REACT_ELEMENT_TYPE = Symbol.for("react.transitional.element"), REACT_PORTAL_TYPE = Symbol.for("react.portal"), REACT_FRAGMENT_TYPE = Symbol.for("react.fragment"), REACT_STRICT_MODE_TYPE = Symbol.for("react.strict_mode"), REACT_PROFILER_TYPE = Symbol.for("react.profiler"), REACT_CONSUMER_TYPE = Symbol.for("react.consumer"), REACT_CONTEXT_TYPE = Symbol.for("react.context"), REACT_FORWARD_REF_TYPE = Symbol.for("react.forward_ref"), REACT_SUSPENSE_TYPE = Symbol.for("react.suspense"), REACT_MEMO_TYPE = Symbol.for("react.memo"), REACT_LAZY_TYPE = Symbol.for("react.lazy"), REACT_ACTIVITY_TYPE = Symbol.for("react.activity"), MAYBE_ITERATOR_SYMBOL = Symbol.iterator;
+  var REACT_ELEMENT_TYPE = Symbol.for("react.transitional.element"), REACT_PORTAL_TYPE = Symbol.for("react.portal"), REACT_FRAGMENT_TYPE = Symbol.for("react.fragment"), REACT_STRICT_MODE_TYPE = Symbol.for("react.strict_mode"), REACT_PROFILER_TYPE = Symbol.for("react.profiler"), REACT_CONSUMER_TYPE = Symbol.for("react.consumer"), REACT_CONTEXT_TYPE = Symbol.for("react.context"), REACT_FORWARD_REF_TYPE = Symbol.for("react.forward_ref"), REACT_SUSPENSE_TYPE = Symbol.for("react.suspense"), REACT_MEMO_TYPE = Symbol.for("react.memo"), REACT_LAZY_TYPE = Symbol.for("react.lazy"), REACT_ACTIVITY_TYPE = Symbol.for("react.activity"), REACT_VIEW_TRANSITION_TYPE = Symbol.for("react.view_transition"), MAYBE_ITERATOR_SYMBOL = Symbol.iterator;
   function getIteratorFn(maybeIterable) {
     if (null === maybeIterable || "object" !== typeof maybeIterable) return null;
     maybeIterable = MAYBE_ITERATOR_SYMBOL && maybeIterable[MAYBE_ITERATOR_SYMBOL] || maybeIterable["@@iterator"];
@@ -316,19 +324,18 @@ function requireReact_production() {
   }
   function lazyInitializer(payload) {
     if (-1 === payload._status) {
-      var ctor = payload._result;
-      ctor = ctor();
-      ctor.then(
+      var ctor = payload._result, thenable = ctor();
+      thenable.then(
         function(moduleObject) {
           if (0 === payload._status || -1 === payload._status)
-            payload._status = 1, payload._result = moduleObject;
+            payload._status = 1, payload._result = moduleObject, void 0 === thenable.status && (thenable.status = "fulfilled", thenable.value = moduleObject);
         },
         function(error) {
           if (0 === payload._status || -1 === payload._status)
-            payload._status = 2, payload._result = error;
+            payload._status = 2, payload._result = error, void 0 === thenable.status && (thenable.status = "rejected", thenable.reason = error);
         }
       );
-      -1 === payload._status && (payload._status = 0, payload._result = ctor);
+      -1 === payload._status && (payload._status = 0, payload._result = thenable);
     }
     if (1 === payload._status) return payload._result.default;
     throw payload._result;
@@ -347,7 +354,29 @@ function requireReact_production() {
       return;
     }
     console.error(error);
-  }, Children = {
+  };
+  function startTransition(scope) {
+    var prevTransition = ReactSharedInternals.T, currentTransition = {};
+    currentTransition.types = null !== prevTransition ? prevTransition.types : null;
+    ReactSharedInternals.T = currentTransition;
+    try {
+      var returnValue = scope(), onStartTransitionFinish = ReactSharedInternals.S;
+      null !== onStartTransitionFinish && onStartTransitionFinish(currentTransition, returnValue);
+      "object" === typeof returnValue && null !== returnValue && "function" === typeof returnValue.then && returnValue.then(noop2, reportGlobalError);
+    } catch (error) {
+      reportGlobalError(error);
+    } finally {
+      null !== prevTransition && null !== currentTransition.types && (prevTransition.types = currentTransition.types), ReactSharedInternals.T = prevTransition;
+    }
+  }
+  function addTransitionType(type) {
+    var transition = ReactSharedInternals.T;
+    if (null !== transition) {
+      var transitionTypes = transition.types;
+      null === transitionTypes ? transition.types = [type] : -1 === transitionTypes.indexOf(type) && transitionTypes.push(type);
+    } else startTransition(addTransitionType.bind(null, type));
+  }
+  var Children = {
     map: mapChildren,
     forEach: function(children, forEachFunc, forEachContext) {
       mapChildren(
@@ -386,6 +415,7 @@ function requireReact_production() {
   react_production.PureComponent = PureComponent;
   react_production.StrictMode = REACT_STRICT_MODE_TYPE;
   react_production.Suspense = REACT_SUSPENSE_TYPE;
+  react_production.ViewTransition = REACT_VIEW_TRANSITION_TYPE;
   react_production.__CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE = ReactSharedInternals;
   react_production.__COMPILER_RUNTIME = {
     __proto__: null,
@@ -393,6 +423,7 @@ function requireReact_production() {
       return ReactSharedInternals.H.useMemoCache(size);
     }
   };
+  react_production.addTransitionType = addTransitionType;
   react_production.cache = function(fn) {
     return function() {
       return fn.apply(null, arguments);
@@ -473,19 +504,7 @@ function requireReact_production() {
       compare: void 0 === compare ? null : compare
     };
   };
-  react_production.startTransition = function(scope) {
-    var prevTransition = ReactSharedInternals.T, currentTransition = {};
-    ReactSharedInternals.T = currentTransition;
-    try {
-      var returnValue = scope(), onStartTransitionFinish = ReactSharedInternals.S;
-      null !== onStartTransitionFinish && onStartTransitionFinish(currentTransition, returnValue);
-      "object" === typeof returnValue && null !== returnValue && "function" === typeof returnValue.then && returnValue.then(noop2, reportGlobalError);
-    } catch (error) {
-      reportGlobalError(error);
-    } finally {
-      null !== prevTransition && null !== currentTransition.types && (prevTransition.types = currentTransition.types), ReactSharedInternals.T = prevTransition;
-    }
-  };
+  react_production.startTransition = startTransition;
   react_production.unstable_useCacheRefresh = function() {
     return ReactSharedInternals.H.useCacheRefresh();
   };
@@ -549,7 +568,7 @@ function requireReact_production() {
   react_production.useTransition = function() {
     return ReactSharedInternals.H.useTransition();
   };
-  react_production.version = "19.2.5";
+  react_production.version = "19.3.1";
   return react_production;
 }
 var hasRequiredReact;
@@ -567,7 +586,7 @@ const React$1 = /* @__PURE__ */ _mergeNamespaces({
   __proto__: null,
   default: React
 }, [reactExports]);
-const common = {
+const common$1 = {
   black: "#000",
   white: "#fff"
 };
@@ -2479,7 +2498,7 @@ function requireReactIs_production() {
     return typeOf(object) === REACT_SUSPENSE_LIST_TYPE;
   };
   reactIs_production.isValidElementType = function(type) {
-    return "string" === typeof type || "function" === typeof type || type === REACT_FRAGMENT_TYPE || type === REACT_PROFILER_TYPE || type === REACT_STRICT_MODE_TYPE || type === REACT_SUSPENSE_TYPE || type === REACT_SUSPENSE_LIST_TYPE || "object" === typeof type && null !== type && (type.$$typeof === REACT_LAZY_TYPE || type.$$typeof === REACT_MEMO_TYPE || type.$$typeof === REACT_CONTEXT_TYPE || type.$$typeof === REACT_CONSUMER_TYPE || type.$$typeof === REACT_FORWARD_REF_TYPE || type.$$typeof === REACT_CLIENT_REFERENCE || void 0 !== type.getModuleId) ? true : false;
+    return "string" === typeof type || "function" === typeof type || type === REACT_FRAGMENT_TYPE || type === REACT_PROFILER_TYPE || type === REACT_STRICT_MODE_TYPE || type === REACT_SUSPENSE_TYPE || type === REACT_SUSPENSE_LIST_TYPE || type === REACT_VIEW_TRANSITION_TYPE || "object" === typeof type && null !== type && (type.$$typeof === REACT_LAZY_TYPE || type.$$typeof === REACT_MEMO_TYPE || type.$$typeof === REACT_CONTEXT_TYPE || type.$$typeof === REACT_CONSUMER_TYPE || type.$$typeof === REACT_FORWARD_REF_TYPE || type.$$typeof === REACT_CLIENT_REFERENCE || void 0 !== type.getModuleId) ? true : false;
   };
   reactIs_production.typeOf = typeOf;
   return reactIs_production;
@@ -3111,8 +3130,8 @@ const width = style$1({
 const maxWidth = (props) => {
   if (props.maxWidth !== void 0 && props.maxWidth !== null) {
     const styleFromPropValue = (propValue) => {
-      var _a2, _b2, _c3, _d2, _e2;
-      const breakpoint = ((_c3 = (_b2 = (_a2 = props.theme) == null ? void 0 : _a2.breakpoints) == null ? void 0 : _b2.values) == null ? void 0 : _c3[propValue]) || values$1[propValue];
+      var _a2, _b2, _c4, _d2, _e2;
+      const breakpoint = ((_c4 = (_b2 = (_a2 = props.theme) == null ? void 0 : _a2.breakpoints) == null ? void 0 : _b2.values) == null ? void 0 : _c4[propValue]) || values$1[propValue];
       if (!breakpoint) {
         return {
           maxWidth: sizingTransform(propValue)
@@ -5088,7 +5107,7 @@ function createCssVarsProvider(options) {
   const defaultColorSchemes = {};
   const defaultComponents = {};
   function CssVarsProvider2(props) {
-    var _a2, _b2, _c3, _d2;
+    var _a2, _b2, _c4, _d2;
     const {
       children,
       theme: themeProp,
@@ -5125,7 +5144,7 @@ function createCssVarsProvider(options) {
     const allColorSchemes = reactExports.useMemo(() => joinedColorSchemes.split(","), [joinedColorSchemes]);
     const defaultLightColorScheme2 = typeof defaultColorScheme === "string" ? defaultColorScheme : defaultColorScheme.light;
     const defaultDarkColorScheme2 = typeof defaultColorScheme === "string" ? defaultColorScheme : defaultColorScheme.dark;
-    const defaultMode = colorSchemes[defaultLightColorScheme2] && colorSchemes[defaultDarkColorScheme2] ? initialMode : ((_b2 = (_a2 = colorSchemes[restThemeProp.defaultColorScheme]) == null ? void 0 : _a2.palette) == null ? void 0 : _b2.mode) || ((_c3 = restThemeProp.palette) == null ? void 0 : _c3.mode);
+    const defaultMode = colorSchemes[defaultLightColorScheme2] && colorSchemes[defaultDarkColorScheme2] ? initialMode : ((_b2 = (_a2 = colorSchemes[restThemeProp.defaultColorScheme]) == null ? void 0 : _a2.palette) == null ? void 0 : _b2.mode) || ((_c4 = restThemeProp.palette) == null ? void 0 : _c4.mode);
     const {
       mode: stateMode,
       setMode,
@@ -5561,8 +5580,8 @@ function getLight() {
     // The background colors used to style the surfaces.
     // Consistency between these values is important.
     background: {
-      paper: common.white,
-      default: common.white
+      paper: common$1.white,
+      default: common$1.white
     },
     // The colors used to style the action elements.
     action: {
@@ -5589,7 +5608,7 @@ const light = getLight();
 function getDark() {
   return {
     text: {
-      primary: common.white,
+      primary: common$1.white,
       secondary: "rgba(255, 255, 255, 0.7)",
       disabled: "rgba(255, 255, 255, 0.5)",
       icon: "rgba(255, 255, 255, 0.5)"
@@ -5600,7 +5619,7 @@ function getDark() {
       default: "#121212"
     },
     action: {
-      active: common.white,
+      active: common$1.white,
       hover: "rgba(255, 255, 255, 0.08)",
       hoverOpacity: 0.08,
       selected: "rgba(255, 255, 255, 0.16)",
@@ -5765,7 +5784,7 @@ function createPalette(palette) {
   const paletteOutput = deepmerge({
     // A collection of common colors.
     common: {
-      ...common
+      ...common$1
     },
     // prevent mutable object.
     // The palette mode, can be light or dark.
@@ -6763,7 +6782,7 @@ const SvgIconRoot = styled("svg", {
 })(memoTheme(({
   theme: theme2
 }) => {
-  var _a2, _b2, _c3, _d2, _e2, _f, _g, _h, _i, _j, _k, _l, _m, _n;
+  var _a2, _b2, _c4, _d2, _e2, _f2, _g2, _h, _i, _j, _k, _l, _m, _n;
   return {
     userSelect: "none",
     width: "1em",
@@ -6771,7 +6790,7 @@ const SvgIconRoot = styled("svg", {
     display: "inline-block",
     flexShrink: 0,
     transition: (_d2 = (_a2 = theme2.transitions) == null ? void 0 : _a2.create) == null ? void 0 : _d2.call(_a2, "fill", {
-      duration: (_c3 = (_b2 = (theme2.vars ?? theme2).transitions) == null ? void 0 : _b2.duration) == null ? void 0 : _c3.shorter
+      duration: (_c4 = (_b2 = (theme2.vars ?? theme2).transitions) == null ? void 0 : _b2.duration) == null ? void 0 : _c4.shorter
     }),
     variants: [
       {
@@ -6795,7 +6814,7 @@ const SvgIconRoot = styled("svg", {
           fontSize: "small"
         },
         style: {
-          fontSize: ((_f = (_e2 = theme2.typography) == null ? void 0 : _e2.pxToRem) == null ? void 0 : _f.call(_e2, 20)) || "1.25rem"
+          fontSize: ((_f2 = (_e2 = theme2.typography) == null ? void 0 : _e2.pxToRem) == null ? void 0 : _f2.call(_e2, 20)) || "1.25rem"
         }
       },
       {
@@ -6803,7 +6822,7 @@ const SvgIconRoot = styled("svg", {
           fontSize: "medium"
         },
         style: {
-          fontSize: ((_h = (_g = theme2.typography) == null ? void 0 : _g.pxToRem) == null ? void 0 : _h.call(_g, 24)) || "1.5rem"
+          fontSize: ((_h = (_g2 = theme2.typography) == null ? void 0 : _g2.pxToRem) == null ? void 0 : _h.call(_g2, 24)) || "1.5rem"
         }
       },
       {
@@ -7025,12 +7044,12 @@ function requireReactDom_production() {
     },
     p: 0,
     findDOMNode: null
-  }, REACT_PORTAL_TYPE = Symbol.for("react.portal");
+  }, REACT_PORTAL_TYPE = Symbol.for("react.portal"), REACT_RECOVERABLE_TYPE = Symbol.for("react.recoverable"), REACT_OPTIMISTIC_KEY = Symbol.for("react.optimistic_key");
   function createPortal$1(children, containerInfo, implementation) {
     var key = 3 < arguments.length && void 0 !== arguments[3] ? arguments[3] : null;
     return {
       $$typeof: REACT_PORTAL_TYPE,
-      key: null == key ? null : "" + key,
+      key: null == key ? null : key === REACT_OPTIMISTIC_KEY ? REACT_OPTIMISTIC_KEY : "" + key,
       children,
       containerInfo,
       implementation
@@ -7043,6 +7062,9 @@ function requireReactDom_production() {
       return "use-credentials" === input ? input : "";
   }
   reactDom_production.__DOM_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE = Internals;
+  reactDom_production.browser = function(reason) {
+    return { $$typeof: REACT_RECOVERABLE_TYPE, _reason: reason };
+  };
   reactDom_production.createPortal = function(children, container) {
     var key = 2 < arguments.length && void 0 !== arguments[2] ? arguments[2] : null;
     if (!container || 1 !== container.nodeType && 9 !== container.nodeType && 11 !== container.nodeType)
@@ -7093,7 +7115,8 @@ function requireReactDom_production() {
           Internals.d.M(href, {
             crossOrigin,
             integrity: "string" === typeof options.integrity ? options.integrity : void 0,
-            nonce: "string" === typeof options.nonce ? options.nonce : void 0
+            nonce: "string" === typeof options.nonce ? options.nonce : void 0,
+            fetchPriority: "string" === typeof options.fetchPriority ? options.fetchPriority : void 0
           });
         }
       } else null == options && Internals.d.M(href);
@@ -7121,7 +7144,9 @@ function requireReactDom_production() {
         Internals.d.m(href, {
           as: "string" === typeof options.as && "script" !== options.as ? options.as : void 0,
           crossOrigin,
-          integrity: "string" === typeof options.integrity ? options.integrity : void 0
+          integrity: "string" === typeof options.integrity ? options.integrity : void 0,
+          nonce: "string" === typeof options.nonce ? options.nonce : void 0,
+          fetchPriority: "string" === typeof options.fetchPriority ? options.fetchPriority : void 0
         });
       } else Internals.d.m(href);
   };
@@ -7137,7 +7162,7 @@ function requireReactDom_production() {
   reactDom_production.useFormStatus = function() {
     return ReactSharedInternals.H.useHostTransitionStatus();
   };
-  reactDom_production.version = "19.2.5";
+  reactDom_production.version = "19.3.1";
   return reactDom_production;
 }
 var hasRequiredReactDom;
@@ -10754,7 +10779,7 @@ function Button(props) {
     );
   }
 }
-const makeKey = (p0, p1) => {
+const makeKey$1 = (p0, p1) => {
   const answer = [
     p0.toString(),
     p1.toString()
@@ -10824,9 +10849,9 @@ const makeTriangleEdges = (points, indices) => {
     p2[0] = x2;
     p2[1] = y2;
     p2[2] = z2;
-    l01 = makeKey(p0, p1);
-    l12 = makeKey(p1, p2);
-    l20 = makeKey(p2, p0);
+    l01 = makeKey$1(p0, p1);
+    l12 = makeKey$1(p1, p2);
+    l20 = makeKey$1(p2, p0);
     if (false === repeats.has(l01)) {
       repeats.add(l01);
       lines.push(i0, i1);
@@ -10931,6 +10956,633 @@ const estimateSphereSizes = (n) => {
   const numIndices = numPoints;
   return { numPoints, numIndices };
 };
+const __vite_import_meta_env__ = { "VITE_KEEP_PERFORMANCE_INFO": "true", "VITE_LOG_LEVEL": "2" };
+const BUILD_ENVIRONMENT = __vite_import_meta_env__;
+const KEEP_PERFORMANCE_INFO = "true" === ((_a = BUILD_ENVIRONMENT.VITE_KEEP_PERFORMANCE_INFO) == null ? void 0 : _a.toLowerCase());
+let prodNextId = 0;
+function prodGetNextId() {
+  return ++prodNextId;
+}
+const getNextId = prodGetNextId;
+function getNumElements(array, dimension) {
+  if (!array) {
+    return 0;
+  }
+  if (array.length < 1) {
+    return 0;
+  }
+  if (0 !== array.length % dimension) {
+    throw new Error(`Array length ${array.length} is not evenly divisible by ${dimension}`);
+  }
+  return array.length / dimension;
+}
+function throttle(func, delay, fallbackResult) {
+  let lastCall = 0;
+  let hasResult = void 0 !== fallbackResult;
+  let lastResult = fallbackResult;
+  return ((...args) => {
+    const now = Date.now();
+    if (now - lastCall >= delay) {
+      lastCall = now;
+      lastResult = func(...args);
+      hasResult = true;
+      return lastResult;
+    }
+    if (hasResult) {
+      return lastResult;
+    }
+    lastResult = func(...args);
+    hasResult = true;
+    return lastResult;
+  });
+}
+let Base$1 = (_b = class {
+  /**
+   * Construct the class.
+   * @class
+   */
+  constructor() {
+    // We check the build type to avoid the (possibly) expensive call to
+    // "this.type" in a production environment every time we need a new id.
+    __privateAdd(this, _id, getNextId());
+    // The number of things using this object, see ref() and unref().
+    __privateAdd(this, _refCount, 0);
+  }
+  /**
+   * Destroy the class.
+   */
+  destroy() {
+  }
+  /**
+   * Get the reference count. This is the number of things that use this
+   * object, like groups that have it as a child or the viewer that shows
+   * it. It is not the number of variables that refer to it.
+   * @returns {number} The reference count.
+   */
+  get refCount() {
+    return __privateGet(this, _refCount);
+  }
+  /**
+   * Add a reference. Called by whatever starts using this object.
+   */
+  ref() {
+    if (1 === ++__privateWrapper(this, _refCount)._) {
+      this.onFirstRef();
+    }
+  }
+  /**
+   * Remove a reference. Called by whatever stops using this object.
+   */
+  unref() {
+    if (__privateGet(this, _refCount) <= 0) {
+      throw new Error(`Unreferencing ${this.type} ${this.id} too many times`);
+    }
+    if (0 === --__privateWrapper(this, _refCount)._) {
+      this.onLastUnref();
+    }
+  }
+  /**
+   * Called when the reference count goes from 0 to 1. Objects that hold
+   * other objects override this to reference them.
+   */
+  onFirstRef() {
+  }
+  /**
+   * Called when the reference count goes from 1 to 0. Objects override this
+   * to unreference what they hold and release their GPU resources. Unlike a
+   * C++ destructor, the object stays usable, because JavaScript variables
+   * can still refer to it. It can be referenced again later.
+   */
+  onLastUnref() {
+  }
+  /**
+   * Return the id.
+   * @returns {number} The id.
+   */
+  get id() {
+    return __privateGet(this, _id);
+  }
+  /**
+   * Return the type.
+   * @returns {string} The type.
+   */
+  get type() {
+    return this.getClassName();
+  }
+  /**
+   * Return an object used when converting to JSON.
+   * @returns {object} An object used when converting to JSON.
+   */
+  toJSON() {
+    return {
+      id: __privateGet(this, _id),
+      type: this.type
+    };
+  }
+}, _id = new WeakMap(), _refCount = new WeakMap(), _b);
+function replaceReference(inUse, oldValue, newValue) {
+  if (false === inUse) {
+    return;
+  }
+  newValue == null ? void 0 : newValue.ref();
+  oldValue == null ? void 0 : oldValue.unref();
+}
+const _Device = class _Device extends Base$1 {
+  /**
+   * Construct the class.
+   * @class
+   * @param {GPUDevice} device The GPU device.
+   * @param {GPUAdapterInfo} adapterInfo The information about the adapter.
+   */
+  constructor(device, adapterInfo) {
+    super();
+    __privateAdd(this, _destroyedOnPurpose, false);
+    __privateAdd(this, _device, null);
+    __privateAdd(this, _preferredFormat, null);
+    __privateAdd(this, _adapterInfo);
+    __privateSet(this, _device, device);
+    __privateSet(this, _adapterInfo, adapterInfo);
+  }
+  /**
+   * Initialize the singleton instance of this class.
+   * @param {IDeviceOptions} options The options.
+   * @returns {Promise<void>} A promise that resolves when the device is initialized.
+   */
+  static async init(options) {
+    if (__privateGet(_Device, _instance)) {
+      return;
+    }
+    if (true === __privateGet(_Device, _isInitializing)) {
+      throw new Error("Device is already being initialized");
+    }
+    const { gpu } = globalThis.navigator;
+    if (!gpu) {
+      throw new Error("WebGPU is not supported");
+    }
+    __privateSet(_Device, _isInitializing, true);
+    __privateSet(_Device, _options, options);
+    const adapter = await gpu.requestAdapter(options == null ? void 0 : options.requestAdapterOptions);
+    if (!adapter) {
+      __privateSet(_Device, _isInitializing, false);
+      throw new Error("Failed to get WebGPU adapter");
+    }
+    const { vendor, architecture, device: name, description } = adapter.info;
+    const mb = (bytes) => `${(bytes / (1024 * 1024)).toFixed(0)} MB`;
+    console.log(`WebGPU adapter: ${vendor}, ${architecture}, ${name}, ${description}, max buffer size ${mb(adapter.limits.maxBufferSize)}, max storage binding ${mb(adapter.limits.maxStorageBufferBindingSize)}`);
+    const descriptor = { ...options == null ? void 0 : options.deviceDescriptor };
+    if (adapter.features.has("timestamp-query")) {
+      const features = new Set(descriptor.requiredFeatures ?? []);
+      features.add("timestamp-query");
+      descriptor.requiredFeatures = [...features];
+    }
+    const device = await adapter.requestDevice(descriptor);
+    if (!device) {
+      __privateSet(_Device, _isInitializing, false);
+      throw new Error("Failed to get device from WebGPU adapter");
+    }
+    const instance = new _Device(device, adapter.info);
+    device.label = `Device ${instance.id}`;
+    void device.lost.then((info) => {
+      _Device.handleLost(instance, info);
+    });
+    __privateSet(_Device, _instance, instance);
+    __privateSet(_Device, _isInitializing, false);
+  }
+  /**
+   * Handle when a device is lost.
+   * @param {Device} instance - The instance whose device was lost.
+   * @param {GPUDeviceLostInfo} info - Why it was lost.
+   */
+  static handleLost(instance, info) {
+    const { reason, message } = info;
+    console.log(`Device ${instance.id} lost, reason: ${reason}, message: ${message}`);
+    if (__privateGet(_Device, _instance) === instance) {
+      __privateSet(_Device, _instance, null);
+    }
+    if (__privateGet(instance, _destroyedOnPurpose)) {
+      return;
+    }
+    const onLost = __privateGet(_Device, _onLost);
+    if (onLost) {
+      try {
+        onLost(info);
+      } catch (error) {
+        console.error("Error in the device lost callback:", error);
+      }
+    }
+    if (__privateGet(_Device, _autoRecover)) {
+      _Device.recover().catch((error) => {
+        console.error("Failed to recover from losing the device:", error);
+      });
+    }
+  }
+  /**
+   * Get the function called when the device is lost. It's not called when
+   * the device is destroyed on purpose with destroy().
+   * @returns {IDeviceLostCallback | null} The function, or null.
+   */
+  static get onLost() {
+    return __privateGet(_Device, _onLost);
+  }
+  /**
+   * Set the function called when the device is lost. By default, that's all
+   * that happens: the application decides whether to call recover(). Or set
+   * autoRecoverWhenDeviceLost to have that done for it.
+   * @param {IDeviceLostCallback | null} callback - The function, or null.
+   */
+  static set onLost(callback) {
+    __privateSet(_Device, _onLost, callback);
+  }
+  /**
+   * See if a new device is made by itself when the device is lost.
+   * @returns {boolean} True if it is.
+   */
+  static get autoRecoverWhenDeviceLost() {
+    return __privateGet(_Device, _autoRecover);
+  }
+  /**
+   * Set whether a new device is made by itself when the device is lost, by
+   * calling recover(), after the onLost function. It's off by default.
+   * @param {boolean} state - True to make a new device by itself.
+   */
+  static set autoRecoverWhenDeviceLost(state) {
+    __privateSet(_Device, _autoRecover, state);
+  }
+  /**
+   * Make a new device after the device was lost, with the same options as
+   * before, and then call the functions added with addRecoveredCallback().
+   * The surfaces use that to draw again. The rest catches up when it's used:
+   * the shaders and the arrays make their GPU objects again when they see
+   * that the device changed. Calling this while it's already recovering
+   * waits for that, and calling it when there is a device does nothing.
+   * @returns {Promise<void>} Resolves when the new device is ready.
+   */
+  static async recover() {
+    if (__privateGet(_Device, _instance)) {
+      return;
+    }
+    let recovering = __privateGet(_Device, _recovering);
+    if (!recovering) {
+      recovering = (async () => {
+        try {
+          await _Device.init(__privateGet(_Device, _options));
+        } finally {
+          __privateSet(_Device, _recovering, null);
+        }
+        for (const callback of __privateGet(_Device, _recoveredCallbacks)) {
+          try {
+            callback();
+          } catch (error) {
+            console.error("Error in a device recovered callback:", error);
+          }
+        }
+      })();
+      __privateSet(_Device, _recovering, recovering);
+    }
+    await recovering;
+  }
+  /**
+   * Add a function to call when a new device is made by recover().
+   * @param {IDeviceRecoveredCallback} callback - The function.
+   */
+  static addRecoveredCallback(callback) {
+    __privateGet(_Device, _recoveredCallbacks).add(callback);
+  }
+  /**
+   * Remove a function added with addRecoveredCallback().
+   * @param {IDeviceRecoveredCallback} callback - The function.
+   */
+  static removeRecoveredCallback(callback) {
+    __privateGet(_Device, _recoveredCallbacks).delete(callback);
+  }
+  /**
+   * Lose the device, for testing. It destroys the GPU device the way a real
+   * loss would, so the onLost function is called, and a new device is made
+   * if autoRecoverWhenDeviceLost is true. The reason given is "destroyed".
+   * For a real loss in Chrome, open "about:gpucrash" in another tab.
+   */
+  static simulateLost() {
+    var _a2;
+    const instance = __privateGet(_Device, _instance);
+    if (instance) {
+      (_a2 = __privateGet(instance, _device)) == null ? void 0 : _a2.destroy();
+    }
+  }
+  /**
+   * Destroy the singleton instance, on purpose. The onLost function is not
+   * called, and no new device is made.
+   */
+  static destroy() {
+    if (true === __privateGet(_Device, _isInitializing)) {
+      throw new Error("Device is being destroyed while it is being initialized");
+    }
+    const instance = __privateGet(_Device, _instance);
+    __privateSet(_Device, _instance, null);
+    if (!instance) {
+      return;
+    }
+    const device = instance.device;
+    if (!device) {
+      return;
+    }
+    console.log(`Destroying singleton device ${instance.id}`);
+    __privateSet(instance, _destroyedOnPurpose, true);
+    device.destroy();
+  }
+  /**
+   * See if the device is being initialized.
+   * @returns {boolean} True if the device is being initialized, false otherwise.
+   */
+  static get isInitializing() {
+    return true === __privateGet(_Device, _isInitializing);
+  }
+  /**
+   * Return the class name.
+   * @returns {string} The class name.
+   */
+  getClassName() {
+    return "Tools.Device";
+  }
+  /**
+   * Check for WebGPU support.
+   * @returns {boolean} True if WebGPU is supported, false otherwise.
+   */
+  static async isSupported() {
+    const { gpu } = globalThis.navigator;
+    if (!gpu) {
+      return false;
+    }
+    try {
+      const adapter = await gpu.requestAdapter();
+      return !!adapter;
+    } catch (error) {
+      console.error("Error while checking for WebGPU support:", error);
+      return false;
+    }
+  }
+  /**
+   * Is the device valid?
+   * @returns {boolean} True if the device is valid, false otherwise.
+   */
+  static get valid() {
+    return !!__privateGet(_Device, _instance);
+  }
+  /**
+   * Get the singleton instance.
+   * @returns {Device} The singleton instance.
+   */
+  static get instance() {
+    if (!__privateGet(_Device, _instance)) {
+      throw new Error("Device is not initialized");
+    }
+    return __privateGet(_Device, _instance);
+  }
+  /**
+   * Get the information about the adapter: its vendor, architecture, and
+   * so on.
+   * @returns {GPUAdapterInfo} The adapter information.
+   */
+  get adapterInfo() {
+    return __privateGet(this, _adapterInfo);
+  }
+  /**
+   * Get the GPU device.
+   * @returns {GPUDevice} The GPU device.
+   */
+  get device() {
+    const device = __privateGet(this, _device);
+    if (!device) {
+      throw new Error("Device is not initialized");
+    }
+    return device;
+  }
+  /**
+   * Return a configured rendering context.
+   * @param {HTMLCanvasElement | OffscreenCanvas} canvas The canvas to use for rendering.
+   * @returns {GPUCanvasContext} Configured GPU canvas context.
+   */
+  getConfiguredContext(canvas) {
+    if (!canvas) {
+      throw new Error("Invalid WebGPU canvas element when getting rendering context");
+    }
+    const context = canvas.getContext("webgpu");
+    if (!context) {
+      throw new Error("Invalid WebGPU rendering context");
+    }
+    context.configure({
+      device: this.device,
+      format: this.preferredFormat,
+      alphaMode: "premultiplied"
+    });
+    return context;
+  }
+  /**
+   * Get the preferred canvas format for WebGPU.
+   * @returns {ITextureFormat} The preferred canvas format.
+   */
+  get preferredFormat() {
+    if (!__privateGet(this, _preferredFormat)) {
+      const { gpu } = globalThis.navigator;
+      if (!gpu) {
+        throw new Error("WebGPU is not supported when getting the preferred canvas format");
+      }
+      __privateSet(this, _preferredFormat, gpu.getPreferredCanvasFormat());
+    }
+    return __privateGet(this, _preferredFormat);
+  }
+};
+_instance = new WeakMap();
+_isInitializing = new WeakMap();
+_options = new WeakMap();
+_onLost = new WeakMap();
+_autoRecover = new WeakMap();
+_recovering = new WeakMap();
+_recoveredCallbacks = new WeakMap();
+_destroyedOnPurpose = new WeakMap();
+_device = new WeakMap();
+_preferredFormat = new WeakMap();
+_adapterInfo = new WeakMap();
+__privateAdd(_Device, _instance, null);
+__privateAdd(_Device, _isInitializing, false);
+__privateAdd(_Device, _options);
+__privateAdd(_Device, _onLost, null);
+__privateAdd(_Device, _autoRecover, false);
+__privateAdd(_Device, _recovering, null);
+__privateAdd(_Device, _recoveredCallbacks, /* @__PURE__ */ new Set());
+let Device = _Device;
+const _Array1 = class _Array1 extends Base$1 {
+  // The id of the device the buffer was made with.
+  /**
+   * Construct the class.
+   * @class
+   * @param {InternalArrayType} values - The values for this array.
+   */
+  constructor(values2) {
+    super();
+    __privateAdd(this, _values, null);
+    __privateAdd(this, _buffer, null);
+    __privateAdd(this, _device2, 0);
+    __privateSet(this, _values, values2);
+    __privateSet(this, _buffer, null);
+  }
+  /**
+   * Return the class name.
+   * @returns {string} The class name.
+   */
+  getClassName() {
+    return "Arrays.Array1";
+  }
+  /**
+   * Destroy this instance and its GPU buffer.
+   */
+  destroy() {
+    this.reset();
+    super.destroy();
+  }
+  /**
+   * Get the values.
+   * @returns {InternalArrayType | null} The values of this array.
+   */
+  get values() {
+    return __privateGet(this, _values);
+  }
+  /**
+   * Set the values. If the array already has a GPU buffer of the right size
+   * and kind then the new values are written into it. Otherwise the old
+   * buffer is destroyed, and a new one is made when needed. Set the values
+   * between frames, not during the draw stage, because the draw calls that
+   * were already recorded still use the old buffer. This array does not know
+   * which geometries use it, so if it holds their points or indices then
+   * call their dirtyBounds() afterwards.
+   * @param {InternalArrayType | null} values - Values for this array.
+   */
+  set values(values2) {
+    __privateSet(this, _values, values2);
+    const buffer = __privateGet(this, _buffer);
+    if (buffer && values2 && Device.valid && __privateGet(this, _device2) === Device.instance.id && buffer.size === _Array1.getBufferSize(values2) && buffer.usage === _Array1.getBufferUsage(values2)) {
+      _Array1.writeValues(buffer, values2);
+      return;
+    }
+    this.reset();
+  }
+  /**
+   * Destroy the buffer. A new one is made when needed.
+   */
+  reset() {
+    const buffer = __privateGet(this, _buffer);
+    if (buffer) {
+      __privateSet(_Array1, _totalBufferBytes, __privateGet(_Array1, _totalBufferBytes) - buffer.size);
+      buffer.destroy();
+      __privateSet(this, _buffer, null);
+    }
+  }
+  /**
+   * Get the total size of all the GPU buffers that exist.
+   * @returns {number} The size in bytes.
+   */
+  static get totalBufferBytes() {
+    return __privateGet(_Array1, _totalBufferBytes);
+  }
+  /**
+   * Called when nothing uses this array anymore. Destroy its GPU buffer.
+   * The values are kept, so a new buffer is made if it is used again.
+   */
+  onLastUnref() {
+    this.reset();
+  }
+  /**
+   * Get the length of the array.
+   * @returns {number} The length of the array.
+   */
+  get length() {
+    const values2 = this.values;
+    return values2 ? values2.length : 0;
+  }
+  /**
+   * Get or try to make the WebGPU buffer.
+   * @returns {GPUBuffer | null} The WebGPU buffer.
+   */
+  get buffer() {
+    if (__privateGet(this, _buffer) && __privateGet(this, _device2) !== Device.instance.id) {
+      this.reset();
+    }
+    const values2 = __privateGet(this, _values);
+    const buffer = __privateGet(this, _buffer);
+    if (values2 && !buffer) {
+      const device = Device.instance.device;
+      if (!device) {
+        throw new Error("No device when making buffer");
+      }
+      const size = _Array1.getBufferSize(values2);
+      device.pushErrorScope("out-of-memory");
+      const buffer2 = device.createBuffer({
+        label: "Array1 buffer",
+        size,
+        usage: _Array1.getBufferUsage(values2)
+      });
+      _Array1.writeValues(buffer2, values2);
+      __privateSet(_Array1, _totalBufferBytes, __privateGet(_Array1, _totalBufferBytes) + size);
+      const total = __privateGet(_Array1, _totalBufferBytes);
+      void device.popErrorScope().then((error) => {
+        if (error) {
+          const mb = (bytes) => (bytes / (1024 * 1024)).toFixed(1);
+          console.error(`Out of GPU memory making a ${mb(size)} MB buffer, with ${mb(total - size)} MB in other buffers: ${error.message}`);
+        }
+      });
+      __privateSet(this, _buffer, buffer2);
+      __privateSet(this, _device2, Device.instance.id);
+    }
+    return __privateGet(this, _buffer);
+  }
+  /**
+   * Get the size of the GPU buffer for the values. WebGPU only writes whole
+   * groups of 4 bytes, so round the size up. This matters for arrays like a
+   * Uint16Array with an odd length.
+   * @param {PossibleArrayType} values - The values.
+   * @returns {number} The size in bytes.
+   */
+  static getBufferSize(values2) {
+    return Math.ceil(values2.byteLength / 4) * 4;
+  }
+  /**
+   * Get the usage of the GPU buffer for the values.
+   * @param {PossibleArrayType} values - The values.
+   * @returns {number} The usage flags.
+   */
+  static getBufferUsage(values2) {
+    const usage = GPUBufferUsage.COPY_DST | GPUBufferUsage.STORAGE;
+    if (values2 instanceof Float64Array || values2 instanceof Float32Array) {
+      return usage | GPUBufferUsage.VERTEX;
+    }
+    if (values2 instanceof Uint32Array || values2 instanceof Uint16Array || values2 instanceof Uint8Array) {
+      return usage | GPUBufferUsage.INDEX;
+    }
+    throw new Error(`Unknown array type: ${typeof values2}`);
+  }
+  /**
+   * Write the values to the GPU buffer, which must be the right size.
+   * @param {GPUBuffer} buffer - The buffer.
+   * @param {PossibleArrayType} values - The values.
+   */
+  static writeValues(buffer, values2) {
+    const queue = Device.instance.device.queue;
+    const size = _Array1.getBufferSize(values2);
+    if (size === values2.byteLength) {
+      queue.writeBuffer(buffer, 0, values2.buffer, values2.byteOffset, values2.byteLength);
+    } else {
+      const padded = new Uint8Array(size);
+      padded.set(new Uint8Array(values2.buffer, values2.byteOffset, values2.byteLength));
+      queue.writeBuffer(buffer, 0, padded);
+    }
+  }
+};
+_totalBufferBytes = new WeakMap();
+_values = new WeakMap();
+_buffer = new WeakMap();
+_device2 = new WeakMap();
+// The total size of all the GPU buffers that exist, in bytes.
+__privateAdd(_Array1, _totalBufferBytes, 0);
+let Array1 = _Array1;
 var EPSILON = 1e-6;
 var ARRAY_TYPE = typeof Float32Array !== "undefined" ? Float32Array : Array;
 function create$5() {
@@ -10965,6 +11617,43 @@ function copy$2(out, a) {
   out[13] = a[13];
   out[14] = a[14];
   out[15] = a[15];
+  return out;
+}
+function transpose(out, a) {
+  if (out === a) {
+    var a01 = a[1], a02 = a[2], a03 = a[3];
+    var a12 = a[6], a13 = a[7];
+    var a23 = a[11];
+    out[1] = a[4];
+    out[2] = a[8];
+    out[3] = a[12];
+    out[4] = a01;
+    out[6] = a[9];
+    out[7] = a[13];
+    out[8] = a02;
+    out[9] = a12;
+    out[11] = a[14];
+    out[12] = a03;
+    out[13] = a13;
+    out[14] = a23;
+  } else {
+    out[0] = a[0];
+    out[1] = a[4];
+    out[2] = a[8];
+    out[3] = a[12];
+    out[4] = a[1];
+    out[5] = a[5];
+    out[6] = a[9];
+    out[7] = a[13];
+    out[8] = a[2];
+    out[9] = a[6];
+    out[10] = a[10];
+    out[11] = a[14];
+    out[12] = a[3];
+    out[13] = a[7];
+    out[14] = a[11];
+    out[15] = a[15];
+  }
   return out;
 }
 function invert(out, a) {
@@ -11178,7 +11867,7 @@ function fromQuat(out, q) {
   out[15] = 1;
   return out;
 }
-function perspectiveNO(out, fovy, aspect, near, far) {
+function perspectiveZO(out, fovy, aspect, near, far) {
   var f = 1 / Math.tan(fovy / 2);
   out[0] = f / aspect;
   out[1] = 0;
@@ -11196,15 +11885,14 @@ function perspectiveNO(out, fovy, aspect, near, far) {
   out[15] = 0;
   if (far != null && far !== Infinity) {
     var nf = 1 / (near - far);
-    out[10] = (far + near) * nf;
-    out[14] = 2 * far * near * nf;
+    out[10] = far * nf;
+    out[14] = far * near * nf;
   } else {
     out[10] = -1;
-    out[14] = -2 * near;
+    out[14] = -near;
   }
   return out;
 }
-var perspective = perspectiveNO;
 function create$4() {
   var out = new ARRAY_TYPE(3);
   if (ARRAY_TYPE != Float32Array) {
@@ -11245,7 +11933,7 @@ function subtract$1(out, a, b) {
   out[2] = a[2] - b[2];
   return out;
 }
-function scale$1(out, a, b) {
+function scale$2(out, a, b) {
   out[0] = a[0] * b;
   out[1] = a[1] * b;
   out[2] = a[2] * b;
@@ -11334,7 +12022,7 @@ function angle(a, b) {
   var ax = a[0], ay = a[1], az = a[2], bx = b[0], by = b[1], bz = b[2], mag = Math.sqrt((ax * ax + ay * ay + az * az) * (bx * bx + by * by + bz * bz)), cosine = mag && dot(a, b) / mag;
   return Math.acos(Math.min(Math.max(cosine, -1), 1));
 }
-function exactEquals(a, b) {
+function exactEquals$1(a, b) {
   return a[0] === b[0] && a[1] === b[1] && a[2] === b[2];
 }
 function equals$1(a, b) {
@@ -11387,6 +12075,20 @@ function copy(out, a) {
   out[3] = a[3];
   return out;
 }
+function set(out, x, y, z, w) {
+  out[0] = x;
+  out[1] = y;
+  out[2] = z;
+  out[3] = w;
+  return out;
+}
+function scale$1(out, a, b) {
+  out[0] = a[0] * b;
+  out[1] = a[1] * b;
+  out[2] = a[2] * b;
+  out[3] = a[3] * b;
+  return out;
+}
 function normalize$1(out, a) {
   var x = a[0];
   var y = a[1];
@@ -11409,6 +12111,9 @@ function transformMat4(out, a, m) {
   out[2] = m[2] * x + m[6] * y + m[10] * z + m[14] * w;
   out[3] = m[3] * x + m[7] * y + m[11] * z + m[15] * w;
   return out;
+}
+function exactEquals(a, b) {
+  return a[0] === b[0] && a[1] === b[1] && a[2] === b[2] && a[3] === b[3];
 }
 (function() {
   var vec = create$3();
@@ -11625,373 +12330,6 @@ function equals(a, b) {
     return a;
   };
 })();
-const clampNumber = (n, mn, mx) => {
-  return Math.max(mn, Math.min(mx, n));
-};
-const clampVec4 = (v, mn, mx) => {
-  v[0] = clampNumber(v[0], mn, mx);
-  v[1] = clampNumber(v[1], mn, mx);
-  v[2] = clampNumber(v[2], mn, mx);
-  v[3] = clampNumber(v[3], mn, mx);
-};
-const normalizeVec3 = (input) => {
-  const answer = [0, 0, 0];
-  normalize$2(answer, input);
-  return answer;
-};
-const normalizeQuat = (input) => {
-  const answer = [0, 0, 0, 0];
-  normalize(answer, input);
-  return answer;
-};
-const midPoint = (out, a, b) => {
-  add(out, a, b);
-  scale$1(out, out, 0.5);
-  return out;
-};
-let Color$1 = (_a = class {
-  /**
-   * Make a random color.
-   * @param {number} low - The lower bound for the color components.
-   * @param {number} high - The upper bound for the color components.
-   * @returns {IVector4} A random color.
-   */
-  static makeRandomColor(low = 0.2, high = 0.8) {
-    const delta = high - low;
-    return [
-      low + delta * Math.random(),
-      low + delta * Math.random(),
-      low + delta * Math.random(),
-      1
-    ];
-  }
-  /**
-   * Get a random color.
-   * @returns {IVector4} A random color.
-   */
-  static get random() {
-    return this.makeRandomColor();
-  }
-  /**
-   * Return the pre-multiplied color.
-   * @param {IVector4} color - The color to pre-multiply.
-   * @returns {IVector4} The pre-multiplied color.
-   */
-  static preMultiply(color2) {
-    const a = color2[3];
-    return [
-      color2[0] * a,
-      color2[1] * a,
-      color2[2] * a,
-      a
-    ];
-  }
-  /**
-   * Return the color as a CSS string.
-   * @param {IVector4} color - The color to convert.
-   * @returns {string} The color as a CSS string.
-   */
-  static toCSS(color2) {
-    const r2 = Math.round(clampNumber(color2[0], 0, 1) * 255);
-    const g = Math.round(clampNumber(color2[1], 0, 1) * 255);
-    const b = Math.round(clampNumber(color2[2], 0, 1) * 255);
-    const a = clampNumber(color2[3], 0, 1);
-    return `rgba(${r2}, ${g}, ${b}, ${a})`;
-  }
-  /**
-   * Return the color as a hex string.
-   * @param {IVector4} color - The color to convert.
-   * @returns {string} The color as a hex string.
-   */
-  static toHex(color2) {
-    const r2 = Math.round(clampNumber(color2[0], 0, 1) * 255);
-    const g = Math.round(clampNumber(color2[1], 0, 1) * 255);
-    const b = Math.round(clampNumber(color2[2], 0, 1) * 255);
-    const a = Math.round(clampNumber(color2[3], 0, 1) * 255);
-    return `#${r2.toString(16).padStart(2, "0")}${g.toString(16).padStart(2, "0")}${b.toString(16).padStart(2, "0")}${a.toString(16).padStart(2, "0")}`;
-  }
-  /**
-   * Convert a hex string to a color.
-   * @param {string} hex - The hex string to convert.
-   * @returns {Readonly<IVector4>} The color as an IVector4.
-   */
-  static fromHex(hex) {
-    if (hex.startsWith("#")) {
-      hex = hex.slice(1);
-    } else if (hex.startsWith("0x")) {
-      hex = hex.slice(2);
-    }
-    if (!/^[0-9a-fA-F]+$/.test(hex)) {
-      throw new Error(`Invalid hex color: ${hex}`);
-    }
-    switch (hex.length) {
-      case 3: {
-        const r2 = parseInt(hex[0] + hex[0], 16) / 255;
-        const g = parseInt(hex[1] + hex[1], 16) / 255;
-        const b = parseInt(hex[2] + hex[2], 16) / 255;
-        return [r2, g, b, 1];
-      }
-      case 4: {
-        const r2 = parseInt(hex[0] + hex[0], 16) / 255;
-        const g = parseInt(hex[1] + hex[1], 16) / 255;
-        const b = parseInt(hex[2] + hex[2], 16) / 255;
-        const a = parseInt(hex[3] + hex[3], 16) / 255;
-        return [r2, g, b, a];
-      }
-      case 6: {
-        const r2 = parseInt(hex.slice(0, 2), 16) / 255;
-        const g = parseInt(hex.slice(2, 4), 16) / 255;
-        const b = parseInt(hex.slice(4, 6), 16) / 255;
-        return [r2, g, b, 1];
-      }
-      case 8: {
-        const r2 = parseInt(hex.slice(0, 2), 16) / 255;
-        const g = parseInt(hex.slice(2, 4), 16) / 255;
-        const b = parseInt(hex.slice(4, 6), 16) / 255;
-        const a = parseInt(hex.slice(6, 8), 16) / 255;
-        return [r2, g, b, a];
-      }
-      default: {
-        throw new Error(`Invalid hex color: ${hex}`);
-      }
-    }
-  }
-  /**
-   * Convert a color from RGBA to HSLA.
-   * @param {IVector4} color - The RGBA color to convert.
-   * @returns {IVector4} The color in HSLA format.
-   */
-  static rgba_to_hsla(color2) {
-    const r2 = color2[0];
-    const g = color2[1];
-    const b = color2[2];
-    const a = color2[3];
-    const max = Math.max(r2, g, b);
-    const min = Math.min(r2, g, b);
-    const delta = max - min;
-    let h = 0;
-    let s = 0;
-    const l = (max + min) / 2;
-    if (delta !== 0) {
-      s = delta / (1 - Math.abs(2 * l - 1));
-      switch (max) {
-        case r2:
-          h = (g - b) / delta % 6;
-          break;
-        case g:
-          h = (b - r2) / delta + 2;
-          break;
-        case b:
-          h = (r2 - g) / delta + 4;
-          break;
-      }
-      h *= 60;
-      if (h < 0) {
-        h += 360;
-      }
-    }
-    return [h, s, l, a];
-  }
-  /**
-   * Convert a color from HSLA to RGBA.
-   * @param {IVector4} color - The HSLA color to convert.
-   * @returns {IVector4} The color in RGBA format.
-   */
-  static hsla_to_rgba(color2) {
-    const h = color2[0];
-    const s = color2[1];
-    const l = color2[2];
-    const a = color2[3];
-    const c = (1 - Math.abs(2 * l - 1)) * s;
-    const x = c * (1 - Math.abs(h / 60 % 2 - 1));
-    const m = l - c / 2;
-    let r2 = 0;
-    let g = 0;
-    let b = 0;
-    if (h < 60) {
-      r2 = c;
-      g = x;
-      b = 0;
-    } else if (h < 120) {
-      r2 = x;
-      g = c;
-      b = 0;
-    } else if (h < 180) {
-      r2 = 0;
-      g = c;
-      b = x;
-    } else if (h < 240) {
-      r2 = 0;
-      g = x;
-      b = c;
-    } else if (h < 300) {
-      r2 = x;
-      g = 0;
-      b = c;
-    } else {
-      r2 = c;
-      g = 0;
-      b = x;
-    }
-    return [r2 + m, g + m, b + m, a];
-  }
-  /**
-   * Return the color black.
-   * @returns {IVector4} The color black.
-   */
-  static get black() {
-    return __privateGet(this, _black);
-  }
-  /**
-   * Return the color blue.
-   * @returns {IVector4} The color blue.
-   */
-  static get blue() {
-    return __privateGet(this, _blue);
-  }
-  /**
-   * Return the color gray.
-   * @returns {IVector4} The color gray.
-   */
-  static get gray() {
-    return __privateGet(this, _gray);
-  }
-  /**
-   * Return the color green.
-   * @returns {IVector4} The color green.
-   */
-  static get green() {
-    return __privateGet(this, _green);
-  }
-  /**
-   * Return the color magenta.
-   * @returns {IVector4} The color magenta.
-   */
-  static get magenta() {
-    return __privateGet(this, _magenta);
-  }
-  /**
-   * Return the color orange.
-   * @returns {IVector4} The color orange.
-   */
-  static get orange() {
-    return __privateGet(this, _orange);
-  }
-  /**
-   * Return the color red.
-   * @returns {IVector4} The color red.
-   */
-  static get red() {
-    return __privateGet(this, _red);
-  }
-  /**
-   * Return the color transparent.
-   * @returns {IVector4} The color transparent.
-   */
-  static get transparent() {
-    return __privateGet(this, _transparent);
-  }
-  /**
-   * Return the color white.
-   * @returns {IVector4} The color white.
-   */
-  static get white() {
-    return __privateGet(this, _white);
-  }
-  /**
-   * Return the color yellow.
-   * @returns {IVector4} The color yellow.
-   */
-  static get yellow() {
-    return __privateGet(this, _yellow);
-  }
-}, _black = new WeakMap(), _blue = new WeakMap(), _gray = new WeakMap(), _green = new WeakMap(), _magenta = new WeakMap(), _orange = new WeakMap(), _red = new WeakMap(), _transparent = new WeakMap(), _white = new WeakMap(), _yellow = new WeakMap(), __privateAdd(_a, _black, [0, 0, 0, 1]), __privateAdd(_a, _blue, [0, 0, 1, 1]), __privateAdd(_a, _gray, [0.5, 0.5, 0.5, 1]), __privateAdd(_a, _green, [0, 1, 0, 1]), __privateAdd(_a, _magenta, [1, 0, 1, 1]), __privateAdd(_a, _orange, [1, 0.5, 0, 1]), __privateAdd(_a, _red, [1, 0, 0, 1]), __privateAdd(_a, _transparent, [0, 0, 0, 0]), __privateAdd(_a, _white, [1, 1, 1, 1]), __privateAdd(_a, _yellow, [1, 1, 0, 1]), _a);
-function hasBits(n, bits) {
-  return (n & bits) === bits;
-}
-function addBits(n, bits) {
-  return n | bits;
-}
-function removeBits(n, bits) {
-  return n & bits ? n ^ bits : n;
-}
-function setBits(n, bits, state) {
-  return state ? addBits(n, bits) : removeBits(n, bits);
-}
-const IDENTITY_MATRIX = [
-  1,
-  0,
-  0,
-  0,
-  0,
-  1,
-  0,
-  0,
-  0,
-  0,
-  1,
-  0,
-  0,
-  0,
-  0,
-  1
-];
-const DEG_TO_RAD = Math.PI / 180;
-const MIN_NEAR_DISTANCE = 1e-3;
-const MAX_FAR_DISTANCE = 1e6;
-const MAX_FAR_OVER_NEAR_RATIO = 1e4;
-const DEFAULT_NEAR_DISTANCE = 0.1;
-const DEFAULT_FAR_DISTANCE = 1e4;
-const __vite_import_meta_env__ = { "VITE_KEEP_PERFORMANCE_INFO": "true", "VITE_LOG_LEVEL": "2" };
-const BUILD_ENVIRONMENT = __vite_import_meta_env__;
-const KEEP_PERFORMANCE_INFO = "true" === BUILD_ENVIRONMENT.VITE_KEEP_PERFORMANCE_INFO.toLowerCase();
-let prodNextId = 0;
-function prodGetNextId() {
-  return ++prodNextId;
-}
-const getNextId = prodGetNextId;
-function getNumElements(array, dimension) {
-  if (!array) {
-    return 0;
-  }
-  if (array.length < 1) {
-    return 0;
-  }
-  if (0 !== array.length % dimension) {
-    throw new Error(`Array length ${array.length} is not evenly divisible by ${dimension}`);
-  }
-  return array.length / dimension;
-}
-function throttle(func, delay, fallbackResult) {
-  let lastCall = 0;
-  let hasResult = void 0 !== fallbackResult;
-  let lastResult = fallbackResult;
-  return ((...args) => {
-    const now = Date.now();
-    if (now - lastCall >= delay) {
-      lastCall = now;
-      lastResult = func(...args);
-      hasResult = true;
-      return lastResult;
-    }
-    if (hasResult) {
-      return lastResult;
-    }
-    lastResult = func(...args);
-    hasResult = true;
-    return lastResult;
-  });
-}
-var LogLevel = /* @__PURE__ */ ((LogLevel2) => {
-  LogLevel2[LogLevel2["FATAL"] = 0] = "FATAL";
-  LogLevel2[LogLevel2["ERROR"] = 1] = "ERROR";
-  LogLevel2[LogLevel2["WARN"] = 2] = "WARN";
-  LogLevel2[LogLevel2["INFO"] = 3] = "INFO";
-  LogLevel2[LogLevel2["DEBUG"] = 4] = "DEBUG";
-  LogLevel2[LogLevel2["TRACE"] = 5] = "TRACE";
-  return LogLevel2;
-})(LogLevel || {});
-const BUILD_TIME_LOG_LEVEL = parseInt(BUILD_ENVIRONMENT.VITE_LOG_LEVEL);
 const _Box = class _Box {
   /**
    * Construct the class.
@@ -12334,6 +12672,478 @@ const _Box = class _Box {
 _min = new WeakMap();
 _max = new WeakMap();
 let Box = _Box;
+const scratchMatrix$1 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1];
+const _Plane = class _Plane {
+  /**
+   * Construct the class. With no input, it's the plane z = 0, with the
+   * normal along positive z.
+   * @param {IPlane} input - The plane definition.
+   * @class
+   */
+  constructor(input) {
+    __privateAdd(this, _c2, [0, 0, 1, 0]);
+    if (input) {
+      if ("coefficients" in input) {
+        this.coefficients = input.coefficients;
+      } else if ("point" in input && "normal" in input) {
+        this.setFromPointAndNormal(input.point, input.normal);
+      }
+    }
+  }
+  /**
+   * Clone the plane.
+   * @returns {Plane} - The cloned plane.
+   */
+  clone() {
+    return new _Plane({ coefficients: __privateGet(this, _c2) });
+  }
+  /**
+   * Get the coefficients, with the normal unit length.
+   * @returns {IVector4} - The coefficients.
+   */
+  get coefficients() {
+    return [...__privateGet(this, _c2)];
+  }
+  /**
+   * Set this plane from the coefficients. They are scaled so that the
+   * normal is unit length.
+   * @param {IVector4} coefficients - The new coefficients.
+   */
+  set coefficients(coefficients) {
+    const c = coefficients;
+    this.setFromCoefficients(c[0], c[1], c[2], c[3]);
+  }
+  /**
+   * Get the point on the plane closest to the origin.
+   * @returns {IVector3} - The point.
+   */
+  get point() {
+    const [a, b, c, d] = __privateGet(this, _c2);
+    return [-a * d, -b * d, -c * d];
+  }
+  /**
+   * Move the plane so that it goes through the point, keeping its normal.
+   * @param {IVector3} point - The new point.
+   */
+  set point(point) {
+    this.setFromPointAndNormal(point, this.normal);
+  }
+  /**
+   * Get the unit-length normal vector.
+   * @returns {IVector3} - The normal vector.
+   */
+  get normal() {
+    const c = __privateGet(this, _c2);
+    return [c[0], c[1], c[2]];
+  }
+  /**
+   * Turn the plane to the new normal, around the point on it closest to
+   * the origin. The normal is made unit length.
+   * @param {IVector3} normal - The new normal vector.
+   */
+  set normal(normal) {
+    this.setFromPointAndNormal(this.point, normal);
+  }
+  /**
+   * See if the plane is valid. It's not when the normal is all zeros.
+   * @returns {boolean} - True if the plane is valid.
+   */
+  get valid() {
+    const c = __privateGet(this, _c2);
+    return false === (c[0] === 0 && c[1] === 0 && c[2] === 0);
+  }
+  /**
+   * Return a string representation.
+   * @returns {string} The string representation.
+   */
+  toString() {
+    const c = __privateGet(this, _c2);
+    return `{ coefficients: [ ${c[0]}, ${c[1]}, ${c[2]}, ${c[3]} ] }`;
+  }
+  /**
+   * Set this plane from another plane.
+   * @param {Plane} plane - The plane to copy from.
+   */
+  setFromPlane(plane) {
+    copy(__privateGet(this, _c2), __privateGet(plane, _c2));
+  }
+  /**
+   * Set this plane from coefficients. They are scaled so that the normal is
+   * unit length. If the normal is all zeros, they are kept as they are, and
+   * the plane is not valid.
+   * @param {number} a - Coefficient a, the normal's x.
+   * @param {number} b - Coefficient b, the normal's y.
+   * @param {number} c - Coefficient c, the normal's z.
+   * @param {number} d - Coefficient d.
+   */
+  setFromCoefficients(a, b, c, d) {
+    set(__privateGet(this, _c2), a, b, c, d);
+    this.normalize();
+  }
+  /**
+   * Set this plane from a point on it and its normal. The normal is made
+   * unit length.
+   * @param {IVector3} point - A point on the plane.
+   * @param {IVector3} normal - The normal vector.
+   */
+  setFromPointAndNormal(point, normal) {
+    const c = __privateGet(this, _c2);
+    set(c, normal[0], normal[1], normal[2], 0);
+    this.normalize();
+    c[3] = -(c[0] * point[0] + c[1] * point[1] + c[2] * point[2]);
+  }
+  /**
+   * Scale the coefficients so that the normal is unit length. The setters
+   * and transforms already do this, so it's rarely needed.
+   */
+  normalize() {
+    const c = __privateGet(this, _c2);
+    const length2 = Math.hypot(c[0], c[1], c[2]);
+    if (length2 > 0) {
+      scale$1(c, c, 1 / length2);
+    }
+  }
+  /**
+   * Get the signed distance from the point to the plane. It's positive on
+   * the side the normal points to.
+   * @param {IVector3} point - The point.
+   * @returns {number} The signed distance.
+   */
+  distance(point) {
+    const c = __privateGet(this, _c2);
+    return c[0] * point[0] + c[1] * point[1] + c[2] * point[2] + c[3];
+  }
+  /**
+   * See where the sphere is compared to the plane. It's inside when all of
+   * it is on the side the normal points to, touching the plane or not. An
+   * invalid sphere is outside, because there is nothing in it.
+   * @param {Sphere} sphere - The sphere.
+   * @returns {IContainment} Inside, intersects, or outside.
+   */
+  classifySphere(sphere) {
+    if (false === sphere.valid) {
+      return "outside";
+    }
+    const distance2 = this.distance(sphere.center);
+    const { radius } = sphere;
+    if (distance2 < -radius) {
+      return "outside";
+    }
+    if (distance2 >= radius) {
+      return "inside";
+    }
+    return "intersects";
+  }
+  /**
+   * See where the box is compared to the plane. It looks at the two corners
+   * at the ends of the diagonal that is closest to the normal. If the
+   * corner furthest along the normal is outside, the whole box is. If the
+   * corner furthest against the normal is inside, the whole box is. An
+   * invalid box is outside, because there is nothing in it.
+   * @param {Box} box - The box, with its sides along the axes.
+   * @returns {IContainment} Inside, intersects, or outside.
+   */
+  classifyBox(box) {
+    if (false === box.valid) {
+      return "outside";
+    }
+    const c = __privateGet(this, _c2);
+    const { min, max } = box;
+    const along = [
+      c[0] >= 0 ? max[0] : min[0],
+      c[1] >= 0 ? max[1] : min[1],
+      c[2] >= 0 ? max[2] : min[2]
+    ];
+    const against = [
+      c[0] >= 0 ? min[0] : max[0],
+      c[1] >= 0 ? min[1] : max[1],
+      c[2] >= 0 ? min[2] : max[2]
+    ];
+    if (this.distance(along) < 0) {
+      return "outside";
+    }
+    if (this.distance(against) >= 0) {
+      return "inside";
+    }
+    return "intersects";
+  }
+  /**
+   * See if the two planes are equal.
+   * @param {Plane} a - First plane.
+   * @param {Plane} b - Second plane.
+   * @returns {boolean} - True if the planes are equal.
+   */
+  static equal(a, b) {
+    return exactEquals(__privateGet(a, _c2), __privateGet(b, _c2));
+  }
+  /**
+   * Multiply the plane's coefficients by the matrix, and make the normal
+   * unit length again. This is the step that transform() and toLocal()
+   * share. Use it directly when the same matrix is used for many planes,
+   * like the planes of a frustum.
+   * @param {Plane} out - The output plane. It can be the input plane.
+   * @param {Plane} a - The input plane.
+   * @param {IMatrix44} m - The matrix that multiplies the coefficients.
+   * @returns {Plane} The output plane.
+   */
+  static multiply(out, a, m) {
+    transformMat4(__privateGet(out, _c2), __privateGet(a, _c2), m);
+    out.normalize();
+    return out;
+  }
+  /**
+   * Move the plane by the matrix: every point on the plane, moved by the
+   * matrix, is on the new plane. This multiplies the coefficients by the
+   * inverse transpose of the matrix.
+   * @param {Plane} out - The output plane. It can be the input plane.
+   * @param {Plane} a - The input plane.
+   * @param {IMatrix44} m - The matrix.
+   * @returns {Plane} The output plane.
+   * @throws {Error} If the matrix can't be inverted.
+   */
+  static transform(out, a, m) {
+    if (!invert(scratchMatrix$1, m)) {
+      throw new Error("Cannot transform a plane by a matrix that can't be inverted");
+    }
+    transpose(scratchMatrix$1, scratchMatrix$1);
+    return _Plane.multiply(out, a, scratchMatrix$1);
+  }
+  /**
+   * Get the same plane in the coordinates under a transform with the
+   * matrix, the coordinates of the transform's children. A point p in those
+   * coordinates is at m * p in the coordinates the plane is in now. It's
+   * the same as moving the plane by the inverse of the matrix, but it only
+   * needs the transpose, so it also works when the matrix can't be
+   * inverted.
+   * @param {Plane} out - The output plane. It can be the input plane.
+   * @param {Plane} a - The input plane.
+   * @param {IMatrix44} m - The matrix of the transform.
+   * @returns {Plane} The output plane.
+   */
+  static toLocal(out, a, m) {
+    transpose(scratchMatrix$1, m);
+    return _Plane.multiply(out, a, scratchMatrix$1);
+  }
+  /**
+   * Move this plane by the matrix.
+   * @param {IMatrix44} m - The matrix.
+   * @throws {Error} If the matrix can't be inverted.
+   */
+  transform(m) {
+    _Plane.transform(this, this, m);
+  }
+  /**
+   * Change this plane to the coordinates under a transform with the matrix.
+   * @param {IMatrix44} m - The matrix of the transform.
+   */
+  toLocal(m) {
+    _Plane.toLocal(this, this, m);
+  }
+  /**
+   * Return an object used when converting to JSON.
+   * @returns {object} An object used when converting to JSON.
+   */
+  toJSON() {
+    return {
+      coefficients: [...__privateGet(this, _c2)]
+    };
+  }
+};
+_c2 = new WeakMap();
+let Plane = _Plane;
+const scratchMatrix = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1];
+const _Frustum = class _Frustum {
+  /**
+   * Construct the class.
+   * @param {Plane[]} [planes] - The planes, which are copied.
+   * @class
+   */
+  constructor(planes) {
+    __privateAdd(this, _planes, []);
+    if (planes) {
+      this.setPlanes(planes);
+    }
+  }
+  /**
+   * Clone the frustum.
+   * @returns {Frustum} The cloned frustum.
+   */
+  clone() {
+    return new _Frustum(__privateGet(this, _planes));
+  }
+  /**
+   * Get the planes.
+   * @returns {Plane[]} The planes. Change them with setPlanes(), transform(),
+   * or toLocal().
+   */
+  get planes() {
+    return __privateGet(this, _planes);
+  }
+  /**
+   * Get the number of planes.
+   * @returns {number} The number of planes.
+   */
+  get numPlanes() {
+    return __privateGet(this, _planes).length;
+  }
+  /**
+   * Get a plane.
+   * @param {number} index - The index of the plane.
+   * @returns {Plane} The plane.
+   */
+  getPlane(index) {
+    const plane = __privateGet(this, _planes)[index];
+    if (!plane) {
+      throw new Error(`Invalid plane index ${index}, there are ${__privateGet(this, _planes).length} planes`);
+    }
+    return plane;
+  }
+  /**
+   * Set the planes, which are copied.
+   * @param {Plane[]} planes - The planes.
+   */
+  setPlanes(planes) {
+    __privateSet(this, _planes, planes.map((plane) => plane.clone()));
+  }
+  /**
+   * Copy the planes of the other frustum. When both have the same number of
+   * planes, this reuses the planes it has instead of making new ones.
+   * @param {Frustum} other - The frustum to copy.
+   */
+  copy(other) {
+    const mine = __privateGet(this, _planes);
+    const theirs = other.planes;
+    if (mine.length !== theirs.length) {
+      this.setPlanes(theirs);
+      return;
+    }
+    for (let i = 0; i < mine.length; ++i) {
+      mine[i].setFromPlane(theirs[i]);
+    }
+  }
+  /**
+   * See if the point is inside, or on the edge.
+   * @param {IVector3} point - The point.
+   * @returns {boolean} True if the point is inside or on the edge.
+   */
+  containsPoint(point) {
+    for (const plane of __privateGet(this, _planes)) {
+      if (plane.distance(point) < 0) {
+        return false;
+      }
+    }
+    return true;
+  }
+  /**
+   * See where the sphere is compared to the frustum. It's outside as soon
+   * as it's outside one plane, and inside when it's inside them all.
+   * Otherwise it intersects. A sphere just past a corner can be outside the
+   * frustum without being outside any one plane, and then it intersects.
+   * That's safe for culling, which only skips what's outside.
+   * @param {Sphere} sphere - The sphere.
+   * @returns {IContainment} Inside, intersects, or outside.
+   */
+  classifySphere(sphere) {
+    let answer = "inside";
+    for (const plane of __privateGet(this, _planes)) {
+      const where = plane.classifySphere(sphere);
+      if ("outside" === where) {
+        return "outside";
+      }
+      if ("intersects" === where) {
+        answer = "intersects";
+      }
+    }
+    return answer;
+  }
+  /**
+   * See where the box is compared to the frustum, in the same way as
+   * classifySphere().
+   * @param {Box} box - The box, with its sides along the axes.
+   * @returns {IContainment} Inside, intersects, or outside.
+   */
+  classifyBox(box) {
+    let answer = "inside";
+    for (const plane of __privateGet(this, _planes)) {
+      const where = plane.classifyBox(box);
+      if ("outside" === where) {
+        return "outside";
+      }
+      if ("intersects" === where) {
+        answer = "intersects";
+      }
+    }
+    return answer;
+  }
+  /**
+   * Move the frustum by the matrix. See Plane.transform().
+   * @param {IMatrix44} m - The matrix.
+   * @throws {Error} If the matrix can't be inverted.
+   */
+  transform(m) {
+    if (!invert(scratchMatrix, m)) {
+      throw new Error("Cannot transform a frustum by a matrix that can't be inverted");
+    }
+    transpose(scratchMatrix, scratchMatrix);
+    for (const plane of __privateGet(this, _planes)) {
+      Plane.multiply(plane, plane, scratchMatrix);
+    }
+  }
+  /**
+   * Change the frustum to the coordinates under a transform with the
+   * matrix, the coordinates of the transform's children. See
+   * Plane.toLocal().
+   * @param {IMatrix44} m - The matrix of the transform.
+   */
+  toLocal(m) {
+    transpose(scratchMatrix, m);
+    for (const plane of __privateGet(this, _planes)) {
+      Plane.multiply(plane, plane, scratchMatrix);
+    }
+  }
+  /**
+   * Return a string representation.
+   * @returns {string} The string representation.
+   */
+  toString() {
+    return `{ planes: [ ${__privateGet(this, _planes).map((plane) => plane.toString()).join(", ")} ] }`;
+  }
+  /**
+   * Return an object used when converting to JSON.
+   * @returns {object} An object used when converting to JSON.
+   */
+  toJSON() {
+    return {
+      planes: __privateGet(this, _planes).map((plane) => plane.toJSON())
+    };
+  }
+};
+_planes = new WeakMap();
+let Frustum = _Frustum;
+const clampNumber = (n, mn, mx) => {
+  return Math.max(mn, Math.min(mx, n));
+};
+const clampVec4 = (v, mn, mx) => {
+  v[0] = clampNumber(v[0], mn, mx);
+  v[1] = clampNumber(v[1], mn, mx);
+  v[2] = clampNumber(v[2], mn, mx);
+  v[3] = clampNumber(v[3], mn, mx);
+};
+const normalizeVec3 = (input) => {
+  const answer = [0, 0, 0];
+  normalize$2(answer, input);
+  return answer;
+};
+const normalizeQuat = (input) => {
+  const answer = [0, 0, 0, 0];
+  normalize(answer, input);
+  return answer;
+};
+const midPoint = (out, a, b) => {
+  add(out, a, b);
+  scale$2(out, out, 0.5);
+  return out;
+};
 function intersectLineSphere(input) {
   const { line: line2, sphere, tolerance = 1e-6 } = input;
   const pt1 = line2.start;
@@ -12439,7 +13249,7 @@ const _Line = class _Line {
    * @returns {boolean} - True if the line is valid.
    */
   get valid() {
-    return false === exactEquals(__privateGet(this, _p0), __privateGet(this, _p1));
+    return false === exactEquals$1(__privateGet(this, _p0), __privateGet(this, _p1));
   }
   /**
    * Get the direction vector.
@@ -12524,7 +13334,7 @@ const _Line = class _Line {
    */
   set length(len2) {
     const dir = this.unitDirection;
-    scale$1(dir, dir, len2);
+    scale$2(dir, dir, len2);
     add(__privateGet(this, _p1), __privateGet(this, _p0), dir);
   }
   /**
@@ -12551,7 +13361,7 @@ const _Line = class _Line {
    * @returns {boolean} - True if the lines are equal.
    */
   static equal(a, b) {
-    return exactEquals(a.start, b.start) && exactEquals(a.end, b.end);
+    return exactEquals$1(a.start, b.start) && exactEquals$1(a.end, b.end);
   }
   /**
    * Transform the line by a matrix.
@@ -12590,173 +13400,6 @@ const _Line = class _Line {
 _p0 = new WeakMap();
 _p1 = new WeakMap();
 let Line = _Line;
-const _Plane = class _Plane {
-  /**
-   * Construct the class.
-   * @param {IPlane} input - The plane definition.
-   * @class
-   */
-  constructor(input) {
-    __privateAdd(this, _point, [0, 0, 0]);
-    __privateAdd(this, _normal, [0, 0, 1]);
-    if (input) {
-      if ("coefficients" in input) {
-        this.coefficients = input.coefficients;
-      } else if ("point" in input && "normal" in input) {
-        this.point = input.point;
-        this.normal = input.normal;
-      }
-    }
-  }
-  /**
-   * Clone the plane.
-   * @returns {Plane} - The cloned plane.
-   */
-  clone() {
-    return new _Plane(this);
-  }
-  /**
-   * Make the coefficients from the point and normal.
-   * @returns {IVector4} - The coefficients.
-   */
-  get coefficients() {
-    const n = __privateGet(this, _normal);
-    const p = __privateGet(this, _point);
-    const d = -(n[0] * p[0] + n[1] * p[1] + n[2] * p[2]);
-    return [n[0], n[1], n[2], d];
-  }
-  /**
-   * Set this plane from the coefficients.
-   * @param {IVector4} coefficients - The new coefficients.
-   */
-  set coefficients(coefficients) {
-    const c = coefficients;
-    this.setFromCoefficients(c[0], c[1], c[2], c[3]);
-  }
-  /**
-   * Get the point.
-   * @returns {IVector3} - The point.
-   */
-  get point() {
-    return __privateGet(this, _point);
-  }
-  /**
-   * Set the point.
-   * @param {IVector3} point - The new point.
-   */
-  set point(point) {
-    copy$1(__privateGet(this, _point), point);
-  }
-  /**
-   * Get the normal vector.
-   * @returns {IVector3} - The normal vector.
-   */
-  get normal() {
-    return __privateGet(this, _normal);
-  }
-  /**
-   * Set the normal vector.
-   * @param {IVector3} normal - The new normal vector.
-   */
-  set normal(normal) {
-    copy$1(__privateGet(this, _normal), normal);
-  }
-  /**
-   * See if the plane is valid.
-   * @returns {boolean} - True if the plane is valid.
-   */
-  get valid() {
-    const n = __privateGet(this, _normal);
-    return false === (n[0] === 0 && n[1] === 0 && n[2] === 0);
-  }
-  /**
-   * Return a string representation.
-   * @returns {string} The string representation.
-   */
-  toString() {
-    const p = this.point;
-    const n = this.normal;
-    return `{ point: [ ${p[0]}, ${p[1]}, ${p[2]} ], normal: [ ${n[0]}, ${n[1]}, ${n[2]} ] }`;
-  }
-  /**
-   * Set this plane from another plane.
-   * @param {Plane} plane - The plane to copy from.
-   */
-  setFromPlane(plane) {
-    this.point = plane.point;
-    this.normal = plane.normal;
-  }
-  /**
-   * Set this plane from coefficients.
-   * @param {number} A - Coefficient A.
-   * @param {number} B - Coefficient B.
-   * @param {number} C - Coefficient C.
-   * @param {number} D - Coefficient D.
-   */
-  setFromCoefficients(A, B, C, D) {
-    const p = __privateGet(this, _point);
-    const n = __privateGet(this, _normal);
-    n[0] = A;
-    n[1] = B;
-    n[2] = C;
-    if (n[0] === 0 && n[1] === 0 && n[2] === 0) {
-      p[0] = 0;
-      p[1] = 0;
-      p[2] = 0;
-    } else {
-      const t = -D / squaredLength(n);
-      p[0] = n[0] * t;
-      p[1] = n[1] * t;
-      p[2] = n[2] * t;
-    }
-  }
-  /**
-   * Make the normal vector unit length.
-   */
-  normalize() {
-    normalize$2(__privateGet(this, _normal), __privateGet(this, _normal));
-  }
-  /**
-   * See if the two planes are equal.
-   * @param {Plane} a - First plane.
-   * @param {Plane} b - Second plane.
-   * @returns {boolean} - True if the planes are equal.
-   */
-  static equal(a, b) {
-    return exactEquals(a.point, b.point) && exactEquals(a.normal, b.normal);
-  }
-  /**
-   * Transform the plane by a matrix.
-   * @param {Plane} out - The output plane.
-   * @param {IMatrix44} m - The transformation matrix.
-   * @param {Plane} a - The input plane.
-   * @returns {Plane} The transformed plane.
-   */
-  static transform(out, m, a) {
-    transformMat4$1(__privateGet(out, _normal), a.normal, m);
-    return out;
-  }
-  /**
-   * Transform the plane by a matrix in place.
-   * @param {IMatrix44} m - The transformation matrix.
-   */
-  transform(m) {
-    _Plane.transform(this, m, this);
-  }
-  /**
-   * Return an object used when converting to JSON.
-   * @returns {object} An object used when converting to JSON.
-   */
-  toJSON() {
-    return {
-      point: __privateGet(this, _point),
-      normal: __privateGet(this, _normal)
-    };
-  }
-};
-_point = new WeakMap();
-_normal = new WeakMap();
-let Plane = _Plane;
 const isValidMatrix = (m) => {
   const length2 = m.length;
   if (16 !== length2) {
@@ -12784,7 +13427,7 @@ const isPositiveFiniteNumber = (value) => {
   }
   return true;
 };
-let Sphere$1 = (_b = class {
+let Sphere$1 = (_c = class {
   // Invalid by default.
   /**
    * Construct the class.
@@ -12793,10 +13436,10 @@ let Sphere$1 = (_b = class {
    * @class
    */
   constructor(center, radius) {
-    __privateAdd(this, _c2, [0, 0, 0]);
+    __privateAdd(this, _c3, [0, 0, 0]);
     __privateAdd(this, _r, -1);
     if (center) {
-      copy$1(__privateGet(this, _c2), center);
+      copy$1(__privateGet(this, _c3), center);
     }
     if (radius !== void 0) {
       __privateSet(this, _r, radius);
@@ -12807,21 +13450,21 @@ let Sphere$1 = (_b = class {
    * @returns {Sphere} The cloned sphere.
    */
   clone() {
-    return new _b(this.center, this.radius);
+    return new _c(this.center, this.radius);
   }
   /**
    * Get the center.
    * @returns {IVector3} The center.
    */
   get center() {
-    return __privateGet(this, _c2);
+    return __privateGet(this, _c3);
   }
   /**
    * Set the center.
    * @param {IVector3} c - The center.
    */
   set center(c) {
-    copy$1(__privateGet(this, _c2), c);
+    copy$1(__privateGet(this, _c3), c);
   }
   /**
    * Get the radius.
@@ -12944,14 +13587,14 @@ let Sphere$1 = (_b = class {
   static transform(sphere, m) {
     const center = [0, 0, 0];
     transformMat4$1(center, sphere.center, m);
-    return new _b(center, sphere.radius);
+    return new _c(center, sphere.radius);
   }
   /**
    * Transform the sphere by a matrix in place.
    * @param {IMatrix44} m - The transformation matrix.
    */
   transform(m) {
-    const sphere = _b.transform(this, m);
+    const sphere = _c.transform(this, m);
     this.center = sphere.center;
     this.radius = sphere.radius;
   }
@@ -13012,7 +13655,7 @@ let Sphere$1 = (_b = class {
         r2 = d2;
       }
     }
-    const sphere = new _b([x, y, z], Math.sqrt(r2));
+    const sphere = new _c([x, y, z], Math.sqrt(r2));
     this.growBySphere(sphere);
   }
   /**
@@ -13063,7 +13706,561 @@ let Sphere$1 = (_b = class {
       radius: this.radius
     };
   }
-}, _c2 = new WeakMap(), _r = new WeakMap(), _b);
+}, _c3 = new WeakMap(), _r = new WeakMap(), _c);
+const IDENTITY_MATRIX = [
+  1,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  1
+];
+const DEG_TO_RAD = Math.PI / 180;
+const MIN_NEAR_DISTANCE = 1e-3;
+const MAX_FAR_DISTANCE = 1e6;
+const MAX_FAR_OVER_NEAR_RATIO = 1e4;
+const DEFAULT_NEAR_DISTANCE = 0.1;
+const DEFAULT_FAR_DISTANCE = 1e4;
+const LEFT = 0;
+const RIGHT = 1;
+const BOTTOM = 2;
+const TOP = 3;
+const NEAR = 4;
+const FAR = 5;
+class ViewFrustum extends Frustum {
+  /**
+   * Construct the class.
+   * @param {IMatrix44} [matrix] - The projection matrix. The default is the
+   * identity, which makes a box from -1 to 1 in x and y, and 0 to 1 in z.
+   * @class
+   */
+  constructor(matrix) {
+    super(ViewFrustum.makePlanes(matrix ?? IDENTITY_MATRIX));
+  }
+  /**
+   * Make the six planes of the projection matrix.
+   * @param {IMatrix44} m - The projection matrix.
+   * @returns {Plane[]} The left, right, bottom, top, near, and far planes.
+   */
+  static makePlanes(m) {
+    const r0 = [m[0], m[4], m[8], m[12]];
+    const r1 = [m[1], m[5], m[9], m[13]];
+    const r2 = [m[2], m[6], m[10], m[14]];
+    const r3 = [m[3], m[7], m[11], m[15]];
+    const make = (a, sign, b) => {
+      const c = b ? [a[0] + sign * b[0], a[1] + sign * b[1], a[2] + sign * b[2], a[3] + sign * b[3]] : [a[0], a[1], a[2], a[3]];
+      return new Plane({ coefficients: [c[0], c[1], c[2], c[3]] });
+    };
+    const planes = [];
+    planes[LEFT] = make(r3, 1, r0);
+    planes[RIGHT] = make(r3, -1, r0);
+    planes[BOTTOM] = make(r3, 1, r1);
+    planes[TOP] = make(r3, -1, r1);
+    planes[NEAR] = make(r2, 1, null);
+    planes[FAR] = make(r3, -1, r2);
+    return planes;
+  }
+  /**
+   * Clone the frustum.
+   * @returns {ViewFrustum} The cloned frustum.
+   */
+  clone() {
+    const answer = new ViewFrustum();
+    answer.setPlanes(this.planes);
+    return answer;
+  }
+  /**
+   * Set the planes from a projection matrix.
+   * @param {IMatrix44} matrix - The projection matrix.
+   */
+  setFromMatrix(matrix) {
+    this.setPlanes(ViewFrustum.makePlanes(matrix));
+  }
+  /**
+   * Get the left plane.
+   * @returns {Plane} The plane.
+   */
+  get left() {
+    return this.getPlane(LEFT);
+  }
+  /**
+   * Get the right plane.
+   * @returns {Plane} The plane.
+   */
+  get right() {
+    return this.getPlane(RIGHT);
+  }
+  /**
+   * Get the bottom plane.
+   * @returns {Plane} The plane.
+   */
+  get bottom() {
+    return this.getPlane(BOTTOM);
+  }
+  /**
+   * Get the top plane.
+   * @returns {Plane} The plane.
+   */
+  get top() {
+    return this.getPlane(TOP);
+  }
+  /**
+   * Get the near plane.
+   * @returns {Plane} The plane.
+   */
+  get near() {
+    return this.getPlane(NEAR);
+  }
+  /**
+   * Get the far plane.
+   * @returns {Plane} The plane.
+   */
+  get far() {
+    return this.getPlane(FAR);
+  }
+}
+let Color$1 = (_d = class {
+  /**
+   * Make a random color.
+   * @param {number} low - The lower bound for the color components.
+   * @param {number} high - The upper bound for the color components.
+   * @returns {IVector4} A random color.
+   */
+  static makeRandomColor(low = 0.2, high = 0.8) {
+    const delta = high - low;
+    return [
+      low + delta * Math.random(),
+      low + delta * Math.random(),
+      low + delta * Math.random(),
+      1
+    ];
+  }
+  /**
+   * Get a random color.
+   * @returns {IVector4} A random color.
+   */
+  static get random() {
+    return this.makeRandomColor();
+  }
+  /**
+   * Return the pre-multiplied color.
+   * @param {IVector4} color - The color to pre-multiply.
+   * @returns {IVector4} The pre-multiplied color.
+   */
+  static preMultiply(color2) {
+    const a = color2[3];
+    return [
+      color2[0] * a,
+      color2[1] * a,
+      color2[2] * a,
+      a
+    ];
+  }
+  /**
+   * Return the color as a CSS string.
+   * @param {IVector4} color - The color to convert.
+   * @returns {string} The color as a CSS string.
+   */
+  static toCSS(color2) {
+    const r2 = Math.round(clampNumber(color2[0], 0, 1) * 255);
+    const g = Math.round(clampNumber(color2[1], 0, 1) * 255);
+    const b = Math.round(clampNumber(color2[2], 0, 1) * 255);
+    const a = clampNumber(color2[3], 0, 1);
+    return `rgba(${r2}, ${g}, ${b}, ${a})`;
+  }
+  /**
+   * Return the color as a hex string.
+   * @param {IVector4} color - The color to convert.
+   * @returns {string} The color as a hex string.
+   */
+  static toHex(color2) {
+    const r2 = Math.round(clampNumber(color2[0], 0, 1) * 255);
+    const g = Math.round(clampNumber(color2[1], 0, 1) * 255);
+    const b = Math.round(clampNumber(color2[2], 0, 1) * 255);
+    const a = Math.round(clampNumber(color2[3], 0, 1) * 255);
+    return `#${r2.toString(16).padStart(2, "0")}${g.toString(16).padStart(2, "0")}${b.toString(16).padStart(2, "0")}${a.toString(16).padStart(2, "0")}`;
+  }
+  /**
+   * Convert a hex string to a color.
+   * @param {string} hex - The hex string to convert.
+   * @returns {Readonly<IVector4>} The color as an IVector4.
+   */
+  static fromHex(hex) {
+    if (hex.startsWith("#")) {
+      hex = hex.slice(1);
+    } else if (hex.startsWith("0x")) {
+      hex = hex.slice(2);
+    }
+    if (!/^[0-9a-fA-F]+$/.test(hex)) {
+      throw new Error(`Invalid hex color: ${hex}`);
+    }
+    switch (hex.length) {
+      case 3: {
+        const r2 = parseInt(hex[0] + hex[0], 16) / 255;
+        const g = parseInt(hex[1] + hex[1], 16) / 255;
+        const b = parseInt(hex[2] + hex[2], 16) / 255;
+        return [r2, g, b, 1];
+      }
+      case 4: {
+        const r2 = parseInt(hex[0] + hex[0], 16) / 255;
+        const g = parseInt(hex[1] + hex[1], 16) / 255;
+        const b = parseInt(hex[2] + hex[2], 16) / 255;
+        const a = parseInt(hex[3] + hex[3], 16) / 255;
+        return [r2, g, b, a];
+      }
+      case 6: {
+        const r2 = parseInt(hex.slice(0, 2), 16) / 255;
+        const g = parseInt(hex.slice(2, 4), 16) / 255;
+        const b = parseInt(hex.slice(4, 6), 16) / 255;
+        return [r2, g, b, 1];
+      }
+      case 8: {
+        const r2 = parseInt(hex.slice(0, 2), 16) / 255;
+        const g = parseInt(hex.slice(2, 4), 16) / 255;
+        const b = parseInt(hex.slice(4, 6), 16) / 255;
+        const a = parseInt(hex.slice(6, 8), 16) / 255;
+        return [r2, g, b, a];
+      }
+      default: {
+        throw new Error(`Invalid hex color: ${hex}`);
+      }
+    }
+  }
+  /**
+   * Convert a color from RGBA to HSLA.
+   * @param {IVector4} color - The RGBA color to convert.
+   * @returns {IVector4} The color in HSLA format.
+   */
+  static rgba_to_hsla(color2) {
+    const r2 = color2[0];
+    const g = color2[1];
+    const b = color2[2];
+    const a = color2[3];
+    const max = Math.max(r2, g, b);
+    const min = Math.min(r2, g, b);
+    const delta = max - min;
+    let h = 0;
+    let s = 0;
+    const l = (max + min) / 2;
+    if (delta !== 0) {
+      s = delta / (1 - Math.abs(2 * l - 1));
+      switch (max) {
+        case r2:
+          h = (g - b) / delta % 6;
+          break;
+        case g:
+          h = (b - r2) / delta + 2;
+          break;
+        case b:
+          h = (r2 - g) / delta + 4;
+          break;
+      }
+      h *= 60;
+      if (h < 0) {
+        h += 360;
+      }
+    }
+    return [h, s, l, a];
+  }
+  /**
+   * Convert a color from HSLA to RGBA.
+   * @param {IVector4} color - The HSLA color to convert.
+   * @returns {IVector4} The color in RGBA format.
+   */
+  static hsla_to_rgba(color2) {
+    const h = color2[0];
+    const s = color2[1];
+    const l = color2[2];
+    const a = color2[3];
+    const c = (1 - Math.abs(2 * l - 1)) * s;
+    const x = c * (1 - Math.abs(h / 60 % 2 - 1));
+    const m = l - c / 2;
+    let r2 = 0;
+    let g = 0;
+    let b = 0;
+    if (h < 60) {
+      r2 = c;
+      g = x;
+      b = 0;
+    } else if (h < 120) {
+      r2 = x;
+      g = c;
+      b = 0;
+    } else if (h < 180) {
+      r2 = 0;
+      g = c;
+      b = x;
+    } else if (h < 240) {
+      r2 = 0;
+      g = x;
+      b = c;
+    } else if (h < 300) {
+      r2 = x;
+      g = 0;
+      b = c;
+    } else {
+      r2 = c;
+      g = 0;
+      b = x;
+    }
+    return [r2 + m, g + m, b + m, a];
+  }
+  /**
+   * Return the color black.
+   * @returns {IVector4} The color black.
+   */
+  static get black() {
+    return __privateGet(this, _black);
+  }
+  /**
+   * Return the color blue.
+   * @returns {IVector4} The color blue.
+   */
+  static get blue() {
+    return __privateGet(this, _blue);
+  }
+  /**
+   * Return the color gray.
+   * @returns {IVector4} The color gray.
+   */
+  static get gray() {
+    return __privateGet(this, _gray);
+  }
+  /**
+   * Return the color green.
+   * @returns {IVector4} The color green.
+   */
+  static get green() {
+    return __privateGet(this, _green);
+  }
+  /**
+   * Return the color magenta.
+   * @returns {IVector4} The color magenta.
+   */
+  static get magenta() {
+    return __privateGet(this, _magenta);
+  }
+  /**
+   * Return the color orange.
+   * @returns {IVector4} The color orange.
+   */
+  static get orange() {
+    return __privateGet(this, _orange);
+  }
+  /**
+   * Return the color red.
+   * @returns {IVector4} The color red.
+   */
+  static get red() {
+    return __privateGet(this, _red);
+  }
+  /**
+   * Return the color transparent.
+   * @returns {IVector4} The color transparent.
+   */
+  static get transparent() {
+    return __privateGet(this, _transparent);
+  }
+  /**
+   * Return the color white.
+   * @returns {IVector4} The color white.
+   */
+  static get white() {
+    return __privateGet(this, _white);
+  }
+  /**
+   * Return the color yellow.
+   * @returns {IVector4} The color yellow.
+   */
+  static get yellow() {
+    return __privateGet(this, _yellow);
+  }
+}, _black = new WeakMap(), _blue = new WeakMap(), _gray = new WeakMap(), _green = new WeakMap(), _magenta = new WeakMap(), _orange = new WeakMap(), _red = new WeakMap(), _transparent = new WeakMap(), _white = new WeakMap(), _yellow = new WeakMap(), __privateAdd(_d, _black, [0, 0, 0, 1]), __privateAdd(_d, _blue, [0, 0, 1, 1]), __privateAdd(_d, _gray, [0.5, 0.5, 0.5, 1]), __privateAdd(_d, _green, [0, 1, 0, 1]), __privateAdd(_d, _magenta, [1, 0, 1, 1]), __privateAdd(_d, _orange, [1, 0.5, 0, 1]), __privateAdd(_d, _red, [1, 0, 0, 1]), __privateAdd(_d, _transparent, [0, 0, 0, 0]), __privateAdd(_d, _white, [1, 1, 1, 1]), __privateAdd(_d, _yellow, [1, 1, 0, 1]), _d);
+function hasBits(n, bits) {
+  return (n & bits) === bits;
+}
+function addBits(n, bits) {
+  return n | bits;
+}
+function removeBits(n, bits) {
+  return n & bits ? n ^ bits : n;
+}
+function setBits(n, bits, state) {
+  return state ? addBits(n, bits) : removeBits(n, bits);
+}
+const NUM_BYTES = 16;
+const MAX_READ_BUFFERS = 4;
+class GpuTimer {
+  /**
+   * Construct the class.
+   * @param {GPUDevice} device - The device to use.
+   * @class
+   */
+  constructor(device) {
+    __privateAdd(this, _device3);
+    __privateAdd(this, _querySet, null);
+    __privateAdd(this, _resolveBuffer, null);
+    __privateAdd(this, _freeBuffers, []);
+    __privateAdd(this, _numBuffers, 0);
+    __privateAdd(this, _current, null);
+    __privateAdd(this, _destroyed, false);
+    __privateSet(this, _device3, device);
+  }
+  /**
+   * Get how the time is measured with this device.
+   * @returns {IGpuTimeMethod} How the time is measured.
+   */
+  get method() {
+    return __privateGet(this, _device3).features.has("timestamp-query") ? "timestamps" : "submitted";
+  }
+  /**
+   * Get what to give beginRenderPass() so that the GPU writes the times.
+   * @returns {GPURenderPassTimestampWrites | undefined} The timestamp writes,
+   * or undefined if this frame is not timed with timestamps.
+   */
+  timestampWrites() {
+    __privateSet(this, _current, null);
+    if ("timestamps" !== this.method) {
+      return void 0;
+    }
+    const buffer = this.getFreeBuffer();
+    if (!buffer) {
+      return void 0;
+    }
+    __privateSet(this, _current, buffer);
+    if (!__privateGet(this, _querySet)) {
+      __privateSet(this, _querySet, __privateGet(this, _device3).createQuerySet({
+        label: "Query set for GPU timer",
+        type: "timestamp",
+        count: 2
+      }));
+    }
+    return {
+      querySet: __privateGet(this, _querySet),
+      beginningOfPassWriteIndex: 0,
+      endOfPassWriteIndex: 1
+    };
+  }
+  /**
+   * Add the commands that copy the times to where we can read them.
+   * Call this after ending the render pass.
+   * @param {GPUCommandEncoder} encoder - The command encoder.
+   */
+  afterPass(encoder) {
+    const buffer = __privateGet(this, _current);
+    const querySet = __privateGet(this, _querySet);
+    if (!buffer || !querySet) {
+      return;
+    }
+    if (!__privateGet(this, _resolveBuffer)) {
+      __privateSet(this, _resolveBuffer, __privateGet(this, _device3).createBuffer({
+        label: "Resolve buffer for GPU timer",
+        size: NUM_BYTES,
+        usage: GPUBufferUsage.QUERY_RESOLVE | GPUBufferUsage.COPY_SRC
+      }));
+    }
+    encoder.resolveQuerySet(querySet, 0, 2, __privateGet(this, _resolveBuffer), 0);
+    encoder.copyBufferToBuffer(__privateGet(this, _resolveBuffer), 0, buffer, 0, NUM_BYTES);
+  }
+  /**
+   * Get the time when it's ready. Call this after submitting the commands.
+   * @param {IGpuTimeCallback} callback - Called with the time.
+   */
+  afterSubmit(callback) {
+    if ("submitted" === this.method) {
+      const start = performance.now();
+      __privateGet(this, _device3).queue.onSubmittedWorkDone().then(() => {
+        if (false === __privateGet(this, _destroyed)) {
+          callback(performance.now() - start, "submitted");
+        }
+      }).catch(() => {
+      });
+      return;
+    }
+    const buffer = __privateGet(this, _current);
+    __privateSet(this, _current, null);
+    if (!buffer) {
+      return;
+    }
+    buffer.mapAsync(GPUMapMode.READ).then(() => {
+      if (true === __privateGet(this, _destroyed)) {
+        return;
+      }
+      const [begin, end] = new BigUint64Array(buffer.getMappedRange());
+      buffer.unmap();
+      __privateGet(this, _freeBuffers).push(buffer);
+      if (begin > BigInt(0) && end >= begin) {
+        callback(Number(end - begin) / 1e6, "timestamps");
+      }
+    }).catch(() => {
+    });
+  }
+  /**
+   * Get a buffer to read the times into, making it if we have to.
+   * @returns {GPUBuffer | null} The buffer, or null if they are all in use.
+   */
+  getFreeBuffer() {
+    const buffer = __privateGet(this, _freeBuffers).pop();
+    if (buffer) {
+      return buffer;
+    }
+    if (__privateGet(this, _numBuffers) >= MAX_READ_BUFFERS) {
+      return null;
+    }
+    ++__privateWrapper(this, _numBuffers)._;
+    return __privateGet(this, _device3).createBuffer({
+      label: `Read buffer ${__privateGet(this, _numBuffers)} for GPU timer`,
+      size: NUM_BYTES,
+      usage: GPUBufferUsage.MAP_READ | GPUBufferUsage.COPY_DST
+    });
+  }
+  /**
+   * Destroy the GPU objects. Times that arrive after this are ignored.
+   */
+  destroy() {
+    var _a2, _b2;
+    __privateSet(this, _destroyed, true);
+    (_a2 = __privateGet(this, _querySet)) == null ? void 0 : _a2.destroy();
+    (_b2 = __privateGet(this, _resolveBuffer)) == null ? void 0 : _b2.destroy();
+    for (const buffer of __privateGet(this, _freeBuffers)) {
+      buffer.destroy();
+    }
+    __privateSet(this, _querySet, null);
+    __privateSet(this, _resolveBuffer, null);
+    __privateSet(this, _freeBuffers, []);
+    __privateSet(this, _current, null);
+  }
+}
+_device3 = new WeakMap();
+_querySet = new WeakMap();
+_resolveBuffer = new WeakMap();
+_freeBuffers = new WeakMap();
+_numBuffers = new WeakMap();
+_current = new WeakMap();
+_destroyed = new WeakMap();
+var LogLevel = /* @__PURE__ */ ((LogLevel2) => {
+  LogLevel2[LogLevel2["FATAL"] = 0] = "FATAL";
+  LogLevel2[LogLevel2["ERROR"] = 1] = "ERROR";
+  LogLevel2[LogLevel2["WARN"] = 2] = "WARN";
+  LogLevel2[LogLevel2["INFO"] = 3] = "INFO";
+  LogLevel2[LogLevel2["DEBUG"] = 4] = "DEBUG";
+  LogLevel2[LogLevel2["TRACE"] = 5] = "TRACE";
+  return LogLevel2;
+})(LogLevel || {});
+const BUILD_TIME_LOG_LEVEL = (() => {
+  const level = parseInt(String(BUILD_ENVIRONMENT.VITE_LOG_LEVEL));
+  return Number.isNaN(level) ? 3 : level;
+})();
 function unProject(input) {
   const { viewMatrix, projMatrix, viewport } = input;
   let { screenPoint } = input;
@@ -13076,7 +14273,7 @@ function unProject(input) {
   const a = [
     (screenPoint[0] - viewport.x) * 2 / viewport.width - 1,
     (screenPoint[1] - viewport.y) * 2 / viewport.height - 1,
-    2 * screenPoint[2] - 1,
+    screenPoint[2],
     1
   ];
   const m = [...IDENTITY_MATRIX];
@@ -13116,289 +14313,6 @@ function makeLine(input) {
   }
   return new Line(near, far);
 }
-let Base$1 = (_c = class {
-  /**
-   * Construct the class.
-   * @class
-   */
-  constructor() {
-    // We check the build type to avoid the (possibly) expensive call to
-    // "this.type" in a production environment every time we need a new id.
-    __privateAdd(this, _id, getNextId());
-  }
-  /**
-   * Destroy the class.
-   */
-  destroy() {
-  }
-  /**
-   * Return the id.
-   * @returns {number} The id.
-   */
-  get id() {
-    return __privateGet(this, _id);
-  }
-  /**
-   * Return the type.
-   * @returns {string} The type.
-   */
-  get type() {
-    return this.getClassName();
-  }
-  /**
-   * Return an object used when converting to JSON.
-   * @returns {object} An object used when converting to JSON.
-   */
-  toJSON() {
-    return {
-      id: __privateGet(this, _id),
-      type: this.type
-    };
-  }
-}, _id = new WeakMap(), _c);
-const _Device = class _Device extends Base$1 {
-  /**
-   * Construct the class.
-   * @class
-   * @param {GPUDevice} device The GPU device.
-   */
-  constructor(device) {
-    super();
-    __privateAdd(this, _device, null);
-    __privateAdd(this, _preferredFormat, null);
-    __privateSet(this, _device, device);
-  }
-  /**
-   * Initialize the singleton instance of this class.
-   * @param {IDeviceOptions} options The options.
-   * @returns {Promise<void>} A promise that resolves when the device is initialized.
-   */
-  static async init(options) {
-    if (__privateGet(_Device, _instance)) {
-      return;
-    }
-    if (true === __privateGet(_Device, _isInitializing)) {
-      throw new Error("Device is already being initialized");
-    }
-    const { gpu } = globalThis.navigator;
-    if (!gpu) {
-      throw new Error("WebGPU is not supported");
-    }
-    __privateSet(_Device, _isInitializing, true);
-    const adapter = await gpu.requestAdapter(options == null ? void 0 : options.requestAdapterOptions);
-    if (!adapter) {
-      __privateSet(_Device, _isInitializing, false);
-      throw new Error("Failed to get WebGPU adapter");
-    }
-    const device = await adapter.requestDevice(options == null ? void 0 : options.deviceDescriptor);
-    if (!device) {
-      __privateSet(_Device, _isInitializing, false);
-      throw new Error("Failed to get device from WebGPU adapter");
-    }
-    const instance = new _Device(device);
-    device.label = `Device ${instance.id}`;
-    const id = instance.id;
-    void device.lost.then(({ reason, message }) => {
-      console.log(`Device ${id} lost, reason: ${reason}, message: ${message}`);
-      _Device.destroy();
-    });
-    __privateSet(_Device, _instance, instance);
-    __privateSet(_Device, _isInitializing, false);
-  }
-  /**
-   * Destroy the singleton instance.
-   */
-  static destroy() {
-    if (true === __privateGet(_Device, _isInitializing)) {
-      throw new Error("Device is being destroyed while it is being initialized");
-    }
-    const instance = __privateGet(_Device, _instance);
-    __privateSet(_Device, _instance, null);
-    if (!instance) {
-      return;
-    }
-    const device = instance.device;
-    if (!device) {
-      return;
-    }
-    console.log(`Destroying singleton device ${instance.id}`);
-    device.destroy();
-  }
-  /**
-   * See if the device is being initialized.
-   * @returns {boolean} True if the device is being initialized, false otherwise.
-   */
-  static get isInitializing() {
-    return true === __privateGet(_Device, _isInitializing);
-  }
-  /**
-   * Return the class name.
-   * @returns {string} The class name.
-   */
-  getClassName() {
-    return "Tools.Device";
-  }
-  /**
-   * Check for WebGPU support.
-   * @returns {boolean} True if WebGPU is supported, false otherwise.
-   */
-  static async isSupported() {
-    const { gpu } = globalThis.navigator;
-    if (!gpu) {
-      return false;
-    }
-    try {
-      const adapter = await gpu.requestAdapter();
-      return !!adapter;
-    } catch (error) {
-      console.error("Error while checking for WebGPU support:", error);
-      return false;
-    }
-  }
-  /**
-   * Is the device valid?
-   * @returns {boolean} True if the device is valid, false otherwise.
-   */
-  static get valid() {
-    return !!__privateGet(_Device, _instance);
-  }
-  /**
-   * Get the singleton instance.
-   * @returns {Device} The singleton instance.
-   */
-  static get instance() {
-    if (!__privateGet(_Device, _instance)) {
-      throw new Error("Device is not initialized");
-    }
-    return __privateGet(_Device, _instance);
-  }
-  /**
-   * Get the GPU device.
-   * @returns {GPUDevice} The GPU device.
-   */
-  get device() {
-    const device = __privateGet(this, _device);
-    if (!device) {
-      throw new Error("Device is not initialized");
-    }
-    return device;
-  }
-  /**
-   * Return a configured rendering context.
-   * @param {HTMLCanvasElement | OffscreenCanvas} canvas The canvas to use for rendering.
-   * @returns {GPUCanvasContext} Configured GPU canvas context.
-   */
-  getConfiguredContext(canvas) {
-    if (!canvas) {
-      throw new Error("Invalid WebGPU canvas element when getting rendering context");
-    }
-    const context = canvas.getContext("webgpu");
-    if (!context) {
-      throw new Error("Invalid WebGPU rendering context");
-    }
-    context.configure({
-      device: this.device,
-      format: this.preferredFormat,
-      alphaMode: "premultiplied"
-    });
-    return context;
-  }
-  /**
-   * Get the preferred canvas format for WebGPU.
-   * @returns {ITextureFormat} The preferred canvas format.
-   */
-  get preferredFormat() {
-    if (!__privateGet(this, _preferredFormat)) {
-      const { gpu } = globalThis.navigator;
-      if (!gpu) {
-        throw new Error("WebGPU is not supported when getting the preferred canvas format");
-      }
-      __privateSet(this, _preferredFormat, gpu.getPreferredCanvasFormat());
-    }
-    return __privateGet(this, _preferredFormat);
-  }
-};
-_instance = new WeakMap();
-_isInitializing = new WeakMap();
-_device = new WeakMap();
-_preferredFormat = new WeakMap();
-__privateAdd(_Device, _instance, null);
-__privateAdd(_Device, _isInitializing, false);
-let Device = _Device;
-class Array1 {
-  /**
-   * Construct the class.
-   * @class
-   * @param {InternalArrayType} values - The values for this array.
-   */
-  constructor(values2) {
-    __privateAdd(this, _values, null);
-    __privateAdd(this, _buffer, null);
-    __privateSet(this, _values, values2);
-    __privateSet(this, _buffer, null);
-  }
-  /**
-   * Get the values.
-   * @returns {InternalArrayType | null} The values of this array.
-   */
-  get values() {
-    return __privateGet(this, _values);
-  }
-  /**
-   * Set the values.
-   * @param {InternalArrayType | null} values - Values for this array.
-   */
-  set values(values2) {
-    __privateSet(this, _values, values2);
-    this.reset();
-  }
-  /**
-   * Reset the buffer.
-   */
-  reset() {
-    __privateSet(this, _buffer, null);
-  }
-  /**
-   * Get the length of the array.
-   * @returns {number} The length of the array.
-   */
-  get length() {
-    const values2 = this.values;
-    return values2 ? values2.length : 0;
-  }
-  /**
-   * Get or try to make the WebGPU buffer.
-   * @returns {GPUBuffer | null} The WebGPU buffer.
-   */
-  get buffer() {
-    const values2 = __privateGet(this, _values);
-    const buffer = __privateGet(this, _buffer);
-    if (values2 && !buffer) {
-      const device = Device.instance.device;
-      if (!device) {
-        throw new Error("No device when making buffer");
-      }
-      let usage = GPUBufferUsage.COPY_DST | GPUBufferUsage.STORAGE;
-      if (values2 instanceof Float64Array || values2 instanceof Float32Array) {
-        usage |= GPUBufferUsage.VERTEX;
-      } else if (values2 instanceof Uint32Array || values2 instanceof Uint16Array || values2 instanceof Uint8Array) {
-        usage |= GPUBufferUsage.INDEX;
-      } else {
-        throw new Error(`Unknown array type: ${typeof values2}`);
-      }
-      const buffer2 = device.createBuffer({
-        label: "Array1 buffer",
-        size: values2.byteLength,
-        usage
-      });
-      device.queue.writeBuffer(buffer2, 0, values2.buffer);
-      __privateSet(this, _buffer, buffer2);
-    }
-    return __privateGet(this, _buffer);
-  }
-}
-_values = new WeakMap();
-_buffer = new WeakMap();
 class StateGroup extends Base$1 {
   /**
    * Construct the class.
@@ -13409,6 +14323,7 @@ class StateGroup extends Base$1 {
     super();
     __privateAdd(this, _state);
     __privateAdd(this, _shapes, []);
+    __privateAdd(this, _matrices, []);
     __privateSet(this, _state, state);
   }
   /**
@@ -13429,9 +14344,12 @@ class StateGroup extends Base$1 {
    * Add the shape to the state group.
    * @param {IRenderGraphInfo} info - The render graph info.
    * @param {Shape} shape - The shape to add.
+   * @param {number} matrix - The index of the shape's model-view matrix in
+   * the render graph's root.
    */
-  addShape(info, shape2) {
+  addShape(info, shape2, matrix) {
     __privateGet(this, _shapes).push(shape2);
+    __privateGet(this, _matrices).push(matrix);
     info.numShapes++;
   }
   /**
@@ -13439,7 +14357,12 @@ class StateGroup extends Base$1 {
    * @param {Function} func - The function to call.
    */
   forEachShape(func) {
-    __privateGet(this, _shapes).forEach(func);
+    const shapes = __privateGet(this, _shapes);
+    const matrices = __privateGet(this, _matrices);
+    const count = shapes.length;
+    for (let i = 0; i < count; ++i) {
+      func(shapes[i], i, matrices[i]);
+    }
   }
   /**
    * Get the number of shapes.
@@ -13451,11 +14374,12 @@ class StateGroup extends Base$1 {
 }
 _state = new WeakMap();
 _shapes = new WeakMap();
-class ViewMatrixGroup extends Base$1 {
+_matrices = new WeakMap();
+class ProjMatrixGroup extends Base$1 {
   /**
    * Construct the class.
    * @class
-   * @param {IMatrix44} matrix - The view matrix.
+   * @param {IMatrix44} matrix - The projection matrix.
    */
   constructor(matrix) {
     super();
@@ -13468,7 +14392,7 @@ class ViewMatrixGroup extends Base$1 {
    * @returns {string} The class name.
    */
   getClassName() {
-    return "Render.ViewMatrixGroup";
+    return "Render.ProjMatrixGroup";
   }
   /**
    * Get the matrix.
@@ -13501,8 +14425,8 @@ class ViewMatrixGroup extends Base$1 {
     __privateGet(this, _stateGroupMap).forEach(func);
   }
   /**
-   * Get the number of shapes.
-   * @returns {number} The number of shapes.
+   * Get the number of state groups.
+   * @returns {number} The number of state groups.
    */
   get numStateGroups() {
     return __privateGet(this, _stateGroupMap).size;
@@ -13510,78 +14434,20 @@ class ViewMatrixGroup extends Base$1 {
 }
 _matrix = new WeakMap();
 _stateGroupMap = new WeakMap();
-class ProjMatrixGroup extends Base$1 {
-  /**
-   * Construct the class.
-   * @class
-   * @param {IMatrix44} matrix - The projection matrix.
-   */
-  constructor(matrix) {
-    super();
-    __privateAdd(this, _matrix2, [...IDENTITY_MATRIX]);
-    __privateAdd(this, _viewMatrixMap, /* @__PURE__ */ new Map());
-    copy$2(__privateGet(this, _matrix2), matrix);
-  }
-  /**
-   * Return the class name.
-   * @returns {string} The class name.
-   */
-  getClassName() {
-    return "Render.ProjMatrixGroup";
-  }
-  /**
-   * Get the matrix.
-   * @returns {IMatrix44} The matrix.
-   */
-  get matrix() {
-    return __privateGet(this, _matrix2);
-  }
-  /**
-   * Get the view matrix group. Make it if we have to.
-   * @param {IRenderGraphInfo} info - The render graph info.
-   * @param {IMatrix44} matrix - The view matrix.
-   * @returns {ViewMatrixGroup} The view matrix group.
-   */
-  getViewMatrixGroup(info, matrix) {
-    const name = JSON.stringify(matrix);
-    let mmg = __privateGet(this, _viewMatrixMap).get(name);
-    if (!mmg) {
-      mmg = new ViewMatrixGroup(matrix);
-      __privateGet(this, _viewMatrixMap).set(name, mmg);
-      info.numViewMatrixGroups++;
-    }
-    return mmg;
-  }
-  /**
-   * Call the given function for each view matrix group.
-   * @param {Function} func - The function to call.
-   */
-  forEachViewMatrixGroup(func) {
-    __privateGet(this, _viewMatrixMap).forEach(func);
-  }
-  /**
-   * Get the number of view matrices.
-   * @returns {number} The number of view matrices.
-   */
-  get numViewMatrices() {
-    return __privateGet(this, _viewMatrixMap).size;
-  }
-}
-_matrix2 = new WeakMap();
-_viewMatrixMap = new WeakMap();
 class Pipeline extends Base$1 {
   /**
    * Construct the class.
    * @class
-   * @param {ShaderBase} shader - The pipeline shader.
+   * @param {IPipelineInput} input - The shader, and the options the GPU
+   * pipeline is made with.
    */
-  constructor({ shader, topology }) {
+  constructor({ shader, options }) {
     super();
     __privateAdd(this, _shader);
-    __privateAdd(this, _topology);
+    __privateAdd(this, _options2);
     __privateAdd(this, _projMatrixMap, /* @__PURE__ */ new Map());
     __privateSet(this, _shader, shader);
-    __privateSet(this, _topology, topology);
+    __privateSet(this, _options2, { ...options });
   }
   /**
    * Return the class name.
@@ -13605,27 +14471,15 @@ class Pipeline extends Base$1 {
     this.shader.projMatrix = matrix;
   }
   /**
-   * Get the view matrix.
-   * @returns {IMatrix44} The view matrix.
-   */
-  get viewMatrix() {
-    return this.shader.viewMatrix;
-  }
-  /**
-   * Set the view matrix.
-   * @param {IMatrix44} matrix - The view matrix.
-   */
-  set viewMatrix(matrix) {
-    this.shader.viewMatrix = matrix;
-  }
-  /**
-   * Get the projection matrix. Make it if we have to.
+   * Get the projection matrix group. Make it if we have to.
    * @param {IRenderGraphInfo} info - The render graph info.
    * @param {IMatrix44} matrix - The projection matrix.
-   * @returns {ProjMatrix} The projection matrix.
+   * @param {string} [key] - The matrix as a string, if the caller already
+   * has it. Making it for every shape would be slow.
+   * @returns {ProjMatrixGroup} The projection matrix group.
    */
-  getProjMatrixGroup(info, matrix) {
-    const name = JSON.stringify(matrix);
+  getProjMatrixGroup(info, matrix, key) {
+    const name = key ?? JSON.stringify(matrix);
     let pmg = __privateGet(this, _projMatrixMap).get(name);
     if (!pmg) {
       pmg = new ProjMatrixGroup(matrix);
@@ -13664,290 +14518,485 @@ class Pipeline extends Base$1 {
    * @returns {GPUPrimitiveTopology} The topology.
    */
   get topology() {
-    return __privateGet(this, _topology);
+    return __privateGet(this, _options2).topology;
+  }
+  /**
+   * Get the options the GPU pipeline is made with.
+   * @returns {IPipelineOptions} The pipeline options.
+   */
+  get options() {
+    return __privateGet(this, _options2);
   }
   /**
    * Configure the render pass.
    * @param {GPURenderPassEncoder} pass - The render pass encoder.
+   * @param {number} frame - The number of the frame being drawn.
    */
-  configureRenderPass(pass) {
+  configureRenderPass(pass, frame) {
     const { shader } = this;
     if (!shader) {
       throw new Error(`Pipeline ${this.type} ${this.id} has invalid shader when configuring render pass`);
     }
-    shader.configureRenderPass(pass, this.topology);
+    shader.configureRenderPass(pass, frame);
   }
 }
 _shader = new WeakMap();
-_topology = new WeakMap();
+_options2 = new WeakMap();
 _projMatrixMap = new WeakMap();
-class Bin extends Base$1 {
+const makePipelineKey = (options) => {
+  return `${options.topology} ${options.cullMode} ${options.depthWrite ? "depth-write" : "no-depth-write"}`;
+};
+class ShaderBase extends Base$1 {
   /**
    * Construct the class.
    * @class
+   * @param {IShaderBaseInput} input - The input for the constructor.
    */
-  constructor() {
+  constructor({ code: code2 }) {
     super();
-    __privateAdd(this, _pipelines, /* @__PURE__ */ new Map());
-  }
-  /**
-   * Return the class name.
-   * @returns {string} The class name.
-   */
-  getClassName() {
-    return "Render.Bin";
-  }
-  /**
-   * Get the pipeline. Make it if we have to.
-   * @param {IRenderGraphInfo} info - The render graph info.
-   * @param {State} state - The state.
-   * @returns {Pipeline} The pipeline.
-   */
-  getPipeline(info, state) {
-    const { shader, topology } = state;
-    if (!shader) {
-      throw new Error(`State '${state.name}' has invalid shader when getting pipeline`);
+    __privateAdd(this, _code);
+    __privateAdd(this, _module);
+    __privateAdd(this, _pipelines);
+    __privateAdd(this, _device4);
+    __privateSet(this, _module, null);
+    __privateSet(this, _pipelines, /* @__PURE__ */ new Map());
+    __privateSet(this, _device4, 0);
+    this.pullsVertices = false;
+    if ("string" !== typeof code2) {
+      throw new Error(`Shader code type is: ${typeof code2}`);
     }
-    const name = `${shader.type}, ${topology}`;
-    let pipeline = __privateGet(this, _pipelines).get(name);
+    __privateSet(this, _code, code2);
+  }
+  /**
+   * Destroy this instance.
+   */
+  destroy() {
+    this.releaseGpuObjects();
+    super.destroy();
+  }
+  /**
+   * Release the GPU objects. They are made again when needed.
+   */
+  releaseGpuObjects() {
+    __privateSet(this, _module, null);
+    __privateGet(this, _pipelines).clear();
+    __privateSet(this, _device4, 0);
+  }
+  /**
+   * Get the shader code.
+   * @returns {string} The shader code.
+   */
+  get code() {
+    const code2 = __privateGet(this, _code);
+    if (!code2) {
+      throw new Error("Shader code is not set");
+    }
+    if ("string" !== typeof code2) {
+      throw new Error(`Shader code type is: ${typeof code2}`);
+    }
+    if (code2.length < 1) {
+      throw new Error("Shader code is empty");
+    }
+    return __privateGet(this, _code);
+  }
+  /**
+   * Release the GPU objects if the device changed since the shader was last
+   * used. This also handles shaders that were not in the scene when the
+   * device was lost.
+   */
+  checkDevice() {
+    const device = Device.instance.id;
+    if (__privateGet(this, _device4) !== device) {
+      this.releaseGpuObjects();
+      __privateSet(this, _device4, device);
+    }
+  }
+  /**
+   * Get the shader module.
+   * @returns {GPUShaderModule} The shader module.
+   */
+  get module() {
+    this.checkDevice();
+    if (!__privateGet(this, _module)) {
+      __privateSet(this, _module, Device.instance.device.createShaderModule({
+        label: this.type,
+        code: this.code
+      }));
+    }
+    return __privateGet(this, _module);
+  }
+  /**
+   * Get the pipeline for the options. Make it if we have to. There is one
+   * for each set of options used.
+   * @param {IPipelineOptions} options - The pipeline options.
+   * @returns {GPURenderPipeline} The render pipeline.
+   */
+  getPipeline(options) {
+    this.checkDevice();
+    const key = makePipelineKey(options);
+    let pipeline = __privateGet(this, _pipelines).get(key);
     if (!pipeline) {
-      pipeline = new Pipeline({ shader, topology });
-      __privateGet(this, _pipelines).set(name, pipeline);
-      info.numPipelines++;
+      pipeline = this.makePipeline(options);
+      __privateGet(this, _pipelines).set(key, pipeline);
     }
     return pipeline;
   }
   /**
-   * Call the given function for each pipeline.
-   * @param {Function} func - The function to call.
+   * Set the bind group with the buffers that the vertex shader pulls the
+   * vertices from. Only called when pullsVertices is true. Overload if needed.
+   * @param {GPURenderPassEncoder} pass - The render pass encoder.
+   * @param {IPulledVerticesInput} input - The geometry, its indices if any,
+   * and an object that identifies the primitives, for caching.
+   * @returns {number | null} The value to pass as the first instance when
+   * drawing, which tells the vertex shader how to read the indices, or null
+   * if the vertices cannot be drawn, which is always the case here.
    */
-  forEachPipeline(func) {
-    __privateGet(this, _pipelines).forEach(func);
+  setPulledVertices(pass, input) {
+    return null;
   }
   /**
-   * Get the number of pipelines.
-   * @returns {number} The number of pipelines.
+   * Put back the default values of what state attributes set (e.g., the
+   * color). States call this when they reset, so that a state does not get
+   * the values of the one drawn before it. This one does nothing.
    */
-  get numPipelines() {
-    return __privateGet(this, _pipelines).size;
+  reset() {
   }
 }
+_code = new WeakMap();
+_module = new WeakMap();
 _pipelines = new WeakMap();
-const makeRenderGraphInfo = () => {
-  return {
-    numLayers: 0,
-    numBins: 0,
-    numPipelines: 0,
-    numProjMatrixGroups: 0,
-    numViewMatrixGroups: 0,
-    numStateGroups: 0,
-    numShapes: 0,
-    numTriangles: 0,
-    numLines: 0
-  };
-};
-const resetRenderGraphInfo = (info) => {
-  info.numLayers = 0;
-  info.numBins = 0;
-  info.numPipelines = 0;
-  info.numProjMatrixGroups = 0;
-  info.numViewMatrixGroups = 0;
-  info.numStateGroups = 0;
-  info.numShapes = 0;
-  info.numTriangles = 0;
-  info.numLines = 0;
-};
-class Layer extends Base$1 {
-  /**
-   * Construct the class.
-   * @class
-   */
+_device4 = new WeakMap();
+const OBJECT_BIND_GROUP = 2;
+const MATRIX_BYTES = 64;
+let sharedLayout = null;
+const _ObjectMatrices = class _ObjectMatrices {
   constructor() {
-    super();
-    __privateAdd(this, _bins, /* @__PURE__ */ new Map());
+    __privateAdd(this, _buffer2, null);
+    __privateAdd(this, _bindGroup, null);
+    __privateAdd(this, _values2, new Float32Array(0));
+    __privateAdd(this, _capacity, 0);
+    __privateAdd(this, _count, 0);
+    __privateAdd(this, _stride, 0);
+    __privateAdd(this, _device5, 0);
   }
   /**
-   * Return the class name.
-   * @returns {string} The class name.
+   * Get the layout of the bind group, shared by all the shaders.
+   * @returns {GPUBindGroupLayout} The bind group layout.
    */
-  getClassName() {
-    return "Render.Layer";
-  }
-  /**
-   * Get the bin. Make it if we have to.
-   * @param {IRenderGraphInfo} info - The render graph info.
-   * @param {number} id - The bin ID.
-   * @returns {Bin} The bin.
-   */
-  getBin(info, id) {
-    let bin = __privateGet(this, _bins).get(id);
-    if (!bin) {
-      bin = new Bin();
-      __privateGet(this, _bins).set(id, bin);
-      info.numBins++;
+  static get layout() {
+    const { device, id } = Device.instance;
+    if ((sharedLayout == null ? void 0 : sharedLayout.device) !== id) {
+      const layout = device.createBindGroupLayout({
+        label: "Bind group layout for object matrices",
+        entries: [{
+          binding: 0,
+          visibility: GPUShaderStage.VERTEX,
+          buffer: { type: "uniform", hasDynamicOffset: true, minBindingSize: MATRIX_BYTES }
+        }]
+      });
+      sharedLayout = { layout, device: id };
     }
-    return bin;
+    return sharedLayout.layout;
   }
   /**
-   * Call the given function for each bin in numerical order.
-   * @param {Function} func - The function to call.
+   * Start a frame.
+   * @param {number} count - The most matrices that will be added.
    */
-  forEachBin(func) {
-    const bins = Array.from(__privateGet(this, _bins).entries());
-    bins.sort((a, b) => {
-      return a[0] - b[0];
-    });
-    bins.forEach(([index, bin]) => {
-      func(bin, index);
-    });
-  }
-  /**
-   * Get the number of bins.
-   * @returns {number} The number of bins.
-   */
-  get numBins() {
-    return __privateGet(this, _bins).size;
-  }
-}
-_bins = new WeakMap();
-class Root extends Base$1 {
-  /**
-   * Construct the class.
-   * @class
-   */
-  constructor() {
-    super();
-    __privateAdd(this, _layers, /* @__PURE__ */ new Map());
-  }
-  /**
-   * Return the class name.
-   * @returns {string} The class name.
-   */
-  getClassName() {
-    return "Render.Root";
-  }
-  /**
-   * Get the layer. Make it if we have to.
-   * @param {IRenderGraphInfo} info - The render graph info.
-   * @param {number} index - The layer index.
-   * @returns {Layer} The layer.
-   */
-  getLayer(info, index) {
-    let layer = __privateGet(this, _layers).get(index);
-    if (!layer) {
-      layer = new Layer();
-      __privateGet(this, _layers).set(index, layer);
-      info.numLayers++;
+  begin(count) {
+    var _a2;
+    const { device, id } = Device.instance;
+    if (__privateGet(this, _device5) !== id) {
+      this.destroy();
+      __privateSet(this, _device5, id);
+      __privateSet(this, _stride, Math.max(MATRIX_BYTES, device.limits.minUniformBufferOffsetAlignment));
     }
-    return layer;
+    if (count > __privateGet(this, _capacity) || !__privateGet(this, _buffer2)) {
+      (_a2 = __privateGet(this, _buffer2)) == null ? void 0 : _a2.destroy();
+      const capacity = Math.max(16, Math.ceil(count * 1.5));
+      const buffer = device.createBuffer({
+        label: `Uniform buffer for ${capacity} object matrices`,
+        size: capacity * __privateGet(this, _stride),
+        usage: GPUBufferUsage.UNIFORM | GPUBufferUsage.COPY_DST
+      });
+      __privateSet(this, _bindGroup, device.createBindGroup({
+        label: "Bind group for object matrices",
+        layout: _ObjectMatrices.layout,
+        entries: [{ binding: 0, resource: { buffer, size: MATRIX_BYTES } }]
+      }));
+      __privateSet(this, _values2, new Float32Array(capacity * __privateGet(this, _stride) / 4));
+      __privateSet(this, _buffer2, buffer);
+      __privateSet(this, _capacity, capacity);
+    }
+    __privateSet(this, _count, 0);
   }
   /**
-   * Call the given function for each layer in numerical order.
-   * @param {Function} func - The function to call.
+   * Add an object's matrix.
+   * @param {IMatrix44 | Float32Array} matrix - The matrix.
+   * @returns {number} The offset to give bind().
    */
-  forEachLayer(func) {
-    const layers = Array.from(__privateGet(this, _layers).entries());
-    layers.sort((a, b) => {
-      return a[0] - b[0];
-    });
-    layers.forEach(([index, layer]) => {
-      func(layer, index);
-    });
+  add(matrix) {
+    if (__privateGet(this, _count) >= __privateGet(this, _capacity)) {
+      throw new Error(`More than the ${__privateGet(this, _capacity)} object matrices given to begin()`);
+    }
+    const offset = __privateGet(this, _count) * __privateGet(this, _stride);
+    __privateGet(this, _values2).set(matrix, offset / 4);
+    ++__privateWrapper(this, _count)._;
+    return offset;
   }
   /**
-   * Get the number of layers.
-   * @returns {number} The number of layers.
+   * Use the matrix at the offset for the next draw calls.
+   * @param {GPURenderPassEncoder} pass - The render pass encoder.
+   * @param {number} offset - The offset that add() returned.
    */
-  get numLayers() {
-    return __privateGet(this, _layers).size;
-  }
-  /** 
-   * Clear the layers.
-   * @returns {void}
-   */
-  clear() {
-    __privateGet(this, _layers).clear();
-  }
-}
-_layers = new WeakMap();
-class Visitor extends Base$1 {
-  /**
-   * Construct the class.
-   * @class
-   */
-  constructor() {
-    super();
+  bind(pass, offset) {
+    if (!__privateGet(this, _bindGroup)) {
+      throw new Error("Binding object matrices before calling begin()");
+    }
+    pass.setBindGroup(OBJECT_BIND_GROUP, __privateGet(this, _bindGroup), [offset]);
   }
   /**
-   * Visit the group.
-   * @param {Group} group - The group to visit.
+   * Write the matrices to the buffer. Call this before submitting the
+   * commands that use them.
    */
-  visitChildren(group) {
-    group.forEachChild((child) => {
-      child.accept(this);
-    });
+  upload() {
+    if (__privateGet(this, _buffer2) && __privateGet(this, _count) > 0) {
+      const bytes = __privateGet(this, _count) * __privateGet(this, _stride);
+      Device.instance.device.queue.writeBuffer(__privateGet(this, _buffer2), 0, __privateGet(this, _values2), 0, bytes / 4);
+    }
   }
   /**
-   * Visit the group.
-   * @param {Group} group - The group to visit.
+   * Get how many matrices were added in this frame.
+   * @returns {number} The number of matrices.
    */
-  visitGroup(group) {
-    this.visitChildren(group);
+  get count() {
+    return __privateGet(this, _count);
   }
   /**
-   * Visit the transform.
-   * @param {Transform} tr - The transform to visit.
+   * Destroy the buffer. It's made again by the next begin().
    */
-  visitTransform(tr) {
-    this.visitChildren(tr);
+  destroy() {
+    var _a2;
+    (_a2 = __privateGet(this, _buffer2)) == null ? void 0 : _a2.destroy();
+    __privateSet(this, _buffer2, null);
+    __privateSet(this, _bindGroup, null);
+    __privateSet(this, _capacity, 0);
+    __privateSet(this, _count, 0);
   }
-  /**
-   * Visit the projection.
-   * @param {Projection} proj - The projection to visit.
-   */
-  visitProjection(proj) {
-    this.visitChildren(proj);
-  }
-  /**
-   * Visit the geometry.
-   * @param {Geometry} geom - The geometry to visit.
-   */
-  visitGeometry(geom) {
-  }
-  /**
-   * Visit the shape.
-   * @param {Shape} shape - The shape to visit.
-   */
-  visitShape(shape2) {
-  }
-  /**
-   * Visit the node.
-   * @param {Node} node - The node to visit.
-   */
-  visitNode(node2) {
-  }
-}
-class Multiply extends Visitor {
-  // Has to be a copy.
+};
+_buffer2 = new WeakMap();
+_bindGroup = new WeakMap();
+_values2 = new WeakMap();
+_capacity = new WeakMap();
+_count = new WeakMap();
+_stride = new WeakMap();
+_device5 = new WeakMap();
+let ObjectMatrices = _ObjectMatrices;
+const _UniformPool = class _UniformPool {
   /**
    * Construct the class.
    * @class
+   * @param {IUniformPoolInput} input - The input.
+   * @param {string} input.label - The label for the buffers and bind groups.
+   * @param {GPUBindGroupLayout} input.layout - The layout for the bind groups.
+   * @param {number} input.size - The size of each buffer in bytes.
    */
-  constructor() {
-    super();
-    __privateAdd(this, _viewMatrix, [...IDENTITY_MATRIX]);
-    // Has to be a copy.
+  constructor({ label, layout, size }) {
+    __privateAdd(this, _label);
+    __privateAdd(this, _layout);
+    __privateAdd(this, _size);
+    __privateAdd(this, _items, []);
+    __privateAdd(this, _index, 0);
+    __privateAdd(this, _frame, null);
+    __privateAdd(this, _recent, []);
+    __privateSet(this, _label, label);
+    __privateSet(this, _layout, layout);
+    __privateSet(this, _size, size);
+  }
+  /**
+   * Get the number of frames. Buffers that none of this many recent frames
+   * needed are destroyed.
+   * @returns {number} The number of frames.
+   */
+  static get purgeFrames() {
+    return __privateGet(_UniformPool, _purgeFrames);
+  }
+  /**
+   * Set the number of frames. Buffers that none of this many recent frames
+   * needed are destroyed.
+   * @param {number} frames - The number of frames. It has to be a positive integer.
+   */
+  static set purgeFrames(frames) {
+    if (false === Number.isInteger(frames) || frames <= 0) {
+      throw new Error(`Number of frames for purging uniform buffers has to be a positive integer, not ${frames}`);
+    }
+    __privateSet(_UniformPool, _purgeFrames, frames);
+  }
+  /**
+   * Get the number of buffers in the pool.
+   * @returns {number} The number of buffers.
+   */
+  get length() {
+    return __privateGet(this, _items).length;
+  }
+  /**
+   * Return the bind group to use for the next draw calls. The values are
+   * written to a buffer if they changed, unless that buffer already has them.
+   * @param {number} frame - The number of the frame being drawn.
+   * @param {boolean} changed - Whether the values changed since the last call.
+   * @param {ArrayBuffer} values - The uniform values.
+   * @returns {GPUBindGroup} The bind group.
+   */
+  use(frame, changed, values2) {
+    if (frame !== __privateGet(this, _frame)) {
+      this.startFrame(frame);
+    } else if (false === changed) {
+      return __privateGet(this, _items)[__privateGet(this, _index)].bindGroup;
+    } else if (true === this.hasValues(__privateGet(this, _items)[__privateGet(this, _index)], values2)) {
+      return __privateGet(this, _items)[__privateGet(this, _index)].bindGroup;
+    } else {
+      ++__privateWrapper(this, _index)._;
+    }
+    const item = this.getItem(__privateGet(this, _index));
+    if (false === this.hasValues(item, values2)) {
+      Device.instance.device.queue.writeBuffer(item.buffer, 0, values2);
+      item.values = new Uint8Array(values2.slice(0));
+    }
+    return item.bindGroup;
+  }
+  /**
+   * See if the buffer already has the values.
+   * @param {IUniformPoolItem | undefined} item - The item, if there is one.
+   * @param {ArrayBuffer} values - The values.
+   * @returns {boolean} True if the buffer has the values.
+   */
+  hasValues(item, values2) {
+    const old = item == null ? void 0 : item.values;
+    if ((old == null ? void 0 : old.length) !== values2.byteLength) {
+      return false;
+    }
+    const bytes = new Uint8Array(values2);
+    for (let i = 0; i < bytes.length; ++i) {
+      if (old[i] !== bytes[i]) {
+        return false;
+      }
+    }
+    return true;
+  }
+  /**
+   * Destroy all the buffers.
+   */
+  destroy() {
+    for (const { buffer } of __privateGet(this, _items)) {
+      buffer.destroy();
+    }
+    __privateSet(this, _items, []);
+    __privateSet(this, _index, 0);
+    __privateSet(this, _frame, null);
+    __privateSet(this, _recent, []);
+  }
+  /**
+   * Start a new frame. Destroy the buffers that have not been needed in the
+   * recent frames. This is safe because those frames have been submitted.
+   * @param {number} frame - The number of the new frame.
+   */
+  startFrame(frame) {
+    var _a2;
+    if (null !== __privateGet(this, _frame)) {
+      const recent = __privateGet(this, _recent);
+      recent.push(__privateGet(this, _index) + 1);
+      while (recent.length > __privateGet(_UniformPool, _purgeFrames)) {
+        recent.shift();
+      }
+      const needed = Math.max(...recent);
+      while (__privateGet(this, _items).length > needed) {
+        (_a2 = __privateGet(this, _items).pop()) == null ? void 0 : _a2.buffer.destroy();
+      }
+    }
+    __privateSet(this, _frame, frame);
+    __privateSet(this, _index, 0);
+  }
+  /**
+   * Get the item, making it if we have to.
+   * @param {number} index - The index of the item.
+   * @returns {IUniformPoolItem} The item.
+   */
+  getItem(index) {
+    if (index >= __privateGet(this, _items).length) {
+      const device = Device.instance.device;
+      const label = `${__privateGet(this, _label)} ${index}`;
+      const buffer = device.createBuffer({
+        label: `Uniform buffer for ${label}`,
+        size: __privateGet(this, _size),
+        usage: GPUBufferUsage.UNIFORM | GPUBufferUsage.COPY_DST
+      });
+      const bindGroup = device.createBindGroup({
+        label: `Bind group for ${label}`,
+        layout: __privateGet(this, _layout),
+        entries: [{
+          binding: 0,
+          resource: { buffer }
+        }]
+      });
+      __privateGet(this, _items).push({ buffer, bindGroup, values: null });
+    }
+    return __privateGet(this, _items)[index];
+  }
+};
+_purgeFrames = new WeakMap();
+_label = new WeakMap();
+_layout = new WeakMap();
+_size = new WeakMap();
+_items = new WeakMap();
+_index = new WeakMap();
+_frame = new WeakMap();
+_recent = new WeakMap();
+// Buffers that have not been needed in this many frames are destroyed.
+__privateAdd(_UniformPool, _purgeFrames, 120);
+let UniformPool = _UniformPool;
+const makeUniformGroup = () => {
+  return { pool: null, layout: null, changed: true };
+};
+class WithMatrices extends ShaderBase {
+  /**
+   * Construct the class.
+   * @class
+   * @param {IWithMatricesInput} [input] - The input for the shader.
+   */
+  constructor(input) {
+    super(input);
     __privateAdd(this, _projMatrix, [...IDENTITY_MATRIX]);
+    __privateAdd(this, _camera, makeUniformGroup());
+    __privateAdd(this, _material, makeUniformGroup());
+    __privateAdd(this, _pipelineLayout, null);
   }
   /**
-   * Return the view matrix.
-   * @returns {IMatrix44} The view matrix.
+   * Destroy this instance.
    */
-  get viewMatrix() {
-    return __privateGet(this, _viewMatrix);
+  destroy() {
+    super.destroy();
   }
   /**
-   * Return the projection matrix.
+   * Release the GPU objects. Destroy the uniform buffers. They, and the
+   * layouts, are made again when needed.
+   */
+  releaseGpuObjects() {
+    var _a2, _b2;
+    (_a2 = __privateGet(this, _camera).pool) == null ? void 0 : _a2.destroy();
+    (_b2 = __privateGet(this, _material).pool) == null ? void 0 : _b2.destroy();
+    __privateSet(this, _camera, makeUniformGroup());
+    __privateSet(this, _material, makeUniformGroup());
+    __privateSet(this, _pipelineLayout, null);
+    super.releaseGpuObjects();
+  }
+  /**
+   * Return the class name.
+   * @returns {string} The class name.
+   */
+  getClassName() {
+    return "Shaders.WithMatrices";
+  }
+  /**
+   * Get the projection matrix.
    * @returns {IMatrix44} The projection matrix.
    */
   get projMatrix() {
@@ -13958,37 +15007,485 @@ class Multiply extends Visitor {
    * @param {IMatrix44} matrix - The projection matrix.
    */
   set projMatrix(matrix) {
-    if (!matrix) {
-      throw new Error("Invalid projection matrix");
-    }
-    if (16 !== matrix.length) {
-      throw new Error("Projection matrix must have 16 elements");
-    }
     copy$2(__privateGet(this, _projMatrix), matrix);
+    this.cameraChanged();
   }
   /**
-   * Visit the transform.
-   * @param {Transform} tr - The transform to visit.
+   * Call this when any of the camera's uniform values change.
    */
-  visitTransform(tr) {
-    const original = [...__privateGet(this, _viewMatrix)];
-    multiply$1(__privateGet(this, _viewMatrix), original, tr.matrix);
-    super.visitTransform(tr);
-    copy$2(__privateGet(this, _viewMatrix), original);
+  cameraChanged() {
+    __privateGet(this, _camera).changed = true;
   }
   /**
-   * Visit the projection.
-   * @param {Projection} proj - The projection to visit.
+   * Call this when any of the material's uniform values change.
    */
-  visitProjection(proj) {
-    const original = [...__privateGet(this, _projMatrix)];
-    this.projMatrix = proj.matrix;
-    super.visitProjection(proj);
-    this.projMatrix = original;
+  materialChanged() {
+    __privateGet(this, _material).changed = true;
+  }
+  /**
+   * Get the layout of the camera's bind group.
+   * @returns {GPUBindGroupLayout} The bind group layout.
+   */
+  get cameraLayout() {
+    return this.getLayout(__privateGet(this, _camera), "camera");
+  }
+  /**
+   * Get the layout of the material's bind group.
+   * @returns {GPUBindGroupLayout} The bind group layout.
+   */
+  get materialLayout() {
+    return this.getLayout(__privateGet(this, _material), "material");
+  }
+  /**
+   * Get the bind group layouts, in order. Derived classes that add bind
+   * groups after these override this.
+   * @returns {GPUBindGroupLayout[]} The bind group layouts.
+   */
+  get bindGroupLayouts() {
+    return [this.cameraLayout, this.materialLayout, ObjectMatrices.layout];
+  }
+  /**
+   * Get the pipeline layout. Use this when making the pipeline so that the
+   * bind groups in the pools work with all of this shader's pipelines.
+   * @returns {GPUPipelineLayout} The pipeline layout.
+   */
+  get pipelineLayout() {
+    if (!__privateGet(this, _pipelineLayout)) {
+      __privateSet(this, _pipelineLayout, Device.instance.device.createPipelineLayout({
+        label: `Pipeline layout for shader ${this.type}`,
+        bindGroupLayouts: this.bindGroupLayouts
+      }));
+    }
+    return __privateGet(this, _pipelineLayout);
+  }
+  /**
+   * Get the layout of a bind group with one uniform buffer, making it if
+   * we have to.
+   * @param {IUniformGroup} group - The uniforms.
+   * @param {string} name - The name, for the label.
+   * @returns {GPUBindGroupLayout} The bind group layout.
+   */
+  getLayout(group, name) {
+    group.layout ?? (group.layout = Device.instance.device.createBindGroupLayout({
+      label: `Bind group layout for the ${name} in shader ${this.type}`,
+      entries: [{
+        binding: 0,
+        visibility: GPUShaderStage.VERTEX | GPUShaderStage.FRAGMENT,
+        buffer: { type: "uniform" }
+      }]
+    }));
+    return group.layout;
+  }
+  /**
+   * Get the number of uniform buffers in the pools.
+   * @returns {number} The number of uniform buffers.
+   */
+  get numUniformBuffers() {
+    var _a2, _b2;
+    return (((_a2 = __privateGet(this, _camera).pool) == null ? void 0 : _a2.length) ?? 0) + (((_b2 = __privateGet(this, _material).pool) == null ? void 0 : _b2.length) ?? 0);
+  }
+  /**
+   * Configure the render pass. This sets the camera's and material's bind
+   * groups. The caller sets the object's.
+   * @param {GPURenderPassEncoder} pass - The render pass encoder.
+   * @param {number} frame - The number of the frame being drawn.
+   */
+  configureRenderPass(pass, frame) {
+    this.useUniforms(pass, frame, 0, __privateGet(this, _camera), "camera", this.makeCameraUniforms());
+    this.useUniforms(pass, frame, 1, __privateGet(this, _material), "material", this.makeMaterialUniforms());
+  }
+  /**
+   * Get the bind group with the values, writing them if we have to, and set it.
+   * @param {GPURenderPassEncoder} pass - The render pass encoder.
+   * @param {number} frame - The number of the frame being drawn.
+   * @param {number} index - The bind group index.
+   * @param {IUniformGroup} group - The uniforms.
+   * @param {string} name - The name, for the labels.
+   * @param {ArrayBuffer} values - The values.
+   */
+  useUniforms(pass, frame, index, group, name, values2) {
+    group.pool ?? (group.pool = new UniformPool({
+      label: `${name} in shader ${this.type}`,
+      layout: this.getLayout(group, name),
+      size: values2.byteLength
+    }));
+    const bindGroup = group.pool.use(frame, group.changed, values2);
+    group.changed = false;
+    pass.setBindGroup(index, bindGroup);
   }
 }
-_viewMatrix = new WeakMap();
 _projMatrix = new WeakMap();
+_camera = new WeakMap();
+_material = new WeakMap();
+_pipelineLayout = new WeakMap();
+class Lighting extends WithMatrices {
+  /**
+   * Construct the class.
+   * @abstract
+   * @param {ILightingInput} input - The input.
+   */
+  constructor(input) {
+    super(input);
+    __privateAdd(this, _color, [...Color$1.gray]);
+    __privateAdd(this, _twoSidedLight, false);
+    __privateAdd(this, _lightDir, [0, 0, -1, 0]);
+    __privateAdd(this, _camera2, null);
+    __privateAdd(this, _material2, null);
+  }
+  /**
+   * Return the class name.
+   * @returns {string} The class name.
+   */
+  getClassName() {
+    return "Shaders.Lighting";
+  }
+  /**
+   * Get the name.
+   * @returns {string} The name of the shader.
+   */
+  // public get name() : string
+  // {
+  // 	const color = this.color.join ( ", " );
+  // 	const lightDir = this.lightDir.join ( ", " );
+  // 	return `${this.type} with color: [${color}], two-sided lighting: ${this.twoSidedLight}, and light direction: [${lightDir}]`;
+  // }
+  /**
+   * Return the color.
+   * @returns {IVector4} The color.
+   */
+  get color() {
+    return [...__privateGet(this, _color)];
+  }
+  /**
+   * Set the color.
+   * @param {IVector4} color - The color.
+   */
+  set color(color2) {
+    copy(__privateGet(this, _color), color2);
+    this.materialChanged();
+  }
+  /**
+   * Return whether to use two-sided lighting.
+   * @returns {boolean} Whether to use two-sided lighting.
+   */
+  get twoSidedLight() {
+    return __privateGet(this, _twoSidedLight);
+  }
+  /**
+   * Set whether to use two-sided lighting.
+   * @param {boolean} twoSidedLight - Whether to use two-sided lighting.
+   */
+  set twoSidedLight(twoSidedLight) {
+    __privateSet(this, _twoSidedLight, twoSidedLight);
+    this.materialChanged();
+  }
+  /**
+   * Put back the default values of what state attributes set. The light
+   * direction is not one of them.
+   */
+  reset() {
+    this.color = Color$1.gray;
+    this.twoSidedLight = false;
+  }
+  /**
+   * Return the light direction.
+   * @returns {IVector4} The light direction.
+   */
+  get lightDir() {
+    return [...__privateGet(this, _lightDir)];
+  }
+  /**
+   * Set the light direction.
+   * @param {IVector4} lightDir - The light direction.
+   */
+  set lightDir(lightDir) {
+    copy(__privateGet(this, _lightDir), lightDir);
+    this.cameraChanged();
+  }
+  /**
+   * Return the camera's uniform values, in the same order as the "Camera"
+   * struct in the shader code: the projection matrix and the light
+   * direction, and one unused value so that the size is a multiple of 16
+   * bytes.
+   * @returns {ArrayBuffer} The uniform values.
+   */
+  makeCameraUniforms() {
+    __privateGet(this, _camera2) ?? __privateSet(this, _camera2, new ArrayBuffer((16 + 4) * 4));
+    const floats = new Float32Array(__privateGet(this, _camera2));
+    floats.set(this.projMatrix, 0);
+    floats.set([__privateGet(this, _lightDir)[0], __privateGet(this, _lightDir)[1], __privateGet(this, _lightDir)[2]], 16);
+    return __privateGet(this, _camera2);
+  }
+  /**
+   * Get the number of 4-byte values in the material's uniforms: the color,
+   * the two-sided flag, and three unused values so that the size is a
+   * multiple of 16 bytes. Derived classes that add uniforms after these
+   * override this.
+   * @returns {number} The number of 4-byte values.
+   */
+  get numMaterialValues() {
+    return 4 + 1 + 3;
+  }
+  /**
+   * Return the material's uniform values, in the same order as the
+   * "Material" struct in the shader code.
+   * @returns {ArrayBuffer} The uniform values.
+   */
+  makeMaterialUniforms() {
+    __privateGet(this, _material2) ?? __privateSet(this, _material2, new ArrayBuffer(this.numMaterialValues * 4));
+    const floats = new Float32Array(__privateGet(this, _material2));
+    floats.set(__privateGet(this, _color), 0);
+    new Uint32Array(__privateGet(this, _material2))[4] = __privateGet(this, _twoSidedLight) ? 1 : 0;
+    return __privateGet(this, _material2);
+  }
+}
+_color = new WeakMap();
+_twoSidedLight = new WeakMap();
+_lightDir = new WeakMap();
+_camera2 = new WeakMap();
+_material2 = new WeakMap();
+const PULLED_INDICES_NONE = 0;
+const PULLED_INDICES_UINT16 = 1;
+const PULLED_INDICES_UINT32 = 2;
+const PULLED_VERTICES_BIND_GROUP = 3;
+class WithEdges extends Lighting {
+  /**
+   * Construct the class.
+   * @abstract
+   * @param {IWithEdgesInput} input - The input.
+   */
+  constructor(input) {
+    super(input);
+    __privateAdd(this, _edgeColor);
+    __privateAdd(this, _edgeWidth);
+    __privateAdd(this, _verticesLayout);
+    __privateAdd(this, _pulled);
+    __privateAdd(this, _warned);
+    __privateSet(this, _edgeColor, [...Color$1.black]);
+    __privateSet(this, _edgeWidth, 1);
+    __privateSet(this, _verticesLayout, null);
+    __privateSet(this, _pulled, /* @__PURE__ */ new WeakMap());
+    __privateSet(this, _warned, false);
+    this.pullsVertices = true;
+  }
+  /**
+   * Release the GPU objects. The layouts and bind groups are made again
+   * when needed.
+   */
+  releaseGpuObjects() {
+    __privateSet(this, _verticesLayout, null);
+    __privateSet(this, _pulled, /* @__PURE__ */ new WeakMap());
+    super.releaseGpuObjects();
+  }
+  /**
+   * Return the class name.
+   * @returns {string} The class name.
+   */
+  getClassName() {
+    return "Shaders.WithEdges";
+  }
+  /**
+   * Return the edge color.
+   * @returns {IVector4} The edge color.
+   */
+  get edgeColor() {
+    return [...__privateGet(this, _edgeColor)];
+  }
+  /**
+   * Set the edge color.
+   * @param {IVector4} color - The edge color.
+   */
+  set edgeColor(color2) {
+    copy(__privateGet(this, _edgeColor), color2);
+    this.materialChanged();
+  }
+  /**
+   * Return the edge width.
+   * @returns {number} The edge width in pixels.
+   */
+  get edgeWidth() {
+    return __privateGet(this, _edgeWidth);
+  }
+  /**
+   * Set the edge width.
+   * @param {number} width - The edge width in pixels.
+   */
+  set edgeWidth(width2) {
+    if (!(width2 >= 0)) {
+      throw new Error(`Invalid edge width: ${width2}`);
+    }
+    __privateSet(this, _edgeWidth, width2);
+    this.materialChanged();
+  }
+  /**
+   * Get the number of 4-byte values in the material's uniforms. The edge
+   * color, the edge width, and three unused values so that the size is a
+   * multiple of 16 bytes, like the struct in the shader code.
+   * @returns {number} The number of 4-byte values.
+   */
+  get numMaterialValues() {
+    return super.numMaterialValues + 4 + 1 + 3;
+  }
+  /**
+   * Return the material's uniform values, in the same order as the
+   * "Material" struct in the shader code.
+   * @returns {ArrayBuffer} The uniform values.
+   */
+  makeMaterialUniforms() {
+    const uniforms = super.makeMaterialUniforms();
+    const floats = new Float32Array(uniforms);
+    const start = super.numMaterialValues;
+    floats.set(__privateGet(this, _edgeColor), start);
+    floats[start + 4] = __privateGet(this, _edgeWidth);
+    return uniforms;
+  }
+  /**
+   * Get the layout of the bind group with the buffers that the vertices are
+   * pulled from.
+   * @returns {GPUBindGroupLayout} The bind group layout.
+   */
+  get verticesLayout() {
+    if (!__privateGet(this, _verticesLayout)) {
+      const buffer = { type: "read-only-storage" };
+      const visibility = GPUShaderStage.VERTEX;
+      const entries = [
+        { binding: 0, visibility, buffer },
+        // Indices
+        { binding: 1, visibility, buffer }
+        // Points
+      ];
+      if (this.usesNormals) {
+        entries.push({ binding: 2, visibility, buffer });
+      }
+      __privateSet(this, _verticesLayout, Device.instance.device.createBindGroupLayout({
+        label: `Bind group layout for pulled vertices in shader ${this.type}`,
+        entries
+      }));
+    }
+    return __privateGet(this, _verticesLayout);
+  }
+  /**
+   * Get the bind group layouts. After the camera, material, and object
+   * comes group 3, with the buffers that the vertices are pulled from.
+   * @returns {GPUBindGroupLayout[]} The bind group layouts.
+   */
+  get bindGroupLayouts() {
+    return [...super.bindGroupLayouts, this.verticesLayout];
+  }
+  /**
+   * Set the bind group with the buffers that the vertices are pulled from.
+   * @param {GPURenderPassEncoder} pass - The render pass encoder.
+   * @param {IPulledVerticesInput} input - The geometry, its indices if any,
+   * and an object that identifies the primitives, for caching.
+   * @returns {number | null} The value to pass as the first instance when
+   * drawing, or null if the vertices cannot be drawn.
+   */
+  setPulledVertices(pass, input) {
+    var _a2, _b2, _c4;
+    const { geometry, indices, key } = input;
+    const points = (_a2 = geometry.points) == null ? void 0 : _a2.buffer;
+    if (!points) {
+      return null;
+    }
+    const normals = this.usesNormals ? ((_b2 = geometry.normals) == null ? void 0 : _b2.buffer) ?? null : null;
+    if (this.usesNormals && !normals) {
+      return null;
+    }
+    let indexBuffer = points;
+    let mode = PULLED_INDICES_NONE;
+    if (indices) {
+      const buffer = indices.buffer;
+      if (!buffer) {
+        return null;
+      }
+      indexBuffer = buffer;
+      mode = 2 === ((_c4 = indices.values) == null ? void 0 : _c4.BYTES_PER_ELEMENT) ? PULLED_INDICES_UINT16 : PULLED_INDICES_UINT32;
+    }
+    let data = __privateGet(this, _pulled).get(key);
+    if ((data == null ? void 0 : data.indices) !== indexBuffer || data.points !== points || data.normals !== normals) {
+      const { device } = Device.instance;
+      const maxSize = device.limits.maxStorageBufferBindingSize;
+      const tooBig = [indexBuffer, points, normals].find(
+        (buffer) => ((buffer == null ? void 0 : buffer.size) ?? 0) > maxSize
+      );
+      if (tooBig) {
+        if (!__privateGet(this, _warned)) {
+          __privateSet(this, _warned, true);
+          console.warn(`Cannot draw triangle edges of a ${tooBig.size} byte buffer, because the limit for storage buffers is ${maxSize} bytes`);
+        }
+        return null;
+      }
+      const entries = [
+        { binding: 0, resource: { buffer: indexBuffer } },
+        { binding: 1, resource: { buffer: points } }
+      ];
+      if (normals) {
+        entries.push({ binding: 2, resource: { buffer: normals } });
+      }
+      const bindGroup = device.createBindGroup({
+        label: `Bind group for pulled vertices in shader ${this.type}`,
+        layout: this.verticesLayout,
+        entries
+      });
+      data = { bindGroup, indices: indexBuffer, points, normals };
+      __privateGet(this, _pulled).set(key, data);
+    }
+    pass.setBindGroup(PULLED_VERTICES_BIND_GROUP, data.bindGroup);
+    return mode;
+  }
+  /**
+   * Make the render pipeline. There are no vertex buffers.
+   * @param {IPipelineOptions} options - The pipeline options.
+   * @returns {GPURenderPipeline} The render pipeline.
+   */
+  makePipeline({ topology, cullMode, depthWrite }) {
+    const { device, preferredFormat } = Device.instance;
+    const pipeline = device.createRenderPipeline({
+      label: `Render pipeline for shader ${this.type}`,
+      layout: this.pipelineLayout,
+      vertex: {
+        module: this.module,
+        entryPoint: "vs",
+        buffers: []
+      },
+      fragment: {
+        module: this.module,
+        entryPoint: "fs",
+        targets: [{
+          format: preferredFormat,
+          blend: {
+            color: {
+              srcFactor: "one",
+              dstFactor: "one-minus-src-alpha"
+            },
+            alpha: {
+              srcFactor: "one",
+              dstFactor: "one-minus-src-alpha"
+            }
+          }
+        }]
+      },
+      primitive: {
+        topology,
+        cullMode
+      },
+      depthStencil: {
+        depthWriteEnabled: depthWrite,
+        depthCompare: "less",
+        format: "depth24plus"
+      }
+    });
+    if (!pipeline) {
+      throw new Error("Failed to create pipeline");
+    }
+    return pipeline;
+  }
+}
+_edgeColor = new WeakMap();
+_edgeWidth = new WeakMap();
+_verticesLayout = new WeakMap();
+_pulled = new WeakMap();
+_warned = new WeakMap();
 var Flags = /* @__PURE__ */ ((Flags2) => {
   Flags2[Flags2["ADDS_TO_BOUNDS"] = 1] = "ADDS_TO_BOUNDS";
   Flags2[Flags2["CLIPPED"] = 2] = "CLIPPED";
@@ -13997,7 +15494,7 @@ var Flags = /* @__PURE__ */ ((Flags2) => {
   Flags2[Flags2["VISIBLE"] = 16] = "VISIBLE";
   return Flags2;
 })(Flags || {});
-class Node extends Base$1 {
+let Node$1 = (_e = class extends Base$1 {
   /**
    * Construct the class.
    * @class
@@ -14140,7 +15637,10 @@ class Node extends Base$1 {
     );
   }
   /**
-   * Set the adds-to-bounds state.
+   * Set the adds-to-bounds state. This does not change any bounds. After
+   * changing it on a node that's already in a group, call this node's
+   * dirtyBounds(), so that its parents' bounds are made again. That also
+   * updates what culling knows about it (see hasNodesOutsideBounds).
    * @param {boolean} addsToBounds - The new adds-to-bounds state.
    */
   set addsToBounds(addsToBounds) {
@@ -14196,6 +15696,18 @@ class Node extends Base$1 {
     __privateGet(this, _parents).forEach(cb);
   }
   /**
+   * See if any node under this one does not add to the bounds, like a grid.
+   * Then the bounds may not hold everything under this node, so culling
+   * can't skip it just because its bounds are out of view. Nodes without
+   * children have nothing under them.
+   * @returns {boolean} True if a node under this one does not add to the bounds.
+   */
+  // It's a getter, not a field, because groups override it.
+  // eslint-disable-next-line @typescript-eslint/class-literal-property-style
+  get hasNodesOutsideBounds() {
+    return false;
+  }
+  /**
    * Get the bounding sphere of this node.
    * @returns {Sphere} The bounding sphere of this node.
    */
@@ -14216,12 +15728,9 @@ class Node extends Base$1 {
       bounds: this.bounds.toJSON()
     };
   }
-}
-_state2 = new WeakMap();
-_parents = new WeakMap();
-_flags = new WeakMap();
-_userData = new WeakMap();
-class Group extends Node {
+}, _state2 = new WeakMap(), _parents = new WeakMap(), _flags = new WeakMap(), _userData = new WeakMap(), _e);
+class Group extends Node$1 {
+  // Unknown when null.
   /**
    * Construct the class.
    * @class
@@ -14230,6 +15739,7 @@ class Group extends Node {
     super();
     __privateAdd(this, _children, []);
     __privateAdd(this, _sphere, new Sphere$1());
+    __privateAdd(this, _outsideBounds, null);
   }
   /**
    * Return the class name.
@@ -14307,10 +15817,30 @@ class Group extends Node {
     });
   }
   /**
+   * See if any node under this one does not add to the bounds. It's worked
+   * out when needed, and kept until the bounds are dirtied.
+   * @returns {boolean} True if a node under this one does not add to the bounds.
+   */
+  get hasNodesOutsideBounds() {
+    let answer = __privateGet(this, _outsideBounds);
+    if (null === answer) {
+      let found = false;
+      this.forEachChild((child) => {
+        if (!found && (false === child.addsToBounds || child.hasNodesOutsideBounds)) {
+          found = true;
+        }
+      });
+      answer = found;
+      __privateSet(this, _outsideBounds, answer);
+    }
+    return answer;
+  }
+  /**
    * Dirty the bounds of this node.
    */
   dirtyBounds() {
     __privateSet(this, _sphere, new Sphere$1());
+    __privateSet(this, _outsideBounds, null);
     this.forEachParent((parent) => {
       parent.dirtyBounds();
     });
@@ -14358,6 +15888,9 @@ class Group extends Node {
     }
     node2.addParent(this);
     __privateGet(this, _children).push(node2);
+    if (this.refCount > 0) {
+      node2.ref();
+    }
     this.dirtyBounds();
   }
   /**
@@ -14390,16 +15923,44 @@ class Group extends Node {
     if (1 !== answer.length) {
       throw new Error(`Failed to remove ${child.type} ${child.id} at index ${index} from ${this.type} ${this.id}`);
     }
+    if (this.refCount > 0) {
+      child.unref();
+    }
+    this.dirtyBounds();
     return true;
   }
   /**
    * Remove all of the child nodes.
    */
   clear() {
-    for (const child of __privateGet(this, _children)) {
+    const children = __privateGet(this, _children);
+    for (const child of children) {
       child.removeParent(this.id);
     }
-    __privateGet(this, _children).length = 0;
+    __privateSet(this, _children, []);
+    this.dirtyBounds();
+    if (this.refCount > 0) {
+      for (const child of children) {
+        child.unref();
+      }
+    }
+  }
+  /**
+   * Called when this group starts being used. Its children are now used too.
+   */
+  onFirstRef() {
+    this.forEachChild((child) => {
+      child.ref();
+    });
+  }
+  /**
+   * Called when this group is no longer used. Neither are its children, but
+   * they stay in the group so that it can be used again later.
+   */
+  onLastUnref() {
+    this.forEachChild((child) => {
+      child.unref();
+    });
   }
   /**
    * Return an object used when converting to JSON.
@@ -14419,6 +15980,7 @@ class Group extends Node {
 }
 _children = new WeakMap();
 _sphere = new WeakMap();
+_outsideBounds = new WeakMap();
 class Transform extends Group {
   /**
    * Construct the class.
@@ -14427,7 +15989,7 @@ class Transform extends Group {
    */
   constructor(matrix) {
     super();
-    __privateAdd(this, _matrix3, [...IDENTITY_MATRIX]);
+    __privateAdd(this, _matrix2, [...IDENTITY_MATRIX]);
     if (matrix) {
       this.matrix = matrix;
     }
@@ -14451,7 +16013,7 @@ class Transform extends Group {
    * @returns {IMatrix44} The transformation matrix.
    */
   get matrix() {
-    return __privateGet(this, _matrix3);
+    return __privateGet(this, _matrix2);
   }
   /**
    * Set the matrix.
@@ -14462,7 +16024,7 @@ class Transform extends Group {
     if (16 !== length2) {
       throw new Error(`Invalid array length ${length2} for transformation matrix, should be 16`);
     }
-    copy$2(__privateGet(this, _matrix3), matrix);
+    copy$2(__privateGet(this, _matrix2), matrix);
     this.dirtyBounds();
   }
   /**
@@ -14470,7 +16032,7 @@ class Transform extends Group {
    * @param {IVector3} v - The translation vector.
    */
   translate(v) {
-    translate(__privateGet(this, _matrix3), __privateGet(this, _matrix3), v);
+    translate(__privateGet(this, _matrix2), __privateGet(this, _matrix2), v);
     this.dirtyBounds();
   }
   /**
@@ -14479,7 +16041,7 @@ class Transform extends Group {
    * @param {IVector3} axis - The rotation axis.
    */
   rotate(angle2, axis) {
-    rotate(__privateGet(this, _matrix3), __privateGet(this, _matrix3), angle2, axis);
+    rotate(__privateGet(this, _matrix2), __privateGet(this, _matrix2), angle2, axis);
     this.dirtyBounds();
   }
   /**
@@ -14487,7 +16049,7 @@ class Transform extends Group {
    * @returns {boolean} True if the matrix is valid, otherwise false.
    */
   get valid() {
-    return isValidMatrix(__privateGet(this, _matrix3));
+    return isValidMatrix(__privateGet(this, _matrix2));
   }
   /**
    * Calculate the bounding sphere of this node.
@@ -14498,7 +16060,7 @@ class Transform extends Group {
     if (false === sphere.valid) {
       return sphere;
     }
-    return Sphere$1.transform(sphere, __privateGet(this, _matrix3));
+    return Sphere$1.transform(sphere, __privateGet(this, _matrix2));
   }
   /**
    * Return an object used when converting to JSON.
@@ -14508,11 +16070,11 @@ class Transform extends Group {
     const base = super.toJSON();
     return {
       ...base,
-      matrix: __privateGet(this, _matrix3)
+      matrix: __privateGet(this, _matrix2)
     };
   }
 }
-_matrix3 = new WeakMap();
+_matrix2 = new WeakMap();
 class Base extends Base$1 {
   /**
    * Construct the class.
@@ -14522,9 +16084,9 @@ class Base extends Base$1 {
    */
   constructor(input) {
     super();
-    __privateAdd(this, _topology2, "point-list");
+    __privateAdd(this, _topology, "point-list");
     if (input == null ? void 0 : input.topology) {
-      __privateSet(this, _topology2, input.topology);
+      __privateSet(this, _topology, input.topology);
     }
   }
   /**
@@ -14537,14 +16099,14 @@ class Base extends Base$1 {
    * @returns {GPUPrimitiveTopology} The topology.
    */
   get topology() {
-    return __privateGet(this, _topology2);
+    return __privateGet(this, _topology);
   }
   /**
    * Set the topology.
    * @param {GPUPrimitiveTopology} topology The topology.
    */
   set topology(topology) {
-    __privateSet(this, _topology2, topology);
+    __privateSet(this, _topology, topology);
   }
   /**
    * Return an object used when converting to JSON.
@@ -14558,23 +16120,23 @@ class Base extends Base$1 {
     };
   }
 }
-_topology2 = new WeakMap();
+_topology = new WeakMap();
 class Arrays extends Base {
   /**
    * Construct the class.
    * @class
-   * @param {IPrimitivesInput} [input] - Input for the primitives.
-   * @param {GPUPrimitiveTopology} [input.mode] - The primitive topology mode.
-   * @param {number} [input.first] - The first index to draw.
+   * @param {IArrayPrimitivesInput} [input] - Input for the primitives.
+   * @param {GPUPrimitiveTopology} [input.topology] - The primitive topology.
+   * @param {number} [input.first] - The first vertex to draw.
    * @param {number} [input.count] - The number of vertices to draw.
    */
   constructor(input) {
     super(input);
     __privateAdd(this, _first, 0);
-    __privateAdd(this, _count, 0);
+    __privateAdd(this, _count2, 0);
     const { first = 0, count = 0 } = input ?? {};
-    __privateSet(this, _first, first);
-    __privateSet(this, _count, count);
+    this.first = first;
+    this.count = count;
   }
   /**
    * Return the class name.
@@ -14597,19 +16159,21 @@ class Arrays extends Base {
     visitor.visitArrays(this);
   }
   /**
-   * Get the first index to draw.
-   * @returns {number} The first index.
+   * Get the first vertex to draw.
+   * @returns {number} The first vertex.
    */
   get first() {
     return __privateGet(this, _first);
   }
   /**
-   * Set the first index to draw.
-   * @param {number} first The first index.
+   * Set the first vertex to draw.
+   * These primitives do not know which geometries use them, so call their
+   * dirtyBounds() afterwards.
+   * @param {number} first The first vertex.
    */
   set first(first) {
-    if (first < 0) {
-      throw new RangeError("The first index must be >= 0");
+    if (false === Number.isInteger(first) || first < 0) {
+      throw new RangeError(`The first vertex must be an integer >= 0, not ${first}`);
     }
     __privateSet(this, _first, first);
   }
@@ -14618,17 +16182,19 @@ class Arrays extends Base {
    * @returns {number} The number of vertices.
    */
   get count() {
-    return __privateGet(this, _count);
+    return __privateGet(this, _count2);
   }
   /**
    * Set the number of vertices to draw.
+   * These primitives do not know which geometries use them, so call their
+   * dirtyBounds() afterwards.
    * @param {number} count The number of vertices.
    */
   set count(count) {
-    if (count < 0) {
-      throw new RangeError("The count must be >= 0");
+    if (false === Number.isInteger(count) || count < 0) {
+      throw new RangeError(`The count must be an integer >= 0, not ${count}`);
     }
-    __privateSet(this, _count, count);
+    __privateSet(this, _count2, count);
   }
   /**
    * Loop through all the indices.
@@ -14636,7 +16202,7 @@ class Arrays extends Base {
    */
   forEachIndex(func) {
     const first = __privateGet(this, _first);
-    const count = __privateGet(this, _count);
+    const count = __privateGet(this, _count2);
     for (let i = 0; i < count; ++i) {
       func(first + i, i);
     }
@@ -14650,12 +16216,12 @@ class Arrays extends Base {
     return {
       ...base,
       first: __privateGet(this, _first),
-      count: __privateGet(this, _count)
+      count: __privateGet(this, _count2)
     };
   }
 }
 _first = new WeakMap();
-_count = new WeakMap();
+_count2 = new WeakMap();
 class Indexed extends Base {
   /**
    * Construct the class.
@@ -14703,6 +16269,8 @@ class Indexed extends Base {
   }
   /**
    * Set the indices.
+   * These primitives do not know which geometries use them, so call their
+   * dirtyBounds() afterwards.
    * @param {IIndexArray | Uint32Array | Uint16Array | number[] | null} indices The indices.
    */
   set indices(indices) {
@@ -14712,7 +16280,23 @@ class Indexed extends Base {
     if (indices instanceof Uint32Array || indices instanceof Uint16Array) {
       indices = new Array1(indices);
     }
+    replaceReference(this.refCount > 0, __privateGet(this, _indices), indices);
     __privateSet(this, _indices, indices);
+  }
+  /**
+   * Called when this primitive list starts being used. So does its array.
+   */
+  onFirstRef() {
+    var _a2;
+    (_a2 = __privateGet(this, _indices)) == null ? void 0 : _a2.ref();
+  }
+  /**
+   * Called when this primitive list is no longer used. Neither is its array,
+   * which releases its GPU buffer if nothing else uses it.
+   */
+  onLastUnref() {
+    var _a2;
+    (_a2 = __privateGet(this, _indices)) == null ? void 0 : _a2.unref();
   }
   /**
    * Get the number of indices.
@@ -14772,7 +16356,7 @@ class Indexed extends Base {
   }
 }
 _indices = new WeakMap();
-class Shape extends Node {
+class Shape extends Node$1 {
   /**
    * Construct the class.
    * @class
@@ -14906,7 +16490,10 @@ class Geometry extends Shape {
     return answer;
   }
   /**
-   * Dirty the bounds of this node.
+   * Dirty the bounds of this node. Setting the points or primitives does
+   * this. Call it after changing them some other way, like setting the
+   * values of the points or indices, changing the first or count of the
+   * primitives, or changing the values in place.
    */
   dirtyBounds() {
     __privateSet(this, _box, new Box());
@@ -14932,7 +16519,9 @@ class Geometry extends Shape {
     if (points instanceof Float32Array) {
       points = new Array1(points);
     }
+    replaceReference(this.refCount > 0, __privateGet(this, _points), points);
     __privateSet(this, _points, points);
+    this.dirtyBounds();
   }
   /**
    * Get the normal vectors.
@@ -14952,6 +16541,7 @@ class Geometry extends Shape {
     if (normals instanceof Float32Array) {
       normals = new Array1(normals);
     }
+    replaceReference(this.refCount > 0, __privateGet(this, _normals), normals);
     __privateSet(this, _normals, normals);
   }
   /**
@@ -14972,6 +16562,7 @@ class Geometry extends Shape {
     if (colors instanceof Float32Array) {
       colors = new Array1(colors);
     }
+    replaceReference(this.refCount > 0, __privateGet(this, _colors), colors);
     __privateSet(this, _colors, colors);
   }
   /**
@@ -14992,6 +16583,7 @@ class Geometry extends Shape {
     if (texCoords instanceof Float32Array) {
       texCoords = new Array1(texCoords);
     }
+    replaceReference(this.refCount > 0, __privateGet(this, _texCoords), texCoords);
     __privateSet(this, _texCoords, texCoords);
   }
   /**
@@ -15006,10 +16598,47 @@ class Geometry extends Shape {
    * @param {IPrimitiveList | IPrimitiveList[] | null} primitives - The primitives for this geometry.
    */
   set primitives(primitives) {
+    var _a2;
     if (primitives instanceof Indexed || primitives instanceof Arrays) {
       primitives = [primitives];
     }
+    if (this.refCount > 0) {
+      primitives == null ? void 0 : primitives.forEach((primitive) => {
+        primitive.ref();
+      });
+      (_a2 = __privateGet(this, _primitives)) == null ? void 0 : _a2.forEach((primitive) => {
+        primitive.unref();
+      });
+    }
     __privateSet(this, _primitives, primitives);
+    this.dirtyBounds();
+  }
+  /**
+   * Called when this geometry starts being used. So do its arrays and primitives.
+   */
+  onFirstRef() {
+    var _a2, _b2, _c4, _d2, _e2;
+    (_a2 = __privateGet(this, _points)) == null ? void 0 : _a2.ref();
+    (_b2 = __privateGet(this, _normals)) == null ? void 0 : _b2.ref();
+    (_c4 = __privateGet(this, _colors)) == null ? void 0 : _c4.ref();
+    (_d2 = __privateGet(this, _texCoords)) == null ? void 0 : _d2.ref();
+    (_e2 = __privateGet(this, _primitives)) == null ? void 0 : _e2.forEach((primitive) => {
+      primitive.ref();
+    });
+  }
+  /**
+   * Called when this geometry is no longer used. Neither are its arrays and
+   * primitives, which releases their GPU buffers if nothing else uses them.
+   */
+  onLastUnref() {
+    var _a2, _b2, _c4, _d2, _e2;
+    (_a2 = __privateGet(this, _points)) == null ? void 0 : _a2.unref();
+    (_b2 = __privateGet(this, _normals)) == null ? void 0 : _b2.unref();
+    (_c4 = __privateGet(this, _colors)) == null ? void 0 : _c4.unref();
+    (_d2 = __privateGet(this, _texCoords)) == null ? void 0 : _d2.unref();
+    (_e2 = __privateGet(this, _primitives)) == null ? void 0 : _e2.forEach((primitive) => {
+      primitive.unref();
+    });
   }
   /**
    * Get the primitive list at the given index. It throws if it does not exist.
@@ -15070,14 +16699,14 @@ class Geometry extends Shape {
    * @returns {object} An object used when converting to JSON.
    */
   toJSON(includeArrays = true) {
-    var _a2, _b2, _c3, _d2;
+    var _a2, _b2, _c4, _d2;
     const base = super.toJSON();
     if (false === includeArrays) {
       return base;
     }
     const points = (_a2 = __privateGet(this, _points)) == null ? void 0 : _a2.values;
     const normals = (_b2 = __privateGet(this, _normals)) == null ? void 0 : _b2.values;
-    const colors = (_c3 = __privateGet(this, _colors)) == null ? void 0 : _c3.values;
+    const colors = (_c4 = __privateGet(this, _colors)) == null ? void 0 : _c4.values;
     const texCoords = (_d2 = __privateGet(this, _texCoords)) == null ? void 0 : _d2.values;
     const primitives = __privateGet(this, _primitives);
     const pj = primitives == null ? void 0 : primitives.map((pl) => pl.toJSON());
@@ -15145,6 +16774,8 @@ class Sphere extends Geometry {
    */
   set center(center) {
     copy$1(__privateGet(this, _center), center);
+    this.dirty = true;
+    this.dirtyBounds();
   }
   /**
    * Get the radius.
@@ -15162,6 +16793,8 @@ class Sphere extends Geometry {
       throw new Error("Sphere radius has to be a finite number");
     }
     __privateSet(this, _radius, radius);
+    this.dirty = true;
+    this.dirtyBounds();
   }
   /**
    * Get the number of subdivisions.
@@ -15182,6 +16815,7 @@ class Sphere extends Geometry {
       throw new Error("Number of sphere subdivisions has to be >= 0");
     }
     __privateSet(this, _numSubdivisions, num);
+    this.dirty = true;
   }
   /**
    * Update this node.
@@ -15307,6 +16941,14 @@ class Attribute extends Base$1 {
     return Attribute.getClassName();
   }
   /**
+   * Change the options that the GPU pipeline is made with, for attributes
+   * that are part of the pipeline, like face culling. Most attributes are
+   * not, so this does nothing. Overload if needed.
+   * @param {IPipelineOptions} options - The pipeline options to change.
+   */
+  configurePipeline(options) {
+  }
+  /**
    * Return an object used when converting to JSON.
    * @returns {object} An object used when converting to JSON.
    */
@@ -15325,9 +16967,9 @@ const _Color = class _Color extends Attribute {
    */
   constructor(color2) {
     super();
-    __privateAdd(this, _color, [...Color$1.gray]);
+    __privateAdd(this, _color2, [...Color$1.gray]);
     if (color2) {
-      copy(__privateGet(this, _color), color2);
+      copy(__privateGet(this, _color2), color2);
     }
   }
   /**
@@ -15349,14 +16991,14 @@ const _Color = class _Color extends Attribute {
    * @returns {IVector4} The color.
    */
   get color() {
-    return __privateGet(this, _color);
+    return __privateGet(this, _color2);
   }
   /**
    * Set the color.
    * @param {Readonly<IVector4>} color - The new color.
    */
   set color(color2) {
-    copy(__privateGet(this, _color), color2);
+    copy(__privateGet(this, _color2), color2);
   }
   /**
    * Return the string representation of this attribute.
@@ -15388,8 +17030,85 @@ const _Color = class _Color extends Attribute {
     };
   }
 };
-_color = new WeakMap();
+_color2 = new WeakMap();
 let Color = _Color;
+const _CullFace = class _CullFace extends Attribute {
+  /**
+   * Construct the class.
+   * @class
+   * @param {GPUCullMode} [mode] - Which faces to cull: "back" (the default),
+   * "front", or "none".
+   */
+  constructor(mode) {
+    super();
+    __privateAdd(this, _mode, "back");
+    if (mode !== void 0) {
+      __privateSet(this, _mode, mode);
+    }
+  }
+  /**
+   * Return the class name.
+   * @returns {string} The class name.
+   */
+  static getClassName() {
+    return "Scene.State.Attributes.CullFace";
+  }
+  /**
+   * Return the class name.
+   * @returns {string} The class name.
+   */
+  getClassName() {
+    return _CullFace.getClassName();
+  }
+  /**
+   * Get which faces are culled.
+   * @returns {GPUCullMode} The mode.
+   */
+  get mode() {
+    return __privateGet(this, _mode);
+  }
+  /**
+   * Set which faces are culled.
+   * @param {GPUCullMode} mode - The new mode.
+   */
+  set mode(mode) {
+    __privateSet(this, _mode, mode);
+  }
+  /**
+   * Return the string representation of this attribute.
+   * @returns {string} The string representation of this attribute.
+   */
+  toString() {
+    return `${this.type} ${this.mode}`;
+  }
+  /**
+   * Apply the state attributes to the shader. Culling is part of the
+   * pipeline instead, so this does nothing.
+   * @param {IAttributeApplyInput} input - The input for applying the state attributes.
+   */
+  apply(input) {
+  }
+  /**
+   * Set the cull mode in the pipeline options.
+   * @param {IPipelineOptions} options - The pipeline options to change.
+   */
+  configurePipeline(options) {
+    options.cullMode = this.mode;
+  }
+  /**
+   * Return an object used when converting to JSON.
+   * @returns {object} An object used when converting to JSON.
+   */
+  toJSON() {
+    const base = super.toJSON();
+    return {
+      ...base,
+      mode: this.mode
+    };
+  }
+};
+_mode = new WeakMap();
+let CullFace = _CullFace;
 const _TwoSidedLight = class _TwoSidedLight extends Attribute {
   /**
    * Construct the class.
@@ -15469,7 +17188,8 @@ const defaultApplyFunction = (input) => {
     attribute.apply({ shader });
   }
 };
-const defaultResetFunction = () => {
+const defaultResetFunction = (input) => {
+  input.shader.reset();
 };
 class State extends Base$1 {
   /**
@@ -15483,7 +17203,7 @@ class State extends Base$1 {
     __privateAdd(this, _layer, 0);
     __privateAdd(this, _bin, 0);
     __privateAdd(this, _shader2, null);
-    __privateAdd(this, _topology3, "triangle-list");
+    __privateAdd(this, _topology2, "triangle-list");
     __privateAdd(this, _apply, defaultApplyFunction);
     __privateAdd(this, _reset, defaultResetFunction);
     __privateAdd(this, _attributes, /* @__PURE__ */ new Map());
@@ -15501,7 +17221,7 @@ class State extends Base$1 {
       __privateSet(this, _shader2, shader);
     }
     if (topology) {
-      __privateSet(this, _topology3, topology);
+      __privateSet(this, _topology2, topology);
     }
     if (apply) {
       __privateSet(this, _apply, apply);
@@ -15654,25 +17374,43 @@ class State extends Base$1 {
    * @returns {GPUPrimitiveTopology} The topology.
    */
   get topology() {
-    return __privateGet(this, _topology3);
+    return __privateGet(this, _topology2);
   }
   /**
    * Set the topology.
    * @param {GPUPrimitiveTopology} topology - The new topology.
    */
   set topology(topology) {
-    __privateSet(this, _topology3, topology);
+    __privateSet(this, _topology2, topology);
+  }
+  /**
+   * Get the options that the GPU pipeline is made with. They start with
+   * the topology and no face culling, and then each attribute can change
+   * them. States with the same shader and options share a pipeline.
+   * @returns {IPipelineOptions} The pipeline options.
+   */
+  get pipelineOptions() {
+    const options = {
+      topology: this.topology,
+      cullMode: "none",
+      depthWrite: true
+    };
+    for (const [, attribute] of __privateGet(this, _attributes)) {
+      attribute.configurePipeline(options);
+    }
+    return options;
   }
   /**
    * Configure the render pass.
    * @param {GPURenderPassEncoder} pass - The render pass encoder.
+   * @param {number} frame - The number of the frame being drawn.
    */
-  configureRenderPass(pass) {
+  configureRenderPass(pass, frame) {
     const { shader } = this;
     if (!shader) {
       throw new Error(`State ${this.type} ${this.id} has invalid shader when configuring render pass`);
     }
-    shader.configureRenderPass(pass, this.topology);
+    shader.configureRenderPass(pass, frame);
   }
   /**
    * Return an object used when converting to JSON.
@@ -15698,154 +17436,329 @@ _name = new WeakMap();
 _layer = new WeakMap();
 _bin = new WeakMap();
 _shader2 = new WeakMap();
-_topology3 = new WeakMap();
+_topology2 = new WeakMap();
 _apply = new WeakMap();
 _reset = new WeakMap();
 _attributes = new WeakMap();
-class ShaderBase extends Base$1 {
-  /**
-   * Construct the class.
-   * @class
-   * @param {IShaderBaseInput} input - The input for the constructor.
-   */
-  constructor({ code: code2 }) {
-    super();
-    __privateAdd(this, _code);
-    __privateAdd(this, _module, null);
-    __privateAdd(this, _data, { pipeline: null, topology: null });
-    __privateAdd(this, _device2, 0);
-    if ("string" !== typeof code2) {
-      throw new Error(`Shader code type is: ${typeof code2}`);
-    }
-    __privateSet(this, _code, code2);
-  }
-  /**
-   * Destroy this instance.
-   */
-  destroy() {
-    this.reset();
-    super.destroy();
-  }
-  /**
-   * Reset the shader.
-   */
-  reset() {
-    __privateSet(this, _module, null);
-    __privateSet(this, _data, { pipeline: null, topology: null });
-    __privateSet(this, _device2, 0);
-  }
-  /**
-   * Get the shader code.
-   * @returns {string} The shader code.
-   */
-  get code() {
-    const code2 = __privateGet(this, _code);
-    if (!code2) {
-      throw new Error("Shader code is not set");
-    }
-    if ("string" !== typeof code2) {
-      throw new Error(`Shader code type is: ${typeof code2}`);
-    }
-    if (code2.length < 1) {
-      throw new Error("Shader code is empty");
-    }
-    return __privateGet(this, _code);
-  }
-  /**
-   * Get the shader module.
-   * @returns {GPUShaderModule} The shader module.
-   */
-  get module() {
-    const device = Device.instance.id;
-    if (__privateGet(this, _device2) !== device) {
-      __privateSet(this, _device2, device);
-      __privateSet(this, _module, null);
-      __privateSet(this, _data, { pipeline: null, topology: null });
-    }
-    if (!__privateGet(this, _module)) {
-      __privateSet(this, _module, Device.instance.device.createShaderModule({
-        label: this.type,
-        code: this.code
-      }));
-    }
-    return __privateGet(this, _module);
-  }
-  /**
-   * Get the pipeline. Make it if we have to.
-   * @param {GPUPrimitiveTopology} topology - The primitive topology.
-   * @returns {GPURenderPipeline} The render pipeline.
-   */
-  getPipeline(topology) {
-    let { pipeline } = __privateGet(this, _data);
-    const { topology: currentTopology } = __privateGet(this, _data);
-    if (!pipeline || topology !== currentTopology) {
-      pipeline = this.makePipeline(topology);
-      __privateSet(this, _data, { pipeline, topology });
-    }
-    return pipeline;
-  }
+const common = `///////////////////////////////////////////////////////////////////////////////
+//
+//	Copyright (c) 2026, Perry L Miller IV
+//	All rights reserved.
+//	MIT License: https://opensource.org/licenses/mit-license.html
+//
+///////////////////////////////////////////////////////////////////////////////
+
+///////////////////////////////////////////////////////////////////////////////
+//
+//	Shader code shared by the shaders that draw triangle edges. Each of them
+//	starts with this code. See WithEdges.ts for how it works.
+//
+///////////////////////////////////////////////////////////////////////////////
+
+// The camera, in bind group 0. This has to match makeCameraUniforms().
+struct Camera
+{
+	projMatrix: mat4x4f,
+	lightDir: vec3f,
+};
+
+// The material, in bind group 1, with the edge values after the ones in the
+// other shaders that use the Lighting class. This has to match
+// makeMaterialUniforms().
+struct Material
+{
+	color: vec4f,
+	twoSided: u32,
+	edgeColor: vec4f,
+	edgeWidth: f32,
+};
+
+// The object, in bind group 2, from ObjectMatrices.
+struct Object
+{
+	viewMatrix: mat4x4f,
+};
+
+@group ( 0 ) @binding ( 0 ) var<uniform> camera : Camera;
+@group ( 1 ) @binding ( 0 ) var<uniform> material : Material;
+@group ( 2 ) @binding ( 0 ) var<uniform> object : Object;
+
+// The buffers that the vertices are pulled from, in bind group 3. Without
+// indices, the indices binding holds a buffer that isn't read.
+@group ( 3 ) @binding ( 0 ) var<storage, read> indices : array<u32>;
+@group ( 3 ) @binding ( 1 ) var<storage, read> points : array<f32>;
+
+// How to read the indices. These are the same as in WithEdges.ts.
+const PULLED_INDICES_NONE = 0u;
+const PULLED_INDICES_UINT16 = 1u;
+const PULLED_INDICES_UINT32 = 2u;
+
+// Return the index of the vertex at the given corner. The corners are
+// counted from the start of the draw, three for each triangle.
+fn getIndex ( corner: u32, mode: u32 ) -> u32
+{
+	switch ( mode )
+	{
+		case PULLED_INDICES_UINT16:
+		{
+			// Two 16-bit indices are packed in each 32-bit value, the first
+			// one in the low half.
+			let both = indices[corner / 2u];
+			return select ( both & 0xFFFFu, both >> 16u, ( 1u == ( corner & 1u ) ) );
+		}
+		case PULLED_INDICES_UINT32:
+		{
+			return indices[corner];
+		}
+		default:
+		{
+			return corner;
+		}
+	}
 }
-_code = new WeakMap();
-_module = new WeakMap();
-_data = new WeakMap();
-_device2 = new WeakMap();
-class WithMatrices extends ShaderBase {
+
+// Return the point at the given index.
+fn getPoint ( index: u32 ) -> vec4f
+{
+	let i = index * 3u;
+	return vec4f ( points[i], points[i + 1u], points[i + 2u], 1.0 );
+}
+
+// Return the barycentric coordinate of the given corner. This assumes that
+// the draw starts on the first corner of a triangle.
+fn getBarycentric ( corner: u32 ) -> vec3f
+{
+	let which = corner % 3u;
+	return vec3f ( f32 ( 0u == which ), f32 ( 1u == which ), f32 ( 2u == which ) );
+}
+
+// Return the color with the edge color added near the edges. The color is
+// pre-multiplied by its alpha. The change is how much the barycentric
+// coordinate changes from one pixel to the next, which is "fwidth" of it.
+// That has to be called before any branching in the fragment shader.
+fn addEdges ( color: vec4f, barycentric: vec3f, change: vec3f ) -> vec4f
+{
+	// The distance to each edge in pixels, and to the nearest one.
+	let pixels = barycentric / max ( change, vec3f ( 1e-7 ) );
+	let distance = min ( min ( pixels.x, pixels.y ), pixels.z );
+
+	// The triangles on both sides of an edge each draw half of its width.
+	// The half pixel more gives smooth sides.
+	let coverage = clamp ( ( 0.5 * material.edgeWidth ) + 0.5 - distance, 0.0, 1.0 ) * material.edgeColor.a;
+
+	// Blend in the edge color, keeping the alpha of the triangle.
+	return mix ( color, vec4f ( material.edgeColor.rgb * color.a, color.a ), coverage );
+}
+`;
+const code$4 = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2026, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders with flat shading and draws the triangle edges.\n//	It is appended to Edges.wgsl. The lighting is the same as FlatShading.wgsl.\n//\n///////////////////////////////////////////////////////////////////////////////\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) viewPosition : vec3f,\n	@location ( 1 ) barycentric : vec3f,\n};\n\n@vertex fn vs ( @builtin ( vertex_index ) corner: u32, @builtin ( instance_index ) mode: u32 ) -> VertexOut\n{\n	// The answer.\n	var answer : VertexOut;\n\n	// Get the point.\n	let position = getPoint ( getIndex ( corner, mode ) );\n\n	// Transform the position to view space, and pass it to the fragment\n	// shader so that it can calculate the normal vector.\n	let viewPosition = object.viewMatrix * position;\n	answer.viewPosition = viewPosition.xyz;\n\n	// Transform the position to clip space.\n	answer.position = camera.projMatrix * viewPosition;\n\n	// The fragment shader uses this to find the edges.\n	answer.barycentric = getBarycentric ( corner );\n\n	// Return the answer.\n	return answer;\n}\n\n@fragment fn fs ( fragData: VertexOut, @builtin ( front_facing ) frontFacing: bool ) -> @location ( 0 ) vec4f\n{\n	// These have to be called before any branching.\n	let dx = dpdx ( fragData.viewPosition );\n	let dy = dpdy ( fragData.viewPosition );\n	let change = fwidth ( fragData.barycentric );\n\n	// The normal of the triangle. See FlatShading.wgsl.\n	var normal = normalize ( cross ( dy, dx ) );\n	if ( !frontFacing )\n	{\n		normal = -normal;\n	}\n\n	// Calculate the diffuse lighting factor.\n	let dotProduct = dot ( normal, -camera.lightDir );\n	let diffuse = select ( max ( dotProduct, 0.0 ), abs ( dotProduct ), ( material.twoSided != 0u ) );\n\n	// Calculate the color, assuming that the canvas is configured\n	// for pre-multiplied alpha.\n	let color = vec4 ( material.color.rgb * diffuse * material.color.a, material.color.a );\n\n	// Add the edges.\n	return addEdges ( color, fragData.barycentric, change );\n}\n";
+const _FlatEdges = class _FlatEdges extends WithEdges {
   /**
    * Construct the class.
    * @class
-   * @param {IWithMatricesInput} [input] - The input for the shader.
+   * @param {IFlatEdgesShaderInput} [input] - The input.
    */
   constructor(input) {
-    super(input);
-    __privateAdd(this, _projMatrix2, [...IDENTITY_MATRIX]);
-    __privateAdd(this, _viewMatrix2, [...IDENTITY_MATRIX]);
+    const topology = input == null ? void 0 : input.topology;
+    super({
+      code: common + code$4,
+      topology: topology ?? "triangle-list"
+    });
+    this.usesNormals = false;
   }
   /**
-   * Destroy this instance.
+   * Get the singleton instance.
+   * @returns {FlatEdges} The singleton instance.
    */
-  destroy() {
-    super.destroy();
+  static get instance() {
+    if (!__privateGet(_FlatEdges, _instance2)) {
+      __privateSet(_FlatEdges, _instance2, new _FlatEdges());
+    }
+    return __privateGet(_FlatEdges, _instance2);
+  }
+  /**
+   * Destroy the singleton instance.
+   */
+  static destroy() {
+    if (__privateGet(_FlatEdges, _instance2)) {
+      __privateGet(_FlatEdges, _instance2).destroy();
+      __privateSet(_FlatEdges, _instance2, null);
+    }
   }
   /**
    * Return the class name.
    * @returns {string} The class name.
    */
   getClassName() {
-    return "Shaders.WithMatrices";
+    return "Shaders.FlatEdges";
+  }
+};
+_instance2 = new WeakMap();
+__privateAdd(_FlatEdges, _instance2, null);
+_FlatEdges.makeState = ({ topology }) => {
+  const shader = _FlatEdges.instance;
+  return new State({ shader, topology });
+};
+let FlatEdges = _FlatEdges;
+const code$3 = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2026, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders with flat shading. The geometry does not need\n//	normal vectors. The fragment shader calculates the normal of the triangle\n//	from how the position changes between neighboring pixels.\n//\n///////////////////////////////////////////////////////////////////////////////\n\n// The camera, in bind group 0. This has to match makeCameraUniforms().\nstruct Camera\n{\n	projMatrix: mat4x4f,\n	lightDir: vec3f,\n};\n\n// The material, in bind group 1. This has to match makeMaterialUniforms().\nstruct Material\n{\n	color: vec4f,\n	twoSided: u32,\n};\n\n// The object, in bind group 2, from ObjectMatrices.\nstruct Object\n{\n	viewMatrix: mat4x4f,\n};\n\n@group ( 0 ) @binding ( 0 ) var<uniform> camera : Camera;\n@group ( 1 ) @binding ( 0 ) var<uniform> material : Material;\n@group ( 2 ) @binding ( 0 ) var<uniform> object : Object;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) viewPosition : vec3f,\n};\n\n@vertex fn vs ( @location ( 0 ) position: vec4f ) -> VertexOut\n{\n	// The answer.\n	var answer : VertexOut;\n\n	// Transform the position to view space, and pass it to the fragment\n	// shader so that it can calculate the normal vector.\n	let viewPosition = object.viewMatrix * position;\n	answer.viewPosition = viewPosition.xyz;\n\n	// Transform the position to clip space.\n	answer.position = camera.projMatrix * viewPosition;\n\n	// Return the answer.\n	return answer;\n}\n\n@fragment fn fs ( fragData: VertexOut, @builtin ( front_facing ) frontFacing: bool ) -> @location ( 0 ) vec4f\n{\n	// How the view-space position changes from one pixel to the next, to the\n	// right (x) and down (y). Both vectors are in the plane of the triangle,\n	// so their cross product is the triangle's normal vector. In this order\n	// it points towards the camera, because the screen's y axis points down.\n	// These have to be called before any branching.\n	let dx = dpdx ( fragData.viewPosition );\n	let dy = dpdy ( fragData.viewPosition );\n	var normal = normalize ( cross ( dy, dx ) );\n\n	// The normal above always points towards the camera, no matter which way\n	// the triangle is wound. Flip it for the back of the triangle so that\n	// one-sided lighting works like it does with normal vectors.\n	if ( !frontFacing )\n	{\n		normal = -normal;\n	}\n\n	// Calculate the diffuse lighting factor.\n	let dotProduct = dot ( normal, -camera.lightDir );\n	let diffuse = select ( max ( dotProduct, 0.0 ), abs ( dotProduct ), ( material.twoSided != 0u ) );\n\n	// Calculate the color, assuming that the canvas is configured\n	// for pre-multiplied alpha.\n	return vec4 ( material.color.rgb * diffuse * material.color.a, material.color.a );\n}\n";
+const _FlatShading = class _FlatShading extends Lighting {
+  /**
+   * Construct the class.
+   * @class
+   * @param {IFlatShadingShaderInput} [input] - The input.
+   */
+  constructor(input) {
+    const topology = input == null ? void 0 : input.topology;
+    super({
+      code: code$3,
+      topology: topology ?? "triangle-list"
+    });
   }
   /**
-   * Get the projection matrix.
-   * @returns {IMatrix44} The projection matrix.
+   * Get the singleton instance.
+   * @returns {FlatShading} The singleton instance.
    */
-  get projMatrix() {
-    return __privateGet(this, _projMatrix2);
+  static get instance() {
+    if (!__privateGet(_FlatShading, _instance3)) {
+      __privateSet(_FlatShading, _instance3, new _FlatShading());
+    }
+    return __privateGet(_FlatShading, _instance3);
   }
   /**
-   * Set the projection matrix.
-   * @param {IMatrix44} matrix - The projection matrix.
+   * Destroy the singleton instance.
    */
-  set projMatrix(matrix) {
-    copy$2(__privateGet(this, _projMatrix2), matrix);
+  static destroy() {
+    if (__privateGet(_FlatShading, _instance3)) {
+      __privateGet(_FlatShading, _instance3).destroy();
+      __privateSet(_FlatShading, _instance3, null);
+    }
   }
   /**
-   * Get the view matrix.
-   * @returns {IMatrix44} The view matrix.
+   * Return the class name.
+   * @returns {string} The class name.
    */
-  get viewMatrix() {
-    return __privateGet(this, _viewMatrix2);
+  getClassName() {
+    return "Shaders.FlatShading";
   }
   /**
-   * Set the view matrix.
-   * @param {IMatrix44} matrix - The view matrix.
+   * Make the render pipeline.
+   * @param {IPipelineOptions} options - The pipeline options.
+   * @returns {GPURenderPipeline} The render pipeline.
    */
-  set viewMatrix(matrix) {
-    copy$2(__privateGet(this, _viewMatrix2), matrix);
+  makePipeline({ topology, cullMode, depthWrite }) {
+    const { device, preferredFormat } = Device.instance;
+    const positionStride = 12;
+    const pipeline = device.createRenderPipeline({
+      label: `Render pipeline for shader ${this.type}`,
+      layout: this.pipelineLayout,
+      vertex: {
+        module: this.module,
+        entryPoint: "vs",
+        buffers: [
+          {
+            attributes: [
+              {
+                // Position
+                shaderLocation: 0,
+                offset: 0,
+                format: "float32x3"
+              }
+            ],
+            arrayStride: positionStride,
+            stepMode: "vertex"
+          }
+        ]
+      },
+      fragment: {
+        module: this.module,
+        entryPoint: "fs",
+        targets: [{
+          format: preferredFormat,
+          blend: {
+            color: {
+              srcFactor: "one",
+              dstFactor: "one-minus-src-alpha"
+            },
+            alpha: {
+              srcFactor: "one",
+              dstFactor: "one-minus-src-alpha"
+            }
+          }
+        }]
+      },
+      primitive: {
+        topology,
+        cullMode
+      },
+      depthStencil: {
+        depthWriteEnabled: depthWrite,
+        depthCompare: "less",
+        format: "depth24plus"
+      }
+    });
+    if (!pipeline) {
+      throw new Error("Failed to create pipeline");
+    }
+    return pipeline;
   }
-}
-_projMatrix2 = new WeakMap();
-_viewMatrix2 = new WeakMap();
-const code$1 = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2025, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders with Phong shading.\n//	https://gist.github.com/ccincotti3/f5bbfca9acd27c0efb9a2d22509b5aca\n//\n///////////////////////////////////////////////////////////////////////////////\n\nstruct Uniforms\n{\n	projMatrix: mat4x4f,\n	viewMatrix: mat4x4f,\n	color: vec4f,\n	lightDir: vec3f,\n	twoSided: u32,\n};\n\n@group ( 0 ) @binding ( 0 ) var<uniform> uniforms : Uniforms;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) normal : vec3f,\n};\n\n@vertex fn vs ( @location ( 0 ) position: vec4f, @location ( 1 ) normal: vec3f ) -> VertexOut\n{\n	// The answer.\n	var answer : VertexOut;\n\n	// Transform the position to view space.\n	answer.position = uniforms.projMatrix * uniforms.viewMatrix * position;\n\n	// Transform the normal to view space. We ignore the translation.\n	answer.normal = normalize ( ( uniforms.viewMatrix * vec4f ( normal, 0.0 ) ).xyz );\n\n	// Return the answer.\n	return answer;\n}\n\n@fragment fn fs ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	// Make sure the normal vector is unit length.\n	let normal = normalize ( fragData.normal );\n\n	// Calculate the diffuse lighting factor.\n	let dotProduct = dot ( normal, -uniforms.lightDir );\n	let diffuse = select ( max ( dotProduct, 0.0 ), abs ( dotProduct ), ( uniforms.twoSided != 0u ) );\n\n	// Calculate the color, assuming that the canvas is configured\n	// for pre-multiplied alpha.\n	return vec4 ( uniforms.color.rgb * diffuse * uniforms.color.a, uniforms.color.a );\n}\n";
-const _PhongShading = class _PhongShading extends WithMatrices {
+};
+_instance3 = new WeakMap();
+__privateAdd(_FlatShading, _instance3, null);
+_FlatShading.makeState = ({ topology }) => {
+  const shader = _FlatShading.instance;
+  return new State({ shader, topology });
+};
+let FlatShading = _FlatShading;
+const code$2 = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2026, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders with Phong shading and draws the triangle edges.\n//	It is appended to Edges.wgsl. The lighting is the same as PhongShading.wgsl.\n//\n///////////////////////////////////////////////////////////////////////////////\n\n@group ( 3 ) @binding ( 2 ) var<storage, read> normals : array<f32>;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) normal : vec3f,\n	@location ( 1 ) barycentric : vec3f,\n};\n\n@vertex fn vs ( @builtin ( vertex_index ) corner: u32, @builtin ( instance_index ) mode: u32 ) -> VertexOut\n{\n	// The answer.\n	var answer : VertexOut;\n\n	// Get the point and normal vector.\n	let index = getIndex ( corner, mode );\n	let position = getPoint ( index );\n	let i = index * 3u;\n	let normal = vec3f ( normals[i], normals[i + 1u], normals[i + 2u] );\n\n	// Transform the position to clip space.\n	answer.position = camera.projMatrix * object.viewMatrix * position;\n\n	// Transform the normal to view space. We ignore the translation.\n	answer.normal = normalize ( ( object.viewMatrix * vec4f ( normal, 0.0 ) ).xyz );\n\n	// The fragment shader uses this to find the edges.\n	answer.barycentric = getBarycentric ( corner );\n\n	// Return the answer.\n	return answer;\n}\n\n@fragment fn fs ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	// This has to be called before any branching.\n	let change = fwidth ( fragData.barycentric );\n\n	// Make sure the normal vector is unit length.\n	let normal = normalize ( fragData.normal );\n\n	// Calculate the diffuse lighting factor.\n	let dotProduct = dot ( normal, -camera.lightDir );\n	let diffuse = select ( max ( dotProduct, 0.0 ), abs ( dotProduct ), ( material.twoSided != 0u ) );\n\n	// Calculate the color, assuming that the canvas is configured\n	// for pre-multiplied alpha.\n	let color = vec4 ( material.color.rgb * diffuse * material.color.a, material.color.a );\n\n	// Add the edges.\n	return addEdges ( color, fragData.barycentric, change );\n}\n";
+const _PhongEdges = class _PhongEdges extends WithEdges {
+  /**
+   * Construct the class.
+   * @class
+   * @param {IPhongEdgesShaderInput} [input] - The input.
+   */
+  constructor(input) {
+    const topology = input == null ? void 0 : input.topology;
+    super({
+      code: common + code$2,
+      topology: topology ?? "triangle-list"
+    });
+    this.usesNormals = true;
+  }
+  /**
+   * Get the singleton instance.
+   * @returns {PhongEdges} The singleton instance.
+   */
+  static get instance() {
+    if (!__privateGet(_PhongEdges, _instance4)) {
+      __privateSet(_PhongEdges, _instance4, new _PhongEdges());
+    }
+    return __privateGet(_PhongEdges, _instance4);
+  }
+  /**
+   * Destroy the singleton instance.
+   */
+  static destroy() {
+    if (__privateGet(_PhongEdges, _instance4)) {
+      __privateGet(_PhongEdges, _instance4).destroy();
+      __privateSet(_PhongEdges, _instance4, null);
+    }
+  }
+  /**
+   * Return the class name.
+   * @returns {string} The class name.
+   */
+  getClassName() {
+    return "Shaders.PhongEdges";
+  }
+};
+_instance4 = new WeakMap();
+__privateAdd(_PhongEdges, _instance4, null);
+_PhongEdges.makeState = ({ topology }) => {
+  const shader = _PhongEdges.instance;
+  return new State({ shader, topology });
+};
+let PhongEdges = _PhongEdges;
+const code$1 = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2025, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders with Phong shading.\n//	https://gist.github.com/ccincotti3/f5bbfca9acd27c0efb9a2d22509b5aca\n//\n///////////////////////////////////////////////////////////////////////////////\n\n// The camera, in bind group 0. This has to match makeCameraUniforms().\nstruct Camera\n{\n	projMatrix: mat4x4f,\n	lightDir: vec3f,\n};\n\n// The material, in bind group 1. This has to match makeMaterialUniforms().\nstruct Material\n{\n	color: vec4f,\n	twoSided: u32,\n};\n\n// The object, in bind group 2, from ObjectMatrices.\nstruct Object\n{\n	viewMatrix: mat4x4f,\n};\n\n@group ( 0 ) @binding ( 0 ) var<uniform> camera : Camera;\n@group ( 1 ) @binding ( 0 ) var<uniform> material : Material;\n@group ( 2 ) @binding ( 0 ) var<uniform> object : Object;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) normal : vec3f,\n};\n\n@vertex fn vs ( @location ( 0 ) position: vec4f, @location ( 1 ) normal: vec3f ) -> VertexOut\n{\n	// The answer.\n	var answer : VertexOut;\n\n	// Transform the position to view space.\n	answer.position = camera.projMatrix * object.viewMatrix * position;\n\n	// Transform the normal to view space. We ignore the translation.\n	answer.normal = normalize ( ( object.viewMatrix * vec4f ( normal, 0.0 ) ).xyz );\n\n	// Return the answer.\n	return answer;\n}\n\n@fragment fn fs ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	// Make sure the normal vector is unit length.\n	let normal = normalize ( fragData.normal );\n\n	// Calculate the diffuse lighting factor.\n	let dotProduct = dot ( normal, -camera.lightDir );\n	let diffuse = select ( max ( dotProduct, 0.0 ), abs ( dotProduct ), ( material.twoSided != 0u ) );\n\n	// Calculate the color, assuming that the canvas is configured\n	// for pre-multiplied alpha.\n	return vec4 ( material.color.rgb * diffuse * material.color.a, material.color.a );\n}\n";
+const _PhongShading = class _PhongShading extends Lighting {
   /**
    * Construct the class.
    * @class
@@ -15857,47 +17770,24 @@ const _PhongShading = class _PhongShading extends WithMatrices {
       code: code$1,
       topology: topology ?? "triangle-list"
     });
-    __privateAdd(this, _color2, [...Color$1.gray]);
-    __privateAdd(this, _twoSidedLight, false);
-    __privateAdd(this, _lightDir, [0, 0, -1, 0]);
-    __privateAdd(this, _uniforms, null);
-    __privateAdd(this, _bindGroup, null);
-  }
-  /**
-   * Destroy this instance.
-   */
-  destroy() {
-    this.reset();
-    super.destroy();
-  }
-  /**
-   * Reset the shader.
-   */
-  reset() {
-    if (__privateGet(this, _uniforms)) {
-      __privateGet(this, _uniforms).destroy();
-      __privateSet(this, _uniforms, null);
-    }
-    __privateSet(this, _bindGroup, null);
-    super.reset();
   }
   /**
    * Get the singleton instance.
    * @returns {PhongShading} The singleton instance.
    */
   static get instance() {
-    if (!__privateGet(_PhongShading, _instance2)) {
-      __privateSet(_PhongShading, _instance2, new _PhongShading());
+    if (!__privateGet(_PhongShading, _instance5)) {
+      __privateSet(_PhongShading, _instance5, new _PhongShading());
     }
-    return __privateGet(_PhongShading, _instance2);
+    return __privateGet(_PhongShading, _instance5);
   }
   /**
    * Destroy the singleton instance.
    */
   static destroy() {
-    if (__privateGet(_PhongShading, _instance2)) {
-      __privateGet(_PhongShading, _instance2).destroy();
-      __privateSet(_PhongShading, _instance2, null);
+    if (__privateGet(_PhongShading, _instance5)) {
+      __privateGet(_PhongShading, _instance5).destroy();
+      __privateSet(_PhongShading, _instance5, null);
     }
   }
   /**
@@ -15908,125 +17798,17 @@ const _PhongShading = class _PhongShading extends WithMatrices {
     return "Shaders.PhongShading";
   }
   /**
-   * Get the name.
-   * @returns {string} The name of the shader.
-   */
-  // public get name() : string
-  // {
-  // 	const color = this.color.join ( ", " );
-  // 	const lightDir = this.lightDir.join ( ", " );
-  // 	return `${this.type} with color: [${color}], two-sided lighting: ${this.twoSidedLight}, and light direction: [${lightDir}]`;
-  // }
-  /**
-   * Get the view matrix.
-   * @returns {IMatrix44} The view matrix.
-   */
-  get viewMatrix() {
-    return super.viewMatrix;
-  }
-  /**
-   * Set the view matrix. Overload if needed.
-   * @param {IMatrix44} matrix - The view matrix.
-   */
-  set viewMatrix(matrix) {
-    super.viewMatrix = matrix;
-    __privateSet(this, _uniforms, null);
-    __privateSet(this, _bindGroup, null);
-  }
-  /**
-   * Return the color.
-   * @returns {IVector4} The color.
-   */
-  get color() {
-    return [...__privateGet(this, _color2)];
-  }
-  /**
-   * Set the color.
-   * @param {IVector4} color - The color.
-   */
-  set color(color2) {
-    copy(__privateGet(this, _color2), color2);
-    __privateSet(this, _uniforms, null);
-    __privateSet(this, _bindGroup, null);
-  }
-  /**
-   * Return whether to use two-sided lighting.
-   * @returns {boolean} Whether to use two-sided lighting.
-   */
-  get twoSidedLight() {
-    return __privateGet(this, _twoSidedLight);
-  }
-  /**
-   * Set whether to use two-sided lighting.
-   * @param {boolean} twoSidedLight - Whether to use two-sided lighting.
-   */
-  set twoSidedLight(twoSidedLight) {
-    __privateSet(this, _twoSidedLight, twoSidedLight);
-    __privateSet(this, _uniforms, null);
-    __privateSet(this, _bindGroup, null);
-  }
-  /**
-   * Return the light direction.
-   * @returns {IVector4} The light direction.
-   */
-  get lightDir() {
-    return [...__privateGet(this, _lightDir)];
-  }
-  /**
-   * Set the light direction.
-   * @param {IVector4} lightDir - The light direction.
-   */
-  set lightDir(lightDir) {
-    copy(__privateGet(this, _lightDir), lightDir);
-    __privateSet(this, _uniforms, null);
-    __privateSet(this, _bindGroup, null);
-  }
-  /**
-   * Return the uniform buffer.
-   * @returns {GPUBuffer | null} The uniform buffer.
-   */
-  get uniforms() {
-    let buffer = __privateGet(this, _uniforms);
-    if (!buffer) {
-      const device = Device.instance.device;
-      buffer = device.createBuffer({
-        label: `Uniform buffer for shader ${this.type} ${this.id}`,
-        // Two 4x4 matrices + 4D color + 3D light + 1D twoSidedLight, padded to 16-byte alignment.
-        size: 160,
-        usage: GPUBufferUsage.UNIFORM | GPUBufferUsage.COPY_DST
-      });
-      const pm = new Float32Array(this.projMatrix);
-      const vm = new Float32Array(this.viewMatrix);
-      const color2 = new Float32Array(__privateGet(this, _color2));
-      const lightDir = new Float32Array([__privateGet(this, _lightDir)[0], __privateGet(this, _lightDir)[1], __privateGet(this, _lightDir)[2]]);
-      const twoSidedLight = new Uint32Array([__privateGet(this, _twoSidedLight) ? 1 : 0]);
-      let offset = 0;
-      device.queue.writeBuffer(buffer, offset, pm);
-      offset += pm.byteLength;
-      device.queue.writeBuffer(buffer, offset, vm);
-      offset += vm.byteLength;
-      device.queue.writeBuffer(buffer, offset, color2);
-      offset += color2.byteLength;
-      device.queue.writeBuffer(buffer, offset, lightDir);
-      offset += lightDir.byteLength;
-      device.queue.writeBuffer(buffer, offset, twoSidedLight);
-      offset += twoSidedLight.byteLength;
-      __privateSet(this, _uniforms, buffer);
-    }
-    return buffer;
-  }
-  /**
    * Make the render pipeline.
-   * @param {GPUPrimitiveTopology} topology - The primitive topology.
+   * @param {IPipelineOptions} options - The pipeline options.
    * @returns {GPURenderPipeline} The render pipeline.
    */
-  makePipeline(topology) {
+  makePipeline({ topology, cullMode, depthWrite }) {
     const { device, preferredFormat } = Device.instance;
     const positionStride = 12;
     const normalStride = 12;
     const pipeline = device.createRenderPipeline({
       label: `Render pipeline for shader ${this.type}`,
-      layout: "auto",
+      layout: this.pipelineLayout,
       vertex: {
         module: this.module,
         entryPoint: "vs",
@@ -16075,10 +17857,11 @@ const _PhongShading = class _PhongShading extends WithMatrices {
         }]
       },
       primitive: {
-        topology
+        topology,
+        cullMode
       },
       depthStencil: {
-        depthWriteEnabled: true,
+        depthWriteEnabled: depthWrite,
         depthCompare: "less",
         format: "depth24plus"
       }
@@ -16088,55 +17871,15 @@ const _PhongShading = class _PhongShading extends WithMatrices {
     }
     return pipeline;
   }
-  /**
-   * Get the bind group.
-   * @param {GPUPrimitiveTopology} topology - The primitive topology.
-   * @returns {GPUBindGroup} The bind group.
-   */
-  getBindGroup(topology) {
-    let bindGroup = __privateGet(this, _bindGroup);
-    if (!bindGroup) {
-      const pipeline = this.getPipeline(topology);
-      const device = Device.instance.device;
-      const index = 0;
-      const layout = pipeline.getBindGroupLayout(index);
-      layout.label = `Bind group layout ${index} for shader ${this.type}`;
-      bindGroup = device.createBindGroup({
-        label: `Bind group for shader ${this.type}`,
-        layout,
-        entries: [
-          {
-            binding: 0,
-            resource: { buffer: this.uniforms }
-          }
-        ]
-      });
-      __privateSet(this, _bindGroup, bindGroup);
-    }
-    return bindGroup;
-  }
-  /**
-   * Configure the render pass.
-   * @param {GPURenderPassEncoder} pass - The render pass encoder.
-   * @param {GPUPrimitiveTopology} topology - The primitive topology.
-   */
-  configureRenderPass(pass, topology) {
-    pass.setBindGroup(0, this.getBindGroup(topology));
-  }
 };
-_instance2 = new WeakMap();
-_color2 = new WeakMap();
-_twoSidedLight = new WeakMap();
-_lightDir = new WeakMap();
-_uniforms = new WeakMap();
-_bindGroup = new WeakMap();
-__privateAdd(_PhongShading, _instance2, null);
+_instance5 = new WeakMap();
+__privateAdd(_PhongShading, _instance5, null);
 _PhongShading.makeState = ({ topology }) => {
   const shader = _PhongShading.instance;
   return new State({ shader, topology });
 };
 let PhongShading = _PhongShading;
-const code = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2025, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders a solid color.\n//	https://gist.github.com/ccincotti3/f5bbfca9acd27c0efb9a2d22509b5aca\n//\n///////////////////////////////////////////////////////////////////////////////\n\nstruct Uniforms\n{\n	projMatrix: mat4x4f,\n	viewMatrix: mat4x4f,\n	color: vec4f,\n};\n\n@group ( 0 ) @binding ( 0 ) var<uniform> uniforms : Uniforms;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n};\n\n@vertex fn vs ( @location ( 0 ) position: vec4f ) -> VertexOut\n{\n	var output : VertexOut;\n	output.position = uniforms.projMatrix * uniforms.viewMatrix * position;\n	return output;\n}\n\n@fragment fn fs ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	// We assume that the canvas is configured for pre-multiplied alpha.\n	return vec4 ( uniforms.color.rgb * uniforms.color.a, uniforms.color.a );\n}\n";
+const code = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2025, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders a solid color.\n//	https://gist.github.com/ccincotti3/f5bbfca9acd27c0efb9a2d22509b5aca\n//\n///////////////////////////////////////////////////////////////////////////////\n\n// The camera, in bind group 0. This has to match makeCameraUniforms().\nstruct Camera\n{\n	projMatrix: mat4x4f,\n};\n\n// The material, in bind group 1. This has to match makeMaterialUniforms().\nstruct Material\n{\n	color: vec4f,\n};\n\n// The object, in bind group 2, from ObjectMatrices.\nstruct Object\n{\n	viewMatrix: mat4x4f,\n};\n\n@group ( 0 ) @binding ( 0 ) var<uniform> camera : Camera;\n@group ( 1 ) @binding ( 0 ) var<uniform> material : Material;\n@group ( 2 ) @binding ( 0 ) var<uniform> object : Object;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n};\n\n@vertex fn vs ( @location ( 0 ) position: vec4f ) -> VertexOut\n{\n	var output : VertexOut;\n	output.position = camera.projMatrix * object.viewMatrix * position;\n	return output;\n}\n\n@fragment fn fs ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	// We assume that the canvas is configured for pre-multiplied alpha.\n	return vec4 ( material.color.rgb * material.color.a, material.color.a );\n}\n";
 const _SolidColor = class _SolidColor extends WithMatrices {
   /**
    * Construct the class.
@@ -16150,44 +17893,28 @@ const _SolidColor = class _SolidColor extends WithMatrices {
       topology: topology ?? "triangle-list"
     });
     __privateAdd(this, _color3, [...Color$1.gray]);
-    __privateAdd(this, _uniforms2, null);
-    __privateAdd(this, _bindGroup2, null);
-  }
-  /**
-   * Destroy this instance.
-   */
-  destroy() {
-    this.reset();
-    super.destroy();
-  }
-  /**
-   * Reset the shader.
-   */
-  reset() {
-    if (__privateGet(this, _uniforms2)) {
-      __privateGet(this, _uniforms2).destroy();
-      __privateSet(this, _uniforms2, null);
-    }
-    __privateSet(this, _bindGroup2, null);
-    super.reset();
+    // The uniform values. The camera's is the projection matrix, and the
+    // material's is the color.
+    __privateAdd(this, _camera3, new ArrayBuffer(16 * 4));
+    __privateAdd(this, _material3, new ArrayBuffer(4 * 4));
   }
   /**
    * Get the singleton instance.
    * @returns {SolidColor} The singleton instance.
    */
   static get instance() {
-    if (!__privateGet(_SolidColor, _instance3)) {
-      __privateSet(_SolidColor, _instance3, new _SolidColor());
+    if (!__privateGet(_SolidColor, _instance6)) {
+      __privateSet(_SolidColor, _instance6, new _SolidColor());
     }
-    return __privateGet(_SolidColor, _instance3);
+    return __privateGet(_SolidColor, _instance6);
   }
   /**
    * Destroy the singleton instance.
    */
   static destroy() {
-    if (__privateGet(_SolidColor, _instance3)) {
-      __privateGet(_SolidColor, _instance3).destroy();
-      __privateSet(_SolidColor, _instance3, null);
+    if (__privateGet(_SolidColor, _instance6)) {
+      __privateGet(_SolidColor, _instance6).destroy();
+      __privateSet(_SolidColor, _instance6, null);
     }
   }
   /**
@@ -16207,22 +17934,6 @@ const _SolidColor = class _SolidColor extends WithMatrices {
   // 	return `${this.type} with color [${color}]`;
   // }
   /**
-   * Get the view matrix.
-   * @returns {IMatrix44} The view matrix.
-   */
-  get viewMatrix() {
-    return super.viewMatrix;
-  }
-  /**
-   * Set the view matrix. Overload if needed.
-   * @param {IMatrix44} matrix - The view matrix.
-   */
-  set viewMatrix(matrix) {
-    super.viewMatrix = matrix;
-    __privateSet(this, _uniforms2, null);
-    __privateSet(this, _bindGroup2, null);
-  }
-  /**
    * Return the color.
    * @returns {IVector4} The color.
    */
@@ -16235,47 +17946,43 @@ const _SolidColor = class _SolidColor extends WithMatrices {
    */
   set color(color2) {
     copy(__privateGet(this, _color3), color2);
-    __privateSet(this, _uniforms2, null);
-    __privateSet(this, _bindGroup2, null);
+    this.materialChanged();
   }
   /**
-   * Return the uniform buffer.
-   * @returns {GPUBuffer | null} The uniform buffer.
+   * Put back the default values of what state attributes set.
    */
-  get uniforms() {
-    let buffer = __privateGet(this, _uniforms2);
-    if (!buffer) {
-      const device = Device.instance.device;
-      buffer = device.createBuffer({
-        label: `Uniform buffer for shader ${this.type} ${this.id}`,
-        size: (16 + 16 + 4) * 4,
-        // Two 4x4 matrices + 4D color, 4 bytes each.
-        usage: GPUBufferUsage.UNIFORM | GPUBufferUsage.COPY_DST
-      });
-      const pm = new Float32Array(this.projMatrix);
-      const vm = new Float32Array(this.viewMatrix);
-      const color2 = new Float32Array(__privateGet(this, _color3));
-      let offset = 0;
-      device.queue.writeBuffer(buffer, offset, pm);
-      offset += pm.byteLength;
-      device.queue.writeBuffer(buffer, offset, vm);
-      offset += vm.byteLength;
-      device.queue.writeBuffer(buffer, offset, color2);
-      __privateSet(this, _uniforms2, buffer);
-    }
-    return buffer;
+  reset() {
+    this.color = Color$1.gray;
+  }
+  /**
+   * Return the camera's uniform values, in the same order as the "Camera"
+   * struct in the shader code: the projection matrix.
+   * @returns {ArrayBuffer} The uniform values.
+   */
+  makeCameraUniforms() {
+    new Float32Array(__privateGet(this, _camera3)).set(this.projMatrix, 0);
+    return __privateGet(this, _camera3);
+  }
+  /**
+   * Return the material's uniform values, in the same order as the
+   * "Material" struct in the shader code: the color.
+   * @returns {ArrayBuffer} The uniform values.
+   */
+  makeMaterialUniforms() {
+    new Float32Array(__privateGet(this, _material3)).set(__privateGet(this, _color3), 0);
+    return __privateGet(this, _material3);
   }
   /**
    * Make the render pipeline.
-   * @param {GPUPrimitiveTopology} topology - The primitive topology.
+   * @param {IPipelineOptions} options - The pipeline options.
    * @returns {GPURenderPipeline} The render pipeline.
    */
-  makePipeline(topology) {
+  makePipeline({ topology, cullMode, depthWrite }) {
     const { device, preferredFormat } = Device.instance;
     const arrayStride = 12;
     const pipeline = device.createRenderPipeline({
       label: `Render pipeline for shader ${this.type}`,
-      layout: "auto",
+      layout: this.pipelineLayout,
       vertex: {
         module: this.module,
         entryPoint: "vs",
@@ -16312,10 +18019,11 @@ const _SolidColor = class _SolidColor extends WithMatrices {
         }]
       },
       primitive: {
-        topology
+        topology,
+        cullMode
       },
       depthStencil: {
-        depthWriteEnabled: true,
+        depthWriteEnabled: depthWrite,
         depthCompare: "less",
         format: "depth24plus"
       }
@@ -16325,52 +18033,415 @@ const _SolidColor = class _SolidColor extends WithMatrices {
     }
     return pipeline;
   }
-  /**
-   * Get the bind group.
-   * @param {GPUPrimitiveTopology} topology - The primitive topology.
-   * @returns {GPUBindGroup} The bind group.
-   */
-  getBindGroup(topology) {
-    let bindGroup = __privateGet(this, _bindGroup2);
-    if (!bindGroup) {
-      const pipeline = this.getPipeline(topology);
-      const device = Device.instance.device;
-      const index = 0;
-      const layout = pipeline.getBindGroupLayout(index);
-      layout.label = `Bind group layout ${index} for shader ${this.type}`;
-      bindGroup = device.createBindGroup({
-        label: `Bind group for shader ${this.type}`,
-        layout,
-        entries: [
-          {
-            binding: 0,
-            resource: { buffer: this.uniforms }
-          }
-        ]
-      });
-      __privateSet(this, _bindGroup2, bindGroup);
-    }
-    return bindGroup;
-  }
-  /**
-   * Configure the render pass.
-   * @param {GPURenderPassEncoder} pass - The render pass encoder.
-   * @param {GPUPrimitiveTopology} topology - The primitive topology.
-   */
-  configureRenderPass(pass, topology) {
-    pass.setBindGroup(0, this.getBindGroup(topology));
-  }
 };
-_instance3 = new WeakMap();
+_instance6 = new WeakMap();
 _color3 = new WeakMap();
-_uniforms2 = new WeakMap();
-_bindGroup2 = new WeakMap();
-__privateAdd(_SolidColor, _instance3, null);
+_camera3 = new WeakMap();
+_material3 = new WeakMap();
+__privateAdd(_SolidColor, _instance6, null);
 _SolidColor.makeState = ({ topology }) => {
   const shader = _SolidColor.instance;
   return new State({ shader, topology });
 };
 let SolidColor = _SolidColor;
+const getTriangleEdgesShader = (shader, show) => {
+  if (show) {
+    if (shader === FlatShading.instance) {
+      return FlatEdges.instance;
+    }
+    if (shader === PhongShading.instance) {
+      return PhongEdges.instance;
+    }
+  } else {
+    if (shader === FlatEdges.instance) {
+      return FlatShading.instance;
+    }
+    if (shader === PhongEdges.instance) {
+      return PhongShading.instance;
+    }
+  }
+  return null;
+};
+const showTriangleEdges = (scene, show) => {
+  let count = 0;
+  scene.traverse((node2) => {
+    const { state } = node2;
+    const shader = state == null ? void 0 : state.shader;
+    if (state && shader) {
+      const next2 = getTriangleEdgesShader(shader, show);
+      if (next2) {
+        state.shader = next2;
+        ++count;
+      }
+    }
+  });
+  return count;
+};
+class Bin extends Base$1 {
+  /**
+   * Construct the class.
+   * @class
+   */
+  constructor() {
+    super();
+    __privateAdd(this, _pipelines2, /* @__PURE__ */ new Map());
+  }
+  /**
+   * Return the class name.
+   * @returns {string} The class name.
+   */
+  getClassName() {
+    return "Render.Bin";
+  }
+  /**
+   * Get the pipeline. Make it if we have to.
+   * @param {IRenderGraphInfo} info - The render graph info.
+   * @param {State} state - The state.
+   * @returns {Pipeline} The pipeline.
+   */
+  getPipeline(info, state) {
+    const { shader } = state;
+    if (!shader) {
+      throw new Error(`State '${state.name}' has invalid shader when getting pipeline`);
+    }
+    const options = state.pipelineOptions;
+    const name = `${shader.type}, ${makePipelineKey(options)}`;
+    let pipeline = __privateGet(this, _pipelines2).get(name);
+    if (!pipeline) {
+      pipeline = new Pipeline({ shader, options });
+      __privateGet(this, _pipelines2).set(name, pipeline);
+      info.numPipelines++;
+    }
+    return pipeline;
+  }
+  /**
+   * Call the given function for each pipeline.
+   * @param {Function} func - The function to call.
+   */
+  forEachPipeline(func) {
+    __privateGet(this, _pipelines2).forEach(func);
+  }
+  /**
+   * Get the number of pipelines.
+   * @returns {number} The number of pipelines.
+   */
+  get numPipelines() {
+    return __privateGet(this, _pipelines2).size;
+  }
+}
+_pipelines2 = new WeakMap();
+const makeRenderGraphInfo = () => {
+  return {
+    numLayers: 0,
+    numBins: 0,
+    numPipelines: 0,
+    numProjMatrixGroups: 0,
+    numMatrices: 0,
+    numStateGroups: 0,
+    numShapes: 0,
+    numCulled: 0,
+    numTriangles: 0,
+    numLines: 0
+  };
+};
+const resetRenderGraphInfo = (info) => {
+  info.numLayers = 0;
+  info.numBins = 0;
+  info.numPipelines = 0;
+  info.numProjMatrixGroups = 0;
+  info.numMatrices = 0;
+  info.numStateGroups = 0;
+  info.numShapes = 0;
+  info.numCulled = 0;
+  info.numTriangles = 0;
+  info.numLines = 0;
+};
+class Layer extends Base$1 {
+  /**
+   * Construct the class.
+   * @class
+   */
+  constructor() {
+    super();
+    __privateAdd(this, _bins, /* @__PURE__ */ new Map());
+  }
+  /**
+   * Return the class name.
+   * @returns {string} The class name.
+   */
+  getClassName() {
+    return "Render.Layer";
+  }
+  /**
+   * Get the bin. Make it if we have to.
+   * @param {IRenderGraphInfo} info - The render graph info.
+   * @param {number} id - The bin ID.
+   * @returns {Bin} The bin.
+   */
+  getBin(info, id) {
+    let bin = __privateGet(this, _bins).get(id);
+    if (!bin) {
+      bin = new Bin();
+      __privateGet(this, _bins).set(id, bin);
+      info.numBins++;
+    }
+    return bin;
+  }
+  /**
+   * Call the given function for each bin in numerical order.
+   * @param {Function} func - The function to call.
+   */
+  forEachBin(func) {
+    const bins = Array.from(__privateGet(this, _bins).entries());
+    bins.sort((a, b) => {
+      return a[0] - b[0];
+    });
+    bins.forEach(([index, bin]) => {
+      func(bin, index);
+    });
+  }
+  /**
+   * Get the number of bins.
+   * @returns {number} The number of bins.
+   */
+  get numBins() {
+    return __privateGet(this, _bins).size;
+  }
+}
+_bins = new WeakMap();
+class Root extends Base$1 {
+  /**
+   * Construct the class.
+   * @class
+   */
+  constructor() {
+    super();
+    __privateAdd(this, _layers, /* @__PURE__ */ new Map());
+    __privateAdd(this, _matrices2, new Float32Array(16 * 16));
+    __privateAdd(this, _numMatrices, 0);
+  }
+  /**
+   * Return the class name.
+   * @returns {string} The class name.
+   */
+  getClassName() {
+    return "Render.Root";
+  }
+  /**
+   * Get the layer. Make it if we have to.
+   * @param {IRenderGraphInfo} info - The render graph info.
+   * @param {number} index - The layer index.
+   * @returns {Layer} The layer.
+   */
+  getLayer(info, index) {
+    let layer = __privateGet(this, _layers).get(index);
+    if (!layer) {
+      layer = new Layer();
+      __privateGet(this, _layers).set(index, layer);
+      info.numLayers++;
+    }
+    return layer;
+  }
+  /**
+   * Call the given function for each layer in numerical order.
+   * @param {Function} func - The function to call.
+   */
+  forEachLayer(func) {
+    const layers = Array.from(__privateGet(this, _layers).entries());
+    layers.sort((a, b) => {
+      return a[0] - b[0];
+    });
+    layers.forEach(([index, layer]) => {
+      func(layer, index);
+    });
+  }
+  /**
+   * Add a model-view matrix. Shapes under the same transform share one.
+   * @param {IRenderGraphInfo} info - The render graph info.
+   * @param {IMatrix44} matrix - The matrix.
+   * @returns {number} The index of the matrix.
+   */
+  addMatrix(info, matrix) {
+    const index = __privateGet(this, _numMatrices);
+    const needed = (index + 1) * 16;
+    if (needed > __privateGet(this, _matrices2).length) {
+      const bigger = new Float32Array(needed * 2);
+      bigger.set(__privateGet(this, _matrices2));
+      __privateSet(this, _matrices2, bigger);
+    }
+    __privateGet(this, _matrices2).set(matrix, index * 16);
+    __privateSet(this, _numMatrices, index + 1);
+    info.numMatrices++;
+    return index;
+  }
+  /**
+   * Get a model-view matrix.
+   * @param {number} index - The index that addMatrix() returned.
+   * @returns {Float32Array} The matrix, a view into the root's array.
+   */
+  getMatrix(index) {
+    if (!Number.isInteger(index) || index < 0 || index >= __privateGet(this, _numMatrices)) {
+      throw new Error(`Invalid matrix index ${index}, there are ${__privateGet(this, _numMatrices)} matrices`);
+    }
+    const start = index * 16;
+    return __privateGet(this, _matrices2).subarray(start, start + 16);
+  }
+  /**
+   * Get the number of model-view matrices.
+   * @returns {number} The number of matrices.
+   */
+  get numMatrices() {
+    return __privateGet(this, _numMatrices);
+  }
+  /**
+   * Get the number of layers.
+   * @returns {number} The number of layers.
+   */
+  get numLayers() {
+    return __privateGet(this, _layers).size;
+  }
+  /** 
+   * Clear the layers.
+   * @returns {void}
+   */
+  clear() {
+    __privateGet(this, _layers).clear();
+    __privateSet(this, _numMatrices, 0);
+  }
+}
+_layers = new WeakMap();
+_matrices2 = new WeakMap();
+_numMatrices = new WeakMap();
+class Visitor extends Base$1 {
+  /**
+   * Construct the class.
+   * @class
+   */
+  constructor() {
+    super();
+  }
+  /**
+   * Visit the group.
+   * @param {Group} group - The group to visit.
+   */
+  visitChildren(group) {
+    group.forEachChild((child) => {
+      child.accept(this);
+    });
+  }
+  /**
+   * Visit the group.
+   * @param {Group} group - The group to visit.
+   */
+  visitGroup(group) {
+    this.visitChildren(group);
+  }
+  /**
+   * Visit the transform.
+   * @param {Transform} tr - The transform to visit.
+   */
+  visitTransform(tr) {
+    this.visitChildren(tr);
+  }
+  /**
+   * Visit the projection.
+   * @param {Projection} proj - The projection to visit.
+   */
+  visitProjection(proj) {
+    this.visitChildren(proj);
+  }
+  /**
+   * Visit the geometry.
+   * @param {Geometry} geom - The geometry to visit.
+   */
+  visitGeometry(geom) {
+  }
+  /**
+   * Visit the shape.
+   * @param {Shape} shape - The shape to visit.
+   */
+  visitShape(shape2) {
+  }
+  /**
+   * Visit the node.
+   * @param {Node} node - The node to visit.
+   */
+  visitNode(node2) {
+  }
+}
+class Multiply extends Visitor {
+  /**
+   * Construct the class.
+   * @class
+   */
+  constructor() {
+    super();
+    __privateAdd(this, _viewMatrix, [...IDENTITY_MATRIX]);
+    // Has to be a copy.
+    __privateAdd(this, _projMatrix2, [...IDENTITY_MATRIX]);
+    // Has to be a copy.
+    __privateAdd(this, _projMatrixKey, JSON.stringify(IDENTITY_MATRIX));
+  }
+  /**
+   * Return the view matrix.
+   * @returns {IMatrix44} The view matrix.
+   */
+  get viewMatrix() {
+    return __privateGet(this, _viewMatrix);
+  }
+  /**
+   * Return the projection matrix.
+   * @returns {IMatrix44} The projection matrix.
+   */
+  get projMatrix() {
+    return __privateGet(this, _projMatrix2);
+  }
+  /**
+   * Set the projection matrix.
+   * @param {IMatrix44} matrix - The projection matrix.
+   */
+  set projMatrix(matrix) {
+    if (!matrix) {
+      throw new Error("Invalid projection matrix");
+    }
+    if (16 !== matrix.length) {
+      throw new Error("Projection matrix must have 16 elements");
+    }
+    copy$2(__privateGet(this, _projMatrix2), matrix);
+    __privateSet(this, _projMatrixKey, JSON.stringify(__privateGet(this, _projMatrix2)));
+  }
+  /**
+   * Return the projection matrix as a string, to use as a key. It's made
+   * when the matrix is set, not each time it's needed.
+   * @returns {string} The projection matrix as a string.
+   */
+  get projMatrixKey() {
+    return __privateGet(this, _projMatrixKey);
+  }
+  /**
+   * Visit the transform.
+   * @param {Transform} tr - The transform to visit.
+   */
+  visitTransform(tr) {
+    const original = [...__privateGet(this, _viewMatrix)];
+    multiply$1(__privateGet(this, _viewMatrix), original, tr.matrix);
+    super.visitTransform(tr);
+    copy$2(__privateGet(this, _viewMatrix), original);
+  }
+  /**
+   * Visit the projection.
+   * @param {Projection} proj - The projection to visit.
+   */
+  visitProjection(proj) {
+    const original = [...__privateGet(this, _projMatrix2)];
+    this.projMatrix = proj.matrix;
+    super.visitProjection(proj);
+    this.projMatrix = original;
+  }
+}
+_viewMatrix = new WeakMap();
+_projMatrix2 = new WeakMap();
+_projMatrixKey = new WeakMap();
 const makeDefaultState = () => {
   return new State({
     name: "Cull visitor default state",
@@ -16378,6 +18449,7 @@ const makeDefaultState = () => {
   });
 };
 class Cull extends Multiply {
+  // True when the current node is all inside the frustum.
   /**
    * Construct the class.
    * @class
@@ -16389,6 +18461,17 @@ class Cull extends Multiply {
     __privateAdd(this, _defaultState);
     __privateAdd(this, _currentState, null);
     __privateAdd(this, _info, null);
+    __privateAdd(this, _matrix3, -1);
+    // The index of the current matrix in the render graph, or -1.
+    __privateAdd(this, _frustum, null);
+    // In the current node's coordinates.
+    __privateAdd(this, _topFrustum, null);
+    // The one that was set.
+    __privateAdd(this, _frustums, []);
+    // Reused for each depth of transforms.
+    __privateAdd(this, _depth, 0);
+    // How many transforms deep we are.
+    __privateAdd(this, _allInside, false);
     const root = (input == null ? void 0 : input.root) ?? new Root();
     const state = (input == null ? void 0 : input.defaultState) ?? makeDefaultState();
     __privateSet(this, _root, root);
@@ -16439,6 +18522,62 @@ class Cull extends Multiply {
    */
   set renderGraphInfo(info) {
     __privateSet(this, _info, info);
+  }
+  /**
+   * Get the frustum that nodes are culled with.
+   * @returns {Frustum | null} The frustum, or null if nothing is culled.
+   */
+  get frustum() {
+    return __privateGet(this, _frustum);
+  }
+  /**
+   * Set the frustum that nodes are culled with, in the coordinates of the
+   * top of the scene. When the camera is a transform in the scene, like the
+   * viewer's, that's eye coordinates: make it with ViewFrustum from the
+   * projection matrix. Nodes outside it are not put in the render graph.
+   * It's copied. Set it before each traversal; null turns culling off.
+   * @param {Frustum | null} frustum - The frustum, or null.
+   */
+  set frustum(frustum) {
+    __privateSet(this, _topFrustum, frustum ? frustum.clone() : null);
+    __privateSet(this, _frustum, __privateGet(this, _topFrustum));
+  }
+  /**
+   * See if the node is outside the frustum, so that it and everything under
+   * it can be skipped. It also notes when the node is all inside, so that
+   * the nodes under it don't need to be tested. Spheres are tested first,
+   * and for a shape whose sphere crosses the frustum, its box is too, since
+   * a shape's sphere is the one around its box. Nodes that don't add to the
+   * bounds are never culled, and neither are nodes that have them under
+   * them, since their bounds may not hold everything under them. Nodes
+   * with invalid bounds are not culled either.
+   * @param {Node} node - The node.
+   * @returns {boolean} True if the node is outside and should be skipped.
+   */
+  isOutside(node2) {
+    const frustum = __privateGet(this, _frustum);
+    if (!frustum || __privateGet(this, _allInside) || false === node2.addsToBounds) {
+      return false;
+    }
+    const sphere = node2.bounds;
+    if (false === sphere.valid) {
+      return false;
+    }
+    let where = frustum.classifySphere(sphere);
+    if ("intersects" === where && node2 instanceof Shape) {
+      where = frustum.classifyBox(node2.box);
+    }
+    if ("outside" === where) {
+      if (node2.hasNodesOutsideBounds) {
+        return false;
+      }
+      this.renderGraphInfo.numCulled++;
+      return true;
+    }
+    if ("inside" === where) {
+      __privateSet(this, _allInside, true);
+    }
+    return false;
   }
   /**
    * Get the default state or throw an exception.
@@ -16496,10 +18635,15 @@ class Cull extends Multiply {
     if (false === group.visible) {
       return;
     }
+    const allInside = __privateGet(this, _allInside);
+    if (this.isOutside(group)) {
+      return;
+    }
     const original = this.currentState;
     this.maybeSetCurrentState(group.state);
     super.visitGroup(group);
     this.alwaysSetCurrentState(original);
+    __privateSet(this, _allInside, allInside);
   }
   /**
    * Visit the transform.
@@ -16509,10 +18653,34 @@ class Cull extends Multiply {
     if (false === tr.visible) {
       return;
     }
+    const allInside = __privateGet(this, _allInside);
+    if (this.isOutside(tr)) {
+      return;
+    }
     const original = this.currentState;
     this.maybeSetCurrentState(tr.state);
+    const matrix = __privateGet(this, _matrix3);
+    __privateSet(this, _matrix3, -1);
+    const frustum = __privateGet(this, _frustum);
+    if (frustum && !__privateGet(this, _allInside)) {
+      const depth = __privateGet(this, _depth);
+      let local = __privateGet(this, _frustums)[depth];
+      if (!local) {
+        local = frustum.clone();
+        __privateGet(this, _frustums)[depth] = local;
+      } else {
+        local.copy(frustum);
+      }
+      local.toLocal(tr.matrix);
+      __privateSet(this, _frustum, local);
+    }
+    ++__privateWrapper(this, _depth)._;
     super.visitTransform(tr);
+    --__privateWrapper(this, _depth)._;
+    __privateSet(this, _frustum, frustum);
+    __privateSet(this, _matrix3, matrix);
     this.alwaysSetCurrentState(original);
+    __privateSet(this, _allInside, allInside);
   }
   /**
    * Visit the projection.
@@ -16522,9 +18690,19 @@ class Cull extends Multiply {
     if (false === proj.visible) {
       return;
     }
+    const frustum = __privateGet(this, _frustum);
+    const allInside = __privateGet(this, _allInside);
+    if (frustum) {
+      const local = new ViewFrustum(proj.matrix);
+      local.toLocal(this.viewMatrix);
+      __privateSet(this, _frustum, local);
+      __privateSet(this, _allInside, false);
+    }
     const original = this.currentState;
     this.maybeSetCurrentState(proj.state);
     super.visitProjection(proj);
+    __privateSet(this, _frustum, frustum);
+    __privateSet(this, _allInside, allInside);
     this.alwaysSetCurrentState(original);
   }
   /**
@@ -16545,11 +18723,14 @@ class Cull extends Multiply {
     if (false === shape2.visible) {
       return;
     }
+    const allInside = __privateGet(this, _allInside);
+    if (this.isOutside(shape2)) {
+      return;
+    }
+    __privateSet(this, _allInside, allInside);
     const original = this.currentState;
     this.maybeSetCurrentState(shape2.state);
     const root = this.root;
-    const vm = this.viewMatrix;
-    const pm = this.projMatrix;
     const state = this.currentState;
     const { shader } = state;
     const info = this.renderGraphInfo;
@@ -16559,10 +18740,12 @@ class Cull extends Multiply {
     const layer = root.getLayer(info, state.layer);
     const bin = layer.getBin(info, state.bin);
     const pipeline = bin.getPipeline(info, state);
-    const pmg = pipeline.getProjMatrixGroup(info, pm);
-    const vmg = pmg.getViewMatrixGroup(info, vm);
-    const sg = vmg.getStateGroup(info, state);
-    sg.addShape(info, shape2);
+    const pmg = pipeline.getProjMatrixGroup(info, this.projMatrix, this.projMatrixKey);
+    const sg = pmg.getStateGroup(info, state);
+    if (__privateGet(this, _matrix3) < 0) {
+      __privateSet(this, _matrix3, root.addMatrix(info, this.viewMatrix));
+    }
+    sg.addShape(info, shape2, __privateGet(this, _matrix3));
     super.visitShape(shape2);
     this.alwaysSetCurrentState(original);
   }
@@ -16582,12 +18765,22 @@ class Cull extends Multiply {
   reset() {
     this.root.clear();
     __privateSet(this, _currentState, null);
+    __privateSet(this, _matrix3, -1);
+    __privateSet(this, _depth, 0);
+    __privateSet(this, _allInside, false);
+    __privateSet(this, _frustum, __privateGet(this, _topFrustum));
   }
 }
 _root = new WeakMap();
 _defaultState = new WeakMap();
 _currentState = new WeakMap();
 _info = new WeakMap();
+_matrix3 = new WeakMap();
+_frustum = new WeakMap();
+_topFrustum = new WeakMap();
+_frustums = new WeakMap();
+_depth = new WeakMap();
+_allInside = new WeakMap();
 const requireShader = (state) => {
   const { shader } = state;
   if (!shader) {
@@ -16595,23 +18788,55 @@ const requireShader = (state) => {
   }
   return shader;
 };
+const getPassTimestampWrites = (timestamps, first, last) => {
+  if (!timestamps || !first && !last) {
+    return void 0;
+  }
+  const answer = { querySet: timestamps.querySet };
+  if (first) {
+    answer.beginningOfPassWriteIndex = timestamps.beginningOfPassWriteIndex;
+  }
+  if (last) {
+    answer.endOfPassWriteIndex = timestamps.endOfPassWriteIndex;
+  }
+  return answer;
+};
 class Draw extends Visitor {
   /**
    * Construct the class.
    * @class
    * @param {IDrawVisitorInput} input - The input for the constructor.
-   * @param {GPUCanvasContext} input.context - The GPU canvas context to use for rendering.
+   * @param {GPUCanvasContext} [input.context] - The GPU canvas context to render into.
+   * @param {GPUTexture} [input.texture] - The texture to render into.
    */
-  constructor({ context }) {
+  constructor({ context, texture }) {
     super();
-    __privateAdd(this, _context);
+    __privateAdd(this, _context, null);
+    __privateAdd(this, _texture, null);
     __privateAdd(this, _depthTexture, null);
     __privateAdd(this, _clearColor, [...Color$1.gray]);
     __privateAdd(this, _renderPassEncoder, null);
     __privateAdd(this, _commandEncoder, null);
     __privateAdd(this, _geometry, null);
+    __privateAdd(this, _shader3, null);
     __privateAdd(this, _info2, null);
-    __privateAdd(this, _device3, null);
+    __privateAdd(this, _device6, null);
+    __privateAdd(this, _frame2, 0);
+    __privateAdd(this, _gpuTimer, null);
+    __privateAdd(this, _onGpuTime, null);
+    __privateAdd(this, _objects, new ObjectMatrices());
+    __privateAdd(this, _offsets, []);
+    __privateAdd(this, _boundMatrix, -1);
+    if (texture) {
+      if (context) {
+        throw new Error("Draw visitor was given both a context and a texture");
+      }
+      if (0 === (texture.usage & GPUTextureUsage.RENDER_ATTACHMENT)) {
+        throw new Error("Draw visitor texture input does not have RENDER_ATTACHMENT usage");
+      }
+      __privateSet(this, _texture, texture);
+      return;
+    }
     if (!context) {
       throw new Error("Draw visitor context input is invalid");
     }
@@ -16646,15 +18871,60 @@ class Draw extends Visitor {
     __privateSet(this, _info2, info);
   }
   /**
+   * Get the function called with the GPU time of each frame.
+   * @returns {IGpuTimeCallback | null} The function, or null.
+   */
+  get onGpuTime() {
+    return __privateGet(this, _onGpuTime);
+  }
+  /**
+   * Set the function called with the GPU time of each frame. The time arrives
+   * after the frame is drawn, sometimes after the next one starts. Set it to
+   * null to stop timing the GPU.
+   * @param {IGpuTimeCallback | null} callback - The function, or null.
+   */
+  set onGpuTime(callback) {
+    var _a2;
+    __privateSet(this, _onGpuTime, callback);
+    if (!callback) {
+      (_a2 = __privateGet(this, _gpuTimer)) == null ? void 0 : _a2.destroy();
+      __privateSet(this, _gpuTimer, null);
+    }
+  }
+  /**
    * Get the GPU canvas context.
    * @returns {GPUCanvasContext} The GPU canvas context.
    */
   get context() {
+    return __privateGet(this, _context);
+  }
+  /**
+   * Get the texture we render into, if we were given one instead of a context.
+   * @returns {GPUTexture | null} The texture, or null.
+   */
+  get texture() {
+    return __privateGet(this, _texture);
+  }
+  /**
+   * Get the texture to render this frame into.
+   * @returns {GPUTexture} The texture.
+   */
+  getColorTexture() {
+    const texture = __privateGet(this, _texture);
+    if (texture) {
+      const { preferredFormat } = Device.instance;
+      if (texture.format !== preferredFormat) {
+        throw new Error(`Draw visitor texture has format ${texture.format} but the shaders use ${preferredFormat}`);
+      }
+      return texture;
+    }
     const context = __privateGet(this, _context);
     if (!context) {
-      throw new Error("Attempting to get invalid context in draw visitor");
+      throw new Error("Draw visitor has neither a context nor a texture");
     }
-    return context;
+    const canvasTexture = context.getCurrentTexture();
+    canvasTexture.label = `Texture for ${this.type} ${this.id}`;
+    return canvasTexture;
   }
   /**
    * Get the render command encoder.
@@ -16734,50 +19004,78 @@ class Draw extends Visitor {
   /**
    * Draw the render graph.
    * @param {IRoot} root - The root of the render graph.
+   * @param {number} frame - The number of the frame being drawn.
    */
-  draw(root) {
+  draw(root, frame) {
+    __privateSet(this, _frame2, frame);
     if (false === Device.valid) {
       console.warn("Cannot draw because the device is not valid");
       return;
     }
-    if (null === __privateGet(this, _device3)) {
-      __privateSet(this, _device3, Device.instance.id);
+    if (null === __privateGet(this, _device6)) {
+      __privateSet(this, _device6, Device.instance.id);
     }
-    if (__privateGet(this, _device3) !== Device.instance.id) {
-      throw new Error(`Device was ${__privateGet(this, _device3)} but now it is ${Device.instance.id}`);
+    if (__privateGet(this, _device6) !== Device.instance.id) {
+      throw new Error(`Device was ${__privateGet(this, _device6)} but now it is ${Device.instance.id}`);
     }
     const device = Device.instance.device;
     const encoder = device.createCommandEncoder({
       label: `Command encoder for ${this.type}`
     });
     __privateSet(this, _commandEncoder, encoder);
-    const canvasTexture = this.context.getCurrentTexture();
-    const depthTexture = this.getDepthTexture(canvasTexture);
-    canvasTexture.label = `Texture for ${this.type} ${this.id}`;
-    const pass = this.commandEncoder.beginRenderPass({
-      label: `Render pass for ${this.type} ${this.id}`,
-      colorAttachments: [{
-        view: canvasTexture.createView(),
-        clearValue: this.preMultipliedClearColor,
-        loadOp: "clear",
-        storeOp: "store"
-      }],
-      depthStencilAttachment: {
-        view: depthTexture.createView(),
-        depthClearValue: 1,
-        depthLoadOp: "clear",
-        depthStoreOp: "store"
-      }
-    });
-    __privateSet(this, _renderPassEncoder, pass);
+    const colorTexture = this.getColorTexture();
+    const depthTexture = this.getDepthTexture(colorTexture);
+    const onGpuTime = __privateGet(this, _onGpuTime);
+    if (onGpuTime && !__privateGet(this, _gpuTimer)) {
+      __privateSet(this, _gpuTimer, new GpuTimer(device));
+    }
+    const gpuTimer = onGpuTime ? __privateGet(this, _gpuTimer) : null;
+    this.addMatrices(root);
+    const layers = [];
     root.forEachLayer((layer) => {
-      this.drawLayer(layer);
+      layers.push(layer);
     });
-    pass.end();
+    const colorView = colorTexture.createView();
+    const depthView = depthTexture.createView();
+    const timestamps = gpuTimer == null ? void 0 : gpuTimer.timestampWrites();
+    const numPasses = Math.max(1, layers.length);
+    for (let i = 0; i < numPasses; ++i) {
+      const first = 0 === i;
+      const last = numPasses - 1 === i;
+      const pass = encoder.beginRenderPass({
+        label: `Render pass ${i} for ${this.type} ${this.id}`,
+        timestampWrites: getPassTimestampWrites(timestamps, first, last),
+        colorAttachments: [{
+          view: colorView,
+          clearValue: this.preMultipliedClearColor,
+          loadOp: first ? "clear" : "load",
+          storeOp: "store"
+        }],
+        depthStencilAttachment: {
+          view: depthView,
+          depthClearValue: 1,
+          depthLoadOp: "clear",
+          depthStoreOp: "store"
+        }
+      });
+      __privateSet(this, _renderPassEncoder, pass);
+      const layer = layers[i];
+      if (layer) {
+        this.drawLayer(layer);
+      }
+      pass.end();
+      __privateSet(this, _renderPassEncoder, null);
+    }
+    __privateGet(this, _objects).upload();
+    gpuTimer == null ? void 0 : gpuTimer.afterPass(encoder);
     device.queue.submit([encoder.finish()]);
+    if (gpuTimer && onGpuTime) {
+      gpuTimer.afterSubmit(onGpuTime);
+    }
     __privateSet(this, _renderPassEncoder, null);
     __privateSet(this, _commandEncoder, null);
     __privateSet(this, _geometry, null);
+    __privateSet(this, _shader3, null);
   }
   /**
    * Draw the layer.
@@ -16803,11 +19101,26 @@ class Draw extends Visitor {
    */
   drawPipeline(pipeline) {
     const pass = this.renderPassEncoder;
-    const { shader, topology } = pipeline;
-    pass.setPipeline(shader.getPipeline(topology));
+    const { shader, options } = pipeline;
+    pass.setPipeline(shader.getPipeline(options));
     pipeline.forEachProjMatrixGroup((pmg) => {
       this.drawProjMatrixGroup(pipeline, pmg);
     });
+  }
+  /**
+   * Add the matrices of the render graph's shapes to the buffer that the
+   * shaders read them from, and remember where each one is.
+   * @param {Root} root - The root of the render graph.
+   */
+  addMatrices(root) {
+    const objects = __privateGet(this, _objects);
+    const count = root.numMatrices;
+    objects.begin(count);
+    const offsets = __privateGet(this, _offsets);
+    offsets.length = count;
+    for (let i = 0; i < count; ++i) {
+      offsets[i] = objects.add(root.getMatrix(i));
+    }
   }
   /**
    * Draw the projection matrix group.
@@ -16816,44 +19129,38 @@ class Draw extends Visitor {
    */
   drawProjMatrixGroup(pipeline, pmg) {
     pipeline.projMatrix = pmg.matrix;
-    pmg.forEachViewMatrixGroup((vmg) => {
-      this.drawViewMatrix(pipeline, pmg, vmg);
-    });
-  }
-  /**
-   * Draw the view matrix group.
-   * @param {Pipeline} pipeline - The pipeline to use.
-   * @param {ProjMatrixGroup} pmg - The projection matrix group.
-   * @param {ViewMatrixGroup} vmg - The view matrix group to draw.
-   */
-  drawViewMatrix(pipeline, pmg, vmg) {
-    pipeline.viewMatrix = vmg.matrix;
-    vmg.forEachStateGroup((sg) => {
-      this.drawStateGroup(pipeline, pmg, vmg, sg);
+    pmg.forEachStateGroup((sg) => {
+      this.drawStateGroup(pipeline, pmg, sg);
     });
   }
   /**
    * Draw the state group.
    * @param {Pipeline} pipeline - The pipeline to use.
    * @param {ProjMatrixGroup} pmg - The projection matrix group.
-   * @param {ViewMatrixGroup} vmg - The view matrix group.
    * @param {StateGroup} sg - The state group to draw.
    */
-  drawStateGroup(pipeline, pmg, vmg, sg) {
+  drawStateGroup(pipeline, pmg, sg) {
     const { state } = sg;
+    const pass = this.renderPassEncoder;
     const input = {
       state,
       shader: pipeline.shader,
-      projMatrix: pmg.matrix,
-      viewMatrix: vmg.matrix
+      projMatrix: pmg.matrix
     };
     state.doApply(input);
     const shader = requireShader(state);
-    shader.configureRenderPass(this.renderPassEncoder, pipeline.topology);
-    sg.forEachShape((shape2) => {
+    shader.configureRenderPass(pass, __privateGet(this, _frame2));
+    __privateSet(this, _shader3, shader);
+    __privateSet(this, _boundMatrix, -1);
+    sg.forEachShape((shape2, _index2, matrix) => {
+      if (matrix !== __privateGet(this, _boundMatrix)) {
+        __privateGet(this, _objects).bind(pass, __privateGet(this, _offsets)[matrix]);
+        __privateSet(this, _boundMatrix, matrix);
+      }
       shape2.accept(this);
     });
     state.doReset(input);
+    __privateSet(this, _shader3, null);
   }
   /**
    * Draw the shape.
@@ -16887,38 +19194,24 @@ class Draw extends Visitor {
    * @param {Indexed} prims - The indexed primitives to draw.
    */
   visitIndexed(prims) {
-    var _a2, _b2, _c3, _d2, _e2;
+    var _a2, _b2;
     const numIndices = prims.numIndices;
     if (numIndices <= 0) {
       return;
     }
-    const geom = __privateGet(this, _geometry);
-    if (!geom) {
-      return;
-    }
-    const points = (_a2 = geom.points) == null ? void 0 : _a2.buffer;
-    if (!points) {
-      return;
-    }
-    const indices = (_b2 = prims.indices) == null ? void 0 : _b2.buffer;
+    const indices = (_a2 = prims.indices) == null ? void 0 : _a2.buffer;
     if (!indices) {
       return;
     }
+    if (true === ((_b2 = __privateGet(this, _shader3)) == null ? void 0 : _b2.pullsVertices)) {
+      this.drawPulledVertices(prims, prims.indices, numIndices, 0);
+      return;
+    }
+    if (false === this.setVertexBuffers()) {
+      return;
+    }
     const pass = this.renderPassEncoder;
-    pass.setVertexBuffer(0, points);
     pass.setIndexBuffer(indices, prims.indexType);
-    const normals = (_c3 = geom.normals) == null ? void 0 : _c3.buffer;
-    if (normals) {
-      pass.setVertexBuffer(1, normals);
-    }
-    const colors = (_d2 = geom.colors) == null ? void 0 : _d2.buffer;
-    if (colors) {
-      pass.setVertexBuffer(2, colors);
-    }
-    const texCoords = (_e2 = geom.texCoords) == null ? void 0 : _e2.buffer;
-    if (texCoords) {
-      pass.setVertexBuffer(3, texCoords);
-    }
     pass.drawIndexed(
       numIndices,
       // The number of indices to draw.
@@ -16931,30 +19224,116 @@ class Draw extends Visitor {
       0
       // First instance to draw.
     );
-    if (KEEP_PERFORMANCE_INFO) {
-      const info = this.renderGraphInfo;
-      switch (prims.topology) {
-        case "triangle-list": {
-          if (0 === numIndices % 3) {
-            info.numTriangles += numIndices / 3;
-          }
-          break;
-        }
-        case "line-list": {
-          if (0 === numIndices % 2) {
-            info.numLines += numIndices / 2;
-          }
-          break;
-        }
-      }
-    }
+    this.addPerformanceInfo(prims.topology, numIndices);
   }
   /**
-   * Draw the arrays of primitives.
-   * @param {Arrays} arrays - The arrays of primitives to draw.
+   * Draw the arrays of primitives. These have no indices. Each vertex is
+   * used once, in the order they are in the arrays.
+   * @param {Arrays} prims - The arrays of primitives to draw.
    */
-  visitArrays(arrays) {
-    console.warn(`Skipped drawing ${arrays.type} ${arrays.id}, not implemented yet`);
+  visitArrays(prims) {
+    var _a2;
+    const count = prims.count;
+    if (count <= 0) {
+      return;
+    }
+    if (true === ((_a2 = __privateGet(this, _shader3)) == null ? void 0 : _a2.pullsVertices)) {
+      this.drawPulledVertices(prims, null, count, prims.first);
+      return;
+    }
+    if (false === this.setVertexBuffers()) {
+      return;
+    }
+    this.renderPassEncoder.draw(
+      count,
+      // The number of vertices to draw.
+      1,
+      // Number of instances to draw.
+      prims.first,
+      // The first vertex to draw.
+      0
+      // First instance to draw.
+    );
+    this.addPerformanceInfo(prims.topology, count);
+  }
+  /**
+   * Draw with a shader that reads the indices and points from storage
+   * buffers. There are no index or vertex buffers, and each triangle
+   * corner is a separate vertex.
+   * @param {Indexed | Arrays} prims - The primitives to draw.
+   * @param {IIndexArray | null} indices - The indices, if any.
+   * @param {number} count - The number of indices, or vertices if there
+   * are no indices.
+   * @param {number} first - The first vertex to draw.
+   */
+  drawPulledVertices(prims, indices, count, first) {
+    const shader = __privateGet(this, _shader3);
+    const geometry = __privateGet(this, _geometry);
+    if (!shader || !geometry) {
+      return;
+    }
+    const pass = this.renderPassEncoder;
+    const mode = shader.setPulledVertices(pass, { geometry, indices, key: prims });
+    if (null === mode) {
+      return;
+    }
+    pass.draw(count, 1, first, mode);
+    this.addPerformanceInfo(prims.topology, count);
+  }
+  /**
+   * Set the vertex buffers of the geometry being drawn.
+   * @returns {boolean} False if there is no geometry or it has no points.
+   */
+  setVertexBuffers() {
+    var _a2, _b2, _c4, _d2;
+    const geom = __privateGet(this, _geometry);
+    if (!geom) {
+      return false;
+    }
+    const points = (_a2 = geom.points) == null ? void 0 : _a2.buffer;
+    if (!points) {
+      return false;
+    }
+    const pass = this.renderPassEncoder;
+    pass.setVertexBuffer(0, points);
+    const normals = (_b2 = geom.normals) == null ? void 0 : _b2.buffer;
+    if (normals) {
+      pass.setVertexBuffer(1, normals);
+    }
+    const colors = (_c4 = geom.colors) == null ? void 0 : _c4.buffer;
+    if (colors) {
+      pass.setVertexBuffer(2, colors);
+    }
+    const texCoords = (_d2 = geom.texCoords) == null ? void 0 : _d2.buffer;
+    if (texCoords) {
+      pass.setVertexBuffer(3, texCoords);
+    }
+    return true;
+  }
+  /**
+   * Count the triangles or lines that were drawn, if we keep that info.
+   * @param {GPUPrimitiveTopology} topology - The primitive topology.
+   * @param {number} numVertices - The number of vertices or indices drawn.
+   */
+  addPerformanceInfo(topology, numVertices) {
+    if (!KEEP_PERFORMANCE_INFO) {
+      return;
+    }
+    const info = this.renderGraphInfo;
+    switch (topology) {
+      case "triangle-list": {
+        if (0 === numVertices % 3) {
+          info.numTriangles += numVertices / 3;
+        }
+        break;
+      }
+      case "line-list": {
+        if (0 === numVertices % 2) {
+          info.numLines += numVertices / 2;
+        }
+        break;
+      }
+    }
   }
   /**
    * Reset to the initial state.
@@ -16963,13 +19342,21 @@ class Draw extends Visitor {
   }
 }
 _context = new WeakMap();
+_texture = new WeakMap();
 _depthTexture = new WeakMap();
 _clearColor = new WeakMap();
 _renderPassEncoder = new WeakMap();
 _commandEncoder = new WeakMap();
 _geometry = new WeakMap();
+_shader3 = new WeakMap();
 _info2 = new WeakMap();
-_device3 = new WeakMap();
+_device6 = new WeakMap();
+_frame2 = new WeakMap();
+_gpuTimer = new WeakMap();
+_onGpuTime = new WeakMap();
+_objects = new WeakMap();
+_offsets = new WeakMap();
+_boundMatrix = new WeakMap();
 class Update extends Visitor {
   /**
    * Construct the class.
@@ -17345,10 +19732,16 @@ const buildTriangleEdges = (geom) => {
   if ("triangle-list" !== prim.topology) {
     return null;
   }
-  if (false === prim instanceof Indexed) {
-    return null;
+  let triIndices = null;
+  if (prim instanceof Indexed) {
+    triIndices = (_b2 = prim.indices) == null ? void 0 : _b2.values;
+  } else {
+    const made = new Uint32Array(prim.count);
+    prim.forEachIndex((index, i) => {
+      made[i] = index;
+    });
+    triIndices = made;
   }
-  const triIndices = (_b2 = prim.indices) == null ? void 0 : _b2.values;
   if (!triIndices) {
     return null;
   }
@@ -17370,120 +19763,6 @@ const buildTriangleEdges = (geom) => {
   const answer = new Geometry({ points, primitives: [lineList] });
   return answer;
 };
-class BuildEdges extends Multiply {
-  /**
-   * Construct the class.
-   * @class
-   */
-  constructor() {
-    super();
-    __privateAdd(this, _scene, new Group());
-    __privateAdd(this, _current, __privateGet(this, _scene));
-    __privateAdd(this, _color4, [...Color$1.black]);
-  }
-  /**
-   * Return the class name.
-   * @returns {string} The class name.
-   */
-  getClassName() {
-    return "Builders.Lines.BuildEdges";
-  }
-  /**
-   * Get the scene.
-   * @returns {Group} The scene.
-   */
-  get scene() {
-    return __privateGet(this, _scene);
-  }
-  /**
-   * Get the current group.
-   * @returns {Group} The current group.
-   */
-  get current() {
-    const current = __privateGet(this, _current);
-    if (!current) {
-      throw new Error("No current group when building triangle edges");
-    }
-    return current;
-  }
-  /**
-   * Set the current group.
-   * @param {Group} group - The current group.
-   */
-  set current(group) {
-    __privateSet(this, _current, group);
-  }
-  /**
-   * Set the color.
-   */
-  set color(color2) {
-    copy$1(__privateGet(this, _color4), color2);
-  }
-  /**
-   * Get the color.
-   * @returns {IVector4} The color.
-   */
-  get color() {
-    return __privateGet(this, _color4);
-  }
-  /**
-   * Reset the builder.
-   */
-  reset() {
-    __privateGet(this, _scene).clear();
-    __privateSet(this, _current, __privateGet(this, _scene));
-    copy$1(__privateGet(this, _color4), Color$1.black);
-  }
-  /**
-   * Visit the node.
-   * @param {Geometry} geom - The shape node.
-   */
-  visitGeometry(geom) {
-    super.visitShape(geom);
-    const edges = buildTriangleEdges(geom);
-    if (edges) {
-      const state = SolidColor.makeState({ topology: "line-list" });
-      state.addAttribute(new Color([...Color$1.black]));
-      edges.state = state;
-      this.current.addChild(edges);
-    }
-  }
-  /**
-   * Visit the node.
-   * @param {Group} group - The group node.
-   */
-  visitGroup(group) {
-    const current = this.current;
-    const newGroup = new Group();
-    current.addChild(newGroup);
-    const original = current;
-    this.current = newGroup;
-    super.visitGroup(group);
-    this.current = original;
-  }
-  /**
-   * Visit the node.
-   * @param {Transform} tr - The transform node.
-   */
-  visitTransform(tr) {
-    const current = this.current;
-    const newTr = new Transform(tr.matrix);
-    current.addChild(newTr);
-    const original = current;
-    this.current = newTr;
-    super.visitTransform(tr);
-    this.current = original;
-  }
-}
-_scene = new WeakMap();
-_current = new WeakMap();
-_color4 = new WeakMap();
-const buildWireframeScene = (scene) => {
-  const visitor = new BuildEdges();
-  scene.accept(visitor);
-  const answer = visitor.scene;
-  return false === answer.empty ? answer : null;
-};
 class Decorator extends Base$1 {
   /**
    * Construct the class.
@@ -17491,7 +19770,7 @@ class Decorator extends Base$1 {
    */
   constructor() {
     super();
-    __privateAdd(this, _scene2, new Group());
+    __privateAdd(this, _scene, new Group());
     __privateAdd(this, _viewer, null);
     __privateAdd(this, _dirty, true);
   }
@@ -17500,7 +19779,7 @@ class Decorator extends Base$1 {
    * @returns {Group} The scene.
    */
   get scene() {
-    return __privateGet(this, _scene2);
+    return __privateGet(this, _scene);
   }
   /**
    * Get the visibility of the scene.
@@ -17557,7 +19836,7 @@ class Decorator extends Base$1 {
     this.dirty = false;
   }
 }
-_scene2 = new WeakMap();
+_scene = new WeakMap();
 _viewer = new WeakMap();
 _dirty = new WeakMap();
 const _Grid = class _Grid extends Decorator {
@@ -17568,7 +19847,7 @@ const _Grid = class _Grid extends Decorator {
    */
   constructor(input) {
     super();
-    __privateAdd(this, _data2, {
+    __privateAdd(this, _data, {
       localUp: [0, 1, 0],
       numLines: [21, 21],
       color: [...Color$1.black]
@@ -17596,14 +19875,14 @@ const _Grid = class _Grid extends Decorator {
    * @returns {IGridDecoratorData} The grid configuration data.
    */
   get data() {
-    return { ...__privateGet(this, _data2) };
+    return { ...__privateGet(this, _data) };
   }
   /**
    * Set the grid configuration data.
    * @param {Partial<IGridDecoratorData>} data - The grid configuration data to set.
    */
   set data(data) {
-    __privateSet(this, _data2, { ...__privateGet(this, _data2), ...data });
+    __privateSet(this, _data, { ...__privateGet(this, _data), ...data });
   }
   /**
    * Get the viewer. This is needed because there is a setter.
@@ -17644,7 +19923,7 @@ const _Grid = class _Grid extends Decorator {
     if (!viewer) {
       return;
     }
-    copy$1(__privateGet(this, _data2).localUp, viewer.navBase.getLocalUp());
+    copy$1(__privateGet(this, _data).localUp, viewer.navBase.getLocalUp());
     super.updateScene();
   }
   /**
@@ -17684,14 +19963,14 @@ const _Grid = class _Grid extends Decorator {
   buildScene() {
     const { center, size } = this.getCenterAndSize();
     const input = {
-      ...__privateGet(this, _data2),
+      ...__privateGet(this, _data),
       center: [0, 0, 0],
       size
     };
     const tr = new Transform();
     tr.addChild(buildGrid(input));
     const up = [0, 0, 0];
-    copy$1(up, __privateGet(this, _data2).localUp);
+    copy$1(up, __privateGet(this, _data).localUp);
     const { radius } = this.modelBounds;
     switch (up.toString()) {
       case [1, 0, 0].toString(): {
@@ -17733,7 +20012,7 @@ const _Grid = class _Grid extends Decorator {
     return tr;
   }
 };
-_data2 = new WeakMap();
+_data = new WeakMap();
 let Grid = _Grid;
 class Cancelled extends Error {
   /**
@@ -17777,6 +20056,19 @@ class Reader extends Base$1 {
   set progress(callback) {
     __privateSet(this, _progress, callback);
   }
+  /**
+   * Return a progress callback function. Make one if needed.
+   * @returns {IProgressCallback} A function that can be used to report progress.
+   */
+  getProgressCallback() {
+    const progress = this.progress;
+    if (progress) {
+      return progress;
+    }
+    return () => {
+      return true;
+    };
+  }
 }
 _progress = new WeakMap();
 function addReader(extension, factory2) {
@@ -17788,6 +20080,1847 @@ function addReader(extension, factory2) {
 function getReader(extension) {
   return readers.get(extension) ?? null;
 }
+function getBlob(file, start, end) {
+  if (void 0 === start) {
+    return file;
+  }
+  if (start < 0) {
+    throw new Error(`Invalid start position: ${start}`);
+  }
+  if (void 0 == end) {
+    return file.slice(start);
+  }
+  if (end <= start) {
+    throw new Error(`End position ${end} must be greater than start position ${start}`);
+  }
+  return file.slice(start, end);
+}
+async function readBytes(file, start, end) {
+  return await getBlob(file, start, end).arrayBuffer();
+}
+function yieldToEventLoop() {
+  return new Promise((resolve) => {
+    setTimeout(resolve, 0);
+  });
+}
+function findBytes(bytes, text, from2 = 0) {
+  if (text.length <= 0) {
+    throw new Error("Empty text when searching bytes");
+  }
+  const numChars = text.length;
+  const needle = new Array(numChars);
+  for (let i = 0; i < numChars; ++i) {
+    const code2 = text.charCodeAt(i);
+    if (code2 > 127) {
+      throw new Error(`Non-ASCII character in text when searching bytes: ${text}`);
+    }
+    needle[i] = code2;
+  }
+  const last = bytes.length - numChars;
+  for (let i = Math.max(0, from2); i <= last; ++i) {
+    let j = 0;
+    while (j < numChars && bytes[i + j] === needle[j]) {
+      ++j;
+    }
+    if (j === numChars) {
+      return i;
+    }
+  }
+  return -1;
+}
+async function readLines(file, onLine, onProgress) {
+  const { size } = file;
+  const reader = file.stream().getReader();
+  const decoder = new TextDecoder();
+  let lineNumber = 0;
+  const handleLine = (line2) => {
+    if (line2.endsWith("\r")) {
+      line2 = line2.substring(0, line2.length - 1);
+    }
+    onLine(line2, ++lineNumber);
+  };
+  let partial = "";
+  let bytesRead = 0;
+  let lastYield = performance.now();
+  try {
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) {
+        break;
+      }
+      bytesRead += value.byteLength;
+      const lines = (partial + decoder.decode(value, { stream: true })).split("\n");
+      partial = lines.pop() ?? "";
+      for (const line2 of lines) {
+        handleLine(line2);
+      }
+      if (onProgress && false === onProgress(bytesRead, size)) {
+        throw new Cancelled("File reading was cancelled by the progress callback");
+      }
+      if (performance.now() - lastYield > 16) {
+        await yieldToEventLoop();
+        lastYield = performance.now();
+      }
+    }
+    partial += decoder.decode();
+    if (partial.length > 0) {
+      handleLine(partial);
+    }
+  } catch (error) {
+    await reader.cancel();
+    throw error;
+  }
+}
+function getErrorMessage(error) {
+  return error instanceof Error ? error.message : String(error);
+}
+const GLB_FILE_HEADER_SIZE = 12;
+const GLB_CHUNK_HEADER_SIZE = 8;
+const GLB_MAGIC_NUMBER = 1179937895;
+const GLB_CHUNK_TYPE_JSON = 1313821514;
+const GLB_CHUNK_TYPE_BIN = 5130562;
+const GLTF_BYTE = 5120;
+const GLTF_UNSIGNED_BYTE = 5121;
+const GLTF_SHORT = 5122;
+const GLTF_UNSIGNED_SHORT = 5123;
+const GLTF_UNSIGNED_INT = 5125;
+const GLTF_FLOAT = 5126;
+const GLTF_POINTS = 0;
+const GLTF_LINES = 1;
+const GLTF_LINE_LOOP = 2;
+const GLTF_LINE_STRIP = 3;
+const GLTF_TRIANGLES = 4;
+const GLTF_TRIANGLE_STRIP = 5;
+const GLTF_TRIANGLE_FAN = 6;
+const GLTF_NUM_COMPONENTS = {
+  SCALAR: 1,
+  VEC2: 2,
+  VEC3: 3,
+  VEC4: 4,
+  MAT2: 4,
+  MAT3: 9,
+  MAT4: 16
+};
+const GLTF_SUPPORTED_EXTENSIONS = /* @__PURE__ */ new Set([
+  "KHR_lights_punctual",
+  "KHR_mesh_quantization",
+  "KHR_texture_basisu",
+  "KHR_texture_transform",
+  "EXT_texture_avif",
+  "EXT_texture_webp"
+]);
+const GLTF_MATERIAL_EXTENSION_PREFIX = "KHR_materials_";
+const getItem = (array, index, what) => {
+  if (false === Number.isInteger(index) || index < 0 || !array || index >= array.length) {
+    throw new Error(`There is no ${what} ${index}, there are ${(array == null ? void 0 : array.length) ?? 0}`);
+  }
+  return array[index];
+};
+const parseJson = (text) => {
+  const json = JSON.parse(text.replace(/^\uFEFF/, ""));
+  if (!json || "object" !== typeof json || Array.isArray(json)) {
+    throw new Error("The glTF JSON is not an object");
+  }
+  const { asset } = json;
+  if (!asset || "string" !== typeof asset.version) {
+    throw new Error("The glTF JSON has no asset version");
+  }
+  const major = asset.version.split(".")[0];
+  if ("2" !== major) {
+    throw new Error(`glTF version ${asset.version} is not supported, only version 2`);
+  }
+  return json;
+};
+const decodeDataUri = (uri) => {
+  const comma = uri.indexOf(",");
+  const header = uri.slice(0, comma);
+  if (comma < 0 || false === header.endsWith(";base64")) {
+    throw new Error("Only base64 data URIs are supported");
+  }
+  const text = atob(uri.slice(comma + 1));
+  const bytes = new Uint8Array(text.length);
+  for (let i = 0; i < text.length; ++i) {
+    bytes[i] = text.charCodeAt(i);
+  }
+  return bytes;
+};
+const getBuffers = (json, glb) => {
+  return (json.buffers ?? []).map((buffer, index) => {
+    let data;
+    const { uri } = buffer;
+    if (void 0 === uri) {
+      if (0 !== index || !glb) {
+        throw new Error(`glTF buffer ${index} has no data`);
+      }
+      data = glb;
+    } else if (uri.startsWith("data:")) {
+      data = decodeDataUri(uri);
+    } else {
+      throw new Error(`glTF buffer ${index} is in another file, '${uri}', which is not supported yet. Use a .glb file, or a .gltf file with the data embedded`);
+    }
+    if (data.length < buffer.byteLength) {
+      throw new Error(`glTF buffer ${index} should have ${buffer.byteLength} bytes but has ${data.length}`);
+    }
+    return data;
+  });
+};
+const readGltf = async (file) => {
+  const json = parseJson(await file.text());
+  return { json, buffers: getBuffers(json, null) };
+};
+const readGlb = async (file) => {
+  const bytes = new Uint8Array(await readBytes(file));
+  const view = new DataView(bytes.buffer);
+  if (bytes.length < GLB_FILE_HEADER_SIZE) {
+    throw new Error(`The GLB file has only ${bytes.length} bytes`);
+  }
+  const magic = view.getUint32(0, true);
+  const version = view.getUint32(4, true);
+  const length2 = view.getUint32(8, true);
+  if (GLB_MAGIC_NUMBER !== magic) {
+    throw new Error("The file does not start with 'glTF', so it is not a GLB file");
+  }
+  if (2 !== version) {
+    throw new Error(`GLB version ${version} is not supported, only version 2`);
+  }
+  if (length2 !== bytes.length) {
+    throw new Error(`The GLB header says the file has ${length2} bytes, but it has ${bytes.length}`);
+  }
+  let json = null;
+  let bin = null;
+  let offset = GLB_FILE_HEADER_SIZE;
+  while (offset < length2) {
+    if (offset + GLB_CHUNK_HEADER_SIZE > length2) {
+      throw new Error(`The GLB chunk at byte ${offset} has no room for its header`);
+    }
+    const chunkLength = view.getUint32(offset, true);
+    const chunkType = view.getUint32(offset + 4, true);
+    const start = offset + GLB_CHUNK_HEADER_SIZE;
+    const end = start + chunkLength;
+    if (end > length2) {
+      throw new Error(`The GLB chunk at byte ${offset} has ${chunkLength} bytes, which is past the end of the file`);
+    }
+    const data = bytes.subarray(start, end);
+    if (!json) {
+      if (GLB_CHUNK_TYPE_JSON !== chunkType) {
+        throw new Error("The first GLB chunk is not JSON");
+      }
+      json = parseJson(new TextDecoder().decode(data));
+    } else if (GLB_CHUNK_TYPE_BIN === chunkType && !bin) {
+      bin = data;
+    }
+    offset = end;
+  }
+  if (!json) {
+    throw new Error("The GLB file has no JSON chunk");
+  }
+  return { json, buffers: getBuffers(json, bin) };
+};
+const ARRAY_TYPES = {
+  [GLTF_BYTE]: Int8Array,
+  [GLTF_UNSIGNED_BYTE]: Uint8Array,
+  [GLTF_SHORT]: Int16Array,
+  [GLTF_UNSIGNED_SHORT]: Uint16Array,
+  [GLTF_UNSIGNED_INT]: Uint32Array,
+  [GLTF_FLOAT]: Float32Array
+};
+const getArrayType = (componentType) => {
+  const ArrayType = ARRAY_TYPES[componentType];
+  if (!ArrayType) {
+    throw new Error(`Unknown accessor component type ${componentType}`);
+  }
+  return ArrayType;
+};
+const copyValues = ({ data, bufferView, byteOffset, count, numComponents, values: values2, packed }) => {
+  const view = getItem(data.json.bufferViews, bufferView, "buffer view");
+  const buffer = getItem(data.buffers, view.buffer, "buffer");
+  const itemSize = values2.BYTES_PER_ELEMENT;
+  const elementSize = numComponents * itemSize;
+  const stride = !packed && view.byteStride ? view.byteStride : elementSize;
+  const viewOffset = view.byteOffset ?? 0;
+  if (count <= 0) {
+    return;
+  }
+  if (stride < elementSize) {
+    throw new Error(`Buffer view ${bufferView} has a stride of ${stride} bytes, but each element has ${elementSize}`);
+  }
+  if (viewOffset + view.byteLength > buffer.length) {
+    throw new Error(`Buffer view ${bufferView} goes past the end of buffer ${view.buffer}`);
+  }
+  if (byteOffset + stride * (count - 1) + elementSize > view.byteLength) {
+    throw new Error(`${count} elements of ${elementSize} bytes go past the end of buffer view ${bufferView}`);
+  }
+  const start = buffer.byteOffset + viewOffset + byteOffset;
+  if (0 === start % itemSize && 0 === stride % itemSize) {
+    const strideItems = stride / itemSize;
+    const ArrayType = values2.constructor;
+    const source2 = new ArrayType(buffer.buffer, start, strideItems * (count - 1) + numComponents);
+    if (strideItems === numComponents) {
+      values2.set(source2);
+      return;
+    }
+    for (let i = 0; i < count; ++i) {
+      const from2 = i * strideItems;
+      const to = i * numComponents;
+      for (let j = 0; j < numComponents; ++j) {
+        values2[to + j] = source2[from2 + j];
+      }
+    }
+    return;
+  }
+  const bytes = new Uint8Array(values2.buffer, values2.byteOffset, values2.byteLength);
+  const source = buffer.buffer;
+  const sourceBytes = new Uint8Array(source, buffer.byteOffset, buffer.byteLength);
+  const first = viewOffset + byteOffset;
+  for (let i = 0; i < count; ++i) {
+    const from2 = first + i * stride;
+    const to = i * elementSize;
+    for (let j = 0; j < elementSize; ++j) {
+      bytes[to + j] = sourceBytes[from2 + j];
+    }
+  }
+};
+const readAccessor = (data, index) => {
+  const accessor = getItem(data.json.accessors, index, "accessor");
+  const { count, type, componentType, sparse } = accessor;
+  const numComponents = GLTF_NUM_COMPONENTS[type];
+  if (!numComponents) {
+    throw new Error(`Accessor ${index} has unknown type '${type}'`);
+  }
+  if (false === Number.isSafeInteger(count) || count < 0) {
+    throw new Error(`Accessor ${index} has invalid count ${count}`);
+  }
+  const ArrayType = getArrayType(componentType);
+  const values2 = new ArrayType(count * numComponents);
+  if (void 0 !== accessor.bufferView) {
+    copyValues({
+      data,
+      bufferView: accessor.bufferView,
+      byteOffset: accessor.byteOffset ?? 0,
+      count,
+      numComponents,
+      values: values2,
+      packed: false
+    });
+  }
+  if (sparse) {
+    const IndexType = getArrayType(sparse.indices.componentType);
+    const indices = new IndexType(sparse.count);
+    copyValues({
+      data,
+      bufferView: sparse.indices.bufferView,
+      byteOffset: sparse.indices.byteOffset ?? 0,
+      count: sparse.count,
+      numComponents: 1,
+      values: indices,
+      packed: true
+    });
+    const replacements = new ArrayType(sparse.count * numComponents);
+    copyValues({
+      data,
+      bufferView: sparse.values.bufferView,
+      byteOffset: sparse.values.byteOffset ?? 0,
+      count: sparse.count,
+      numComponents,
+      values: replacements,
+      packed: true
+    });
+    for (let i = 0; i < sparse.count; ++i) {
+      const element = indices[i];
+      if (element >= count) {
+        throw new Error(`Sparse accessor ${index} replaces element ${element}, but it has ${count}`);
+      }
+      for (let j = 0; j < numComponents; ++j) {
+        values2[element * numComponents + j] = replacements[i * numComponents + j];
+      }
+    }
+  }
+  return { accessor, values: values2 };
+};
+const readFloats = (data, index, type) => {
+  const { accessor, values: values2 } = readAccessor(data, index);
+  if (type !== accessor.type) {
+    throw new Error(`Accessor ${index} should be a ${type}, not a ${accessor.type}`);
+  }
+  if (values2 instanceof Float32Array) {
+    return values2;
+  }
+  if (true !== accessor.normalized) {
+    return Float32Array.from(values2);
+  }
+  let scale2;
+  switch (accessor.componentType) {
+    case GLTF_BYTE:
+      scale2 = 127;
+      break;
+    case GLTF_UNSIGNED_BYTE:
+      scale2 = 255;
+      break;
+    case GLTF_SHORT:
+      scale2 = 32767;
+      break;
+    case GLTF_UNSIGNED_SHORT:
+      scale2 = 65535;
+      break;
+    default: {
+      throw new Error(`Accessor ${index} can't be normalized with component type ${accessor.componentType}`);
+    }
+  }
+  const answer = new Float32Array(values2.length);
+  for (let i = 0; i < values2.length; ++i) {
+    answer[i] = Math.max(values2[i] / scale2, -1);
+  }
+  return answer;
+};
+const readIndices = (data, index) => {
+  const { accessor, values: values2 } = readAccessor(data, index);
+  if ("SCALAR" !== accessor.type) {
+    throw new Error(`Index accessor ${index} should be a SCALAR, not a ${accessor.type}`);
+  }
+  if (values2 instanceof Uint16Array || values2 instanceof Uint32Array) {
+    return values2;
+  }
+  if (values2 instanceof Uint8Array) {
+    return Uint16Array.from(values2);
+  }
+  throw new Error(`Index accessor ${index} has component type ${accessor.componentType}, which is not an unsigned integer`);
+};
+const IDENTITY_33 = [1, 0, 0, 0, 1, 0, 0, 0, 1];
+const TOLERANCE = 1e-6;
+const multiply33 = (a, b) => {
+  const answer = [0, 0, 0, 0, 0, 0, 0, 0, 0];
+  for (let col = 0; col < 3; ++col) {
+    for (let row = 0; row < 3; ++row) {
+      answer[col * 3 + row] = a[row] * b[col * 3] + a[row + 3] * b[col * 3 + 1] + a[row + 6] * b[col * 3 + 2];
+    }
+  }
+  return answer;
+};
+const transpose33 = (m) => {
+  return [m[0], m[3], m[6], m[1], m[4], m[7], m[2], m[5], m[8]];
+};
+const determinant33 = (m) => {
+  return m[0] * (m[4] * m[8] - m[7] * m[5]) - m[3] * (m[1] * m[8] - m[7] * m[2]) + m[6] * (m[1] * m[5] - m[4] * m[2]);
+};
+const rotationFromQuaternion = (q) => {
+  const length2 = Math.hypot(q[0], q[1], q[2], q[3]);
+  if (0 === length2) {
+    return [...IDENTITY_33];
+  }
+  const x = q[0] / length2;
+  const y = q[1] / length2;
+  const z = q[2] / length2;
+  const w = q[3] / length2;
+  return [
+    1 - 2 * (y * y + z * z),
+    2 * (x * y + z * w),
+    2 * (x * z - y * w),
+    2 * (x * y - z * w),
+    1 - 2 * (x * x + z * z),
+    2 * (y * z + x * w),
+    2 * (x * z + y * w),
+    2 * (y * z - x * w),
+    1 - 2 * (x * x + y * y)
+  ];
+};
+const rotationFromMatrix = (m) => {
+  const dot2 = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+  const columns = [];
+  for (let i = 0; i < 3; ++i) {
+    const column2 = [m[i * 3], m[i * 3 + 1], m[i * 3 + 2]];
+    for (const before of columns) {
+      const d = dot2(column2, before);
+      column2[0] -= d * before[0];
+      column2[1] -= d * before[1];
+      column2[2] -= d * before[2];
+    }
+    const length2 = Math.sqrt(dot2(column2, column2));
+    if (length2 < TOLERANCE) {
+      return [...IDENTITY_33];
+    }
+    columns.push(column2.map((value) => value / length2));
+  }
+  const answer = columns.flat();
+  if (determinant33(answer) < 0) {
+    answer[6] = -answer[6];
+    answer[7] = -answer[7];
+    answer[8] = -answer[8];
+  }
+  return answer;
+};
+const isIdentity33 = (m) => {
+  return m.every((value, i) => Math.abs(value - IDENTITY_33[i]) < TOLERANCE);
+};
+const splitNodeTransform = (node2, index, above) => {
+  const check = (array, size, name) => {
+    if (void 0 !== array && size !== array.length) {
+      throw new Error(`Node ${index} has a ${name} with ${array.length} numbers instead of ${size}`);
+    }
+  };
+  check(node2.matrix, 16, "matrix");
+  check(node2.translation, 3, "translation");
+  check(node2.rotation, 4, "rotation");
+  check(node2.scale, 3, "scale");
+  let t;
+  let linear;
+  let rotation;
+  const m = node2.matrix;
+  if (m) {
+    t = [m[12], m[13], m[14]];
+    linear = [m[0], m[1], m[2], m[4], m[5], m[6], m[8], m[9], m[10]];
+    rotation = rotationFromMatrix(linear);
+  } else {
+    t = node2.translation ?? [0, 0, 0];
+    rotation = node2.rotation ? rotationFromQuaternion(node2.rotation) : [...IDENTITY_33];
+    const [sx, sy, sz] = node2.scale ?? [1, 1, 1];
+    linear = multiply33(rotation, [sx, 0, 0, 0, sy, 0, 0, 0, sz]);
+  }
+  const a = above ?? IDENTITY_33;
+  const translation = [
+    a[0] * t[0] + a[3] * t[1] + a[6] * t[2],
+    a[1] * t[0] + a[4] * t[1] + a[7] * t[2],
+    a[2] * t[0] + a[5] * t[1] + a[8] * t[2]
+  ];
+  let leftover = multiply33(transpose33(rotation), multiply33(a, linear));
+  if (isIdentity33(leftover)) {
+    leftover = null;
+  }
+  const r2 = rotation;
+  let matrix = [
+    r2[0],
+    r2[1],
+    r2[2],
+    0,
+    r2[3],
+    r2[4],
+    r2[5],
+    0,
+    r2[6],
+    r2[7],
+    r2[8],
+    0,
+    translation[0],
+    translation[1],
+    translation[2],
+    1
+  ];
+  if (0 === translation[0] && 0 === translation[1] && 0 === translation[2] && isIdentity33(rotation)) {
+    matrix = null;
+  }
+  return { matrix, leftover };
+};
+const transformPoints = (points, m) => {
+  const answer = new Float32Array(points.length);
+  for (let i = 0; i < points.length; i += 3) {
+    const x = points[i];
+    const y = points[i + 1];
+    const z = points[i + 2];
+    answer[i] = m[0] * x + m[3] * y + m[6] * z;
+    answer[i + 1] = m[1] * x + m[4] * y + m[7] * z;
+    answer[i + 2] = m[2] * x + m[5] * y + m[8] * z;
+  }
+  return answer;
+};
+const transformNormals = (normals, m) => {
+  const sign = determinant33(m) < 0 ? -1 : 1;
+  const c = [
+    sign * (m[4] * m[8] - m[5] * m[7]),
+    sign * (m[5] * m[6] - m[3] * m[8]),
+    sign * (m[3] * m[7] - m[4] * m[6]),
+    sign * (m[2] * m[7] - m[1] * m[8]),
+    sign * (m[0] * m[8] - m[2] * m[6]),
+    sign * (m[1] * m[6] - m[0] * m[7]),
+    sign * (m[1] * m[5] - m[2] * m[4]),
+    sign * (m[2] * m[3] - m[0] * m[5]),
+    sign * (m[0] * m[4] - m[1] * m[3])
+  ];
+  const answer = transformPoints(normals, c);
+  for (let i = 0; i < answer.length; i += 3) {
+    const length2 = Math.hypot(answer[i], answer[i + 1], answer[i + 2]);
+    if (length2 > 0) {
+      answer[i] /= length2;
+      answer[i + 1] /= length2;
+      answer[i + 2] /= length2;
+    }
+  }
+  return answer;
+};
+const flipTriangles = (indices) => {
+  const answer = indices.slice();
+  for (let i = 0; i + 2 < answer.length; i += 3) {
+    answer[i + 1] = indices[i + 2];
+    answer[i + 2] = indices[i + 1];
+  }
+  return answer;
+};
+const MAX_VERTICES_FOR_16_BIT_INDICES = 65536;
+const WORK_TIME = 50;
+const SKIPPED_MODE_NAMES = {
+  [GLTF_POINTS]: "points",
+  [GLTF_LINES]: "lines",
+  [GLTF_LINE_LOOP]: "line loops",
+  [GLTF_LINE_STRIP]: "line strips",
+  [GLTF_TRIANGLE_STRIP]: "triangle strips",
+  [GLTF_TRIANGLE_FAN]: "triangle fans"
+};
+const checkExtensions = (data) => {
+  const unsupported = (data.json.extensionsRequired ?? []).filter((name) => false === GLTF_SUPPORTED_EXTENSIONS.has(name) && false === name.startsWith(GLTF_MATERIAL_EXTENSION_PREFIX));
+  if (unsupported.length > 0) {
+    throw new Error(`The file requires glTF extensions that are not supported: ${unsupported.join(", ")}`);
+  }
+};
+const makeKey = (index, leftover) => {
+  return leftover ? `${index} ${leftover.join(" ")}` : `${index}`;
+};
+class Builder {
+  /**
+   * Construct the class.
+   * @class
+   * @param {IGltfData} data The JSON and the buffers.
+   * @param {IProgressCallback} onProgress Called with the number of
+   * primitives done and the total. Return false to stop.
+   */
+  constructor(data, onProgress) {
+    __privateAdd(this, _data2);
+    __privateAdd(this, _onProgress);
+    // What we made, so that it can be shared. Most keys are the index, plus
+    // the leftover matrix if there is one.
+    __privateAdd(this, _nodes, /* @__PURE__ */ new Map());
+    __privateAdd(this, _meshes, /* @__PURE__ */ new Map());
+    __privateAdd(this, _floats, /* @__PURE__ */ new Map());
+    __privateAdd(this, _indices3, /* @__PURE__ */ new Map());
+    __privateAdd(this, _flipped, /* @__PURE__ */ new Map());
+    __privateAdd(this, _states, /* @__PURE__ */ new Map());
+    // The nodes being built, to find cycles.
+    __privateAdd(this, _building, /* @__PURE__ */ new Set());
+    // For the progress.
+    __privateAdd(this, _numPrimitives);
+    __privateAdd(this, _numPrimitivesDone, 0);
+    __privateAdd(this, _lastYield, 0);
+    // The meshes counted in the progress. A mesh can be built more than once.
+    __privateAdd(this, _meshesDone, /* @__PURE__ */ new Set());
+    // The number of primitives skipped for each mode.
+    __privateAdd(this, _skipped, /* @__PURE__ */ new Map());
+    __privateSet(this, _data2, data);
+    __privateSet(this, _onProgress, onProgress);
+    __privateSet(this, _numPrimitives, (data.json.meshes ?? []).reduce(
+      (sum, mesh) => {
+        var _a2;
+        return sum + (((_a2 = mesh.primitives) == null ? void 0 : _a2.length) ?? 0);
+      },
+      0
+    ));
+  }
+  /**
+   * Get the number of primitives that were skipped because they are not
+   * triangle lists.
+   * @returns {number} The number of primitives.
+   */
+  get numSkipped() {
+    let answer = 0;
+    __privateGet(this, _skipped).forEach((count) => {
+      answer += count;
+    });
+    return answer;
+  }
+  /**
+   * Build the scene.
+   * @returns {Promise<Group>} The scene.
+   */
+  async build() {
+    checkExtensions(__privateGet(this, _data2));
+    const roots = this.getRootNodes();
+    __privateSet(this, _lastYield, performance.now());
+    const scene = new Group();
+    for (const index of roots) {
+      const node2 = await this.buildNode(index, null);
+      if (node2) {
+        scene.addChild(node2);
+      }
+    }
+    if (__privateGet(this, _skipped).size > 0) {
+      const counts = [...__privateGet(this, _skipped)].map(([mode, count]) => `${count} ${SKIPPED_MODE_NAMES[mode] ?? `with mode ${mode}`}`);
+      console.warn(`Skipped glTF primitives that are not supported yet: ${counts.join(", ")}`);
+    }
+    if (scene.empty) {
+      throw new Error("The glTF file has no triangles to draw");
+    }
+    this.reportProgress(__privateGet(this, _numPrimitives));
+    void scene.bounds;
+    return scene;
+  }
+  /**
+   * Get the nodes at the top of the scene to show.
+   * @returns {number[]} The indices of the nodes.
+   */
+  getRootNodes() {
+    const { json } = __privateGet(this, _data2);
+    if (json.scenes && json.scenes.length > 0) {
+      const scene = getItem(json.scenes, json.scene ?? 0, "scene");
+      return scene.nodes ?? [];
+    }
+    const nodes = json.nodes ?? [];
+    const children = new Set(nodes.flatMap((node2) => node2.children ?? []));
+    return nodes.map((_, index) => index).filter((index) => false === children.has(index));
+  }
+  /**
+   * Report the progress, and throw if the callback says to stop.
+   * @param {number} done The number of primitives done.
+   */
+  reportProgress(done) {
+    if (false === __privateGet(this, _onProgress).call(this, done, __privateGet(this, _numPrimitives))) {
+      throw new Cancelled("File reading was cancelled by the progress callback");
+    }
+  }
+  /**
+   * Every so often, report the progress and let the page update.
+   * @returns {Promise<void>} A promise that resolves when it's time to continue.
+   */
+  async pause() {
+    const now = performance.now();
+    if (now - __privateGet(this, _lastYield) < WORK_TIME) {
+      return;
+    }
+    this.reportProgress(__privateGet(this, _numPrimitivesDone));
+    await yieldToEventLoop();
+    __privateSet(this, _lastYield, performance.now());
+  }
+  /**
+   * Build the node and its children. A node used again is shared, if the
+   * leftover matrix is the same.
+   * @param {number} index The index of the node.
+   * @param {IMatrix33 | null} above The leftover matrix from the nodes above, if any.
+   * @returns {Promise<SceneNode | null>} The node, or null if it has nothing to draw.
+   */
+  async buildNode(index, above) {
+    const key = makeKey(index, above);
+    const existing = __privateGet(this, _nodes).get(key);
+    if (void 0 !== existing) {
+      return existing;
+    }
+    if (__privateGet(this, _building).has(index)) {
+      throw new Error(`glTF node ${index} is inside itself`);
+    }
+    __privateGet(this, _building).add(index);
+    const node2 = getItem(__privateGet(this, _data2).json.nodes, index, "node");
+    const { matrix, leftover } = splitNodeTransform(node2, index, above);
+    const group = matrix ? new Transform(matrix) : new Group();
+    if (void 0 !== node2.mesh) {
+      const mesh = await this.buildMesh(node2.mesh, leftover);
+      if (mesh) {
+        group.addChild(mesh);
+      }
+    }
+    for (const child of node2.children ?? []) {
+      const built = await this.buildNode(child, leftover);
+      if (built) {
+        group.addChild(built);
+      }
+    }
+    const answer = group.empty ? null : group;
+    __privateGet(this, _building).delete(index);
+    __privateGet(this, _nodes).set(key, answer);
+    return answer;
+  }
+  /**
+   * Build the mesh. A mesh used again is shared, if the leftover matrix is
+   * the same.
+   * @param {number} index The index of the mesh.
+   * @param {IMatrix33 | null} leftover The matrix to multiply the points by, if any.
+   * @returns {Promise<SceneNode | null>} The mesh, or null if it has nothing to draw.
+   */
+  async buildMesh(index, leftover) {
+    const key = makeKey(index, leftover);
+    const existing = __privateGet(this, _meshes).get(key);
+    if (void 0 !== existing) {
+      return existing;
+    }
+    const mesh = getItem(__privateGet(this, _data2).json.meshes, index, "mesh");
+    const geometries = [];
+    const first = false === __privateGet(this, _meshesDone).has(index);
+    __privateGet(this, _meshesDone).add(index);
+    for (const [i, primitive] of (mesh.primitives ?? []).entries()) {
+      try {
+        const geom = this.buildPrimitive(primitive, leftover);
+        if (geom) {
+          geometries.push(geom);
+        }
+      } catch (error) {
+        throw new Error(`${error instanceof Error ? error.message : String(error)}, in primitive ${i} of mesh ${index}`);
+      }
+      if (first) {
+        ++__privateWrapper(this, _numPrimitivesDone)._;
+      }
+      await this.pause();
+    }
+    let answer = null;
+    if (1 === geometries.length) {
+      answer = geometries[0];
+    } else if (geometries.length > 1) {
+      const group = new Group();
+      geometries.forEach((geom) => {
+        group.addChild(geom);
+      });
+      answer = group;
+    }
+    __privateGet(this, _meshes).set(key, answer);
+    return answer;
+  }
+  /**
+   * Build the geometry of a primitive.
+   * @param {IGltfPrimitive} primitive The primitive.
+   * @param {IMatrix33 | null} leftover The matrix to multiply the points by, if any.
+   * @returns {Geometry | null} The geometry, or null if it is not triangles.
+   */
+  buildPrimitive(primitive, leftover) {
+    var _a2, _b2, _c4, _d2;
+    const mode = primitive.mode ?? GLTF_TRIANGLES;
+    if (GLTF_TRIANGLES !== mode) {
+      __privateGet(this, _skipped).set(mode, (__privateGet(this, _skipped).get(mode) ?? 0) + 1);
+      return null;
+    }
+    const { POSITION: position2, NORMAL: normal } = primitive.attributes;
+    if (void 0 === position2) {
+      throw new Error("There are no points");
+    }
+    const points = this.getFloats(position2, leftover, false);
+    const numVertices = (((_a2 = points.values) == null ? void 0 : _a2.length) ?? 0) / 3;
+    const normals = void 0 === normal ? null : this.getFloats(normal, leftover, true);
+    if (normals && ((_b2 = normals.values) == null ? void 0 : _b2.length) !== ((_c4 = points.values) == null ? void 0 : _c4.length)) {
+      throw new Error(`There are ${(((_d2 = normals.values) == null ? void 0 : _d2.length) ?? 0) / 3} normals but ${numVertices} points`);
+    }
+    const topology = "triangle-list";
+    const flip = null !== leftover && determinant33(leftover) < 0;
+    let primitives;
+    if (void 0 === primitive.indices) {
+      const count = numVertices - numVertices % 3;
+      primitives = flip ? new Indexed({ topology, indices: new Array1(flipTriangles(makeSequence(count, numVertices))) }) : new Arrays({ topology, first: 0, count });
+    } else {
+      const indices = this.getIndices(primitive.indices, numVertices);
+      primitives = new Indexed({ topology, indices: flip ? this.getFlippedIndices(primitive.indices, indices) : indices });
+    }
+    const geom = new Geometry({ points, normals, primitives });
+    geom.state = this.getState(primitive.material, null !== normals);
+    void geom.box;
+    return geom;
+  }
+  /**
+   * Get the points or normals of an accessor, multiplied by the leftover
+   * matrix if there is one. They are shared by primitives that use the same
+   * accessor and leftover.
+   * @param {number} index The index of the accessor.
+   * @param {IMatrix33 | null} leftover The matrix to multiply them by, if any.
+   * @param {boolean} areNormals Whether they are normals, which are transformed differently.
+   * @returns {Array1<Float32Array>} The array.
+   */
+  getFloats(index, leftover, areNormals) {
+    const key = leftover ? `${makeKey(index, leftover)} ${areNormals ? "normals" : "points"}` : `${index}`;
+    let array = __privateGet(this, _floats).get(key);
+    if (!array) {
+      if (leftover) {
+        const values2 = this.getFloats(index, null, areNormals).values;
+        array = new Array1(areNormals ? transformNormals(values2, leftover) : transformPoints(values2, leftover));
+      } else {
+        array = new Array1(readFloats(__privateGet(this, _data2), index, "VEC3"));
+      }
+      __privateGet(this, _floats).set(key, array);
+    }
+    return array;
+  }
+  /**
+   * Get the indices of an accessor, which can be shared. They are checked
+   * the first time.
+   * @param {number} index The index of the accessor.
+   * @param {number} numVertices The number of vertices they can use.
+   * @returns {IIndexArray} The array.
+   */
+  getIndices(index, numVertices) {
+    let array = __privateGet(this, _indices3).get(index);
+    if (!array) {
+      array = new Array1(readIndices(__privateGet(this, _data2), index));
+      __privateGet(this, _indices3).set(index, array);
+    }
+    const values2 = array.values;
+    let largest = 0;
+    for (const value of values2) {
+      largest = Math.max(largest, value);
+    }
+    if (values2.length > 0 && largest >= numVertices) {
+      throw new Error(`Index accessor ${index} has vertex index ${largest}, but there are ${numVertices} vertices`);
+    }
+    return array;
+  }
+  /**
+   * Get the indices of an accessor with each triangle turned around. They
+   * are shared like the other indices.
+   * @param {number} index The index of the accessor.
+   * @param {IIndexArray} indices The indices, already checked.
+   * @returns {IIndexArray} The array.
+   */
+  getFlippedIndices(index, indices) {
+    const key = `${index}`;
+    let array = __privateGet(this, _flipped).get(key);
+    if (!array) {
+      array = new Array1(flipTriangles(indices.values));
+      __privateGet(this, _flipped).set(key, array);
+    }
+    return array;
+  }
+  /**
+   * Get the state for a material. Primitives with the same material share
+   * it. With normals the triangles are smooth, otherwise each one is flat.
+   * A double-sided material has two-sided lighting. Otherwise the back faces
+   * are culled, as glTF says, which some files need because they have
+   * triangles on top of each other, facing opposite ways.
+   * @param {number | undefined} index The index of the material, if any.
+   * @param {boolean} hasNormals Whether the primitive has normals.
+   * @returns {State} The state.
+   */
+  getState(index, hasNormals) {
+    var _a2;
+    const key = `${index ?? "none"} ${hasNormals}`;
+    let state = __privateGet(this, _states).get(key);
+    if (state) {
+      return state;
+    }
+    let color2 = [1, 1, 1, 1];
+    let doubleSided = false;
+    if (void 0 !== index) {
+      const material = getItem(__privateGet(this, _data2).json.materials, index, "material");
+      doubleSided = true === material.doubleSided;
+      const factor = (_a2 = material.pbrMetallicRoughness) == null ? void 0 : _a2.baseColorFactor;
+      if (factor) {
+        if (4 !== factor.length) {
+          throw new Error(`Material ${index} has a base color with ${factor.length} numbers instead of 4`);
+        }
+        color2 = [factor[0], factor[1], factor[2], "BLEND" === material.alphaMode ? factor[3] : 1];
+      }
+    }
+    const topology = "triangle-list";
+    state = hasNormals ? PhongShading.makeState({ topology }) : FlatShading.makeState({ topology });
+    state.addAttribute(new Color(color2));
+    state.addAttribute(new TwoSidedLight(doubleSided));
+    if (false === doubleSided) {
+      state.addAttribute(new CullFace("back"));
+    }
+    __privateGet(this, _states).set(key, state);
+    return state;
+  }
+}
+_data2 = new WeakMap();
+_onProgress = new WeakMap();
+_nodes = new WeakMap();
+_meshes = new WeakMap();
+_floats = new WeakMap();
+_indices3 = new WeakMap();
+_flipped = new WeakMap();
+_states = new WeakMap();
+_building = new WeakMap();
+_numPrimitives = new WeakMap();
+_numPrimitivesDone = new WeakMap();
+_lastYield = new WeakMap();
+_meshesDone = new WeakMap();
+_skipped = new WeakMap();
+const makeSequence = (count, numVertices) => {
+  const answer = numVertices <= MAX_VERTICES_FOR_16_BIT_INDICES ? new Uint16Array(count) : new Uint32Array(count);
+  for (let i = 0; i < count; ++i) {
+    answer[i] = i;
+  }
+  return answer;
+};
+class GLTF extends Reader {
+  /**
+   * Construct the class.
+   * @class
+   */
+  constructor() {
+    super();
+  }
+  /**
+   * Return the class name.
+   * @returns {string} The class name.
+   */
+  getClassName() {
+    return "IO.Readers.GLTF";
+  }
+  /**
+   * Read the file and return a promise that resolves to the scene node.
+   * A .gltf file is JSON. Anything else is read as a .glb file.
+   * @param {File} file The file to read.
+   * @returns {Promise<SceneNode>} A promise that resolves to the scene node.
+   */
+  async read(file) {
+    try {
+      const isJson = file.name.toLowerCase().endsWith(".gltf");
+      const data = await (isJson ? readGltf(file) : readGlb(file));
+      return await new Builder(data, this.getProgressCallback()).build();
+    } catch (error) {
+      if (error instanceof Cancelled) {
+        throw error;
+      }
+      throw new Error(`Error reading glTF file: ${getErrorMessage(error)}`);
+    }
+  }
+}
+const factory$2 = () => {
+  return new GLTF();
+};
+addReader("glb", factory$2);
+addReader("GLB", factory$2);
+addReader("gltf", factory$2);
+addReader("GLTF", factory$2);
+const NUMBER_TYPES = /* @__PURE__ */ new Map([
+  ["char", "int8"],
+  ["int8", "int8"],
+  ["uchar", "uint8"],
+  ["uint8", "uint8"],
+  ["short", "int16"],
+  ["int16", "int16"],
+  ["ushort", "uint16"],
+  ["uint16", "uint16"],
+  ["int", "int32"],
+  ["int32", "int32"],
+  ["uint", "uint32"],
+  ["uint32", "uint32"],
+  ["float", "float32"],
+  ["float32", "float32"],
+  ["double", "float64"],
+  ["float64", "float64"]
+]);
+const NUMBER_SIZES = {
+  int8: 1,
+  uint8: 1,
+  int16: 2,
+  uint16: 2,
+  int32: 4,
+  uint32: 4,
+  float32: 4,
+  float64: 8
+};
+const FORMATS = /* @__PURE__ */ new Set(["ascii", "binary_little_endian", "binary_big_endian"]);
+const PLY_MAX_HEADER_BYTES = 1024 * 1024;
+const getNumberSize = (type) => {
+  return NUMBER_SIZES[type];
+};
+const getRecordSize = (element) => {
+  let size = 0;
+  for (const property of element.properties) {
+    if ("list" === property.kind) {
+      return null;
+    }
+    size += NUMBER_SIZES[property.type];
+  }
+  return size;
+};
+const findElement = (header, name) => {
+  return header.elements.find((element) => name === element.name) ?? null;
+};
+const getNumberType = (name, lineNumber) => {
+  const type = void 0 === name ? void 0 : NUMBER_TYPES.get(name);
+  if (!type) {
+    throw new Error(`Unknown type '${name}' on line ${lineNumber} of the PLY header`);
+  }
+  return type;
+};
+const findHeaderEnd = (bytes, isWholeFile) => {
+  const keyword = "end_header";
+  const LF = 10;
+  const CR = 13;
+  let from2 = 0;
+  while (true) {
+    const start = findBytes(bytes, keyword, from2);
+    if (-1 === start) {
+      return null;
+    }
+    from2 = start + 1;
+    if (start > 0 && LF !== bytes[start - 1]) {
+      continue;
+    }
+    let end = start + keyword.length;
+    if (CR === bytes[end]) {
+      ++end;
+    }
+    if (LF === bytes[end]) {
+      return { headerEnd: start, dataOffset: end + 1 };
+    }
+    if (end >= bytes.length) {
+      return isWholeFile ? { headerEnd: start, dataOffset: bytes.length } : null;
+    }
+  }
+};
+const parseHeader = (bytes, isWholeFile = false) => {
+  const MAGIC = "ply";
+  const LF = 10;
+  const CR = 13;
+  const magicEnd = MAGIC.length;
+  if (bytes.length > magicEnd || isWholeFile) {
+    let i = 0;
+    while (i < magicEnd && bytes[i] === MAGIC.charCodeAt(i)) {
+      ++i;
+    }
+    const next2 = bytes[magicEnd];
+    if (i < magicEnd || LF !== next2 && CR !== next2) {
+      throw new Error("Not a PLY file, the first line is not 'ply'");
+    }
+  }
+  const found = findHeaderEnd(bytes, isWholeFile);
+  if (!found) {
+    return null;
+  }
+  const text = new TextDecoder("latin1").decode(bytes.subarray(0, found.headerEnd));
+  const lines = text.split(/\r?\n/);
+  let format = null;
+  let version = "";
+  const elements = [];
+  const comments = [];
+  const objInfo = [];
+  const numLines = lines.length;
+  for (let i = 1; i < numLines; ++i) {
+    const lineNumber = i + 1;
+    const line2 = lines[i];
+    const keyword = line2.trim().split(/\s+/)[0];
+    if ("comment" === keyword || "obj_info" === keyword) {
+      const rest = line2.trim().substring(keyword.length).trim();
+      ("comment" === keyword ? comments : objInfo).push(rest);
+      continue;
+    }
+    const words = line2.trim().split(/\s+/);
+    switch (words[0]) {
+      case "": {
+        break;
+      }
+      case "format": {
+        if (format) {
+          throw new Error(`More than one 'format' line in the PLY header, the second is on line ${lineNumber}`);
+        }
+        if (3 !== words.length) {
+          throw new Error(`Line ${lineNumber} of the PLY header should be 'format <type> <version>'`);
+        }
+        if (false === FORMATS.has(words[1])) {
+          throw new Error(`Unknown PLY format '${words[1]}' on line ${lineNumber}`);
+        }
+        if ("1.0" !== words[2]) {
+          throw new Error(`Unknown PLY version '${words[2]}' on line ${lineNumber}`);
+        }
+        format = words[1];
+        version = words[2];
+        break;
+      }
+      case "element": {
+        if (3 !== words.length) {
+          throw new Error(`Line ${lineNumber} of the PLY header should be 'element <name> <count>'`);
+        }
+        const name = words[1];
+        const count = Number(words[2]);
+        if (false === /^\d+$/.test(words[2]) || false === Number.isSafeInteger(count)) {
+          throw new Error(`Invalid count '${words[2]}' for element '${name}' on line ${lineNumber}`);
+        }
+        if (elements.some((element) => name === element.name)) {
+          throw new Error(`Element '${name}' is declared again on line ${lineNumber}`);
+        }
+        elements.push({ name, count, properties: [] });
+        break;
+      }
+      case "property": {
+        const element = elements[elements.length - 1];
+        if (!element) {
+          throw new Error(`Property on line ${lineNumber} is not after an element`);
+        }
+        let property;
+        if ("list" === words[1]) {
+          if (5 !== words.length) {
+            throw new Error(`Line ${lineNumber} of the PLY header should be 'property list <count type> <item type> <name>'`);
+          }
+          const countType = getNumberType(words[2], lineNumber);
+          if ("float32" === countType || "float64" === countType) {
+            throw new Error(`The count type of a list can not be '${words[2]}', on line ${lineNumber}`);
+          }
+          const itemType = getNumberType(words[3], lineNumber);
+          property = { kind: "list", name: words[4], countType, itemType };
+        } else {
+          if (3 !== words.length) {
+            throw new Error(`Line ${lineNumber} of the PLY header should be 'property <type> <name>'`);
+          }
+          property = { kind: "number", name: words[2], type: getNumberType(words[1], lineNumber) };
+        }
+        if (element.properties.some((p) => property.name === p.name)) {
+          throw new Error(`Property '${property.name}' of element '${element.name}' is declared again on line ${lineNumber}`);
+        }
+        element.properties.push(property);
+        break;
+      }
+      default: {
+        throw new Error(`Unknown keyword '${words[0]}' on line ${lineNumber} of the PLY header`);
+      }
+    }
+  }
+  if (!format) {
+    throw new Error("The PLY header has no 'format' line");
+  }
+  return { format, version, elements, comments, objInfo, dataOffset: found.dataOffset };
+};
+const readHeader = async (file) => {
+  let size = 4096;
+  while (true) {
+    const end = Math.min(size, file.size);
+    const isWholeFile = end >= file.size;
+    const bytes = new Uint8Array(await readBytes(file, 0, end));
+    const header = parseHeader(bytes, isWholeFile);
+    if (header) {
+      return header;
+    }
+    if (isWholeFile) {
+      throw new Error("The PLY header has no 'end_header' line");
+    }
+    if (end >= PLY_MAX_HEADER_BYTES) {
+      throw new Error(`No 'end_header' line in the first ${PLY_MAX_HEADER_BYTES} bytes of the PLY file`);
+    }
+    size = Math.min(size * 2, PLY_MAX_HEADER_BYTES);
+  }
+};
+const PLY_MAX_VERTICES_FOR_16_BIT_INDICES = 65536;
+const PLY_DEFAULT_MAX_VERTICES_PER_GEOMETRY = 1024 * 1024;
+const findNumberProperty = (element, name) => {
+  const index = element.properties.findIndex((p) => name === p.name);
+  if (index >= 0 && "number" !== element.properties[index].kind) {
+    throw new Error(`PLY property '${name}' of element '${element.name}' should be a number, not a list`);
+  }
+  return index;
+};
+const getLayout = (header) => {
+  const vertex = findElement(header, "vertex");
+  if (!vertex) {
+    throw new Error("The PLY file has no 'vertex' element");
+  }
+  const [x, y, z] = ["x", "y", "z"].map((name) => {
+    const index = findNumberProperty(vertex, name);
+    if (index < 0) {
+      throw new Error(`The PLY vertices have no '${name}' property`);
+    }
+    return index;
+  });
+  const [nx, ny, nz] = ["nx", "ny", "nz"].map((name) => findNumberProperty(vertex, name));
+  const normal = nx >= 0 && ny >= 0 && nz >= 0 ? [nx, ny, nz] : null;
+  const face = findElement(header, "face");
+  if (!face) {
+    throw new Error("The PLY file has no 'face' element, and files with only points are not supported yet");
+  }
+  if (header.elements.indexOf(face) < header.elements.indexOf(vertex)) {
+    throw new Error("The PLY faces come before the vertices, which is not supported");
+  }
+  const faceIndices = face.properties.findIndex((p) => "vertex_indices" === p.name || "vertex_index" === p.name);
+  if (faceIndices < 0) {
+    throw new Error("The PLY faces have no 'vertex_indices' property");
+  }
+  const list = face.properties[faceIndices];
+  if ("list" !== list.kind) {
+    throw new Error(`PLY property '${list.name}' of element 'face' should be a list`);
+  }
+  if ("float32" === list.itemType || "float64" === list.itemType) {
+    throw new Error(`PLY property '${list.name}' of element 'face' should be a list of integers`);
+  }
+  return { vertex, face, x, y, z, normal, faceIndices };
+};
+const _MeshBuilder = class _MeshBuilder {
+  // Null when each geometry gets its own.
+  /**
+   * Construct the class.
+   * @class
+   * @param {object} input The input.
+   * @param {number} input.numVertices The number of vertices in the file.
+   * @param {boolean} input.hasNormals Whether the file has normals.
+   * @param {IVector4} [input.color] The color. The default is gray, or a
+   * random color for each geometry in a developer build.
+   * @param {number} [input.maxVertices] The most vertices in one geometry.
+   * The default is the maxVerticesPerGeometry setting.
+   */
+  constructor({ numVertices, hasNormals, color: color2, maxVertices = __privateGet(_MeshBuilder, _maxVerticesPerGeometry) }) {
+    // All the vertices in the file, filled in by the reader.
+    __privateAdd(this, _points3);
+    __privateAdd(this, _normals2);
+    __privateAdd(this, _numVertices);
+    // The geometry being made. These arrays are reused for each one.
+    __privateAdd(this, _maxVertices);
+    __privateAdd(this, _maxTriangles);
+    __privateAdd(this, _localPoints);
+    __privateAdd(this, _localNormals);
+    __privateAdd(this, _localIndices);
+    __privateAdd(this, _localToGlobal);
+    __privateAdd(this, _numLocalVertices, 0);
+    __privateAdd(this, _numLocalIndices, 0);
+    // For each vertex in the file, its index in the geometry being made, or
+    // -1 if that geometry does not use it yet.
+    __privateAdd(this, _globalToLocal);
+    // What we make.
+    __privateAdd(this, _scene2, new Group());
+    __privateAdd(this, _hasNormals);
+    __privateAdd(this, _state3);
+    if (false === Number.isSafeInteger(numVertices) || numVertices < 0) {
+      throw new Error(`Invalid number of vertices: ${numVertices}`);
+    }
+    _MeshBuilder.checkMaxVertices(maxVertices);
+    __privateSet(this, _numVertices, numVertices);
+    __privateSet(this, _points3, new Float32Array(numVertices * 3));
+    __privateSet(this, _normals2, hasNormals ? new Float32Array(numVertices * 3) : null);
+    __privateSet(this, _maxVertices, Math.min(maxVertices, Math.max(numVertices, 3)));
+    __privateSet(this, _maxTriangles, __privateGet(this, _maxVertices) * 4);
+    __privateSet(this, _localPoints, new Float32Array(__privateGet(this, _maxVertices) * 3));
+    __privateSet(this, _localNormals, hasNormals ? new Float32Array(__privateGet(this, _maxVertices) * 3) : null);
+    __privateSet(this, _localIndices, __privateGet(this, _maxVertices) <= PLY_MAX_VERTICES_FOR_16_BIT_INDICES ? new Uint16Array(__privateGet(this, _maxTriangles) * 3) : new Uint32Array(__privateGet(this, _maxTriangles) * 3));
+    __privateSet(this, _localToGlobal, new Uint32Array(__privateGet(this, _maxVertices)));
+    __privateSet(this, _globalToLocal, new Int32Array(numVertices).fill(-1));
+    __privateSet(this, _hasNormals, hasNormals);
+    __privateSet(this, _state3, this.makeState(color2 ?? [0.5, 0.5, 0.5, 1]));
+  }
+  /**
+   * Make the state for the geometries. With normals in the file the
+   * triangles are smooth, otherwise each one is flat.
+   * @param {IVector4} color The color.
+   * @returns {State} The state.
+   */
+  makeState(color2) {
+    const topology = "triangle-list";
+    const state = __privateGet(this, _hasNormals) ? PhongShading.makeState({ topology }) : FlatShading.makeState({ topology });
+    state.addAttribute(new Color(color2));
+    state.addAttribute(new TwoSidedLight(true));
+    return state;
+  }
+  /**
+   * Get the most vertices in one geometry, for the builders made after this.
+   * @returns {number} The most vertices.
+   */
+  static get maxVerticesPerGeometry() {
+    return __privateGet(_MeshBuilder, _maxVerticesPerGeometry);
+  }
+  /**
+   * Set the most vertices in one geometry, for the builders made after
+   * this. Up to PLY_MAX_VERTICES_FOR_16_BIT_INDICES uses 16-bit indices, which take half the memory.
+   * More than that uses 32-bit indices, but makes fewer geometries, which
+   * means fewer draw calls.
+   * @param {number} maxVertices The most vertices, an integer of at least 3.
+   */
+  static set maxVerticesPerGeometry(maxVertices) {
+    _MeshBuilder.checkMaxVertices(maxVertices);
+    __privateSet(_MeshBuilder, _maxVerticesPerGeometry, maxVertices);
+  }
+  /**
+   * Throw if the most vertices in one geometry is not valid. It takes three
+   * to make a triangle.
+   * @param {number} maxVertices The most vertices.
+   */
+  static checkMaxVertices(maxVertices) {
+    if (false === Number.isSafeInteger(maxVertices) || maxVertices < 3) {
+      throw new Error(`The most vertices in one geometry has to be an integer of at least 3, not ${maxVertices}`);
+    }
+  }
+  /**
+   * Get the array of all the points, for the reader to fill in.
+   * @returns {Float32Array} The points as [ x0, y0, z0, x1, y1, z1, ... ].
+   */
+  get points() {
+    return __privateGet(this, _points3);
+  }
+  /**
+   * Get the array of all the normals, for the reader to fill in.
+   * @returns {Float32Array | null} The normals, or null if there are none.
+   */
+  get normals() {
+    return __privateGet(this, _normals2);
+  }
+  /**
+   * Add a face. Faces with more than three vertices are split into
+   * triangles that share the first vertex. Faces with fewer are ignored.
+   * @param {ArrayLike<number>} indices The indices of the face's vertices.
+   * @param {number} [count] How many of the indices to use.
+   */
+  addFace(indices, count = indices.length) {
+    for (let i = 2; i < count; ++i) {
+      this.addTriangle(indices[0], indices[i - 1], indices[i]);
+    }
+  }
+  /**
+   * Add a triangle.
+   * @param {number} a The index of the first vertex.
+   * @param {number} b The index of the second vertex.
+   * @param {number} c The index of the third vertex.
+   */
+  addTriangle(a, b, c) {
+    const numVertices = __privateGet(this, _numVertices);
+    for (const index of [a, b, c]) {
+      if (false === Number.isInteger(index) || index < 0 || index >= numVertices) {
+        throw new Error(`PLY face has vertex index ${index}, but there are ${numVertices} vertices`);
+      }
+    }
+    const g2l = __privateGet(this, _globalToLocal);
+    const needed = (g2l[a] < 0 ? 1 : 0) + (g2l[b] < 0 && b !== a ? 1 : 0) + (g2l[c] < 0 && c !== a && c !== b ? 1 : 0);
+    if (__privateGet(this, _numLocalVertices) + needed > __privateGet(this, _maxVertices) || __privateGet(this, _numLocalIndices) + 3 > __privateGet(this, _localIndices).length) {
+      this.flush();
+    }
+    const indices = __privateGet(this, _localIndices);
+    indices[__privateWrapper(this, _numLocalIndices)._++] = this.getLocalIndex(a);
+    indices[__privateWrapper(this, _numLocalIndices)._++] = this.getLocalIndex(b);
+    indices[__privateWrapper(this, _numLocalIndices)._++] = this.getLocalIndex(c);
+  }
+  /**
+   * Get the index of the vertex in the geometry being made. Add the vertex
+   * to the geometry if it is not there yet.
+   * @param {number} global The index of the vertex in the file.
+   * @returns {number} The index of the vertex in the geometry.
+   */
+  getLocalIndex(global) {
+    let local = __privateGet(this, _globalToLocal)[global];
+    if (local >= 0) {
+      return local;
+    }
+    local = __privateWrapper(this, _numLocalVertices)._++;
+    __privateGet(this, _globalToLocal)[global] = local;
+    __privateGet(this, _localToGlobal)[local] = global;
+    const from2 = global * 3;
+    const to = local * 3;
+    const points = __privateGet(this, _points3);
+    const localPoints = __privateGet(this, _localPoints);
+    localPoints[to] = points[from2];
+    localPoints[to + 1] = points[from2 + 1];
+    localPoints[to + 2] = points[from2 + 2];
+    const normals = __privateGet(this, _normals2);
+    const localNormals = __privateGet(this, _localNormals);
+    if (normals && localNormals) {
+      localNormals[to] = normals[from2];
+      localNormals[to + 1] = normals[from2 + 1];
+      localNormals[to + 2] = normals[from2 + 2];
+    }
+    return local;
+  }
+  /**
+   * Make a geometry from the triangles added since the last one, and get
+   * ready for the next one.
+   */
+  flush() {
+    var _a2;
+    const numVertices = __privateGet(this, _numLocalVertices);
+    const numIndices = __privateGet(this, _numLocalIndices);
+    if (numIndices <= 0) {
+      return;
+    }
+    const points = __privateGet(this, _localPoints).slice(0, numVertices * 3);
+    const normals = (_a2 = __privateGet(this, _localNormals)) == null ? void 0 : _a2.slice(0, numVertices * 3);
+    const indices = __privateGet(this, _localIndices).slice(0, numIndices);
+    const primitives = new Indexed({ topology: "triangle-list", indices });
+    const geom = new Geometry({ points, normals, primitives });
+    geom.state = __privateGet(this, _state3) ?? this.makeState(Color$1.makeRandomColor(0.2, 0.8));
+    void geom.box;
+    __privateGet(this, _scene2).addChild(geom);
+    const g2l = __privateGet(this, _globalToLocal);
+    const l2g = __privateGet(this, _localToGlobal);
+    for (let i = 0; i < numVertices; ++i) {
+      g2l[l2g[i]] = -1;
+    }
+    __privateSet(this, _numLocalVertices, 0);
+    __privateSet(this, _numLocalIndices, 0);
+  }
+  /**
+   * Make the last geometry and return the scene.
+   * @returns {Group} The scene, with one geometry for each part.
+   */
+  finish() {
+    this.flush();
+    void __privateGet(this, _scene2).bounds;
+    return __privateGet(this, _scene2);
+  }
+};
+_maxVerticesPerGeometry = new WeakMap();
+_points3 = new WeakMap();
+_normals2 = new WeakMap();
+_numVertices = new WeakMap();
+_maxVertices = new WeakMap();
+_maxTriangles = new WeakMap();
+_localPoints = new WeakMap();
+_localNormals = new WeakMap();
+_localIndices = new WeakMap();
+_localToGlobal = new WeakMap();
+_numLocalVertices = new WeakMap();
+_numLocalIndices = new WeakMap();
+_globalToLocal = new WeakMap();
+_scene2 = new WeakMap();
+_hasNormals = new WeakMap();
+_state3 = new WeakMap();
+// The setting for the most vertices in one geometry.
+__privateAdd(_MeshBuilder, _maxVerticesPerGeometry, PLY_DEFAULT_MAX_VERTICES_PER_GEOMETRY);
+let MeshBuilder = _MeshBuilder;
+const PLY_BINARY_CHUNK_BYTES = 4 * 1024 * 1024;
+const GETTERS = {
+  int8: (view, offset) => view.getInt8(offset),
+  uint8: (view, offset) => view.getUint8(offset),
+  int16: (view, offset, little) => view.getInt16(offset, little),
+  uint16: (view, offset, little) => view.getUint16(offset, little),
+  int32: (view, offset, little) => view.getInt32(offset, little),
+  uint32: (view, offset, little) => view.getUint32(offset, little),
+  float32: (view, offset, little) => view.getFloat32(offset, little),
+  float64: (view, offset, little) => view.getFloat64(offset, little)
+};
+const checkFinite = (value, name) => {
+  if (false === Number.isFinite(value)) {
+    throw new Error(`Invalid value '${value}' for property '${name}'`);
+  }
+  return value;
+};
+const readBinary = async (file, header, onProgress, chunkSize = PLY_BINARY_CHUNK_BYTES) => {
+  if ("ascii" === header.format) {
+    throw new Error("Reading an 'ascii' PLY file as binary");
+  }
+  if (false === Number.isSafeInteger(chunkSize) || chunkSize <= 0) {
+    throw new Error(`Invalid chunk size: ${chunkSize}`);
+  }
+  const little = "binary_little_endian" === header.format;
+  const layout = getLayout(header);
+  const { vertex, face, normal } = layout;
+  const builder = new MeshBuilder({ numVertices: vertex.count, hasNormals: null !== normal });
+  const { points, normals } = builder;
+  const { elements } = header;
+  let elementIndex = 0;
+  let recordIndex = 0;
+  const faceIndices = [];
+  const values2 = new Float64Array(6);
+  const makeWalkingReader = (element, keep, listToKeep, done) => {
+    const properties2 = element.properties.map((property, i) => {
+      const keepIndex = keep.indexOf(i);
+      if ("number" === property.kind) {
+        return {
+          kind: property.kind,
+          name: property.name,
+          size: getNumberSize(property.type),
+          get: GETTERS[property.type],
+          keepIndex
+        };
+      }
+      return {
+        kind: property.kind,
+        name: property.name,
+        size: getNumberSize(property.countType),
+        get: GETTERS[property.countType],
+        itemSize: getNumberSize(property.itemType),
+        getItem: GETTERS[property.itemType],
+        keepList: i === listToKeep
+      };
+    });
+    return (view, offset) => {
+      const end = view.byteLength;
+      for (const property of properties2) {
+        if (offset + property.size > end) {
+          return -1;
+        }
+        const value = property.get(view, offset, little);
+        offset += property.size;
+        if ("number" === property.kind) {
+          if (property.keepIndex >= 0) {
+            values2[property.keepIndex] = value;
+          }
+          continue;
+        }
+        if (value < 0) {
+          throw new Error(`Invalid count '${value}' for list '${property.name}'`);
+        }
+        const itemSize = property.itemSize;
+        if (offset + value * itemSize > end) {
+          return -1;
+        }
+        if (property.keepList) {
+          faceIndices.length = value;
+          for (let i = 0; i < value; ++i) {
+            faceIndices[i] = property.getItem(view, offset + i * itemSize, little);
+          }
+        }
+        offset += value * itemSize;
+      }
+      done();
+      return offset;
+    };
+  };
+  const makeVertexReader = () => {
+    const keep = [layout.x, layout.y, layout.z, ...normal ?? []];
+    const names = keep.map((i) => vertex.properties[i].name);
+    const store = () => {
+      const i = recordIndex * 3;
+      points[i] = checkFinite(values2[0], names[0]);
+      points[i + 1] = checkFinite(values2[1], names[1]);
+      points[i + 2] = checkFinite(values2[2], names[2]);
+      if (normals) {
+        normals[i] = checkFinite(values2[3], names[3]);
+        normals[i + 1] = checkFinite(values2[4], names[4]);
+        normals[i + 2] = checkFinite(values2[5], names[5]);
+      }
+    };
+    const size = getRecordSize(vertex);
+    if (null === size) {
+      return makeWalkingReader(vertex, keep, -1, store);
+    }
+    const offsets = [];
+    let offset = 0;
+    const kept = vertex.properties.map((property, i) => {
+      offsets[i] = offset;
+      if ("number" !== property.kind) {
+        throw new Error("Internal error, a fixed size record has a list");
+      }
+      offset += getNumberSize(property.type);
+      return GETTERS[property.type];
+    });
+    const getters = keep.map((i) => kept[i]);
+    const starts = keep.map((i) => offsets[i]);
+    const count = keep.length;
+    return (view, at) => {
+      if (at + size > view.byteLength) {
+        return -1;
+      }
+      for (let i = 0; i < count; ++i) {
+        values2[i] = getters[i](view, at + starts[i], little);
+      }
+      store();
+      return at + size;
+    };
+  };
+  const readers2 = elements.map((element) => {
+    if (element === vertex) {
+      return makeVertexReader();
+    }
+    if (element === face) {
+      return makeWalkingReader(face, [], layout.faceIndices, () => {
+        builder.addFace(faceIndices);
+      });
+    }
+    const size = getRecordSize(element);
+    if (null !== size) {
+      return (view, at) => at + size > view.byteLength ? -1 : at + size;
+    }
+    return makeWalkingReader(element, [], -1, () => {
+    });
+  });
+  const skipEmptyElements = () => {
+    while (elementIndex < elements.length && recordIndex >= elements[elementIndex].count) {
+      ++elementIndex;
+      recordIndex = 0;
+    }
+  };
+  skipEmptyElements();
+  let carry = new Uint8Array(0);
+  let fileOffset = header.dataOffset;
+  while (elementIndex < elements.length) {
+    if (fileOffset >= file.size) {
+      const element = elements[elementIndex];
+      throw new Error(`The PLY file ended after ${recordIndex} of the ${element.count} records of element '${element.name}'`);
+    }
+    const chunkEnd = Math.min(fileOffset + chunkSize, file.size);
+    const chunk = new Uint8Array(await readBytes(file, fileOffset, chunkEnd));
+    let bytes = chunk;
+    if (carry.length > 0) {
+      bytes = new Uint8Array(carry.length + chunk.length);
+      bytes.set(carry);
+      bytes.set(chunk, carry.length);
+    }
+    const bytesStart = fileOffset - carry.length;
+    fileOffset = chunkEnd;
+    const view = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
+    let offset = 0;
+    try {
+      while (elementIndex < elements.length) {
+        const next2 = readers2[elementIndex](view, offset);
+        if (next2 < 0) {
+          break;
+        }
+        offset = next2;
+        ++recordIndex;
+        skipEmptyElements();
+      }
+    } catch (error) {
+      const element = elements[elementIndex];
+      throw new Error(`${getErrorMessage(error)}, in ${element.name} ${recordIndex} at byte ${bytesStart + offset} of the PLY file`);
+    }
+    carry = bytes.slice(offset);
+    if (false === onProgress(fileOffset, file.size)) {
+      throw new Cancelled("File reading was cancelled by the progress callback");
+    }
+    await yieldToEventLoop();
+  }
+  const extra = carry.length + (file.size - fileOffset);
+  if (extra > 0) {
+    throw new Error(`There are ${extra} more bytes of data than the PLY header says`);
+  }
+  if (false === onProgress(file.size, file.size)) {
+    throw new Cancelled("File reading was cancelled by the progress callback");
+  }
+  return builder.finish();
+};
+const parseNumber = (text, name) => {
+  const value = Number(text);
+  if (void 0 === text || false === Number.isFinite(value)) {
+    throw new Error(`Invalid value '${text}' for property '${name}'`);
+  }
+  return value;
+};
+const findStarts = (words, element, starts) => {
+  let index = 0;
+  const { properties: properties2 } = element;
+  const numProperties = properties2.length;
+  for (let i = 0; i < numProperties; ++i) {
+    const property = properties2[i];
+    starts[i] = index;
+    if ("number" === property.kind) {
+      index += 1;
+    } else {
+      const text = words[index];
+      const count = Number(text);
+      if (void 0 === text || false === Number.isSafeInteger(count) || count < 0) {
+        throw new Error(`Invalid count '${text}' for list '${property.name}'`);
+      }
+      index += 1 + count;
+    }
+  }
+  if (index !== words.length) {
+    throw new Error(`There are ${words.length} values, but the properties of '${element.name}' need ${index}`);
+  }
+};
+const readText = async (file, header, onProgress) => {
+  if ("ascii" !== header.format) {
+    throw new Error(`Reading a '${header.format}' PLY file as text`);
+  }
+  const layout = getLayout(header);
+  const { vertex, face, normal } = layout;
+  const builder = new MeshBuilder({ numVertices: vertex.count, hasNormals: null !== normal });
+  const { points, normals } = builder;
+  const headerBytes = new Uint8Array(await readBytes(file, 0, header.dataOffset));
+  let numHeaderLines = headerBytes.reduce((count, byte) => 10 === byte ? count + 1 : count, 0);
+  if (headerBytes.length > 0 && 10 !== headerBytes[headerBytes.length - 1]) {
+    ++numHeaderLines;
+  }
+  const { elements } = header;
+  let elementIndex = 0;
+  let recordIndex = 0;
+  const skipEmptyElements = () => {
+    while (elementIndex < elements.length && recordIndex >= elements[elementIndex].count) {
+      ++elementIndex;
+      recordIndex = 0;
+    }
+  };
+  skipEmptyElements();
+  const starts = [];
+  const faceIndices = [];
+  const readVertex = (words) => {
+    findStarts(words, vertex, starts);
+    const i = recordIndex * 3;
+    points[i] = parseNumber(words[starts[layout.x]], "x");
+    points[i + 1] = parseNumber(words[starts[layout.y]], "y");
+    points[i + 2] = parseNumber(words[starts[layout.z]], "z");
+    if (normal && normals) {
+      normals[i] = parseNumber(words[starts[normal[0]]], "nx");
+      normals[i + 1] = parseNumber(words[starts[normal[1]]], "ny");
+      normals[i + 2] = parseNumber(words[starts[normal[2]]], "nz");
+    }
+  };
+  const readFace = (words) => {
+    findStarts(words, face, starts);
+    const start = starts[layout.faceIndices];
+    const count = Number(words[start]);
+    const name = face.properties[layout.faceIndices].name;
+    for (let i = 0; i < count; ++i) {
+      faceIndices[i] = parseNumber(words[start + 1 + i], name);
+    }
+    builder.addFace(faceIndices, count);
+  };
+  const onLine = (line2, lineNumber) => {
+    const text = line2.trim();
+    if (lineNumber <= numHeaderLines || 0 === text.length) {
+      return;
+    }
+    try {
+      if (elementIndex >= elements.length) {
+        throw new Error("There is more data than the PLY header says");
+      }
+      const element = elements[elementIndex];
+      const words = text.split(/\s+/);
+      if (element === vertex) {
+        readVertex(words);
+      } else if (element === face) {
+        readFace(words);
+      }
+      ++recordIndex;
+      skipEmptyElements();
+    } catch (error) {
+      const element = elements[elementIndex];
+      const where = element ? `${element.name} ${recordIndex}` : "the end";
+      throw new Error(`${error.message}, in ${where} on line ${lineNumber} of the PLY file`);
+    }
+  };
+  await readLines(file, onLine, onProgress);
+  if (elementIndex < elements.length) {
+    const element = elements[elementIndex];
+    throw new Error(`The PLY file ended after ${recordIndex} of the ${element.count} records of element '${element.name}'`);
+  }
+  if (false === onProgress(file.size, file.size)) {
+    throw new Cancelled("File reading was cancelled by the progress callback");
+  }
+  return builder.finish();
+};
+class PLY extends Reader {
+  /**
+   * Construct the class.
+   * @class
+   */
+  constructor() {
+    super();
+  }
+  /**
+   * Return the class name.
+   * @returns {string} The class name.
+   */
+  getClassName() {
+    return "IO.Readers.PLY";
+  }
+  /**
+   * Get the most vertices in one geometry. The faces of a file are split
+   * into geometries of at most this many vertices.
+   * @returns {number} The most vertices.
+   */
+  static get maxVerticesPerGeometry() {
+    return MeshBuilder.maxVerticesPerGeometry;
+  }
+  /**
+   * Set the most vertices in one geometry, for the files read after this.
+   * Up to PLY_MAX_VERTICES_FOR_16_BIT_INDICES (65536) uses 16-bit indices, which take half the memory. More than
+   * that uses 32-bit indices, but makes fewer geometries to draw.
+   * @param {number} maxVertices The most vertices, an integer of at least 3.
+   */
+  static set maxVerticesPerGeometry(maxVertices) {
+    MeshBuilder.maxVerticesPerGeometry = maxVertices;
+  }
+  /**
+   * Read the file and return a promise that resolves to the scene node.
+   * @param {File} file The file to read.
+   * @returns {Promise<SceneNode>} A promise that resolves to the scene node.
+   */
+  async read(file) {
+    try {
+      const header = await readHeader(file);
+      switch (header.format) {
+        case "ascii": {
+          return await readText(file, header, this.getProgressCallback());
+        }
+        default: {
+          return await readBinary(file, header, this.getProgressCallback());
+        }
+      }
+    } catch (error) {
+      if (error instanceof Cancelled) {
+        throw error;
+      }
+      throw new Error(`Error reading PLY file: ${getErrorMessage(error)}`);
+    }
+  }
+}
+const factory$1 = () => {
+  return new PLY();
+};
+addReader("ply", factory$1);
+addReader("PLY", factory$1);
+const STL_MAX_TRIANGLES_PER_GEOMETRY = 1024 * 1024;
 class Common extends Reader {
   /**
    * Construct the class.
@@ -17798,95 +21931,62 @@ class Common extends Reader {
     // The default color is random in a developer build and gray in production.
     // If the file has color as described in the "Materialise Magics software"
     // then it will be reset. See: https://en.wikipedia.org/wiki/STL_(file_format)
-    __privateAdd(this, _color5, [0.5, 0.5, 0.5, 1]);
-    // These are allocated once here for speed in case they are needed below.
-    __privateAdd(this, _point1, [0, 0, 0]);
-    __privateAdd(this, _point2, [0, 0, 0]);
-    __privateAdd(this, _point3, [0, 0, 0]);
-    __privateAdd(this, _edge1, [0, 0, 0]);
-    __privateAdd(this, _edge2, [0, 0, 0]);
+    __privateAdd(this, _color4, [0.5, 0.5, 0.5, 1]);
   }
   /**
    * Get the color.
    * @returns {IVector4} The color.
    */
   get color() {
-    return __privateGet(this, _color5);
+    return __privateGet(this, _color4);
   }
   /**
    * Set the color.
    * @param {IVector4} color The color to set.
    */
   set color(color2) {
-    copy$1(__privateGet(this, _color5), color2);
+    copy(__privateGet(this, _color4), color2);
   }
   /**
-   * Return a progress callback function. Make one if needed.
-   * @returns {Function} A function that can be used report progress.
-   */
-  getProgressCallback() {
-    const progress = this.progress;
-    if (progress) {
-      return progress;
-    }
-    return () => {
-      return true;
-    };
-  }
-  /**
-   * Allocate the arrays. We make new ones if they get full, and we trim
-   * them when we are done if they are not full.
+   * Allocate the array of points. We make a new one if it gets full, and we
+   * trim it when we are done if it is not full. The number of triangles is
+   * capped at STL_MAX_TRIANGLES_PER_GEOMETRY. There are no normals, because
+   * the triangles are drawn with flat shading, which does not need them.
+   * There are no indices either, because each point is used only once.
    * @param {number} numTriangles The number of triangles.
-   * @returns {{ points: Float32Array, normals: Float32Array, indices: Uint32Array }} The allocated arrays.
+   * @returns {Float32Array} The array of point coordinates.
    */
-  static allocateArrays(numTriangles) {
-    const indices = new Uint32Array(numTriangles * 3);
-    const points = new Float32Array(indices.length * 3);
-    const normals = new Float32Array(points.length);
-    return { points, normals, indices };
+  static allocatePoints(numTriangles) {
+    if (false === Number.isInteger(numTriangles) || numTriangles < 0) {
+      throw new Error(`Invalid number of triangles to allocate: ${numTriangles}`);
+    }
+    numTriangles = Math.min(numTriangles, STL_MAX_TRIANGLES_PER_GEOMETRY);
+    return new Float32Array(numTriangles * 9);
   }
   /**
-   * Build the scene from the arrays.
+   * Build the scene from the array of points.
    * @param {Float32Array} points The array of point coordinates.
-   * @param {Float32Array} normals The array of normal coordinates.
-   * @param {Uint32Array} indices The array of indices.
-   * @param {number} pointCount The number of points in the points array.
-   * @param {number} normalCount The number of normals in the normals array.
-   * @param {number} indexCount The number of indices in the indices array.
+   * @param {number} pointCount The number of point coordinates used in the array.
    * @returns {SceneNode} The scene node representing the STL file.
    */
-  buildScene(points, normals, indices, pointCount, normalCount, indexCount) {
+  buildScene(points, pointCount) {
     if (pointCount > points.length) {
       throw new Error(`Too many point coordinates, ${pointCount}, for allocated array of length ${points.length}`);
     }
-    if (normalCount > normals.length) {
-      throw new Error(`Too many normal coordinates, ${normalCount}, for allocated array of length ${normals.length}`);
+    if (pointCount < points.length) {
+      points = points.slice(0, pointCount);
     }
-    if (indexCount > indices.length) {
-      throw new Error(`Too many indices, ${indexCount}, for allocated array of length ${indices.length}`);
-    }
-    points = points.slice(0, pointCount);
-    normals = normals.slice(0, normalCount);
-    indices = indices.slice(0, indexCount);
     if (0 !== points.length % 9) {
       throw new Error(`Number of point coordinates, ${points.length}, is not evenly divisible by 9`);
     }
-    if (points.length !== normals.length) {
-      throw new Error(`Number of normals, ${normals.length}, is not equal to the number of points, ${points.length}`);
-    }
-    if (0 !== indices.length % 3) {
-      throw new Error(`Number of indices, ${indices.length}, is not evenly divisible by 3`);
-    }
-    if (indices.length * 3 !== points.length) {
-      throw new Error(`Number of point coordinates, ${points.length}, is not three times the number of indices, ${indices.length}`);
-    }
     const group = new Group();
-    const tris = new Geometry({ points, normals });
+    const tris = new Geometry({ points });
     {
       const topology = "triangle-list";
-      tris.primitives = new Indexed({ topology, indices });
+      const count = points.length / 3;
+      tris.primitives = new Arrays({ topology, count });
       const color2 = this.color;
-      const state = PhongShading.makeState({ topology });
+      const state = FlatShading.makeState({ topology });
       state.addAttribute(new Color(color2));
       state.addAttribute(new TwoSidedLight(true));
       tris.state = state;
@@ -17896,50 +21996,14 @@ class Common extends Reader {
     void group.bounds;
     return group;
   }
-  /**
-   * Set the normal vector from the cross product of the triangle edges.
-   * @param {IVector3} normal The normal vector to set.
-   * @param {Float32Array} points The array of point coordinates.
-   * @param {number} pointCount The number of points in the points array.
-   */
-  setNormalFromCrossProduct(normal, points, pointCount) {
-    const end = pointCount;
-    if (end < 9 || 0 !== end % 9) {
-      throw new Error("Not enough points to calculate normal vector");
-    }
-    const point1 = __privateGet(this, _point1);
-    const point2 = __privateGet(this, _point2);
-    const point3 = __privateGet(this, _point3);
-    const edge1 = __privateGet(this, _edge1);
-    const edge2 = __privateGet(this, _edge2);
-    point1[0] = points[end - 9];
-    point1[1] = points[end - 8];
-    point1[2] = points[end - 7];
-    point2[0] = points[end - 6];
-    point2[1] = points[end - 5];
-    point2[2] = points[end - 4];
-    point3[0] = points[end - 3];
-    point3[1] = points[end - 2];
-    point3[2] = points[end - 1];
-    edge1[0] = point2[0] - point1[0];
-    edge1[1] = point2[1] - point1[1];
-    edge1[2] = point2[2] - point1[2];
-    edge2[0] = point3[0] - point1[0];
-    edge2[1] = point3[1] - point1[1];
-    edge2[2] = point3[2] - point1[2];
-    cross(normal, edge1, edge2);
-  }
 }
-_color5 = new WeakMap();
-_point1 = new WeakMap();
-_point2 = new WeakMap();
-_point3 = new WeakMap();
-_edge1 = new WeakMap();
-_edge2 = new WeakMap();
+_color4 = new WeakMap();
 const STL_HEADER_LENGTH = 80;
 const STL_TRIANGLE_COUNT_LENGTH = 4;
 const STL_START_OF_DATA = STL_HEADER_LENGTH + STL_TRIANGLE_COUNT_LENGTH;
 const STL_RECORD_LENGTH = 50;
+const STL_COLOR_KEYWORD = "COLOR=";
+const STL_COLOR_LENGTH = 4;
 class BinaryReader extends Common {
   /**
    * Construct the class.
@@ -17956,644 +22020,160 @@ class BinaryReader extends Common {
     return "IO.Readers.STL.BinaryReader";
   }
   /**
-   * Get the color data, if any.
+   * Get the color data, if any. As described for the "Materialise Magics
+   * software", the header may contain "COLOR=" followed by 4 bytes, which
+   * are the red, green, blue, and alpha values.
+   * See: https://en.wikipedia.org/wiki/STL_(file_format)
    * @param {File} file The file to read.
    * @returns {Promise<IVector4|null>} A promise that resolves to the color data, or null if there is none.
    */
   async getColorData(file) {
-    const header = await file.slice(0, STL_HEADER_LENGTH).text();
-    let index = header.indexOf("COLOR=");
+    const end = Math.min(file.size, STL_HEADER_LENGTH);
+    if (end <= 0) {
+      return null;
+    }
+    const header = new Uint8Array(await readBytes(file, 0, end));
+    const index = findBytes(header, STL_COLOR_KEYWORD);
     if (-1 === index) {
       return null;
     }
-    index += 6;
-    const data = await file.slice(index, index + 12).arrayBuffer();
-    const view = new DataView(data);
-    const color2 = [
-      view.getUint8(0) / 255,
-      view.getUint8(1) / 255,
-      view.getUint8(2) / 255,
-      view.getUint8(3) / 255
+    const start = index + STL_COLOR_KEYWORD.length;
+    if (start + STL_COLOR_LENGTH > header.length) {
+      return null;
+    }
+    return [
+      header[start + 0] / 255,
+      header[start + 1] / 255,
+      header[start + 2] / 255,
+      header[start + 3] / 255
     ];
-    return color2;
   }
   /**
    * Read the file and return a promise that resolves to the scene node.
    * @param {File} file The file to read.
    * @returns {Promise<SceneNode>} A promise that resolves to the scene node.
    */
-  read(file) {
-    return new Promise((resolve, reject) => {
-      this.getColorData(file).then((color2) => {
-        this.color = color2 ?? this.color;
-        this.internalRead(file).then((scene) => {
-          resolve(scene);
-        }).catch((error) => {
-          reject(new Error(`Error reading STL file: ${error}`));
-        });
-      }).catch((error) => {
-        reject(new Error(`Error trying to read color information from STL file: ${error}`));
-      });
-    });
+  async read(file) {
+    let color2 = null;
+    try {
+      color2 = await this.getColorData(file);
+    } catch (error) {
+      throw new Error(`Error trying to read color information from STL file: ${getErrorMessage(error)}`);
+    }
+    this.color = color2 ?? this.color;
+    try {
+      return await this.internalRead(file);
+    } catch (error) {
+      if (error instanceof Cancelled) {
+        throw error;
+      }
+      throw new Error(`Error reading STL file: ${getErrorMessage(error)}`);
+    }
   }
   /**
    * Read the file and return a promise that resolves to the scene node.
    * @param {File} file The file to read.
    * @returns {Promise<SceneNode>} A promise that resolves to the scene node.
    */
-  internalRead(file) {
-    return new Promise((resolve, reject) => {
-      const recordSize = STL_RECORD_LENGTH;
-      const offset = STL_START_OF_DATA;
-      const dataSize = file.size - offset;
-      {
-        if (dataSize < 0) {
-          reject(new Error("File is too small to be a valid binary STL"));
-          return;
-        }
-        if (0 !== dataSize % recordSize) {
-          reject(new Error("Size of binary STL data is not a multiple of the record size"));
-          return;
-        }
+  async internalRead(file) {
+    const recordSize = STL_RECORD_LENGTH;
+    const offset = STL_START_OF_DATA;
+    const dataSize = file.size - offset;
+    {
+      if (dataSize < 0) {
+        throw new Error("File is too small to be a valid binary STL");
       }
-      const numTriangles = dataSize / recordSize;
-      const chunkSize = Math.min(dataSize, recordSize * 1e4);
-      const onProgress = this.getProgressCallback();
-      let { points, normals, indices } = Common.allocateArrays(1024 * 1024);
-      let pointCount = 0;
-      let normalCount = 0;
-      let indexCount = 0;
-      const reader = new FileReader();
-      let triangleCount = 0;
-      let fileOffset = offset;
-      let p1x = 0;
-      let p1y = 0;
-      let p1z = 0;
-      let p2x = 0;
-      let p2y = 0;
-      let p2z = 0;
-      let p3x = 0;
-      let p3y = 0;
-      let p3z = 0;
-      const normal = [0, 0, 0];
-      const scene = new Group();
-      const processChunk = () => {
-        const endOffset = Math.min(fileOffset + chunkSize, file.size);
-        const blob = file.slice(fileOffset, endOffset);
-        reader.onerror = () => {
-          reject(new Error(`Error reading the file: ${reader.error}`));
-          return;
-        };
-        reader.onload = () => {
-          const buffer = reader.result;
-          const view = new DataView(buffer);
-          let byteOffset = 0;
-          while (byteOffset + recordSize <= view.byteLength) {
-            normal[0] = view.getFloat32(byteOffset, true);
-            byteOffset += 4;
-            normal[1] = view.getFloat32(byteOffset, true);
-            byteOffset += 4;
-            normal[2] = view.getFloat32(byteOffset, true);
-            byteOffset += 4;
-            if (!isFinite(normal[0]) || !isFinite(normal[1]) || !isFinite(normal[2])) {
-              reject(new Error(`Normal vector for triangle ${triangleCount} has non-finite values`));
-              return;
-            }
-            normalize$2(normal, normal);
-            p1x = view.getFloat32(byteOffset, true);
-            byteOffset += 4;
-            p1y = view.getFloat32(byteOffset, true);
-            byteOffset += 4;
-            p1z = view.getFloat32(byteOffset, true);
-            byteOffset += 4;
-            if (!isFinite(p1x) || !isFinite(p1y) || !isFinite(p1z)) {
-              reject(new Error(`First point for triangle ${triangleCount} has non-finite values`));
-              return;
-            }
-            p2x = view.getFloat32(byteOffset, true);
-            byteOffset += 4;
-            p2y = view.getFloat32(byteOffset, true);
-            byteOffset += 4;
-            p2z = view.getFloat32(byteOffset, true);
-            byteOffset += 4;
-            if (!isFinite(p2x) || !isFinite(p2y) || !isFinite(p2z)) {
-              reject(new Error(`Second point for triangle ${triangleCount} has non-finite values`));
-              return;
-            }
-            p3x = view.getFloat32(byteOffset, true);
-            byteOffset += 4;
-            p3y = view.getFloat32(byteOffset, true);
-            byteOffset += 4;
-            p3z = view.getFloat32(byteOffset, true);
-            byteOffset += 4;
-            if (!isFinite(p3x) || !isFinite(p3y) || !isFinite(p3z)) {
-              reject(new Error(`Third point for triangle ${triangleCount} has non-finite values`));
-              return;
-            }
-            byteOffset += 2;
-            if (pointCount + 9 >= points.length) {
-              scene.addChild(this.buildScene(
-                points,
-                normals,
-                indices,
-                pointCount,
-                normalCount,
-                indexCount
-              ));
-              const newArrays = Common.allocateArrays(1024 * 1024);
-              points = newArrays.points;
-              normals = newArrays.normals;
-              indices = newArrays.indices;
-              pointCount = normalCount = indexCount = 0;
-            }
-            points[pointCount++] = p1x;
-            points[pointCount++] = p1y;
-            points[pointCount++] = p1z;
-            points[pointCount++] = p2x;
-            points[pointCount++] = p2y;
-            points[pointCount++] = p2z;
-            points[pointCount++] = p3x;
-            points[pointCount++] = p3y;
-            points[pointCount++] = p3z;
-            if (0 === normal[0] && 0 === normal[1] && 0 === normal[2]) {
-              this.setNormalFromCrossProduct(normal, points, pointCount);
-            }
-            normals[normalCount++] = normal[0];
-            normals[normalCount++] = normal[1];
-            normals[normalCount++] = normal[2];
-            normals[normalCount++] = normal[0];
-            normals[normalCount++] = normal[1];
-            normals[normalCount++] = normal[2];
-            normals[normalCount++] = normal[0];
-            normals[normalCount++] = normal[1];
-            normals[normalCount++] = normal[2];
-            indices[indexCount] = indexCount++;
-            indices[indexCount] = indexCount++;
-            indices[indexCount] = indexCount++;
-            if (false === onProgress(triangleCount, numTriangles)) {
-              reader.abort();
-              reject(new Cancelled("File reading was cancelled by the progress callback"));
-              return;
-            }
-            triangleCount++;
-          }
-          if (0 !== byteOffset % recordSize) {
-            reject(new Error(`Byte offset ${byteOffset} is not a multiple of the record size ${recordSize}`));
-            return;
-          }
-          fileOffset = endOffset;
-          if (fileOffset < file.size) {
-            setTimeout(processChunk, 0);
-          } else {
-            scene.addChild(this.buildScene(
-              points,
-              normals,
-              indices,
-              pointCount,
-              normalCount,
-              indexCount
-            ));
-            if (false === onProgress(numTriangles, numTriangles)) {
-              reject(new Error("File reading was cancelled by the progress callback"));
-              return;
-            }
-            void scene.bounds;
-            resolve(scene);
-          }
-        };
-        reader.readAsArrayBuffer(blob);
-      };
-      processChunk();
-    });
+      if (0 !== dataSize % recordSize) {
+        throw new Error("Size of binary STL data is not a multiple of the record size");
+      }
+    }
+    const numTriangles = dataSize / recordSize;
+    const chunkSize = recordSize * 1e4;
+    const onProgress = this.getProgressCallback();
+    let points = Common.allocatePoints(numTriangles);
+    let pointCount = 0;
+    let triangleCount = 0;
+    let fileOffset = offset;
+    let p1x = 0;
+    let p1y = 0;
+    let p1z = 0;
+    let p2x = 0;
+    let p2y = 0;
+    let p2z = 0;
+    let p3x = 0;
+    let p3y = 0;
+    let p3z = 0;
+    const scene = new Group();
+    while (fileOffset < file.size) {
+      const endOffset = Math.min(fileOffset + chunkSize, file.size);
+      const view = new DataView(await readBytes(file, fileOffset, endOffset));
+      let byteOffset = 0;
+      while (byteOffset + recordSize <= view.byteLength) {
+        byteOffset += 12;
+        p1x = view.getFloat32(byteOffset, true);
+        byteOffset += 4;
+        p1y = view.getFloat32(byteOffset, true);
+        byteOffset += 4;
+        p1z = view.getFloat32(byteOffset, true);
+        byteOffset += 4;
+        if (!isFinite(p1x) || !isFinite(p1y) || !isFinite(p1z)) {
+          throw new Error(`First point for triangle ${triangleCount} has non-finite values`);
+        }
+        p2x = view.getFloat32(byteOffset, true);
+        byteOffset += 4;
+        p2y = view.getFloat32(byteOffset, true);
+        byteOffset += 4;
+        p2z = view.getFloat32(byteOffset, true);
+        byteOffset += 4;
+        if (!isFinite(p2x) || !isFinite(p2y) || !isFinite(p2z)) {
+          throw new Error(`Second point for triangle ${triangleCount} has non-finite values`);
+        }
+        p3x = view.getFloat32(byteOffset, true);
+        byteOffset += 4;
+        p3y = view.getFloat32(byteOffset, true);
+        byteOffset += 4;
+        p3z = view.getFloat32(byteOffset, true);
+        byteOffset += 4;
+        if (!isFinite(p3x) || !isFinite(p3y) || !isFinite(p3z)) {
+          throw new Error(`Third point for triangle ${triangleCount} has non-finite values`);
+        }
+        byteOffset += 2;
+        if (pointCount + 9 > points.length) {
+          scene.addChild(this.buildScene(points, pointCount));
+          points = Common.allocatePoints(numTriangles - triangleCount);
+          pointCount = 0;
+        }
+        points[pointCount++] = p1x;
+        points[pointCount++] = p1y;
+        points[pointCount++] = p1z;
+        points[pointCount++] = p2x;
+        points[pointCount++] = p2y;
+        points[pointCount++] = p2z;
+        points[pointCount++] = p3x;
+        points[pointCount++] = p3y;
+        points[pointCount++] = p3z;
+        if (false === onProgress(triangleCount, numTriangles)) {
+          throw new Cancelled("File reading was cancelled by the progress callback");
+        }
+        triangleCount++;
+      }
+      if (byteOffset !== view.byteLength) {
+        throw new Error(`Processed ${byteOffset} bytes of a ${view.byteLength} byte chunk`);
+      }
+      fileOffset = endOffset;
+      if (fileOffset < file.size) {
+        await yieldToEventLoop();
+      }
+    }
+    scene.addChild(this.buildScene(points, pointCount));
+    if (false === onProgress(numTriangles, numTriangles)) {
+      throw new Cancelled("File reading was cancelled by the progress callback");
+    }
+    void scene.bounds;
+    return scene;
   }
 }
-var papaparse_min$1 = { exports: {} };
-/* @license
-Papa Parse
-v5.5.3
-https://github.com/mholt/PapaParse
-License: MIT
-*/
-var papaparse_min = papaparse_min$1.exports;
-var hasRequiredPapaparse_min;
-function requirePapaparse_min() {
-  if (hasRequiredPapaparse_min) return papaparse_min$1.exports;
-  hasRequiredPapaparse_min = 1;
-  (function(module, exports$1) {
-    ((e, t) => {
-      module.exports = t();
-    })(papaparse_min, function r2() {
-      var n = "undefined" != typeof self ? self : "undefined" != typeof window ? window : void 0 !== n ? n : {};
-      var d, s = !n.document && !!n.postMessage, a = n.IS_PAPA_WORKER || false, o = {}, h = 0, v = {};
-      function u(e) {
-        this._handle = null, this._finished = false, this._completed = false, this._halted = false, this._input = null, this._baseIndex = 0, this._partialLine = "", this._rowCount = 0, this._start = 0, this._nextChunk = null, this.isFirstChunk = true, this._completeResults = { data: [], errors: [], meta: {} }, (function(e2) {
-          var t = b(e2);
-          t.chunkSize = parseInt(t.chunkSize), e2.step || e2.chunk || (t.chunkSize = null);
-          this._handle = new i(t), (this._handle.streamer = this)._config = t;
-        }).call(this, e), this.parseChunk = function(t, e2) {
-          var i2 = parseInt(this._config.skipFirstNLines) || 0;
-          if (this.isFirstChunk && 0 < i2) {
-            let e3 = this._config.newline;
-            e3 || (r3 = this._config.quoteChar || '"', e3 = this._handle.guessLineEndings(t, r3)), t = [...t.split(e3).slice(i2)].join(e3);
-          }
-          this.isFirstChunk && U(this._config.beforeFirstChunk) && void 0 !== (r3 = this._config.beforeFirstChunk(t)) && (t = r3), this.isFirstChunk = false, this._halted = false;
-          var i2 = this._partialLine + t, r3 = (this._partialLine = "", this._handle.parse(i2, this._baseIndex, !this._finished));
-          if (!this._handle.paused() && !this._handle.aborted()) {
-            t = r3.meta.cursor, i2 = (this._finished || (this._partialLine = i2.substring(t - this._baseIndex), this._baseIndex = t), r3 && r3.data && (this._rowCount += r3.data.length), this._finished || this._config.preview && this._rowCount >= this._config.preview);
-            if (a) n.postMessage({ results: r3, workerId: v.WORKER_ID, finished: i2 });
-            else if (U(this._config.chunk) && !e2) {
-              if (this._config.chunk(r3, this._handle), this._handle.paused() || this._handle.aborted()) return void (this._halted = true);
-              this._completeResults = r3 = void 0;
-            }
-            return this._config.step || this._config.chunk || (this._completeResults.data = this._completeResults.data.concat(r3.data), this._completeResults.errors = this._completeResults.errors.concat(r3.errors), this._completeResults.meta = r3.meta), this._completed || !i2 || !U(this._config.complete) || r3 && r3.meta.aborted || (this._config.complete(this._completeResults, this._input), this._completed = true), i2 || r3 && r3.meta.paused || this._nextChunk(), r3;
-          }
-          this._halted = true;
-        }, this._sendError = function(e2) {
-          U(this._config.error) ? this._config.error(e2) : a && this._config.error && n.postMessage({ workerId: v.WORKER_ID, error: e2, finished: false });
-        };
-      }
-      function f(e) {
-        var r3;
-        (e = e || {}).chunkSize || (e.chunkSize = v.RemoteChunkSize), u.call(this, e), this._nextChunk = s ? function() {
-          this._readChunk(), this._chunkLoaded();
-        } : function() {
-          this._readChunk();
-        }, this.stream = function(e2) {
-          this._input = e2, this._nextChunk();
-        }, this._readChunk = function() {
-          if (this._finished) this._chunkLoaded();
-          else {
-            if (r3 = new XMLHttpRequest(), this._config.withCredentials && (r3.withCredentials = this._config.withCredentials), s || (r3.onload = y(this._chunkLoaded, this), r3.onerror = y(this._chunkError, this)), r3.open(this._config.downloadRequestBody ? "POST" : "GET", this._input, !s), this._config.downloadRequestHeaders) {
-              var e2, t = this._config.downloadRequestHeaders;
-              for (e2 in t) r3.setRequestHeader(e2, t[e2]);
-            }
-            var i2;
-            this._config.chunkSize && (i2 = this._start + this._config.chunkSize - 1, r3.setRequestHeader("Range", "bytes=" + this._start + "-" + i2));
-            try {
-              r3.send(this._config.downloadRequestBody);
-            } catch (e3) {
-              this._chunkError(e3.message);
-            }
-            s && 0 === r3.status && this._chunkError();
-          }
-        }, this._chunkLoaded = function() {
-          4 === r3.readyState && (r3.status < 200 || 400 <= r3.status ? this._chunkError() : (this._start += this._config.chunkSize || r3.responseText.length, this._finished = !this._config.chunkSize || this._start >= ((e2) => null !== (e2 = e2.getResponseHeader("Content-Range")) ? parseInt(e2.substring(e2.lastIndexOf("/") + 1)) : -1)(r3), this.parseChunk(r3.responseText)));
-        }, this._chunkError = function(e2) {
-          e2 = r3.statusText || e2;
-          this._sendError(new Error(e2));
-        };
-      }
-      function l(e) {
-        (e = e || {}).chunkSize || (e.chunkSize = v.LocalChunkSize), u.call(this, e);
-        var i2, r3, n2 = "undefined" != typeof FileReader;
-        this.stream = function(e2) {
-          this._input = e2, r3 = e2.slice || e2.webkitSlice || e2.mozSlice, n2 ? ((i2 = new FileReader()).onload = y(this._chunkLoaded, this), i2.onerror = y(this._chunkError, this)) : i2 = new FileReaderSync(), this._nextChunk();
-        }, this._nextChunk = function() {
-          this._finished || this._config.preview && !(this._rowCount < this._config.preview) || this._readChunk();
-        }, this._readChunk = function() {
-          var e2 = this._input, t = (this._config.chunkSize && (t = Math.min(this._start + this._config.chunkSize, this._input.size), e2 = r3.call(e2, this._start, t)), i2.readAsText(e2, this._config.encoding));
-          n2 || this._chunkLoaded({ target: { result: t } });
-        }, this._chunkLoaded = function(e2) {
-          this._start += this._config.chunkSize, this._finished = !this._config.chunkSize || this._start >= this._input.size, this.parseChunk(e2.target.result);
-        }, this._chunkError = function() {
-          this._sendError(i2.error);
-        };
-      }
-      function c(e) {
-        var i2;
-        u.call(this, e = e || {}), this.stream = function(e2) {
-          return i2 = e2, this._nextChunk();
-        }, this._nextChunk = function() {
-          var e2, t;
-          if (!this._finished) return e2 = this._config.chunkSize, i2 = e2 ? (t = i2.substring(0, e2), i2.substring(e2)) : (t = i2, ""), this._finished = !i2, this.parseChunk(t);
-        };
-      }
-      function p(e) {
-        u.call(this, e = e || {});
-        var t = [], i2 = true, r3 = false;
-        this.pause = function() {
-          u.prototype.pause.apply(this, arguments), this._input.pause();
-        }, this.resume = function() {
-          u.prototype.resume.apply(this, arguments), this._input.resume();
-        }, this.stream = function(e2) {
-          this._input = e2, this._input.on("data", this._streamData), this._input.on("end", this._streamEnd), this._input.on("error", this._streamError);
-        }, this._checkIsFinished = function() {
-          r3 && 1 === t.length && (this._finished = true);
-        }, this._nextChunk = function() {
-          this._checkIsFinished(), t.length ? this.parseChunk(t.shift()) : i2 = true;
-        }, this._streamData = y(function(e2) {
-          try {
-            t.push("string" == typeof e2 ? e2 : e2.toString(this._config.encoding)), i2 && (i2 = false, this._checkIsFinished(), this.parseChunk(t.shift()));
-          } catch (e3) {
-            this._streamError(e3);
-          }
-        }, this), this._streamError = y(function(e2) {
-          this._streamCleanUp(), this._sendError(e2);
-        }, this), this._streamEnd = y(function() {
-          this._streamCleanUp(), r3 = true, this._streamData("");
-        }, this), this._streamCleanUp = y(function() {
-          this._input.removeListener("data", this._streamData), this._input.removeListener("end", this._streamEnd), this._input.removeListener("error", this._streamError);
-        }, this);
-      }
-      function i(m2) {
-        var n2, s2, a2, t, o2 = Math.pow(2, 53), h2 = -o2, u2 = /^\s*-?(\d+\.?|\.\d+|\d+\.\d+)([eE][-+]?\d+)?\s*$/, d2 = /^((\d{4}-[01]\d-[0-3]\dT[0-2]\d:[0-5]\d:[0-5]\d\.\d+([+-][0-2]\d:[0-5]\d|Z))|(\d{4}-[01]\d-[0-3]\dT[0-2]\d:[0-5]\d:[0-5]\d([+-][0-2]\d:[0-5]\d|Z))|(\d{4}-[01]\d-[0-3]\dT[0-2]\d:[0-5]\d([+-][0-2]\d:[0-5]\d|Z)))$/, i2 = this, r3 = 0, f2 = 0, l2 = false, e = false, c2 = [], p2 = { data: [], errors: [], meta: {} };
-        function y2(e2) {
-          return "greedy" === m2.skipEmptyLines ? "" === e2.join("").trim() : 1 === e2.length && 0 === e2[0].length;
-        }
-        function g2() {
-          if (p2 && a2 && (k("Delimiter", "UndetectableDelimiter", "Unable to auto-detect delimiting character; defaulted to '" + v.DefaultDelimiter + "'"), a2 = false), m2.skipEmptyLines && (p2.data = p2.data.filter(function(e3) {
-            return !y2(e3);
-          })), _2()) {
-            let t3 = function(e3, t4) {
-              U(m2.transformHeader) && (e3 = m2.transformHeader(e3, t4)), c2.push(e3);
-            };
-            var t2 = t3;
-            if (p2) if (Array.isArray(p2.data[0])) {
-              for (var e2 = 0; _2() && e2 < p2.data.length; e2++) p2.data[e2].forEach(t3);
-              p2.data.splice(0, 1);
-            } else p2.data.forEach(t3);
-          }
-          function i3(e3, t3) {
-            for (var i4 = m2.header ? {} : [], r5 = 0; r5 < e3.length; r5++) {
-              var n3 = r5, s3 = e3[r5], s3 = ((e4, t4) => ((e5) => (m2.dynamicTypingFunction && void 0 === m2.dynamicTyping[e5] && (m2.dynamicTyping[e5] = m2.dynamicTypingFunction(e5)), true === (m2.dynamicTyping[e5] || m2.dynamicTyping)))(e4) ? "true" === t4 || "TRUE" === t4 || "false" !== t4 && "FALSE" !== t4 && (((e5) => {
-                if (u2.test(e5)) {
-                  e5 = parseFloat(e5);
-                  if (h2 < e5 && e5 < o2) return 1;
-                }
-              })(t4) ? parseFloat(t4) : d2.test(t4) ? new Date(t4) : "" === t4 ? null : t4) : t4)(n3 = m2.header ? r5 >= c2.length ? "__parsed_extra" : c2[r5] : n3, s3 = m2.transform ? m2.transform(s3, n3) : s3);
-              "__parsed_extra" === n3 ? (i4[n3] = i4[n3] || [], i4[n3].push(s3)) : i4[n3] = s3;
-            }
-            return m2.header && (r5 > c2.length ? k("FieldMismatch", "TooManyFields", "Too many fields: expected " + c2.length + " fields but parsed " + r5, f2 + t3) : r5 < c2.length && k("FieldMismatch", "TooFewFields", "Too few fields: expected " + c2.length + " fields but parsed " + r5, f2 + t3)), i4;
-          }
-          var r4;
-          p2 && (m2.header || m2.dynamicTyping || m2.transform) && (r4 = 1, !p2.data.length || Array.isArray(p2.data[0]) ? (p2.data = p2.data.map(i3), r4 = p2.data.length) : p2.data = i3(p2.data, 0), m2.header && p2.meta && (p2.meta.fields = c2), f2 += r4);
-        }
-        function _2() {
-          return m2.header && 0 === c2.length;
-        }
-        function k(e2, t2, i3, r4) {
-          e2 = { type: e2, code: t2, message: i3 };
-          void 0 !== r4 && (e2.row = r4), p2.errors.push(e2);
-        }
-        U(m2.step) && (t = m2.step, m2.step = function(e2) {
-          p2 = e2, _2() ? g2() : (g2(), 0 !== p2.data.length && (r3 += e2.data.length, m2.preview && r3 > m2.preview ? s2.abort() : (p2.data = p2.data[0], t(p2, i2))));
-        }), this.parse = function(e2, t2, i3) {
-          var r4 = m2.quoteChar || '"', r4 = (m2.newline || (m2.newline = this.guessLineEndings(e2, r4)), a2 = false, m2.delimiter ? U(m2.delimiter) && (m2.delimiter = m2.delimiter(e2), p2.meta.delimiter = m2.delimiter) : ((r4 = ((e3, t3, i4, r5, n3) => {
-            var s3, a3, o3, h3;
-            n3 = n3 || [",", "	", "|", ";", v.RECORD_SEP, v.UNIT_SEP];
-            for (var u3 = 0; u3 < n3.length; u3++) {
-              for (var d3, f3 = n3[u3], l3 = 0, c3 = 0, p3 = 0, g3 = (o3 = void 0, new E({ comments: r5, delimiter: f3, newline: t3, preview: 10 }).parse(e3)), _3 = 0; _3 < g3.data.length; _3++) i4 && y2(g3.data[_3]) ? p3++ : (d3 = g3.data[_3].length, c3 += d3, void 0 === o3 ? o3 = d3 : 0 < d3 && (l3 += Math.abs(d3 - o3), o3 = d3));
-              0 < g3.data.length && (c3 /= g3.data.length - p3), (void 0 === a3 || l3 <= a3) && (void 0 === h3 || h3 < c3) && 1.99 < c3 && (a3 = l3, s3 = f3, h3 = c3);
-            }
-            return { successful: !!(m2.delimiter = s3), bestDelimiter: s3 };
-          })(e2, m2.newline, m2.skipEmptyLines, m2.comments, m2.delimitersToGuess)).successful ? m2.delimiter = r4.bestDelimiter : (a2 = true, m2.delimiter = v.DefaultDelimiter), p2.meta.delimiter = m2.delimiter), b(m2));
-          return m2.preview && m2.header && r4.preview++, n2 = e2, s2 = new E(r4), p2 = s2.parse(n2, t2, i3), g2(), l2 ? { meta: { paused: true } } : p2 || { meta: { paused: false } };
-        }, this.paused = function() {
-          return l2;
-        }, this.pause = function() {
-          l2 = true, s2.abort(), n2 = U(m2.chunk) ? "" : n2.substring(s2.getCharIndex());
-        }, this.resume = function() {
-          i2.streamer._halted ? (l2 = false, i2.streamer.parseChunk(n2, true)) : setTimeout(i2.resume, 3);
-        }, this.aborted = function() {
-          return e;
-        }, this.abort = function() {
-          e = true, s2.abort(), p2.meta.aborted = true, U(m2.complete) && m2.complete(p2), n2 = "";
-        }, this.guessLineEndings = function(e2, t2) {
-          e2 = e2.substring(0, 1048576);
-          var t2 = new RegExp(P(t2) + "([^]*?)" + P(t2), "gm"), i3 = (e2 = e2.replace(t2, "")).split("\r"), t2 = e2.split("\n"), e2 = 1 < t2.length && t2[0].length < i3[0].length;
-          if (1 === i3.length || e2) return "\n";
-          for (var r4 = 0, n3 = 0; n3 < i3.length; n3++) "\n" === i3[n3][0] && r4++;
-          return r4 >= i3.length / 2 ? "\r\n" : "\r";
-        };
-      }
-      function P(e) {
-        return e.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-      }
-      function E(C) {
-        var S = (C = C || {}).delimiter, O = C.newline, x = C.comments, I = C.step, A = C.preview, T = C.fastMode, D = null, L = false, F = null == C.quoteChar ? '"' : C.quoteChar, j = F;
-        if (void 0 !== C.escapeChar && (j = C.escapeChar), ("string" != typeof S || -1 < v.BAD_DELIMITERS.indexOf(S)) && (S = ","), x === S) throw new Error("Comment character same as delimiter");
-        true === x ? x = "#" : ("string" != typeof x || -1 < v.BAD_DELIMITERS.indexOf(x)) && (x = false), "\n" !== O && "\r" !== O && "\r\n" !== O && (O = "\n");
-        var z = 0, M = false;
-        this.parse = function(i2, t, r3) {
-          if ("string" != typeof i2) throw new Error("Input must be a string");
-          var n2 = i2.length, e = S.length, s2 = O.length, a2 = x.length, o2 = U(I), h2 = [], u2 = [], d2 = [], f2 = z = 0;
-          if (!i2) return w();
-          if (T || false !== T && -1 === i2.indexOf(F)) {
-            for (var l2 = i2.split(O), c2 = 0; c2 < l2.length; c2++) {
-              if (d2 = l2[c2], z += d2.length, c2 !== l2.length - 1) z += O.length;
-              else if (r3) return w();
-              if (!x || d2.substring(0, a2) !== x) {
-                if (o2) {
-                  if (h2 = [], k(d2.split(S)), R(), M) return w();
-                } else k(d2.split(S));
-                if (A && A <= c2) return h2 = h2.slice(0, A), w(true);
-              }
-            }
-            return w();
-          }
-          for (var p2 = i2.indexOf(S, z), g2 = i2.indexOf(O, z), _2 = new RegExp(P(j) + P(F), "g"), m2 = i2.indexOf(F, z); ; ) if (i2[z] === F) for (m2 = z, z++; ; ) {
-            if (-1 === (m2 = i2.indexOf(F, m2 + 1))) return r3 || u2.push({ type: "Quotes", code: "MissingQuotes", message: "Quoted field unterminated", row: h2.length, index: z }), E2();
-            if (m2 === n2 - 1) return E2(i2.substring(z, m2).replace(_2, F));
-            if (F === j && i2[m2 + 1] === j) m2++;
-            else if (F === j || 0 === m2 || i2[m2 - 1] !== j) {
-              -1 !== p2 && p2 < m2 + 1 && (p2 = i2.indexOf(S, m2 + 1));
-              var y2 = v2(-1 === (g2 = -1 !== g2 && g2 < m2 + 1 ? i2.indexOf(O, m2 + 1) : g2) ? p2 : Math.min(p2, g2));
-              if (i2.substr(m2 + 1 + y2, e) === S) {
-                d2.push(i2.substring(z, m2).replace(_2, F)), i2[z = m2 + 1 + y2 + e] !== F && (m2 = i2.indexOf(F, z)), p2 = i2.indexOf(S, z), g2 = i2.indexOf(O, z);
-                break;
-              }
-              y2 = v2(g2);
-              if (i2.substring(m2 + 1 + y2, m2 + 1 + y2 + s2) === O) {
-                if (d2.push(i2.substring(z, m2).replace(_2, F)), b2(m2 + 1 + y2 + s2), p2 = i2.indexOf(S, z), m2 = i2.indexOf(F, z), o2 && (R(), M)) return w();
-                if (A && h2.length >= A) return w(true);
-                break;
-              }
-              u2.push({ type: "Quotes", code: "InvalidQuotes", message: "Trailing quote on quoted field is malformed", row: h2.length, index: z }), m2++;
-            }
-          }
-          else if (x && 0 === d2.length && i2.substring(z, z + a2) === x) {
-            if (-1 === g2) return w();
-            z = g2 + s2, g2 = i2.indexOf(O, z), p2 = i2.indexOf(S, z);
-          } else if (-1 !== p2 && (p2 < g2 || -1 === g2)) d2.push(i2.substring(z, p2)), z = p2 + e, p2 = i2.indexOf(S, z);
-          else {
-            if (-1 === g2) break;
-            if (d2.push(i2.substring(z, g2)), b2(g2 + s2), o2 && (R(), M)) return w();
-            if (A && h2.length >= A) return w(true);
-          }
-          return E2();
-          function k(e2) {
-            h2.push(e2), f2 = z;
-          }
-          function v2(e2) {
-            var t2 = 0;
-            return t2 = -1 !== e2 && (e2 = i2.substring(m2 + 1, e2)) && "" === e2.trim() ? e2.length : t2;
-          }
-          function E2(e2) {
-            return r3 || (void 0 === e2 && (e2 = i2.substring(z)), d2.push(e2), z = n2, k(d2), o2 && R()), w();
-          }
-          function b2(e2) {
-            z = e2, k(d2), d2 = [], g2 = i2.indexOf(O, z);
-          }
-          function w(e2) {
-            if (C.header && !t && h2.length && !L) {
-              var s3 = h2[0], a3 = /* @__PURE__ */ Object.create(null), o3 = new Set(s3);
-              let n3 = false;
-              for (let r4 = 0; r4 < s3.length; r4++) {
-                let i3 = s3[r4];
-                if (a3[i3 = U(C.transformHeader) ? C.transformHeader(i3, r4) : i3]) {
-                  let e3, t2 = a3[i3];
-                  for (; e3 = i3 + "_" + t2, t2++, o3.has(e3); ) ;
-                  o3.add(e3), s3[r4] = e3, a3[i3]++, n3 = true, (D = null === D ? {} : D)[e3] = i3;
-                } else a3[i3] = 1, s3[r4] = i3;
-                o3.add(i3);
-              }
-              n3 && console.warn("Duplicate headers found and renamed."), L = true;
-            }
-            return { data: h2, errors: u2, meta: { delimiter: S, linebreak: O, aborted: M, truncated: !!e2, cursor: f2 + (t || 0), renamedHeaders: D } };
-          }
-          function R() {
-            I(w()), h2 = [], u2 = [];
-          }
-        }, this.abort = function() {
-          M = true;
-        }, this.getCharIndex = function() {
-          return z;
-        };
-      }
-      function g(e) {
-        var t = e.data, i2 = o[t.workerId], r3 = false;
-        if (t.error) i2.userError(t.error, t.file);
-        else if (t.results && t.results.data) {
-          var n2 = { abort: function() {
-            r3 = true, _(t.workerId, { data: [], errors: [], meta: { aborted: true } });
-          }, pause: m, resume: m };
-          if (U(i2.userStep)) {
-            for (var s2 = 0; s2 < t.results.data.length && (i2.userStep({ data: t.results.data[s2], errors: t.results.errors, meta: t.results.meta }, n2), !r3); s2++) ;
-            delete t.results;
-          } else U(i2.userChunk) && (i2.userChunk(t.results, n2, t.file), delete t.results);
-        }
-        t.finished && !r3 && _(t.workerId, t.results);
-      }
-      function _(e, t) {
-        var i2 = o[e];
-        U(i2.userComplete) && i2.userComplete(t), i2.terminate(), delete o[e];
-      }
-      function m() {
-        throw new Error("Not implemented.");
-      }
-      function b(e) {
-        if ("object" != typeof e || null === e) return e;
-        var t, i2 = Array.isArray(e) ? [] : {};
-        for (t in e) i2[t] = b(e[t]);
-        return i2;
-      }
-      function y(e, t) {
-        return function() {
-          e.apply(t, arguments);
-        };
-      }
-      function U(e) {
-        return "function" == typeof e;
-      }
-      return v.parse = function(e, t) {
-        var i2 = (t = t || {}).dynamicTyping || false;
-        U(i2) && (t.dynamicTypingFunction = i2, i2 = {});
-        if (t.dynamicTyping = i2, t.transform = !!U(t.transform) && t.transform, !t.worker || !v.WORKERS_SUPPORTED) return i2 = null, v.NODE_STREAM_INPUT, "string" == typeof e ? (e = ((e2) => 65279 !== e2.charCodeAt(0) ? e2 : e2.slice(1))(e), i2 = new (t.download ? f : c)(t)) : true === e.readable && U(e.read) && U(e.on) ? i2 = new p(t) : (n.File && e instanceof File || e instanceof Object) && (i2 = new l(t)), i2.stream(e);
-        (i2 = (() => {
-          var e2;
-          return !!v.WORKERS_SUPPORTED && (e2 = (() => {
-            var e3 = n.URL || n.webkitURL || null, t2 = r2.toString();
-            return v.BLOB_URL || (v.BLOB_URL = e3.createObjectURL(new Blob(["var global = (function() { if (typeof self !== 'undefined') { return self; } if (typeof window !== 'undefined') { return window; } if (typeof global !== 'undefined') { return global; } return {}; })(); global.IS_PAPA_WORKER=true; ", "(", t2, ")();"], { type: "text/javascript" })));
-          })(), (e2 = new n.Worker(e2)).onmessage = g, e2.id = h++, o[e2.id] = e2);
-        })()).userStep = t.step, i2.userChunk = t.chunk, i2.userComplete = t.complete, i2.userError = t.error, t.step = U(t.step), t.chunk = U(t.chunk), t.complete = U(t.complete), t.error = U(t.error), delete t.worker, i2.postMessage({ input: e, config: t, workerId: i2.id });
-      }, v.unparse = function(e, t) {
-        var n2 = false, _2 = true, m2 = ",", y2 = "\r\n", s2 = '"', a2 = s2 + s2, i2 = false, r3 = null, o2 = false, h2 = ((() => {
-          if ("object" == typeof t) {
-            if ("string" != typeof t.delimiter || v.BAD_DELIMITERS.filter(function(e2) {
-              return -1 !== t.delimiter.indexOf(e2);
-            }).length || (m2 = t.delimiter), "boolean" != typeof t.quotes && "function" != typeof t.quotes && !Array.isArray(t.quotes) || (n2 = t.quotes), "boolean" != typeof t.skipEmptyLines && "string" != typeof t.skipEmptyLines || (i2 = t.skipEmptyLines), "string" == typeof t.newline && (y2 = t.newline), "string" == typeof t.quoteChar && (s2 = t.quoteChar), "boolean" == typeof t.header && (_2 = t.header), Array.isArray(t.columns)) {
-              if (0 === t.columns.length) throw new Error("Option columns is empty");
-              r3 = t.columns;
-            }
-            void 0 !== t.escapeChar && (a2 = t.escapeChar + s2), t.escapeFormulae instanceof RegExp ? o2 = t.escapeFormulae : "boolean" == typeof t.escapeFormulae && t.escapeFormulae && (o2 = /^[=+\-@\t\r].*$/);
-          }
-        })(), new RegExp(P(s2), "g"));
-        "string" == typeof e && (e = JSON.parse(e));
-        if (Array.isArray(e)) {
-          if (!e.length || Array.isArray(e[0])) return u2(null, e, i2);
-          if ("object" == typeof e[0]) return u2(r3 || Object.keys(e[0]), e, i2);
-        } else if ("object" == typeof e) return "string" == typeof e.data && (e.data = JSON.parse(e.data)), Array.isArray(e.data) && (e.fields || (e.fields = e.meta && e.meta.fields || r3), e.fields || (e.fields = Array.isArray(e.data[0]) ? e.fields : "object" == typeof e.data[0] ? Object.keys(e.data[0]) : []), Array.isArray(e.data[0]) || "object" == typeof e.data[0] || (e.data = [e.data])), u2(e.fields || [], e.data || [], i2);
-        throw new Error("Unable to serialize unrecognized input");
-        function u2(e2, t2, i3) {
-          var r4 = "", n3 = ("string" == typeof e2 && (e2 = JSON.parse(e2)), "string" == typeof t2 && (t2 = JSON.parse(t2)), Array.isArray(e2) && 0 < e2.length), s3 = !Array.isArray(t2[0]);
-          if (n3 && _2) {
-            for (var a3 = 0; a3 < e2.length; a3++) 0 < a3 && (r4 += m2), r4 += k(e2[a3], a3);
-            0 < t2.length && (r4 += y2);
-          }
-          for (var o3 = 0; o3 < t2.length; o3++) {
-            var h3 = (n3 ? e2 : t2[o3]).length, u3 = false, d2 = n3 ? 0 === Object.keys(t2[o3]).length : 0 === t2[o3].length;
-            if (i3 && !n3 && (u3 = "greedy" === i3 ? "" === t2[o3].join("").trim() : 1 === t2[o3].length && 0 === t2[o3][0].length), "greedy" === i3 && n3) {
-              for (var f2 = [], l2 = 0; l2 < h3; l2++) {
-                var c2 = s3 ? e2[l2] : l2;
-                f2.push(t2[o3][c2]);
-              }
-              u3 = "" === f2.join("").trim();
-            }
-            if (!u3) {
-              for (var p2 = 0; p2 < h3; p2++) {
-                0 < p2 && !d2 && (r4 += m2);
-                var g2 = n3 && s3 ? e2[p2] : p2;
-                r4 += k(t2[o3][g2], p2);
-              }
-              o3 < t2.length - 1 && (!i3 || 0 < h3 && !d2) && (r4 += y2);
-            }
-          }
-          return r4;
-        }
-        function k(e2, t2) {
-          var i3, r4;
-          return null == e2 ? "" : e2.constructor === Date ? JSON.stringify(e2).slice(1, 25) : (r4 = false, o2 && "string" == typeof e2 && o2.test(e2) && (e2 = "'" + e2, r4 = true), i3 = e2.toString().replace(h2, a2), (r4 = r4 || true === n2 || "function" == typeof n2 && n2(e2, t2) || Array.isArray(n2) && n2[t2] || ((e3, t3) => {
-            for (var i4 = 0; i4 < t3.length; i4++) if (-1 < e3.indexOf(t3[i4])) return true;
-            return false;
-          })(i3, v.BAD_DELIMITERS) || -1 < i3.indexOf(m2) || " " === i3.charAt(0) || " " === i3.charAt(i3.length - 1)) ? s2 + i3 + s2 : i3);
-        }
-      }, v.RECORD_SEP = String.fromCharCode(30), v.UNIT_SEP = String.fromCharCode(31), v.BYTE_ORDER_MARK = "\uFEFF", v.BAD_DELIMITERS = ["\r", "\n", '"', v.BYTE_ORDER_MARK], v.WORKERS_SUPPORTED = !s && !!n.Worker, v.NODE_STREAM_INPUT = 1, v.LocalChunkSize = 10485760, v.RemoteChunkSize = 5242880, v.DefaultDelimiter = ",", v.Parser = E, v.ParserHandle = i, v.NetworkStreamer = f, v.FileStreamer = l, v.StringStreamer = c, v.ReadableStreamStreamer = p, n.jQuery && ((d = n.jQuery).fn.parse = function(o2) {
-        var i2 = o2.config || {}, h2 = [];
-        return this.each(function(e2) {
-          if (!("INPUT" === d(this).prop("tagName").toUpperCase() && "file" === d(this).attr("type").toLowerCase() && n.FileReader) || !this.files || 0 === this.files.length) return true;
-          for (var t = 0; t < this.files.length; t++) h2.push({ file: this.files[t], inputElem: this, instanceConfig: d.extend({}, i2) });
-        }), e(), this;
-        function e() {
-          if (0 === h2.length) U(o2.complete) && o2.complete();
-          else {
-            var e2, t, i3, r3, n2 = h2[0];
-            if (U(o2.before)) {
-              var s2 = o2.before(n2.file, n2.inputElem);
-              if ("object" == typeof s2) {
-                if ("abort" === s2.action) return e2 = "AbortError", t = n2.file, i3 = n2.inputElem, r3 = s2.reason, void (U(o2.error) && o2.error({ name: e2 }, t, i3, r3));
-                if ("skip" === s2.action) return void u2();
-                "object" == typeof s2.config && (n2.instanceConfig = d.extend(n2.instanceConfig, s2.config));
-              } else if ("skip" === s2) return void u2();
-            }
-            var a2 = n2.instanceConfig.complete;
-            n2.instanceConfig.complete = function(e3) {
-              U(a2) && a2(e3, n2.file, n2.inputElem), u2();
-            }, v.parse(n2.file, n2.instanceConfig);
-          }
-        }
-        function u2() {
-          h2.splice(0, 1), e();
-        }
-      }), a && (n.onmessage = function(e) {
-        e = e.data;
-        void 0 === v.WORKER_ID && e && (v.WORKER_ID = e.workerId);
-        "string" == typeof e.input ? n.postMessage({ workerId: v.WORKER_ID, results: v.parse(e.input, e.config), finished: true }) : (n.File && e.input instanceof File || e.input instanceof Object) && (e = v.parse(e.input, e.config)) && n.postMessage({ workerId: v.WORKER_ID, results: e, finished: true });
-      }), (f.prototype = Object.create(u.prototype)).constructor = f, (l.prototype = Object.create(u.prototype)).constructor = l, (c.prototype = Object.create(c.prototype)).constructor = c, (p.prototype = Object.create(u.prototype)).constructor = p, v;
-    });
-  })(papaparse_min$1);
-  return papaparse_min$1.exports;
-}
-var papaparse_minExports = requirePapaparse_min();
+const STL_TEXT_MIN_FACET_BYTES = 86;
 class TextReader extends Common {
   /**
    * Construct the class.
@@ -18614,200 +22194,117 @@ class TextReader extends Common {
    * @param {File} file The file to read.
    * @returns {Promise<SceneNode>} A promise that resolves to the scene node.
    */
-  read(file) {
-    return new Promise((resolve, reject) => {
-      const { size } = file;
-      let rowCount = 0;
-      let byteCount = 0;
-      const onProgress = this.getProgressCallback();
-      let px = 0;
-      let py = 0;
-      let pz = 0;
-      const normal = [0, 0, 0];
-      let { points, normals, indices } = Common.allocateArrays(1024 * 1024);
-      let indexCount = 0;
-      let pointCount = 0;
-      let normalCount = 0;
-      let solidCount = 0;
-      let facetCount = 0;
-      let loopCount = 0;
-      const scene = new Group();
-      const innerStep = (results, parser) => {
-        ++rowCount;
-        if (!results) {
-          throw new Error(`Row ${rowCount} has no data`);
-        }
-        if (results.errors.length > 0) {
-          throw new Error(`Error when parsing row ${rowCount}: ${results.errors[0].message}`);
-        }
-        const { data: lines } = results;
-        if (false === Array.isArray(lines)) {
-          throw new Error(`Row ${rowCount} is not an array`);
-        }
-        let line2 = lines[0];
-        if ("string" === typeof line2) {
-          byteCount += line2.length;
-          line2 = line2.trimStart();
-        } else {
-          throw new Error(`Row ${rowCount} array does not contain one string`);
-        }
-        if (false === onProgress(byteCount, size)) {
-          parser.abort();
-          reject(new Cancelled("File reading was cancelled by the progress callback"));
-          return;
-        }
-        if (line2.length <= 0) {
-          return;
-        }
-        const parts = line2.trim().split(/\s+/);
-        if (parts.length <= 0) {
-          return;
-        }
-        switch (parts[0].toLowerCase()) {
-          case "solid": {
-            ++solidCount;
-            if (1 !== solidCount) {
-              throw new Error(`Keyword 'solid' on line ${rowCount} not balanced with 'endsolid'`);
-            }
-            break;
+  async read(file) {
+    const { size } = file;
+    const onProgress = this.getProgressCallback();
+    let px = 0;
+    let py = 0;
+    let pz = 0;
+    let points = Common.allocatePoints(
+      Math.ceil(size / STL_TEXT_MIN_FACET_BYTES)
+    );
+    let pointCount = 0;
+    let solidCount = 0;
+    let facetCount = 0;
+    let loopCount = 0;
+    let foundSolid = false;
+    const scene = new Group();
+    const onLine = (text, lineNumber) => {
+      const line2 = text.trim();
+      if (line2.length <= 0) {
+        return;
+      }
+      const parts = line2.split(/\s+/);
+      switch (parts[0].toLowerCase()) {
+        case "solid": {
+          ++solidCount;
+          foundSolid = true;
+          if (1 !== solidCount) {
+            throw new Error(`Keyword 'solid' on line ${lineNumber} not balanced with 'endsolid'`);
           }
-          case "facet": {
-            if (5 !== parts.length || "normal" !== parts[1].toLowerCase()) {
-              throw new Error(`Invalid facet on line ${rowCount}: ${line2}`);
-            }
-            ++facetCount;
-            if (1 !== facetCount) {
-              throw new Error(`Keyword 'facet' on line ${rowCount} not balanced with 'endfacet'`);
-            }
-            normal[0] = parseFloat(parts[2]);
-            normal[1] = parseFloat(parts[3]);
-            normal[2] = parseFloat(parts[4]);
-            break;
-          }
-          case "outer": {
-            if ("loop" !== parts[1].toLowerCase()) {
-              throw new Error(`Keyword 'outer' on line ${rowCount} not followed by 'loop'`);
-            }
-            ++loopCount;
-            if (1 !== loopCount) {
-              throw new Error(`Keyword 'outer' on line ${rowCount} not balanced with 'endloop'`);
-            }
-            break;
-          }
-          case "vertex": {
-            if (4 !== parts.length) {
-              throw new Error(`Invalid vertex on line ${rowCount}: ${line2}`);
-            }
-            if (1 !== solidCount) {
-              throw new Error(`Keyword 'vertex' on line ${rowCount} not inside a 'solid'`);
-            }
-            if (1 !== facetCount) {
-              throw new Error(`Keyword 'vertex' on line ${rowCount} not inside a 'facet'`);
-            }
-            if (1 !== loopCount) {
-              throw new Error(`Keyword 'vertex' on line ${rowCount} not inside a 'loop'`);
-            }
-            px = parseFloat(parts[1]);
-            py = parseFloat(parts[2]);
-            pz = parseFloat(parts[3]);
-            points[pointCount++] = px;
-            points[pointCount++] = py;
-            points[pointCount++] = pz;
-            indices[indexCount] = indexCount++;
-            break;
-          }
-          case "endloop": {
-            --loopCount;
-            if (0 !== loopCount) {
-              throw new Error(`Keyword 'endloop' on line ${rowCount} not balanced with 'outer'`);
-            }
-            if (0 === normal[0] && 0 === normal[1] && 0 === normal[2]) {
-              this.setNormalFromCrossProduct(normal, points, pointCount);
-            }
-            normalize$2(normal, normal);
-            normals[normalCount++] = normal[0];
-            normals[normalCount++] = normal[1];
-            normals[normalCount++] = normal[2];
-            normals[normalCount++] = normal[0];
-            normals[normalCount++] = normal[1];
-            normals[normalCount++] = normal[2];
-            normals[normalCount++] = normal[0];
-            normals[normalCount++] = normal[1];
-            normals[normalCount++] = normal[2];
-            break;
-          }
-          case "endfacet": {
-            --facetCount;
-            if (0 !== facetCount) {
-              throw new Error(`Keyword 'endfacet' on line ${rowCount} not balanced with 'facet'`);
-            }
-            if (indexCount > indices.length) {
-              throw new Error(`Index count ${indexCount} exceeds array length ${indices.length}`);
-            }
-            if (indexCount === indices.length) {
-              scene.addChild(this.buildScene(
-                points,
-                normals,
-                indices,
-                pointCount,
-                normalCount,
-                indexCount
-              ));
-              const newArrays = Common.allocateArrays(1024 * 1024);
-              points = newArrays.points;
-              normals = newArrays.normals;
-              indices = newArrays.indices;
-              pointCount = normalCount = indexCount = 0;
-            }
-            break;
-          }
-          case "endsolid": {
-            --solidCount;
-            if (0 !== solidCount) {
-              throw new Error(`Keyword 'endsolid' on line ${rowCount} not balanced with 'solid'`);
-            }
-            break;
-          }
+          break;
         }
-      };
-      const step = (results, parser) => {
-        try {
-          innerStep(results, parser);
-        } catch (error) {
-          parser.abort();
-          reject(
-            error instanceof Error ? error : new Error(String(error))
-          );
+        case "facet": {
+          if (5 !== parts.length || "normal" !== parts[1].toLowerCase()) {
+            throw new Error(`Invalid facet on line ${lineNumber}: ${line2}`);
+          }
+          ++facetCount;
+          if (1 !== facetCount) {
+            throw new Error(`Keyword 'facet' on line ${lineNumber} not balanced with 'endfacet'`);
+          }
+          break;
         }
-      };
-      const complete = () => {
-        scene.addChild(this.buildScene(
-          points,
-          normals,
-          indices,
-          pointCount,
-          normalCount,
-          indexCount
-        ));
-        if (false === onProgress(size, size)) {
-          reject(new Cancelled("File reading was cancelled by the progress callback"));
-          return;
+        case "outer": {
+          if (parts.length < 2 || "loop" !== parts[1].toLowerCase()) {
+            throw new Error(`Keyword 'outer' on line ${lineNumber} not followed by 'loop'`);
+          }
+          ++loopCount;
+          if (1 !== loopCount) {
+            throw new Error(`Keyword 'outer' on line ${lineNumber} not balanced with 'endloop'`);
+          }
+          break;
         }
-        resolve(scene);
-      };
-      const delimiter2 = ";";
-      papaparse_minExports.parse(file, {
-        chunkSize: 1024 * 1024,
-        // 1 MB.
-        delimiter: delimiter2,
-        fastMode: true,
-        skipEmptyLines: true,
-        step,
-        complete,
-        // TODO: Figure out how to move a progress bar when using a worker.
-        worker: false
-      });
-    });
+        case "vertex": {
+          if (4 !== parts.length) {
+            throw new Error(`Invalid vertex on line ${lineNumber}: ${line2}`);
+          }
+          if (1 !== solidCount) {
+            throw new Error(`Keyword 'vertex' on line ${lineNumber} not inside a 'solid'`);
+          }
+          if (1 !== facetCount) {
+            throw new Error(`Keyword 'vertex' on line ${lineNumber} not inside a 'facet'`);
+          }
+          if (1 !== loopCount) {
+            throw new Error(`Keyword 'vertex' on line ${lineNumber} not inside a 'loop'`);
+          }
+          px = parseFloat(parts[1]);
+          py = parseFloat(parts[2]);
+          pz = parseFloat(parts[3]);
+          points[pointCount++] = px;
+          points[pointCount++] = py;
+          points[pointCount++] = pz;
+          break;
+        }
+        case "endloop": {
+          --loopCount;
+          if (0 !== loopCount) {
+            throw new Error(`Keyword 'endloop' on line ${lineNumber} not balanced with 'outer'`);
+          }
+          break;
+        }
+        case "endfacet": {
+          --facetCount;
+          if (0 !== facetCount) {
+            throw new Error(`Keyword 'endfacet' on line ${lineNumber} not balanced with 'facet'`);
+          }
+          if (pointCount > points.length) {
+            throw new Error(`Point count ${pointCount} exceeds array length ${points.length}`);
+          }
+          if (pointCount === points.length) {
+            scene.addChild(this.buildScene(points, pointCount));
+            points = Common.allocatePoints(STL_MAX_TRIANGLES_PER_GEOMETRY);
+            pointCount = 0;
+          }
+          break;
+        }
+        case "endsolid": {
+          --solidCount;
+          if (0 !== solidCount) {
+            throw new Error(`Keyword 'endsolid' on line ${lineNumber} not balanced with 'solid'`);
+          }
+          break;
+        }
+      }
+    };
+    await readLines(file, onLine, onProgress);
+    if (false === foundSolid) {
+      throw new Error("Text STL file has no 'solid' keyword");
+    }
+    scene.addChild(this.buildScene(points, pointCount));
+    if (false === onProgress(size, size)) {
+      throw new Cancelled("File reading was cancelled by the progress callback");
+    }
+    return scene;
   }
 }
 class STL extends Common {
@@ -18831,43 +22328,24 @@ class STL extends Common {
    * @param {File} file The file to check.
    * @returns {Promise<boolean>} A promise that resolves to true if the file is binary, false if it is ASCII.
    */
-  isBinary(file) {
-    return new Promise((resolve, reject) => {
-      const reader = new FileReader();
-      reader.onload = () => {
-        const view = new DataView(reader.result);
-        const numTriangles = view.getUint32(0, true);
-        resolve(file.size === 84 + numTriangles * 50);
-      };
-      reader.onerror = () => {
-        reject(new Error(`Error reading the file: ${reader.error}`));
-      };
-      reader.readAsArrayBuffer(file.slice(80, 84));
-    });
+  async isBinary(file) {
+    if (file.size < 84) {
+      return false;
+    }
+    const view = new DataView(await readBytes(file, 80, 84));
+    const numTriangles = view.getUint32(0, true);
+    return file.size === 84 + numTriangles * 50;
   }
   /**
    * Read the file and return a promise that resolves to the scene node.
    * @param {File} file The file to read.
    * @returns {Promise<SceneNode>} A promise that resolves to the scene node.
    */
-  read(file) {
-    return new Promise((resolve, reject) => {
-      this.isBinary(file).then((binary) => {
-        if (true === binary) {
-          const reader = new BinaryReader();
-          reader.progress = this.progress;
-          return reader.read(file).then(resolve).catch(reject);
-        } else {
-          const reader = new TextReader();
-          reader.progress = this.progress;
-          return reader.read(file).then(resolve).catch(reject);
-        }
-      }).catch((error) => {
-        reject(
-          error instanceof Error || error instanceof Cancelled ? error : new Error(String(error))
-        );
-      });
-    });
+  async read(file) {
+    const binary = await this.isBinary(file);
+    const reader = true === binary ? new BinaryReader() : new TextReader();
+    reader.progress = this.progress;
+    return await reader.read(file);
   }
 }
 const factory = () => {
@@ -19005,7 +22483,7 @@ class Perspective extends Projection {
     if ("number" !== typeof far) {
       throw new Error(`Invalid far distance: ${far}`);
     }
-    if (fov <= 0) {
+    if (fov <= 0 || fov >= 180) {
       throw new Error(`Invalid field-of-view: ${fov}`);
     }
     if (aspect <= 0) {
@@ -19047,7 +22525,7 @@ class Perspective extends Projection {
       throw new Error(`Invalid distances when making perspective projection matrix, near: ${near}, far: ${far}`);
     }
     const answer = [...IDENTITY_MATRIX];
-    perspective(answer, fov, aspect, near, far);
+    perspectiveZO(answer, fov * DEG_TO_RAD, aspect, near, far);
     return answer;
   }
   /**
@@ -19079,19 +22557,23 @@ class Perspective extends Projection {
     this.far = far;
   }
   /**
-   * Get the field-of-view.
-   * @returns {number} The field-of-view.
+   * Get the vertical field-of-view.
+   * @returns {number} The field-of-view, in degrees.
    */
   get fov() {
     return __privateGet(this, _fov);
   }
   /**
-   * Set the field-of-view.
-   * @param {number} fov - The field-of-view.
+   * Set the vertical field-of-view.
+   * @param {number} fov - The field-of-view, in degrees, more than 0 and
+   * less than 180.
    */
   set fov(fov) {
     if (false === isPositiveFiniteNumber(fov)) {
       throw new Error(`Given field-of-view '${fov}' is not a positive finite number`);
+    }
+    if (fov >= 180) {
+      throw new Error(`Given field-of-view '${fov}' is not less than 180 degrees`);
     }
     __privateSet(this, _fov, fov);
   }
@@ -19179,9 +22661,9 @@ const _Trackball = class _Trackball extends NavBase {
     super();
     __privateAdd(this, _matrix4, null);
     __privateAdd(this, _inverse, null);
-    __privateAdd(this, _mode, "track_ball");
+    __privateAdd(this, _mode2, "track_ball");
     __privateAdd(this, _localUp, null);
-    __privateAdd(this, _state3, makeDefaultTrackballState());
+    __privateAdd(this, _state4, makeDefaultTrackballState());
   }
   /**
    * Get the class name.
@@ -19195,9 +22677,9 @@ const _Trackball = class _Trackball extends NavBase {
    * @returns {IMatrix44} The view matrix.
    */
   calculateMatrix() {
-    const c = __privateGet(this, _state3).center;
-    const d = __privateGet(this, _state3).distance;
-    const r2 = __privateGet(this, _state3).rotation;
+    const c = __privateGet(this, _state4).center;
+    const d = __privateGet(this, _state4).distance;
+    const r2 = __privateGet(this, _state4).rotation;
     const tm = [...IDENTITY_MATRIX];
     translate(tm, IDENTITY_MATRIX, [-c[0], -c[1], -c[2]]);
     const rm = [...IDENTITY_MATRIX];
@@ -19255,14 +22737,14 @@ const _Trackball = class _Trackball extends NavBase {
    * @returns {IRotationMode} The rotation mode.
    */
   get mode() {
-    return __privateGet(this, _mode);
+    return __privateGet(this, _mode2);
   }
   /**
    * Set the rotation mode.
    * @param {IRotationMode} mode - The rotation mode.
    */
   set mode(mode) {
-    __privateSet(this, _mode, mode);
+    __privateSet(this, _mode2, mode);
   }
   /**
    * Get the rotation mode. This is part of the INavigator interface.
@@ -19314,14 +22796,14 @@ const _Trackball = class _Trackball extends NavBase {
    * @returns {IVector3} The center point.
    */
   get center() {
-    return __privateGet(this, _state3).center;
+    return __privateGet(this, _state4).center;
   }
   /**
    * Set the center point.
    * @param {IVector3} c - The center point.
    */
   set center(c) {
-    copy$1(__privateGet(this, _state3).center, c);
+    copy$1(__privateGet(this, _state4).center, c);
     __privateSet(this, _matrix4, null);
   }
   /**
@@ -19329,14 +22811,14 @@ const _Trackball = class _Trackball extends NavBase {
    * @returns {number} The distance.
    */
   get distance() {
-    return __privateGet(this, _state3).distance;
+    return __privateGet(this, _state4).distance;
   }
   /**
    * Set the distance.
    * @param {number} d - The distance.
    */
   set distance(d) {
-    __privateGet(this, _state3).distance = d;
+    __privateGet(this, _state4).distance = d;
     __privateSet(this, _matrix4, null);
   }
   /**
@@ -19344,14 +22826,14 @@ const _Trackball = class _Trackball extends NavBase {
    * @returns {IVector4} The rotation.
    */
   get rotation() {
-    return __privateGet(this, _state3).rotation;
+    return __privateGet(this, _state4).rotation;
   }
   /**
    * Set the rotation.
    * @param {IVector4} r - The rotation.
    */
   set rotation(r2) {
-    copy(__privateGet(this, _state3).rotation, r2);
+    copy(__privateGet(this, _state4).rotation, r2);
     __privateSet(this, _matrix4, null);
     __privateSet(this, _localUp, null);
   }
@@ -19428,7 +22910,7 @@ const _Trackball = class _Trackball extends NavBase {
    * Reset the navigator to its default state.
    */
   reset() {
-    __privateSet(this, _state3, makeDefaultTrackballState());
+    __privateSet(this, _state4, makeDefaultTrackballState());
     __privateSet(this, _matrix4, null);
   }
   /**
@@ -19442,7 +22924,7 @@ const _Trackball = class _Trackball extends NavBase {
    * @returns {INavigationState} The internal state.
    */
   getInternalState() {
-    const state = __privateGet(this, _state3);
+    const state = __privateGet(this, _state4);
     const result = {
       center: [...state.center],
       distance: state.distance,
@@ -19722,9 +23204,9 @@ const _Trackball = class _Trackball extends NavBase {
 };
 _matrix4 = new WeakMap();
 _inverse = new WeakMap();
-_mode = new WeakMap();
+_mode2 = new WeakMap();
 _localUp = new WeakMap();
-_state3 = new WeakMap();
+_state4 = new WeakMap();
 _Trackball.rotateVector = (rm, v) => {
   const answer = [0, 0, 0];
   transformMat4$1(answer, v, rm);
@@ -20267,6 +23749,266 @@ function makeInputToCommandMap() {
     makeTuple("view_sphere_reset", "key_down", [], [sp])
   ]);
 }
+const getTimeStatistics = (values2) => {
+  const count = values2.length;
+  if (0 === count) {
+    return null;
+  }
+  const sorted = [...values2].sort((a, b) => a - b);
+  const middle = Math.floor(count / 2);
+  const median = 0 === count % 2 ? (sorted[middle - 1] + sorted[middle]) / 2 : sorted[middle];
+  let sum = 0;
+  for (const value of sorted) {
+    sum += value;
+  }
+  return {
+    average: sum / count,
+    median,
+    min: sorted[0],
+    max: sorted[count - 1],
+    count
+  };
+};
+class FrameRecorder {
+  constructor() {
+    __privateAdd(this, _firstStart, null);
+    __privateAdd(this, _lastStart, null);
+    __privateAdd(this, _interval, []);
+    __privateAdd(this, _update, []);
+    __privateAdd(this, _cull, []);
+    __privateAdd(this, _draw, []);
+    __privateAdd(this, _cpu, []);
+    __privateAdd(this, _gpu, []);
+    __privateAdd(this, _gpuMethod, null);
+  }
+  /**
+   * Add the CPU times of a frame.
+   * @param {IFrameCpuTimes} times - The times.
+   */
+  addFrame({ start, update, cull, draw }) {
+    if (null !== __privateGet(this, _lastStart)) {
+      __privateGet(this, _interval).push(start - __privateGet(this, _lastStart));
+    }
+    __privateGet(this, _firstStart) ?? __privateSet(this, _firstStart, start);
+    __privateSet(this, _lastStart, start);
+    __privateGet(this, _update).push(update);
+    __privateGet(this, _cull).push(cull);
+    __privateGet(this, _draw).push(draw);
+    __privateGet(this, _cpu).push(update + cull + draw);
+  }
+  /**
+   * Add the GPU time of a frame. It arrives later than the CPU times.
+   * @param {number} value - How long the GPU took, in milliseconds.
+   * @param {IGpuTimeMethod} method - How the time was measured.
+   */
+  addGpu(value, method) {
+    if (method !== __privateGet(this, _gpuMethod)) {
+      __privateSet(this, _gpu, []);
+      __privateSet(this, _gpuMethod, method);
+    }
+    __privateGet(this, _gpu).push(value);
+  }
+  /**
+   * Get how many frames were added.
+   * @returns {number} The number of frames.
+   */
+  get frames() {
+    return __privateGet(this, _cpu).length;
+  }
+  /**
+   * Get how many GPU times were added.
+   * @returns {number} The number of GPU times.
+   */
+  get gpuTimes() {
+    return __privateGet(this, _gpu).length;
+  }
+  /**
+   * Get the time from the start of the first frame to the start of the last.
+   * @returns {number} The time, in milliseconds.
+   */
+  get duration() {
+    return (__privateGet(this, _lastStart) ?? 0) - (__privateGet(this, _firstStart) ?? 0);
+  }
+  /**
+   * Get the measurement.
+   * @param {number} warmUp - How many frames were rendered first without
+   * being measured.
+   * @returns {IFrameMeasurement} The measurement.
+   */
+  getMeasurement(warmUp) {
+    const interval = getTimeStatistics(__privateGet(this, _interval));
+    return {
+      frames: this.frames,
+      warmUp,
+      duration: this.duration,
+      interval,
+      rate: interval && interval.average > 0 ? 1e3 / interval.average : null,
+      update: getTimeStatistics(__privateGet(this, _update)),
+      cull: getTimeStatistics(__privateGet(this, _cull)),
+      draw: getTimeStatistics(__privateGet(this, _draw)),
+      cpu: getTimeStatistics(__privateGet(this, _cpu)),
+      gpu: getTimeStatistics(__privateGet(this, _gpu)),
+      gpuMethod: __privateGet(this, _gpuMethod)
+    };
+  }
+}
+_firstStart = new WeakMap();
+_lastStart = new WeakMap();
+_interval = new WeakMap();
+_update = new WeakMap();
+_cull = new WeakMap();
+_draw = new WeakMap();
+_cpu = new WeakMap();
+_gpu = new WeakMap();
+_gpuMethod = new WeakMap();
+class Samples {
+  constructor() {
+    __privateAdd(this, _samples, []);
+  }
+  /**
+   * Add a sample.
+   * @param {number} time - When it was measured.
+   * @param {number} value - The measured time.
+   */
+  add(time, value) {
+    __privateGet(this, _samples).push({ time, value });
+  }
+  /**
+   * Remove the samples measured before the given time.
+   * @param {number} oldest - The time of the oldest sample to keep.
+   */
+  removeBefore(oldest) {
+    const samples = __privateGet(this, _samples);
+    let i = 0;
+    while (i < samples.length && samples[i].time < oldest) {
+      ++i;
+    }
+    if (i > 0) {
+      samples.splice(0, i);
+    }
+  }
+  /**
+   * Remove all the samples.
+   */
+  clear() {
+    __privateSet(this, _samples, []);
+  }
+  /**
+   * Summarize the samples.
+   * @returns {ITimeSummary | null} The summary, or null if there are none.
+   */
+  get summary() {
+    const samples = __privateGet(this, _samples);
+    const count = samples.length;
+    if (0 === count) {
+      return null;
+    }
+    let sum = 0;
+    let min = Infinity;
+    let max = -Infinity;
+    for (const { value } of samples) {
+      sum += value;
+      min = Math.min(min, value);
+      max = Math.max(max, value);
+    }
+    return { average: sum / count, min, max, count };
+  }
+}
+_samples = new WeakMap();
+class FrameTimes {
+  /**
+   * Construct the class.
+   * @param {object} [input] - The input.
+   * @param {number} [input.window] - How long to keep the times, in milliseconds.
+   * @param {number} [input.maxInterval] - The longest time between the starts
+   * of two frames that still counts toward the frame rate, in milliseconds.
+   * @class
+   */
+  constructor(input) {
+    __privateAdd(this, _window);
+    __privateAdd(this, _maxInterval);
+    __privateAdd(this, _lastStart2, null);
+    __privateAdd(this, _gpuMethod2, null);
+    __privateAdd(this, _update2, new Samples());
+    __privateAdd(this, _cull2, new Samples());
+    __privateAdd(this, _draw2, new Samples());
+    __privateAdd(this, _cpu2, new Samples());
+    __privateAdd(this, _gpu2, new Samples());
+    __privateAdd(this, _interval2, new Samples());
+    __privateSet(this, _window, (input == null ? void 0 : input.window) ?? 1e3);
+    __privateSet(this, _maxInterval, (input == null ? void 0 : input.maxInterval) ?? 250);
+  }
+  /**
+   * Add the CPU times of a frame.
+   * @param {IFrameCpuTimes} times - The times.
+   */
+  addFrame({ start, update, cull, draw }) {
+    const last = __privateGet(this, _lastStart2);
+    if (null !== last && start - last <= __privateGet(this, _maxInterval)) {
+      __privateGet(this, _interval2).add(start, start - last);
+    }
+    __privateSet(this, _lastStart2, start);
+    __privateGet(this, _update2).add(start, update);
+    __privateGet(this, _cull2).add(start, cull);
+    __privateGet(this, _draw2).add(start, draw);
+    __privateGet(this, _cpu2).add(start, update + cull + draw);
+    this.removeOld(start);
+  }
+  /**
+   * Add the GPU time of a frame. It arrives later than the CPU times.
+   * @param {number} start - When the frame started.
+   * @param {number} value - How long the GPU took, in milliseconds.
+   * @param {IGpuTimeMethod} method - How the time was measured.
+   */
+  addGpu(start, value, method) {
+    if (method !== __privateGet(this, _gpuMethod2)) {
+      __privateGet(this, _gpu2).clear();
+      __privateSet(this, _gpuMethod2, method);
+    }
+    __privateGet(this, _gpu2).add(start, value);
+    this.removeOld(__privateGet(this, _lastStart2) ?? start);
+  }
+  /**
+   * Remove the times that are too old to keep.
+   * @param {number} now - The current time.
+   */
+  removeOld(now) {
+    const oldest = now - __privateGet(this, _window);
+    __privateGet(this, _update2).removeBefore(oldest);
+    __privateGet(this, _cull2).removeBefore(oldest);
+    __privateGet(this, _draw2).removeBefore(oldest);
+    __privateGet(this, _cpu2).removeBefore(oldest);
+    __privateGet(this, _gpu2).removeBefore(oldest);
+    __privateGet(this, _interval2).removeBefore(oldest);
+  }
+  /**
+   * Get the summary of the recent frames.
+   * @returns {IFrameTimes} The summary.
+   */
+  get summary() {
+    const interval = __privateGet(this, _interval2).summary;
+    return {
+      update: __privateGet(this, _update2).summary,
+      cull: __privateGet(this, _cull2).summary,
+      draw: __privateGet(this, _draw2).summary,
+      cpu: __privateGet(this, _cpu2).summary,
+      gpu: __privateGet(this, _gpu2).summary,
+      gpuMethod: __privateGet(this, _gpuMethod2),
+      interval,
+      rate: interval && interval.average > 0 ? 1e3 / interval.average : null
+    };
+  }
+}
+_window = new WeakMap();
+_maxInterval = new WeakMap();
+_lastStart2 = new WeakMap();
+_gpuMethod2 = new WeakMap();
+_update2 = new WeakMap();
+_cull2 = new WeakMap();
+_draw2 = new WeakMap();
+_cpu2 = new WeakMap();
+_gpu2 = new WeakMap();
+_interval2 = new WeakMap();
 class Surface extends Base$1 {
   /**
    * Construct the class.
@@ -20282,13 +24024,23 @@ class Surface extends Base$1 {
     __privateAdd(this, _scene3, null);
     __privateAdd(this, _projection, new Perspective());
     __privateAdd(this, _handles, { render: 0 });
-    __privateAdd(this, _frame, { count: 0, start: 0 });
+    __privateAdd(this, _frame3, { count: 0, start: 0 });
     __privateAdd(this, _visitors, null);
     __privateAdd(this, _root2, new Root());
     __privateAdd(this, _defaultState2, null);
     __privateAdd(this, _clearColor2, [...Color$1.transparent]);
     __privateAdd(this, _info3, makeRenderGraphInfo());
     __privateAdd(this, _flags2, 0);
+    __privateAdd(this, _frameTimes, new FrameTimes());
+    __privateAdd(this, _renderContinuously, false);
+    __privateAdd(this, _frustumCulling, true);
+    __privateAdd(this, _device7, 0);
+    // The id of the device the context and draw visitor use.
+    __privateAdd(this, _onDeviceRecovered, () => {
+      this.requestRender();
+    });
+    __privateAdd(this, _measurement, null);
+    __privateAdd(this, _recorder, null);
     if (!canvas) {
       throw new Error("Invalid canvas when constructing a surface");
     }
@@ -20310,6 +24062,7 @@ class Surface extends Base$1 {
     __privateSet(this, _defaultState2, state);
     __privateSet(this, _visitors, { update, cull, draw: null });
     this.handleNewDevice();
+    Device.addRecoveredCallback(__privateGet(this, _onDeviceRecovered));
   }
   /**
    * Return the class name.
@@ -20323,6 +24076,10 @@ class Surface extends Base$1 {
    */
   destroy() {
     this.cancelRender();
+    Device.removeRecoveredCallback(__privateGet(this, _onDeviceRecovered));
+    const measurement = __privateGet(this, _measurement);
+    __privateSet(this, _measurement, null);
+    measurement == null ? void 0 : measurement.resolve(measurement.recorder.getMeasurement(measurement.warmUp));
     const observer = __privateGet(this, _observer);
     if (observer) {
       observer.disconnect();
@@ -20331,7 +24088,7 @@ class Surface extends Base$1 {
     __privateSet(this, _context2, null);
     __privateSet(this, _observer, null);
     __privateSet(this, _viewport, { x: 0, y: 0, width: 0, height: 0 });
-    __privateSet(this, _scene3, null);
+    this.scene = null;
     __privateSet(this, _projection, null);
     __privateSet(this, _handles, { render: 0 });
     __privateSet(this, _visitors, null);
@@ -20364,6 +24121,7 @@ class Surface extends Base$1 {
       throw new Error("Invalid visitors object in surface class");
     }
     __privateSet(this, _context2, context);
+    __privateSet(this, _device7, Device.instance.id);
     visitors.draw = draw;
   }
   /**
@@ -20391,7 +24149,7 @@ class Surface extends Base$1 {
     if (width2 <= 0 || height2 <= 0) {
       return;
     }
-    const { maxTextureDimension2D: maxDimension } = Device.instance.device.limits;
+    const maxDimension = Device.valid ? Device.instance.device.limits.maxTextureDimension2D : 8192;
     width2 = Math.max(1, Math.min(width2, maxDimension));
     height2 = Math.max(1, Math.min(height2, maxDimension));
     const canvas = this.canvas;
@@ -20482,6 +24240,7 @@ class Surface extends Base$1 {
    * @param {Node | null} scene - The scene that gets rendered on the surface.
    */
   set scene(scene) {
+    replaceReference(true, __privateGet(this, _scene3), scene);
     __privateSet(this, _scene3, scene);
   }
   /**
@@ -20730,6 +24489,7 @@ class Surface extends Base$1 {
     cv.root = __privateGet(this, _root2);
     cv.defaultState = this.defaultState;
     cv.projMatrix = [...this.projection.matrix];
+    cv.frustum = __privateGet(this, _frustumCulling) ? new ViewFrustum(cv.projMatrix) : null;
     cv.reset();
     scene.accept(cv);
   }
@@ -20744,17 +24504,129 @@ class Surface extends Base$1 {
     if (!root) {
       return;
     }
+    if (Device.valid && __privateGet(this, _device7) !== Device.instance.id) {
+      this.handleNewDevice();
+    }
     const dv = this.drawVisitor;
     dv.clearColor = this.clearColor;
     dv.reset();
-    dv.draw(root);
+    const { start } = __privateGet(this, _frame3);
+    const recorder = __privateGet(this, _recorder);
+    dv.onGpuTime = (time, method) => {
+      __privateGet(this, _frameTimes).addGpu(start, time, method);
+      recorder == null ? void 0 : recorder.addGpu(time, method);
+    };
+    dv.draw(root, __privateGet(this, _frame3).count);
   }
   /**
    * Get the frame information.
    * @returns {IFrameInfo} The frame information.
    */
   get frame() {
-    return { ...__privateGet(this, _frame) };
+    return { ...__privateGet(this, _frame3) };
+  }
+  /**
+   * Get the summary of the times of the recent frames.
+   * @returns {IFrameTimes} The summary.
+   */
+  get frameTimes() {
+    return __privateGet(this, _frameTimes).summary;
+  }
+  /**
+   * See if the nodes out of view are skipped when making the render graph.
+   * @returns {boolean} True if they are skipped.
+   */
+  get frustumCulling() {
+    return __privateGet(this, _frustumCulling);
+  }
+  /**
+   * Set whether the nodes out of view are skipped when making the render
+   * graph. It's on by default. Turning it off is for comparing and
+   * debugging. Request a render to see the change.
+   * @param {boolean} state - True to skip them.
+   */
+  set frustumCulling(state) {
+    __privateSet(this, _frustumCulling, state);
+  }
+  /**
+   * See if we render again as soon as each frame is done.
+   * @returns {boolean} True if we render continuously.
+   */
+  getRenderContinuously() {
+    return __privateGet(this, _renderContinuously);
+  }
+  /**
+   * Set whether we render again as soon as each frame is done. This is for
+   * measuring the frame rate, and for animations.
+   * @param {boolean} state - True to render continuously.
+   */
+  setRenderContinuously(state) {
+    __privateSet(this, _renderContinuously, state);
+    if (state) {
+      this.requestRender();
+    }
+  }
+  /**
+   * Measure the times of some frames. It renders the frames one after
+   * another, the same as rendering continuously, and then stops. The first
+   * frames are rendered without being measured, because they make pipelines
+   * and buffers.
+   * @param {IMeasureOptions} [options] - What to measure.
+   * @returns {Promise<IFrameMeasurement>} The measurement, after the last
+   * frame's GPU time arrives.
+   */
+  measure(options) {
+    const frames = (options == null ? void 0 : options.frames) ?? 300;
+    const warmUp = (options == null ? void 0 : options.warmUp) ?? 10;
+    const maxTime = (options == null ? void 0 : options.maxTime) ?? 1e4;
+    if (!Number.isInteger(frames) || frames < 1) {
+      throw new Error(`The number of frames to measure must be an integer >= 1, not ${frames}`);
+    }
+    if (!Number.isInteger(warmUp) || warmUp < 0) {
+      throw new Error(`The number of warm-up frames must be an integer >= 0, not ${warmUp}`);
+    }
+    if (!(maxTime > 0)) {
+      throw new Error(`The longest time to measure must be > 0, not ${maxTime}`);
+    }
+    if (this.isDestroyed()) {
+      throw new Error("Cannot measure a surface that is destroyed");
+    }
+    if (__privateGet(this, _measurement)) {
+      throw new Error("Already measuring");
+    }
+    return new Promise((resolve) => {
+      __privateSet(this, _measurement, {
+        frames,
+        warmUp,
+        maxTime,
+        resolve,
+        rendered: 0,
+        recorder: new FrameRecorder()
+      });
+      this.requestRender();
+    });
+  }
+  /**
+   * See if we are measuring frames.
+   * @returns {boolean} True if we are measuring.
+   */
+  get measuring() {
+    return null !== __privateGet(this, _measurement);
+  }
+  /**
+   * Finish a measurement when the GPU times of its frames arrive, or after
+   * a second if some never do.
+   * @param {IMeasurementInProgress} measurement - The measurement.
+   */
+  async finishMeasurement(measurement) {
+    const { recorder, warmUp, resolve } = measurement;
+    const giveUp = performance.now() + 1e3;
+    while (recorder.gpuTimes < recorder.frames && performance.now() < giveUp) {
+      await new Promise((done) => {
+        setTimeout(done, 10);
+      });
+    }
+    resolve(recorder.getMeasurement(warmUp));
   }
   /**
    * Cancel any pending render.
@@ -20786,17 +24658,49 @@ class Surface extends Base$1 {
     if (true === this.isDestroyed()) {
       return;
     }
-    __privateSet(this, _frame, {
+    __privateSet(this, _frame3, {
       start: performance.now(),
-      count: __privateGet(this, _frame).count + 1
+      count: __privateGet(this, _frame3).count + 1
     });
     if (KEEP_PERFORMANCE_INFO) {
       resetRenderGraphInfo(__privateGet(this, _info3));
     }
+    const measurement = __privateGet(this, _measurement);
+    if (measurement) {
+      ++measurement.rendered;
+    }
+    __privateSet(this, _recorder, measurement && measurement.rendered > measurement.warmUp ? measurement.recorder : null);
+    const start = __privateGet(this, _frame3).start;
     this.update();
+    const updated = performance.now();
     this.cull();
+    const culled = performance.now();
     this.draw();
-    __privateGet(this, _frame).end = performance.now();
+    const end = performance.now();
+    __privateGet(this, _frame3).end = end;
+    __privateGet(this, _frameTimes).addFrame({
+      start,
+      update: updated - start,
+      cull: culled - updated,
+      draw: end - culled
+    });
+    const recorder = __privateGet(this, _recorder);
+    __privateSet(this, _recorder, null);
+    if (measurement && recorder) {
+      recorder.addFrame({
+        start,
+        update: updated - start,
+        cull: culled - updated,
+        draw: end - culled
+      });
+      if (recorder.frames >= measurement.frames || recorder.duration >= measurement.maxTime) {
+        __privateSet(this, _measurement, null);
+        void this.finishMeasurement(measurement);
+      }
+    }
+    if (__privateGet(this, _renderContinuously) || __privateGet(this, _measurement)) {
+      this.requestRender();
+    }
     if (BUILD_TIME_LOG_LEVEL >= LogLevel.DEBUG) {
       const name = `${this.type} ${this.id}`;
       const rgi = this.cullVisitor.renderGraphInfo;
@@ -20805,14 +24709,15 @@ class Surface extends Base$1 {
         { bins: rgi.numBins },
         { pipelines: rgi.numPipelines },
         { projections: rgi.numProjMatrixGroups },
-        { viewMatrices: rgi.numViewMatrixGroups },
+        { matrices: rgi.numMatrices },
         { states: rgi.numStateGroups },
         { shapes: rgi.numShapes },
+        { culled: rgi.numCulled },
         { triangles: rgi.numTriangles },
         { lines: rgi.numLines }
       ];
-      let message = `${name} rendering frame ${__privateGet(this, _frame).count}`;
-      message += ` in ${(__privateGet(this, _frame).end - __privateGet(this, _frame).start).toFixed(4)} ms`;
+      let message = `${name} rendering frame ${__privateGet(this, _frame3).count}`;
+      message += ` in ${(__privateGet(this, _frame3).end - __privateGet(this, _frame3).start).toFixed(4)} ms`;
       console.log(message, info);
     }
   }
@@ -20824,13 +24729,20 @@ _viewport = new WeakMap();
 _scene3 = new WeakMap();
 _projection = new WeakMap();
 _handles = new WeakMap();
-_frame = new WeakMap();
+_frame3 = new WeakMap();
 _visitors = new WeakMap();
 _root2 = new WeakMap();
 _defaultState2 = new WeakMap();
 _clearColor2 = new WeakMap();
 _info3 = new WeakMap();
 _flags2 = new WeakMap();
+_frameTimes = new WeakMap();
+_renderContinuously = new WeakMap();
+_frustumCulling = new WeakMap();
+_device7 = new WeakMap();
+_onDeviceRecovered = new WeakMap();
+_measurement = new WeakMap();
+_recorder = new WeakMap();
 class Listeners extends Base$1 {
   /**
    * Construct the class.
@@ -20951,7 +24863,7 @@ class Listeners extends Base$1 {
   }
 }
 _eventListeners = new WeakMap();
-let Viewer$1 = (_e = class extends Surface {
+let Viewer$1 = (_g = class extends Surface {
   /**
    * Construct the class.
    * @class
@@ -20960,16 +24872,16 @@ let Viewer$1 = (_e = class extends Surface {
   constructor(input) {
     const { noMouseEvents, noKeyboardEvents, noDecorators } = input;
     super(input);
-    __privateAdd(this, _mouse, _e.makeMouseData());
+    __privateAdd(this, _mouse, _g.makeMouseData());
     __privateAdd(this, _navBase, null);
     __privateAdd(this, _eventHandlers, []);
     __privateAdd(this, _keyboardListeners, /* @__PURE__ */ new Map());
     __privateAdd(this, _mouseListeners, /* @__PURE__ */ new Map());
     __privateAdd(this, _clientListeners, new Listeners());
-    __privateAdd(this, _branches, _e.makeBranches(true));
+    __privateAdd(this, _branches, _g.makeBranches(true));
     __privateAdd(this, _keysDown, /* @__PURE__ */ new Set());
     __privateAdd(this, _animations, { nav: new Animation() });
-    __privateAdd(this, _options, _e.makeOptions());
+    __privateAdd(this, _options3, _g.makeOptions());
     __privateAdd(this, _decorators, /* @__PURE__ */ new Map());
     super.scene = __privateGet(this, _branches).root;
     if (!noMouseEvents) {
@@ -20997,16 +24909,16 @@ let Viewer$1 = (_e = class extends Surface {
     this.clearDecorators();
     this.removeKeyboardEventListeners();
     this.removeMouseEventListeners();
-    __privateSet(this, _mouse, _e.makeMouseData());
+    __privateSet(this, _mouse, _g.makeMouseData());
     __privateSet(this, _navBase, null);
     __privateSet(this, _eventHandlers, []);
     __privateGet(this, _keyboardListeners).clear();
     __privateGet(this, _mouseListeners).clear();
     __privateGet(this, _clientListeners).destroy();
-    __privateSet(this, _branches, _e.makeBranches(false));
+    __privateSet(this, _branches, _g.makeBranches(false));
     __privateGet(this, _keysDown).clear();
     __privateGet(this, _animations).nav.stop();
-    __privateSet(this, _options, _e.makeOptions());
+    __privateSet(this, _options3, _g.makeOptions());
     __privateGet(this, _decorators).clear();
     super.destroy();
   }
@@ -21165,14 +25077,14 @@ let Viewer$1 = (_e = class extends Surface {
    * @returns {boolean} True if we are using keyboard input, false if not.
    */
   get useKeyboardInput() {
-    return hasBits(this.flags, _e.Flags.USE_KEYBOARD_INPUT);
+    return hasBits(this.flags, _g.Flags.USE_KEYBOARD_INPUT);
   }
   /**
    * Set whether or not to use keyboard input.
    * @param {boolean} use - True to use keyboard input, false to disable it.
    */
   set useKeyboardInput(use) {
-    this.flags = setBits(this.flags, _e.Flags.USE_KEYBOARD_INPUT, use);
+    this.flags = setBits(this.flags, _g.Flags.USE_KEYBOARD_INPUT, use);
   }
   /**
    * Add or replace a decorator.
@@ -21267,8 +25179,10 @@ let Viewer$1 = (_e = class extends Surface {
    */
   set modelScene(scene) {
     const model = __privateGet(this, _branches).model;
+    scene == null ? void 0 : scene.ref();
     model.clear();
     model.addChild(scene);
+    scene == null ? void 0 : scene.unref();
   }
   /**
    * Get the extra scene.
@@ -21495,11 +25409,11 @@ let Viewer$1 = (_e = class extends Surface {
    */
   getCommand(event) {
     const input = this.makeCommandMapKey(event);
-    const name = __privateGet(_e, _inputToCommand).get(input);
+    const name = __privateGet(_g, _inputToCommand).get(input);
     if (!name) {
       return null;
     }
-    const command = __privateGet(_e, _commands).get(name);
+    const command = __privateGet(_g, _commands).get(name);
     return command ?? null;
   }
   /**
@@ -21718,7 +25632,7 @@ let Viewer$1 = (_e = class extends Surface {
    * @returns {IViewerOptions} The options.
    */
   get options() {
-    return __privateGet(this, _options);
+    return __privateGet(this, _options3);
   }
   /**
    * Update the scene if its dirty. This gets called when the scene is
@@ -21739,8 +25653,8 @@ let Viewer$1 = (_e = class extends Surface {
     super.render();
     this.clientListeners.notify(this.makeEvent("post_render"));
   }
-}, _mouse = new WeakMap(), _navBase = new WeakMap(), _eventHandlers = new WeakMap(), _keyboardListeners = new WeakMap(), _mouseListeners = new WeakMap(), _clientListeners = new WeakMap(), _branches = new WeakMap(), _keysDown = new WeakMap(), _animations = new WeakMap(), _options = new WeakMap(), _decorators = new WeakMap(), _commands = new WeakMap(), _inputToCommand = new WeakMap(), __privateAdd(_e, _commands, makeCommands()), __privateAdd(_e, _inputToCommand, makeInputToCommandMap()), _e.Flags = (_d = class {
-}, _d.USE_KEYBOARD_INPUT = 1 << 0, _d), _e);
+}, _mouse = new WeakMap(), _navBase = new WeakMap(), _eventHandlers = new WeakMap(), _keyboardListeners = new WeakMap(), _mouseListeners = new WeakMap(), _clientListeners = new WeakMap(), _branches = new WeakMap(), _keysDown = new WeakMap(), _animations = new WeakMap(), _options3 = new WeakMap(), _decorators = new WeakMap(), _commands = new WeakMap(), _inputToCommand = new WeakMap(), __privateAdd(_g, _commands, makeCommands()), __privateAdd(_g, _inputToCommand, makeInputToCommandMap()), _g.Flags = (_f = class {
+}, _f.USE_KEYBOARD_INPUT = 1 << 0, _f), _g);
 function Initialize({ children }) {
   const [initialized, setInitialized] = reactExports.useState(false);
   const [supported, setSupported] = reactExports.useState(null);
@@ -21754,10 +25668,12 @@ function Initialize({ children }) {
         console.log("Device is already being initialized");
       }
       await Device.init();
-      void Device.instance.device.lost.then(() => {
-        Device.destroy();
-        setInitialized(false);
-      });
+      Device.onLost = ({ reason }) => {
+        console.log(`Making a new device after the old one was lost (${reason})`);
+        Device.recover().catch((error) => {
+          console.error("Failed to make a new device:", error);
+        });
+      };
       setInitialized(true);
       console.log(`Singleton device ${Device.instance.id} initialized`);
     },
@@ -21916,7 +25832,7 @@ function useStore(api, selector = identity) {
   const slice2 = React.useSyncExternalStore(
     api.subscribe,
     React.useCallback(() => selector(api.getState()), [api, selector]),
-    React.useCallback(() => selector(api.getInitialState()), [api, selector])
+    () => selector(api.getInitialState())
   );
   React.useDebugValue(slice2);
   return slice2;
@@ -21928,12 +25844,12 @@ const createImpl = (createState) => {
   return useBoundStore;
 };
 const create = ((createState) => createImpl);
-create()((set, get) => ({
+create()((set2, get) => ({
   scenes: /* @__PURE__ */ new Map(),
   setScene: (id, scene) => {
     const current = get().scenes.get(id);
     if (scene !== current) {
-      set((current2) => {
+      set2((current2) => {
         const next2 = new Map(current2.scenes);
         next2.set(id, scene);
         return { scenes: next2 };
@@ -21941,29 +25857,30 @@ create()((set, get) => ({
     }
   },
   removeScene: (id) => {
-    set((current) => {
+    set2((current) => {
       const next2 = new Map(current.scenes);
       next2.delete(id);
       return { scenes: next2 };
     });
   },
   clearScenes: () => {
-    set(() => ({
+    set2(() => ({
       scenes: /* @__PURE__ */ new Map()
     }));
   }
 }));
-const useViewerStore = create()((set, get) => ({
+const modelNames = /* @__PURE__ */ new WeakMap();
+const useViewerStore = create()((set2, get) => ({
   viewers: /* @__PURE__ */ new Map(),
   current: null,
   setCurrentViewer: (id) => {
     if (id === get().current) {
       return;
     }
-    set(() => {
+    set2(() => {
       return { current: id };
     });
-    set((store) => {
+    set2((store) => {
       const next2 = new Map(store.viewers);
       for (const [key, value] of next2) {
         const { viewer } = value;
@@ -21977,7 +25894,7 @@ const useViewerStore = create()((set, get) => ({
   setViewerState: (id, state) => {
     const current = get().viewers.get(id);
     if (state !== current) {
-      set((store) => {
+      set2((store) => {
         const next2 = new Map(store.viewers);
         next2.set(id, state);
         return { viewers: next2 };
@@ -21993,14 +25910,14 @@ const useViewerStore = create()((set, get) => ({
     };
   },
   removeViewerState: (id) => {
-    set((store) => {
+    set2((store) => {
       const next2 = new Map(store.viewers);
       next2.delete(id);
       return { viewers: next2 };
     });
   },
   clearViewerStates: () => {
-    set(() => {
+    set2(() => {
       return {
         viewers: /* @__PURE__ */ new Map()
       };
@@ -22012,14 +25929,33 @@ const defaultRenderGraphInfo = {
   numBins: 0,
   numPipelines: 0,
   numProjMatrixGroups: 0,
-  numViewMatrixGroups: 0,
+  numMatrices: 0,
   numStateGroups: 0,
   numShapes: 0,
+  numCulled: 0,
   numTriangles: 0,
   numLines: 0
 };
+const makeReport = ({ measurement, renderGraph, model, when }) => {
+  const { vendor, architecture, device, description } = Device.instance.adapterInfo;
+  const report = {
+    when: when.toISOString(),
+    model,
+    ...measurement,
+    renderGraph,
+    adapter: { vendor, architecture, device, description },
+    browser: navigator.userAgent
+  };
+  const round2 = (_key, value) => {
+    return "number" === typeof value && !Number.isInteger(value) ? Number(value.toFixed(3)) : value;
+  };
+  return JSON.stringify(report, round2, "  ") + "\n";
+};
 function RenderStats() {
   const [, setCount] = reactExports.useState(0);
+  const [measured, setMeasured] = reactExports.useState(null);
+  const [measuring, setMeasuring] = reactExports.useState(false);
+  const [copied, setCopied] = reactExports.useState(false);
   const { palette } = useTheme();
   const currentViewerId = useViewerStore((store) => store.current);
   const viewerStates = useViewerStore((store) => store.viewers);
@@ -22061,6 +25997,44 @@ function RenderStats() {
     },
     [viewer]
   );
+  const handleMeasure = reactExports.useCallback(
+    () => {
+      if (!viewer || viewer.measuring) {
+        return;
+      }
+      setMeasuring(true);
+      viewer.measure().then((measurement) => {
+        const scene = viewer.modelScene;
+        setMeasured({
+          measurement,
+          renderGraph: { ...viewer.cullVisitor.renderGraphInfo },
+          model: (scene ? modelNames.get(scene) : null) ?? "none",
+          when: /* @__PURE__ */ new Date()
+        });
+      }).catch((error) => {
+        console.error("Failed to measure the frames:", error);
+      }).finally(() => {
+        setMeasuring(false);
+      });
+    },
+    [viewer]
+  );
+  const handleCopy = reactExports.useCallback(
+    () => {
+      if (!measured) {
+        return;
+      }
+      navigator.clipboard.writeText(makeReport(measured)).then(() => {
+        setCopied(true);
+        setTimeout(() => {
+          setCopied(false);
+        }, 2e3);
+      }).catch((error) => {
+        console.error("Failed to copy the measurement:", error);
+      });
+    },
+    [measured]
+  );
   reactExports.useEffect(
     () => {
       if (!viewer) {
@@ -22091,25 +26065,56 @@ function RenderStats() {
       return null;
     }
     const rgi = getRenderGraphInfo();
-    const duration2 = frame.end - frame.start;
+    const times = viewer.frameTimes;
+    const average = (summary) => {
+      return summary ? `${decF.format(summary.average)} ms` : "-";
+    };
+    const range = (summary) => {
+      return summary ? `${decF.format(summary.min)} to ${decF.format(summary.max)}` : "-";
+    };
+    const gpuName = "submitted" === times.gpuMethod ? "GPU (approx)" : "GPU";
     const label2 = `Frame: ${getFrameCount()}
-Time: ${decF.format(duration2)} ms
-Rate: ${decF.format(1e3 / duration2)} f/s
+Rate: ${null === times.rate ? "-" : decF.format(times.rate)} f/s
+CPU: ${average(times.cpu)}
+  range: ${range(times.cpu)}
+  update: ${average(times.update)}
+  cull: ${average(times.cull)}
+  draw: ${average(times.draw)}
+${gpuName}: ${average(times.gpu)}
+  range: ${range(times.gpu)}
 Layers: ${intF.format(rgi.numLayers)}
 Bins: ${intF.format(rgi.numBins)}
 Pipelines: ${intF.format(rgi.numPipelines)}
 Projections: ${intF.format(rgi.numProjMatrixGroups)}
-ViewMatrices: ${intF.format(rgi.numViewMatrixGroups)}
+Matrices: ${intF.format(rgi.numMatrices)}
 States: ${intF.format(rgi.numStateGroups)}
 Shapes: ${intF.format(rgi.numShapes)}
+Culled: ${intF.format(rgi.numCulled)}
 Triangles: ${intF.format(rgi.numTriangles)}
 Lines: ${intF.format(rgi.numLines)}`;
+    if (measuring) {
+      return label2 + "\n\nMeasuring...";
+    }
+    if (measured) {
+      const m = measured.measurement;
+      const middle = (stats) => {
+        return stats ? `${decF.format(stats.median)} ms` : "-";
+      };
+      return label2 + `
+
+Measured ${intF.format(m.frames)} frames
+Rate: ${null === m.rate ? "-" : decF.format(m.rate)} f/s
+CPU median: ${middle(m.cpu)}
+${"submitted" === m.gpuMethod ? "GPU (approx)" : "GPU"} median: ${middle(m.gpu)}`;
+    }
     return label2;
   }, [
     decF,
     getFrameCount,
     getRenderGraphInfo,
     intF,
+    measured,
+    measuring,
     viewer
   ]);
   const label = getLabel();
@@ -22123,7 +26128,7 @@ Lines: ${intF.format(rgi.numLines)}`;
       style: {
         background: panelBackground
       },
-      children: /* @__PURE__ */ jsxRuntimeExports.jsx(
+      children: /* @__PURE__ */ jsxRuntimeExports.jsxs(
         "div",
         {
           style: {
@@ -22133,16 +26138,34 @@ Lines: ${intF.format(rgi.numLines)}`;
             paddingLeft: "4px",
             minWidth: "104px"
           },
-          children: /* @__PURE__ */ jsxRuntimeExports.jsx(
-            "div",
-            {
-              style: {
-                whiteSpace: "pre",
-                fontSize: "12px"
-              },
-              children: label
-            }
-          )
+          children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsx(
+              "div",
+              {
+                style: {
+                  whiteSpace: "pre",
+                  fontSize: "12px"
+                },
+                children: label
+              }
+            ),
+            /* @__PURE__ */ jsxRuntimeExports.jsx(
+              Button,
+              {
+                disabled: measuring,
+                onClick: handleMeasure,
+                children: "Measure"
+              }
+            ),
+            /* @__PURE__ */ jsxRuntimeExports.jsx(
+              Button,
+              {
+                disabled: !measured || measuring,
+                onClick: handleCopy,
+                children: copied ? "Copied" : "Copy"
+              }
+            )
+          ]
         }
       )
     }
@@ -22193,7 +26216,30 @@ const buildSceneSpheres = () => {
     tr.addChild(buildSceneSphere(new Sphere$1([9, 0, 0], radius), false));
     root.addChild(tr);
   }
+  {
+    const tr = new Transform();
+    tr.translate([10, 6, 0]);
+    tr.addChild(buildSceneFlatSphere(new Sphere$1([0, 0, 0], radius), true));
+    tr.addChild(buildSceneFlatSphere(new Sphere$1([3, 0, 0], radius), false));
+    root.addChild(tr);
+  }
   return root;
+};
+const buildSceneFlatSphere = (sphere = new Sphere$1([0, 0, 0], 1), withNormals = true) => {
+  const sphereNode = new Sphere({
+    center: sphere.center,
+    radius: sphere.radius,
+    numSubdivisions: 2
+  });
+  const node2 = withNormals ? sphereNode : new Geometry({
+    points: sphereNode.points,
+    primitives: sphereNode.primitives
+  });
+  const state = FlatShading.makeState({ topology: "triangle-list" });
+  state.addAttribute(new Color([0.2, 0.4, 0.8, 1]));
+  state.addAttribute(new TwoSidedLight(false));
+  node2.state = state;
+  return node2;
 };
 const CloseIcon = createSvgIcon(/* @__PURE__ */ jsxRuntimeExports.jsx("path", {
   d: "M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
@@ -22201,7 +26247,6 @@ const CloseIcon = createSvgIcon(/* @__PURE__ */ jsxRuntimeExports.jsx("path", {
 let componentRenderCount = 0;
 function Viewer({ viewerId, ...rest }) {
   const [boxesScene, setBoxesScene] = reactExports.useState(null);
-  const [edgesScene, setEdgesScene] = reactExports.useState(null);
   const [id] = reactExports.useState(getNextId());
   const [progress, setProgress] = reactExports.useState(0);
   const canvas = reactExports.useRef(null);
@@ -22271,33 +26316,13 @@ function Viewer({ viewerId, ...rest }) {
     if (!viewer) {
       return;
     }
-    if (false === edgesVisible) {
-      if (!edgesScene) {
-        return;
-      }
-      const extraScene = viewer.extraScene;
-      extraScene.removeChild(extraScene.indexOf(edgesScene));
-      setEdgesScene(null);
-      viewer.requestRender();
-      return;
-    }
-    if (edgesScene) {
-      return;
-    }
     const modelScene = viewer.modelScene;
     if (!modelScene) {
       return;
     }
-    const edges = buildWireframeScene(modelScene);
-    if (!edges) {
-      return;
-    }
-    edges.addsToBounds = false;
-    viewer.extraScene.addChild(edges);
-    setEdgesScene(edges);
+    showTriangleEdges(modelScene, edgesVisible);
     viewer.requestRender();
   }, [
-    edgesScene,
     edgesVisible,
     viewer
   ]);
@@ -22379,6 +26404,10 @@ function Viewer({ viewerId, ...rest }) {
       return;
     }
     void model.bounds;
+    if (edgesVisible) {
+      showTriangleEdges(model, true);
+    }
+    modelNames.set(model, file.name);
     viewer.modelScene = model;
     const extraScene = viewer.extraScene;
     extraScene.removeChild(extraScene.indexOf(boxesScene));
@@ -22388,6 +26417,7 @@ function Viewer({ viewerId, ...rest }) {
     viewer.requestRender();
   }, [
     boxesScene,
+    edgesVisible,
     viewer,
     viewerId
   ]);
@@ -22563,6 +26593,7 @@ function App() {
   const [count, setCount] = reactExports.useState(0);
   const [showPanel, setShowPanel] = reactExports.useState(true);
   const [showStats, setShowStats] = reactExports.useState(false);
+  const [use16BitIndices, setUse16BitIndices] = reactExports.useState(() => PLY.maxVerticesPerGeometry <= PLY_MAX_VERTICES_FOR_16_BIT_INDICES);
   const { palette } = useTheme();
   const createViewerState = useViewerStore((store) => store.createViewerState);
   const currentViewerId = useViewerStore((store) => store.current);
@@ -22597,7 +26628,7 @@ function App() {
   );
   const buildTimeStamp = reactExports.useMemo(
     () => {
-      const date = /* @__PURE__ */ new Date(1782282450201);
+      const date = /* @__PURE__ */ new Date(1795786532244);
       const Y = date.getFullYear();
       const M = String(date.getMonth() + 1).padStart(2, "0");
       const D = String(date.getDate()).padStart(2, "0");
@@ -22678,10 +26709,15 @@ function App() {
   );
   const handleSimulateDeviceLost = reactExports.useCallback(
     () => {
-      Device.destroy();
+      Device.simulateLost();
     },
     []
   );
+  const handleUse16BitIndices = reactExports.useCallback(() => {
+    const use16 = PLY.maxVerticesPerGeometry > PLY_MAX_VERTICES_FOR_16_BIT_INDICES;
+    PLY.maxVerticesPerGeometry = use16 ? PLY_MAX_VERTICES_FOR_16_BIT_INDICES : PLY_DEFAULT_MAX_VERTICES_PER_GEOMETRY;
+    setUse16BitIndices(use16);
+  }, []);
   const handleShowStats = reactExports.useCallback(
     () => {
       setShowStats((current) => {
@@ -22689,6 +26725,16 @@ function App() {
       });
     },
     []
+  );
+  const handleFrustumCulling = reactExports.useCallback(
+    () => {
+      if (viewer) {
+        viewer.frustumCulling = !viewer.frustumCulling;
+        viewer.requestRender();
+        setCount(count + 1);
+      }
+    },
+    [count, viewer]
   );
   const handleShowGrid = reactExports.useCallback(() => {
     if (viewer) {
@@ -22861,6 +26907,15 @@ function App() {
                 Button,
                 {
                   disabled,
+                  onClick: handleFrustumCulling,
+                  value: viewer ? viewer.frustumCulling : true,
+                  children: "Frustum culling"
+                }
+              ),
+              /* @__PURE__ */ jsxRuntimeExports.jsx(
+                Button,
+                {
+                  disabled,
                   onClick: handleShowGrid,
                   value: viewer ? (_a2 = viewer.getDecorator(Grid.getClassName())) == null ? void 0 : _a2.visible : false,
                   children: "Grid"
@@ -22893,6 +26948,15 @@ function App() {
                   children: "Two-sided lighting"
                 }
               ),
+              /* @__PURE__ */ jsxRuntimeExports.jsx(
+                Button,
+                {
+                  disabled,
+                  onClick: handleUse16BitIndices,
+                  value: use16BitIndices,
+                  children: "16-bit indices"
+                }
+              ),
               verticalSpace(),
               /* @__PURE__ */ jsxRuntimeExports.jsx(
                 "div",
@@ -22916,6 +26980,7 @@ function App() {
     buildTimeStamp,
     edgesVisible,
     handleAllowAnimations,
+    handleFrustumCulling,
     handleShowBoundingBoxes,
     handleShowGrid,
     handleShowStats,
@@ -22923,6 +26988,7 @@ function App() {
     handleSimulateDeviceLost,
     handleTrackballMode,
     handleTurntableMode,
+    handleUse16BitIndices,
     handleUseTwoSidedLighting,
     handleViewerRender,
     handleViewerReset,
@@ -22930,6 +26996,7 @@ function App() {
     showPanel,
     showStats,
     twoSidedLighting,
+    use16BitIndices,
     verticalSpace,
     viewer
   ]);
@@ -23050,7 +27117,7 @@ var hasRequiredScheduler_production;
 function requireScheduler_production() {
   if (hasRequiredScheduler_production) return scheduler_production;
   hasRequiredScheduler_production = 1;
-  (function(exports$1) {
+  (function(exports) {
     function push(heap, node2) {
       var index = heap.length;
       heap.push(node2);
@@ -23084,15 +27151,15 @@ function requireScheduler_production() {
       var diff = a.sortIndex - b.sortIndex;
       return 0 !== diff ? diff : a.id - b.id;
     }
-    exports$1.unstable_now = void 0;
+    exports.unstable_now = void 0;
     if ("object" === typeof performance && "function" === typeof performance.now) {
       var localPerformance = performance;
-      exports$1.unstable_now = function() {
+      exports.unstable_now = function() {
         return localPerformance.now();
       };
     } else {
       var localDate = Date, initialTime = localDate.now();
-      exports$1.unstable_now = function() {
+      exports.unstable_now = function() {
         return localDate.now() - initialTime;
       };
     }
@@ -23119,12 +27186,12 @@ function requireScheduler_production() {
     }
     var isMessageLoopRunning = false, taskTimeoutID = -1, frameInterval = 5, startTime = -1;
     function shouldYieldToHost() {
-      return needsPaint ? true : exports$1.unstable_now() - startTime < frameInterval ? false : true;
+      return needsPaint ? true : exports.unstable_now() - startTime < frameInterval ? false : true;
     }
     function performWorkUntilDeadline() {
       needsPaint = false;
       if (isMessageLoopRunning) {
-        var currentTime = exports$1.unstable_now();
+        var currentTime = exports.unstable_now();
         startTime = currentTime;
         var hasMoreWork = true;
         try {
@@ -23144,7 +27211,7 @@ function requireScheduler_production() {
                     var continuationCallback = callback(
                       currentTask.expirationTime <= currentTime
                     );
-                    currentTime = exports$1.unstable_now();
+                    currentTime = exports.unstable_now();
                     if ("function" === typeof continuationCallback) {
                       currentTask.callback = continuationCallback;
                       advanceTimers(currentTime);
@@ -23194,27 +27261,27 @@ function requireScheduler_production() {
       };
     function requestHostTimeout(callback, ms) {
       taskTimeoutID = localSetTimeout(function() {
-        callback(exports$1.unstable_now());
+        callback(exports.unstable_now());
       }, ms);
     }
-    exports$1.unstable_IdlePriority = 5;
-    exports$1.unstable_ImmediatePriority = 1;
-    exports$1.unstable_LowPriority = 4;
-    exports$1.unstable_NormalPriority = 3;
-    exports$1.unstable_Profiling = null;
-    exports$1.unstable_UserBlockingPriority = 2;
-    exports$1.unstable_cancelCallback = function(task) {
+    exports.unstable_IdlePriority = 5;
+    exports.unstable_ImmediatePriority = 1;
+    exports.unstable_LowPriority = 4;
+    exports.unstable_NormalPriority = 3;
+    exports.unstable_Profiling = null;
+    exports.unstable_UserBlockingPriority = 2;
+    exports.unstable_cancelCallback = function(task) {
       task.callback = null;
     };
-    exports$1.unstable_forceFrameRate = function(fps) {
+    exports.unstable_forceFrameRate = function(fps) {
       0 > fps || 125 < fps ? console.error(
         "forceFrameRate takes a positive int between 0 and 125, forcing frame rates higher than 125 fps is not supported"
       ) : frameInterval = 0 < fps ? Math.floor(1e3 / fps) : 5;
     };
-    exports$1.unstable_getCurrentPriorityLevel = function() {
+    exports.unstable_getCurrentPriorityLevel = function() {
       return currentPriorityLevel;
     };
-    exports$1.unstable_next = function(eventHandler) {
+    exports.unstable_next = function(eventHandler) {
       switch (currentPriorityLevel) {
         case 1:
         case 2:
@@ -23232,10 +27299,10 @@ function requireScheduler_production() {
         currentPriorityLevel = previousPriorityLevel;
       }
     };
-    exports$1.unstable_requestPaint = function() {
+    exports.unstable_requestPaint = function() {
       needsPaint = true;
     };
-    exports$1.unstable_runWithPriority = function(priorityLevel, eventHandler) {
+    exports.unstable_runWithPriority = function(priorityLevel, eventHandler) {
       switch (priorityLevel) {
         case 1:
         case 2:
@@ -23254,8 +27321,8 @@ function requireScheduler_production() {
         currentPriorityLevel = previousPriorityLevel;
       }
     };
-    exports$1.unstable_scheduleCallback = function(priorityLevel, callback, options) {
-      var currentTime = exports$1.unstable_now();
+    exports.unstable_scheduleCallback = function(priorityLevel, callback, options) {
+      var currentTime = exports.unstable_now();
       "object" === typeof options && null !== options ? (options = options.delay, options = "number" === typeof options && 0 < options ? currentTime + options : currentTime) : options = currentTime;
       switch (priorityLevel) {
         case 1:
@@ -23285,8 +27352,8 @@ function requireScheduler_production() {
       options > currentTime ? (priorityLevel.sortIndex = options, push(timerQueue, priorityLevel), null === peek2(taskQueue) && priorityLevel === peek2(timerQueue) && (isHostTimeoutScheduled ? (localClearTimeout(taskTimeoutID), taskTimeoutID = -1) : isHostTimeoutScheduled = true, requestHostTimeout(handleTimeout, options - currentTime))) : (priorityLevel.sortIndex = timeout, push(taskQueue, priorityLevel), isHostCallbackScheduled || isPerformingWork || (isHostCallbackScheduled = true, isMessageLoopRunning || (isMessageLoopRunning = true, schedulePerformWorkUntilDeadline())));
       return priorityLevel;
     };
-    exports$1.unstable_shouldYield = shouldYieldToHost;
-    exports$1.unstable_wrapCallback = function(callback) {
+    exports.unstable_shouldYield = shouldYieldToHost;
+    exports.unstable_wrapCallback = function(callback) {
       var parentPriorityLevel = currentPriorityLevel;
       return function() {
         var previousPriorityLevel = currentPriorityLevel;
@@ -23337,15 +27404,10 @@ function requireReactDomClient_production() {
     return !(!node2 || 1 !== node2.nodeType && 9 !== node2.nodeType && 11 !== node2.nodeType);
   }
   function getNearestMountedFiber(fiber) {
-    var node2 = fiber, nearestMounted = fiber;
-    if (fiber.alternate) for (; node2.return; ) node2 = node2.return;
-    else {
-      fiber = node2;
-      do
-        node2 = fiber, 0 !== (node2.flags & 4098) && (nearestMounted = node2.return), fiber = node2.return;
-      while (fiber);
-    }
-    return 3 === node2.tag ? nearestMounted : null;
+    for (var node2 = fiber, nextNode = node2; nextNode && !nextNode.alternate; )
+      node2 = nextNode, 0 !== (node2.flags & 4098) && (fiber = node2.return), nextNode = node2.return;
+    for (; node2.return; ) node2 = node2.return;
+    return 3 === node2.tag ? fiber : null;
   }
   function getSuspenseInstanceFromFiber(fiber) {
     if (13 === fiber.tag) {
@@ -23445,10 +27507,108 @@ function requireReactDomClient_production() {
     }
     return null;
   }
+  function traverseVisibleInstancesAndTextInstances(child, searchWithinHosts, fn, a, b, c) {
+    for (; null !== child; ) {
+      if ((5 === child.tag || 27 === child.tag || 6 === child.tag) && fn(child, a, b, c) || (22 !== child.tag || null === child.memoizedState) && (searchWithinHosts || 5 !== child.tag && 27 !== child.tag) && traverseVisibleInstancesAndTextInstances(
+        child.child,
+        searchWithinHosts,
+        fn,
+        a,
+        b,
+        c
+      ))
+        return true;
+      child = child.sibling;
+    }
+    return false;
+  }
+  function getFragmentParentInstanceOrContainerFiber(fiber) {
+    for (fiber = fiber.return; null !== fiber; ) {
+      if (3 === fiber.tag || 5 === fiber.tag || 27 === fiber.tag) return fiber;
+      fiber = fiber.return;
+    }
+    return null;
+  }
+  function fiberIsPortaledIntoHost(fiber) {
+    var foundPortalParent = false;
+    for (fiber = fiber.return; null !== fiber; ) {
+      4 === fiber.tag && (foundPortalParent = true);
+      if (3 === fiber.tag || 5 === fiber.tag || 27 === fiber.tag) break;
+      fiber = fiber.return;
+    }
+    return foundPortalParent;
+  }
+  function getFragmentInstanceOrTextInstanceSiblings(fiber) {
+    var result = [null, null], parentHostFiber = getFragmentParentInstanceOrContainerFiber(fiber);
+    if (null === parentHostFiber) return result;
+    findFragmentInstanceOrTextInstanceSiblings(
+      result,
+      fiber,
+      parentHostFiber.child,
+      { foundSelf: false }
+    );
+    return result;
+  }
+  function findFragmentInstanceOrTextInstanceSiblings(result, self, child, state) {
+    for (; null !== child; ) {
+      if (child === self) state.foundSelf = true;
+      else if (5 === child.tag || 27 === child.tag || 6 === child.tag) {
+        if (state.foundSelf) return result[1] = child, true;
+        result[0] = child;
+      } else if ((22 !== child.tag || null === child.memoizedState) && findFragmentInstanceOrTextInstanceSiblings(
+        result,
+        self,
+        child.child,
+        state
+      ))
+        return true;
+      child = child.sibling;
+    }
+    return false;
+  }
+  function getInstanceFromHostFiber(fiber) {
+    switch (fiber.tag) {
+      case 5:
+      case 27:
+      case 6:
+        return fiber.stateNode;
+      case 3:
+        return fiber.stateNode.containerInfo;
+      default:
+        throw Error(formatProdErrorMessage(559));
+    }
+  }
+  var searchTarget = null, searchBoundary = null;
+  function isFiberPrecedingCheck(child, target, boundary) {
+    return child === boundary ? true : child === target ? (searchTarget = child, true) : false;
+  }
+  function isFiberFollowingCheck(child, target, boundary) {
+    return child === boundary ? (searchBoundary = child, false) : child === target ? (null !== searchBoundary && (searchTarget = child), true) : false;
+  }
+  function getParentForFragmentAncestors(inst) {
+    if (null === inst) return null;
+    do
+      inst = null === inst ? null : inst.return;
+    while (inst && 5 !== inst.tag && 27 !== inst.tag && 3 !== inst.tag);
+    return inst ? inst : null;
+  }
+  function getLowestCommonAncestor(instA, instB, getParent2) {
+    for (var depthA = 0, tempA = instA; tempA; tempA = getParent2(tempA)) depthA++;
+    tempA = 0;
+    for (var tempB = instB; tempB; tempB = getParent2(tempB)) tempA++;
+    for (; 0 < depthA - tempA; ) instA = getParent2(instA), depthA--;
+    for (; 0 < tempA - depthA; ) instB = getParent2(instB), tempA--;
+    for (; depthA--; ) {
+      if (instA === instB || null !== instB && instA === instB.alternate)
+        return instA;
+      instA = getParent2(instA);
+      instB = getParent2(instB);
+    }
+    return null;
+  }
   var assign2 = Object.assign, REACT_LEGACY_ELEMENT_TYPE = Symbol.for("react.element"), REACT_ELEMENT_TYPE = Symbol.for("react.transitional.element"), REACT_PORTAL_TYPE = Symbol.for("react.portal"), REACT_FRAGMENT_TYPE = Symbol.for("react.fragment"), REACT_STRICT_MODE_TYPE = Symbol.for("react.strict_mode"), REACT_PROFILER_TYPE = Symbol.for("react.profiler"), REACT_CONSUMER_TYPE = Symbol.for("react.consumer"), REACT_CONTEXT_TYPE = Symbol.for("react.context"), REACT_FORWARD_REF_TYPE = Symbol.for("react.forward_ref"), REACT_SUSPENSE_TYPE = Symbol.for("react.suspense"), REACT_SUSPENSE_LIST_TYPE = Symbol.for("react.suspense_list"), REACT_MEMO_TYPE = Symbol.for("react.memo"), REACT_LAZY_TYPE = Symbol.for("react.lazy");
-  var REACT_ACTIVITY_TYPE = Symbol.for("react.activity");
-  var REACT_MEMO_CACHE_SENTINEL = Symbol.for("react.memo_cache_sentinel");
-  var MAYBE_ITERATOR_SYMBOL = Symbol.iterator;
+  var REACT_ACTIVITY_TYPE = Symbol.for("react.activity"), REACT_LEGACY_HIDDEN_TYPE = Symbol.for("react.legacy_hidden");
+  var REACT_MEMO_CACHE_SENTINEL = Symbol.for("react.memo_cache_sentinel"), REACT_VIEW_TRANSITION_TYPE = Symbol.for("react.view_transition"), REACT_RECOVERABLE_TYPE = Symbol.for("react.recoverable"), MAYBE_ITERATOR_SYMBOL = Symbol.iterator;
   function getIteratorFn(maybeIterable) {
     if (null === maybeIterable || "object" !== typeof maybeIterable) return null;
     maybeIterable = MAYBE_ITERATOR_SYMBOL && maybeIterable[MAYBE_ITERATOR_SYMBOL] || maybeIterable["@@iterator"];
@@ -23473,6 +27633,8 @@ function requireReactDomClient_production() {
         return "SuspenseList";
       case REACT_ACTIVITY_TYPE:
         return "Activity";
+      case REACT_VIEW_TRANSITION_TYPE:
+        return "ViewTransition";
     }
     if ("object" === typeof type)
       switch (type.$$typeof) {
@@ -23550,10 +27712,11 @@ function requireReactDomClient_production() {
     pop(rootInstanceStackCursor);
   }
   function pushHostContext(fiber) {
-    null !== fiber.memoizedState && push(hostTransitionProviderCursor, fiber);
-    var context = contextStackCursor.current;
-    var JSCompiler_inline_result = getChildHostContextProd(context, fiber.type);
-    context !== JSCompiler_inline_result && (push(contextFiberStackCursor, fiber), push(contextStackCursor, JSCompiler_inline_result));
+    var stateHook = fiber.memoizedState;
+    null !== stateHook && (HostTransitionContext._currentValue = stateHook.memoizedState, push(hostTransitionProviderCursor, fiber));
+    stateHook = contextStackCursor.current;
+    var JSCompiler_inline_result = getChildHostContextProd(stateHook, fiber.type);
+    stateHook !== JSCompiler_inline_result && (push(contextFiberStackCursor, fiber), push(contextStackCursor, JSCompiler_inline_result));
   }
   function popHostContext(fiber) {
     contextFiberStackCursor.current === fiber && (pop(contextStackCursor), pop(contextFiberStackCursor));
@@ -23603,7 +27766,23 @@ function requireReactDomClient_production() {
                 } catch (x$1) {
                   control = x$1;
                 }
-                fn.call(Fake.prototype);
+                Fake = false;
+                try {
+                  var prevProps = Object.getOwnPropertyDescriptor(
+                    fn.prototype,
+                    "props"
+                  );
+                  Object.defineProperty(fn.prototype, "props", {
+                    configurable: true,
+                    set: function() {
+                      throw Error();
+                    }
+                  });
+                  Fake = true;
+                  new fn();
+                } finally {
+                  Fake && (void 0 !== prevProps ? Object.defineProperty(fn.prototype, "props", prevProps) : delete fn.prototype.props);
+                }
               }
             } else {
               try {
@@ -23683,6 +27862,8 @@ function requireReactDomClient_production() {
         return describeNativeComponentFrame(fiber.type, true);
       case 31:
         return describeBuiltInComponentFrame("Activity");
+      case 30:
+        return describeBuiltInComponentFrame("ViewTransition");
       default:
         return "";
     }
@@ -23743,7 +27924,7 @@ function requireReactDomClient_production() {
       case 32768:
       case 65536:
       case 131072:
-        return lanes & 261888;
+        return lanes & -lanes;
       case 262144:
       case 524288:
       case 1048576:
@@ -23779,6 +27960,17 @@ function requireReactDomClient_production() {
   }
   function checkIfRootIsPrerendering(root2, renderLanes2) {
     return 0 === (root2.pendingLanes & ~(root2.suspendedLanes & ~root2.pingedLanes) & renderLanes2);
+  }
+  function getEntangledLanes(root2, renderLanes2) {
+    0 !== (renderLanes2 & 8) && (renderLanes2 |= renderLanes2 & 32);
+    var allEntangledLanes = root2.entangledLanes;
+    if (0 !== allEntangledLanes)
+      for (root2 = root2.entanglements, allEntangledLanes &= renderLanes2; 0 < allEntangledLanes; ) {
+        var index$4 = 31 - clz32(allEntangledLanes), lane = 1 << index$4;
+        renderLanes2 |= root2[index$4];
+        allEntangledLanes &= ~lane;
+      }
+    return renderLanes2;
   }
   function computeExpirationTime(lane, currentTime) {
     switch (lane) {
@@ -23938,17 +28130,16 @@ function requireReactDomClient_production() {
       ReactDOMSharedInternals.p = previousPriority;
     }
   }
-  var randomKey = Math.random().toString(36).slice(2), internalInstanceKey = "__reactFiber$" + randomKey, internalPropsKey = "__reactProps$" + randomKey, internalContainerInstanceKey = "__reactContainer$" + randomKey, internalEventHandlersKey = "__reactEvents$" + randomKey, internalEventHandlerListenersKey = "__reactListeners$" + randomKey, internalEventHandlesSetKey = "__reactHandles$" + randomKey, internalRootNodeResourcesKey = "__reactResources$" + randomKey, internalHoistableMarker = "__reactMarker$" + randomKey;
+  var randomKey = Math.random().toString(36).slice(2), internalInstanceKey = "__reactFiber$" + randomKey, internalPropsKey = "__reactProps$" + randomKey, internalContainerInstanceKey = "__reactContainer$" + randomKey, internalEventHandlersKey = "__reactEvents$" + randomKey, internalEventHandlerListenersKey = "__reactListeners$" + randomKey, internalEventHandlesSetKey = "__reactHandles$" + randomKey, internalRootNodeResourcesKey = "__reactResources$" + randomKey, internalHoistableMarker = "__reactMarker$" + randomKey, internalLoadPendingKey = "__reactLoad$" + randomKey;
   function detachDeletedInstance(node2) {
     delete node2[internalInstanceKey];
     delete node2[internalPropsKey];
-    delete node2[internalEventHandlersKey];
     delete node2[internalEventHandlerListenersKey];
     delete node2[internalEventHandlesSetKey];
   }
   function getClosestInstanceFromNode(targetNode) {
-    var targetInst = targetNode[internalInstanceKey];
-    if (targetInst) return targetInst;
+    var targetInst;
+    if (targetInst = targetNode[internalInstanceKey]) return targetInst;
     for (var parentNode = targetNode.parentNode; parentNode; ) {
       if (targetInst = parentNode[internalContainerInstanceKey] || parentNode[internalInstanceKey]) {
         parentNode = targetInst.alternate;
@@ -23985,6 +28176,9 @@ function requireReactDomClient_production() {
   function markNodeAsHoistable(node2) {
     node2[internalHoistableMarker] = true;
   }
+  function clearPendingLoadOnNode(node2) {
+    node2[internalLoadPendingKey] = void 0;
+  }
   var allNativeEvents = /* @__PURE__ */ new Set(), registrationNameDependencies = {};
   function registerTwoPhaseEvent(registrationName, dependencies) {
     registerDirectEvent(registrationName, dependencies);
@@ -24007,6 +28201,12 @@ function requireReactDomClient_production() {
     illegalAttributeNameCache[attributeName] = true;
     return false;
   }
+  var viewTransitionMutationContext = false;
+  function pushMutationContext() {
+    var prev2 = viewTransitionMutationContext;
+    viewTransitionMutationContext = false;
+    return prev2;
+  }
   function setValueForAttribute(node2, name, value) {
     if (isAttributeNameSafe(name))
       if (null === value) node2.removeAttribute(name);
@@ -24024,7 +28224,7 @@ function requireReactDomClient_production() {
               return;
             }
         }
-        node2.setAttribute(name, "" + value);
+        node2.setAttribute(name, value);
       }
   }
   function setValueForKnownAttribute(node2, name, value) {
@@ -24038,7 +28238,7 @@ function requireReactDomClient_production() {
           node2.removeAttribute(name);
           return;
       }
-      node2.setAttribute(name, "" + value);
+      node2.setAttribute(name, value);
     }
   }
   function setValueForNamespacedAttribute(node2, namespace, name, value) {
@@ -24052,7 +28252,7 @@ function requireReactDomClient_production() {
           node2.removeAttribute(name);
           return;
       }
-      node2.setAttributeNS(namespace, name, "" + value);
+      node2.setAttributeNS(namespace, name, value);
     }
   }
   function getToStringValue(value) {
@@ -24079,7 +28279,7 @@ function requireReactDomClient_production() {
       valueField
     );
     if (!node2.hasOwnProperty(valueField) && "undefined" !== typeof descriptor && "function" === typeof descriptor.get && "function" === typeof descriptor.set) {
-      var get = descriptor.get, set = descriptor.set;
+      var get = descriptor.get, set2 = descriptor.set;
       Object.defineProperty(node2, valueField, {
         configurable: true,
         get: function() {
@@ -24087,7 +28287,7 @@ function requireReactDomClient_production() {
         },
         set: function(value) {
           currentValue = "" + value;
-          set.call(this, value);
+          set2.call(this, value);
         }
       });
       Object.defineProperty(node2, valueField, {
@@ -24127,15 +28327,6 @@ function requireReactDomClient_production() {
     node2 = value;
     return node2 !== lastValue ? (tracker.setValue(node2), true) : false;
   }
-  function getActiveElement(doc) {
-    doc = doc || ("undefined" !== typeof document ? document : void 0);
-    if ("undefined" === typeof doc) return null;
-    try {
-      return doc.activeElement || doc.body;
-    } catch (e) {
-      return doc.body;
-    }
-  }
   var escapeSelectorAttributeValueInsideDoubleQuotesRegex = /[\n"\\]/g;
   function escapeSelectorAttributeValueInsideDoubleQuotes(value) {
     return value.replace(
@@ -24156,7 +28347,7 @@ function requireReactDomClient_production() {
         element.value !== "" + getToStringValue(value) && (element.value = "" + getToStringValue(value));
     else
       "submit" !== type && "reset" !== type || element.removeAttribute("value");
-    null != value ? setDefaultValue(element, type, getToStringValue(value)) : null != defaultValue ? setDefaultValue(element, type, getToStringValue(defaultValue)) : null != lastDefaultValue && element.removeAttribute("value");
+    null != value ? "number" === type && element.value == value ? setDefaultValue(element, getToStringValue(element.value)) : setDefaultValue(element, getToStringValue(value)) : null != defaultValue ? setDefaultValue(element, getToStringValue(defaultValue)) : null != lastDefaultValue && element.removeAttribute("value");
     null == checked && null != defaultChecked && (element.defaultChecked = !!defaultChecked);
     null != checked && (element.checked = checked && "function" !== typeof checked && "symbol" !== typeof checked);
     null != name && "function" !== typeof name && "symbol" !== typeof name && "boolean" !== typeof name ? element.name = "" + getToStringValue(name) : element.removeAttribute("name");
@@ -24180,8 +28371,8 @@ function requireReactDomClient_production() {
     null != name && "function" !== typeof name && "symbol" !== typeof name && "boolean" !== typeof name && (element.name = name);
     track(element);
   }
-  function setDefaultValue(node2, type, value) {
-    "number" === type && getActiveElement(node2.ownerDocument) === node2 || node2.defaultValue === "" + value || (node2.defaultValue = "" + value);
+  function setDefaultValue(node2, value) {
+    node2.defaultValue !== "" + value && (node2.defaultValue = "" + value);
   }
   function updateOptions(node2, multiple, propValue, setDefaultSelected) {
     node2 = node2.options;
@@ -24256,9 +28447,9 @@ function requireReactDomClient_production() {
     node2 = node2.style;
     if (null != prevStyles) {
       for (var styleName in prevStyles)
-        !prevStyles.hasOwnProperty(styleName) || null != styles2 && styles2.hasOwnProperty(styleName) || (0 === styleName.indexOf("--") ? node2.setProperty(styleName, "") : "float" === styleName ? node2.cssFloat = "" : node2[styleName] = "");
+        !prevStyles.hasOwnProperty(styleName) || null != styles2 && styles2.hasOwnProperty(styleName) || (0 === styleName.indexOf("--") ? node2.setProperty(styleName, "") : "float" === styleName ? node2.cssFloat = "" : node2[styleName] = "", viewTransitionMutationContext = true);
       for (var styleName$16 in styles2)
-        styleName = styles2[styleName$16], styles2.hasOwnProperty(styleName$16) && prevStyles[styleName$16] !== styleName && setValueForStyle(node2, styleName$16, styleName);
+        styleName = styles2[styleName$16], styles2.hasOwnProperty(styleName$16) && prevStyles[styleName$16] !== styleName && (setValueForStyle(node2, styleName$16, styleName), viewTransitionMutationContext = true);
     } else
       for (var styleName$17 in styles2)
         styles2.hasOwnProperty(styleName$17) && setValueForStyle(node2, styleName$17, styles2[styleName$17]);
@@ -24319,6 +28510,7 @@ function requireReactDomClient_production() {
     ["markerEnd", "marker-end"],
     ["markerMid", "marker-mid"],
     ["markerStart", "marker-start"],
+    ["maskType", "mask-type"],
     ["overlinePosition", "overline-position"],
     ["overlineThickness", "overline-thickness"],
     ["paintOrder", "paint-order"],
@@ -24676,7 +28868,7 @@ function requireReactDomClient_production() {
     twist: 0,
     pointerType: 0,
     isPrimary: 0
-  }), SyntheticPointerEvent = createSyntheticEvent(PointerEventInterface), TouchEventInterface = assign2({}, UIEventInterface, {
+  }), SyntheticPointerEvent = createSyntheticEvent(PointerEventInterface), SubmitEventInterface = assign2({}, EventInterface, { submitter: 0 }), SyntheticSubmitEvent = createSyntheticEvent(SubmitEventInterface), TouchEventInterface = assign2({}, UIEventInterface, {
     touches: 0,
     targetTouches: 0,
     changedTouches: 0,
@@ -24700,7 +28892,8 @@ function requireReactDomClient_production() {
     deltaMode: 0
   }), SyntheticWheelEvent = createSyntheticEvent(WheelEventInterface), ToggleEventInterface = assign2({}, EventInterface, {
     newState: 0,
-    oldState: 0
+    oldState: 0,
+    source: 0
   }), SyntheticToggleEvent = createSyntheticEvent(ToggleEventInterface), END_KEYCODES = [9, 13, 27, 32], canUseCompositionEvent = canUseDOM && "CompositionEvent" in window, documentMode = null;
   canUseDOM && "documentMode" in document && (documentMode = document.documentMode);
   var canUseTextInputEvent = canUseDOM && "TextEvent" in window && !documentMode, useFallbackCompositionData = canUseDOM && (!canUseCompositionEvent || documentMode && 8 < documentMode && 11 >= documentMode), SPACEBAR_CHAR = String.fromCharCode(32), hasSpaceKeypress = false;
@@ -24801,17 +28994,17 @@ function requireReactDomClient_production() {
   }
   var isInputEventSupported = false;
   if (canUseDOM) {
-    var JSCompiler_inline_result$jscomp$286;
+    var JSCompiler_inline_result$jscomp$318;
     if (canUseDOM) {
-      var isSupported$jscomp$inline_427 = "oninput" in document;
-      if (!isSupported$jscomp$inline_427) {
-        var element$jscomp$inline_428 = document.createElement("div");
-        element$jscomp$inline_428.setAttribute("oninput", "return;");
-        isSupported$jscomp$inline_427 = "function" === typeof element$jscomp$inline_428.oninput;
+      var isSupported$jscomp$inline_474 = "oninput" in document;
+      if (!isSupported$jscomp$inline_474) {
+        var element$jscomp$inline_475 = document.createElement("div");
+        element$jscomp$inline_475.setAttribute("oninput", "return;");
+        isSupported$jscomp$inline_474 = "function" === typeof element$jscomp$inline_475.oninput;
       }
-      JSCompiler_inline_result$jscomp$286 = isSupported$jscomp$inline_427;
-    } else JSCompiler_inline_result$jscomp$286 = false;
-    isInputEventSupported = JSCompiler_inline_result$jscomp$286 && (!document.documentMode || 9 < document.documentMode);
+      JSCompiler_inline_result$jscomp$318 = isSupported$jscomp$inline_474;
+    } else JSCompiler_inline_result$jscomp$318 = false;
+    isInputEventSupported = JSCompiler_inline_result$jscomp$318 && (!document.documentMode || 9 < document.documentMode);
   }
   function stopWatchingForValueChange() {
     activeElement$1 && (activeElement$1.detachEvent("onpropertychange", handlePropertyChange), activeElementInst$1 = activeElement$1 = null);
@@ -24858,6 +29051,15 @@ function requireReactDomClient_production() {
         return false;
     }
     return true;
+  }
+  function getActiveElement(doc) {
+    doc = doc || ("undefined" !== typeof document ? document : void 0);
+    if ("undefined" === typeof doc) return null;
+    try {
+      return doc.activeElement || doc.body;
+    } catch (e$20) {
+      return doc.body;
+    }
   }
   function getLeafNode(node2) {
     for (; node2 && node2.firstChild; ) node2 = node2.firstChild;
@@ -24949,13 +29151,41 @@ function requireReactDomClient_production() {
         return prefixedEventNames[eventName] = prefixMap[styleProp];
     return eventName;
   }
-  var ANIMATION_END = getVendorPrefixedEventName("animationend"), ANIMATION_ITERATION = getVendorPrefixedEventName("animationiteration"), ANIMATION_START = getVendorPrefixedEventName("animationstart"), TRANSITION_RUN = getVendorPrefixedEventName("transitionrun"), TRANSITION_START = getVendorPrefixedEventName("transitionstart"), TRANSITION_CANCEL = getVendorPrefixedEventName("transitioncancel"), TRANSITION_END = getVendorPrefixedEventName("transitionend"), topLevelEventsToReactNames = /* @__PURE__ */ new Map(), simpleEventPluginEvents = "abort auxClick beforeToggle cancel canPlay canPlayThrough click close contextMenu copy cut drag dragEnd dragEnter dragExit dragLeave dragOver dragStart drop durationChange emptied encrypted ended error gotPointerCapture input invalid keyDown keyPress keyUp load loadedData loadedMetadata loadStart lostPointerCapture mouseDown mouseMove mouseOut mouseOver mouseUp paste pause play playing pointerCancel pointerDown pointerMove pointerOut pointerOver pointerUp progress rateChange reset resize seeked seeking stalled submit suspend timeUpdate touchCancel touchEnd touchStart volumeChange scroll toggle touchMove waiting wheel".split(
+  var ANIMATION_END = getVendorPrefixedEventName("animationend"), ANIMATION_ITERATION = getVendorPrefixedEventName("animationiteration"), ANIMATION_START = getVendorPrefixedEventName("animationstart"), TRANSITION_RUN = getVendorPrefixedEventName("transitionrun"), TRANSITION_START = getVendorPrefixedEventName("transitionstart"), TRANSITION_CANCEL = getVendorPrefixedEventName("transitioncancel"), TRANSITION_END = getVendorPrefixedEventName("transitionend"), topLevelEventsToReactNames = /* @__PURE__ */ new Map(), simpleEventPluginEvents = "abort auxClick beforeToggle cancel canPlay canPlayThrough click close contextMenu copy cut drag dragEnd dragEnter dragExit dragLeave dragOver dragStart drop durationChange emptied encrypted ended error fullscreenChange fullscreenError gotPointerCapture input invalid keyDown keyPress keyUp load loadedData loadedMetadata loadStart lostPointerCapture mouseDown mouseMove mouseOut mouseOver mouseUp paste pause play playing pointerCancel pointerDown pointerMove pointerOut pointerOver pointerUp progress rateChange reset resize seeked seeking stalled submit suspend timeUpdate touchCancel touchEnd touchStart volumeChange scroll toggle touchMove waiting wheel".split(
     " "
   );
   simpleEventPluginEvents.push("scrollEnd");
   function registerSimpleEvent(domEventName, reactName) {
     topLevelEventsToReactNames.set(domEventName, reactName);
     registerTwoPhaseEvent(reactName, [domEventName]);
+  }
+  var globalClientIdCounter$1 = 0;
+  function getViewTransitionName(props, instance) {
+    if (null != props.name && "auto" !== props.name) return props.name;
+    if (null !== instance.autoName) return instance.autoName;
+    props = pendingEffectsRoot.identifierPrefix;
+    var globalClientId = globalClientIdCounter$1++;
+    props = "_" + props + "t_" + globalClientId.toString(32) + "_";
+    return instance.autoName = props;
+  }
+  function getClassNameByType(classByType) {
+    if (null == classByType || "string" === typeof classByType)
+      return classByType;
+    var className = null, activeTypes = pendingTransitionTypes;
+    if (null !== activeTypes)
+      for (var i = 0; i < activeTypes.length; i++) {
+        var match2 = classByType[activeTypes[i]];
+        if (null != match2) {
+          if ("none" === match2) return "none";
+          className = null == className ? match2 : className + (" " + match2);
+        }
+      }
+    return null == className ? classByType.default : className;
+  }
+  function getViewTransitionClassName(defaultClass, eventClass) {
+    defaultClass = getClassNameByType(defaultClass);
+    eventClass = getClassNameByType(eventClass);
+    return null == eventClass ? "auto" === defaultClass ? null : defaultClass : "auto" === eventClass ? null : eventClass;
   }
   var reportGlobalError = "function" === typeof reportError ? reportError : function(error) {
     if ("object" === typeof window && "function" === typeof window.ErrorEvent) {
@@ -25053,7 +29283,7 @@ function requireReactDomClient_production() {
       current.key,
       current.mode
     ), workInProgress2.elementType = current.elementType, workInProgress2.type = current.type, workInProgress2.stateNode = current.stateNode, workInProgress2.alternate = current, current.alternate = workInProgress2) : (workInProgress2.pendingProps = pendingProps, workInProgress2.type = current.type, workInProgress2.flags = 0, workInProgress2.subtreeFlags = 0, workInProgress2.deletions = null);
-    workInProgress2.flags = current.flags & 65011712;
+    workInProgress2.flags = current.flags & 1206910976;
     workInProgress2.childLanes = current.childLanes;
     workInProgress2.lanes = current.lanes;
     workInProgress2.child = current.child;
@@ -25069,7 +29299,7 @@ function requireReactDomClient_production() {
     return workInProgress2;
   }
   function resetWorkInProgress(workInProgress2, renderLanes2) {
-    workInProgress2.flags &= 65011714;
+    workInProgress2.flags &= 1206910978;
     var current = workInProgress2.alternate;
     null === current ? (workInProgress2.childLanes = 0, workInProgress2.lanes = renderLanes2, workInProgress2.child = null, workInProgress2.subtreeFlags = 0, workInProgress2.memoizedProps = null, workInProgress2.memoizedState = null, workInProgress2.updateQueue = null, workInProgress2.dependencies = null, workInProgress2.stateNode = null) : (workInProgress2.childLanes = current.childLanes, workInProgress2.lanes = current.lanes, workInProgress2.child = current.child, workInProgress2.subtreeFlags = 0, workInProgress2.deletions = null, workInProgress2.memoizedProps = current.memoizedProps, workInProgress2.memoizedState = current.memoizedState, workInProgress2.updateQueue = current.updateQueue, workInProgress2.type = current.type, renderLanes2 = current.dependencies, workInProgress2.dependencies = null === renderLanes2 ? null : {
       lanes: renderLanes2.lanes,
@@ -25080,15 +29310,15 @@ function requireReactDomClient_production() {
   function createFiberFromTypeAndProps(type, key, pendingProps, owner, mode, lanes) {
     var fiberTag = 0;
     owner = type;
-    if ("function" === typeof type) shouldConstruct(type) && (fiberTag = 1);
-    else if ("string" === typeof type)
+    if ("function" === typeof owner) shouldConstruct(owner) && (fiberTag = 1);
+    else if ("string" === typeof owner)
       fiberTag = isHostHoistableType(
         type,
         pendingProps,
         contextStackCursor.current
       ) ? 26 : "html" === type || "head" === type || "body" === type ? 27 : 5;
     else
-      a: switch (type) {
+      a: switch (owner) {
         case REACT_ACTIVITY_TYPE:
           return type = createFiberImplClass(31, pendingProps, key, mode), type.elementType = REACT_ACTIVITY_TYPE, type.lanes = lanes, type;
         case REACT_FRAGMENT_TYPE:
@@ -25103,9 +29333,17 @@ function requireReactDomClient_production() {
           return type = createFiberImplClass(13, pendingProps, key, mode), type.elementType = REACT_SUSPENSE_TYPE, type.lanes = lanes, type;
         case REACT_SUSPENSE_LIST_TYPE:
           return type = createFiberImplClass(19, pendingProps, key, mode), type.elementType = REACT_SUSPENSE_LIST_TYPE, type.lanes = lanes, type;
+        case REACT_LEGACY_HIDDEN_TYPE:
+        case REACT_VIEW_TRANSITION_TYPE:
+          return type = mode | 32, type = createFiberImplClass(30, pendingProps, key, type), type.elementType = REACT_VIEW_TRANSITION_TYPE, type.lanes = lanes, type.stateNode = {
+            autoName: null,
+            paired: null,
+            clones: null,
+            ref: null
+          }, type;
         default:
-          if ("object" === typeof type && null !== type)
-            switch (type.$$typeof) {
+          if ("object" === typeof owner && null !== owner)
+            switch (owner.$$typeof) {
               case REACT_CONTEXT_TYPE:
                 fiberTag = 10;
                 break a;
@@ -25402,7 +29640,12 @@ function requireReactDomClient_production() {
         null !== list && (list.lanes |= renderLanes2);
         scheduleContextWorkOnParentPath(nextFiber, renderLanes2, workInProgress2);
         nextFiber = null;
-      } else nextFiber = fiber.child;
+      } else
+        13 === fiber.tag && null !== fiber.memoizedState && null === fiber.memoizedState.dehydrated ? (fiber.lanes |= renderLanes2, nextFiber = fiber.alternate, null !== nextFiber && (nextFiber.lanes |= renderLanes2), scheduleContextWorkOnParentPath(
+          fiber.return,
+          renderLanes2,
+          workInProgress2
+        ), nextFiber = fiber.child, nextFiber = null !== nextFiber ? nextFiber.sibling : null) : nextFiber = fiber.child;
       if (null !== nextFiber) nextFiber.return = fiber;
       else
         for (nextFiber = fiber; null !== nextFiber; ) {
@@ -25450,6 +29693,7 @@ function requireReactDomClient_production() {
       forcePropagateEntireTree
     );
     workInProgress2.flags |= 262144;
+    return null !== current;
   }
   function checkIfContextChanged(currentDependencies) {
     for (currentDependencies = currentDependencies.firstContext; null !== currentDependencies; ) {
@@ -25520,6 +29764,22 @@ function requireReactDomClient_production() {
       cache.controller.abort();
     });
   }
+  function queueTransitionTypes(root2, transitionTypes) {
+    if (0 !== (root2.pendingLanes & 4194048)) {
+      var queued = root2.transitionTypes;
+      null === queued && (queued = root2.transitionTypes = []);
+      for (root2 = 0; root2 < transitionTypes.length; root2++) {
+        var transitionType = transitionTypes[root2];
+        -1 === queued.indexOf(transitionType) && queued.push(transitionType);
+      }
+    }
+  }
+  var entangledTransitionTypes = null;
+  function claimQueuedTransitionTypes(root2) {
+    var claimed = root2.transitionTypes;
+    root2.transitionTypes = null;
+    return claimed;
+  }
   var currentEntangledListeners = null, currentEntangledPendingCount = 0, currentEntangledLane = 0, currentEntangledActionThenable = null;
   function entangleAsyncAction(transition, thenable) {
     if (null === currentEntangledListeners) {
@@ -25539,7 +29799,7 @@ function requireReactDomClient_production() {
     return thenable;
   }
   function pingEngtangledActionScope() {
-    if (0 === --currentEntangledPendingCount && null !== currentEntangledListeners) {
+    if (0 === --currentEntangledPendingCount && (entangledTransitionTypes = null, null !== currentEntangledListeners)) {
       null !== currentEntangledActionThenable && (currentEntangledActionThenable.status = "fulfilled");
       var listeners = currentEntangledListeners;
       currentEntangledListeners = null;
@@ -25576,6 +29836,22 @@ function requireReactDomClient_production() {
   ReactSharedInternals.S = function(transition, returnValue) {
     globalMostRecentTransitionTime = now();
     "object" === typeof returnValue && null !== returnValue && "function" === typeof returnValue.then && entangleAsyncAction(transition, returnValue);
+    if (null !== entangledTransitionTypes)
+      for (var root$28 = firstScheduledRoot; null !== root$28; )
+        queueTransitionTypes(root$28, entangledTransitionTypes), root$28 = root$28.next;
+    root$28 = transition.types;
+    if (null !== root$28) {
+      for (var root$29 = firstScheduledRoot; null !== root$29; )
+        queueTransitionTypes(root$29, root$28), root$29 = root$29.next;
+      if (0 !== currentEntangledLane) {
+        root$29 = entangledTransitionTypes;
+        null === root$29 && (root$29 = entangledTransitionTypes = []);
+        for (var i = 0; i < root$28.length; i++) {
+          var transitionType = root$28[i];
+          -1 === root$29.indexOf(transitionType) && root$29.push(transitionType);
+        }
+      }
+    }
     null !== prevOnStartTransitionFinish && prevOnStartTransitionFinish(transition, returnValue);
   };
   var resumedCache = createCursor(null);
@@ -25603,7 +29879,11 @@ function requireReactDomClient_production() {
       case "fulfilled":
         return thenable.value;
       case "rejected":
-        throw thenableState2 = thenable.reason, checkIfUseWrappedInAsyncCatch(thenableState2), thenableState2;
+        thenableState2 = thenable.reason;
+        checkIfUseWrappedInAsyncCatch(thenableState2);
+        if (void 0 === thenableState2 && !("reason" in thenable))
+          throw Error(formatProdErrorMessage(600));
+        throw thenableState2;
       default:
         if ("string" === typeof thenable.status) thenable.then(noop$12, noop$12);
         else {
@@ -25697,7 +29977,7 @@ function requireReactDomClient_production() {
     }
     function mapRemainingChildren(currentFirstChild) {
       for (var existingChildren = /* @__PURE__ */ new Map(); null !== currentFirstChild; )
-        null !== currentFirstChild.key ? existingChildren.set(currentFirstChild.key, currentFirstChild) : existingChildren.set(currentFirstChild.index, currentFirstChild), currentFirstChild = currentFirstChild.sibling;
+        null === currentFirstChild.key ? existingChildren.set(currentFirstChild.index, currentFirstChild) : existingChildren.set(currentFirstChild.key, currentFirstChild), currentFirstChild = currentFirstChild.sibling;
       return existingChildren;
     }
     function useFiber(fiber, pendingProps) {
@@ -25712,12 +29992,12 @@ function requireReactDomClient_production() {
         return newFiber.flags |= 1048576, lastPlacedIndex;
       newIndex = newFiber.alternate;
       if (null !== newIndex)
-        return newIndex = newIndex.index, newIndex < lastPlacedIndex ? (newFiber.flags |= 67108866, lastPlacedIndex) : newIndex;
-      newFiber.flags |= 67108866;
+        return newIndex = newIndex.index, newIndex < lastPlacedIndex ? (newFiber.flags |= 2, lastPlacedIndex) : newIndex;
+      newFiber.flags |= 134217730;
       return lastPlacedIndex;
     }
     function placeSingleChild(newFiber) {
-      shouldTrackSideEffects && null === newFiber.alternate && (newFiber.flags |= 67108866);
+      shouldTrackSideEffects && null === newFiber.alternate && (newFiber.flags |= 134217730);
       return newFiber;
     }
     function updateTextNode(returnFiber, current, textContent, lanes) {
@@ -25730,13 +30010,13 @@ function requireReactDomClient_production() {
     function updateElement(returnFiber, current, element, lanes) {
       var elementType = element.type;
       if (elementType === REACT_FRAGMENT_TYPE)
-        return updateFragment(
+        return returnFiber = updateFragment(
           returnFiber,
           current,
           element.props.children,
           lanes,
           element.key
-        );
+        ), coerceRef(returnFiber, element), returnFiber;
       if (null !== current && (current.elementType === elementType || "object" === typeof elementType && null !== elementType && elementType.$$typeof === REACT_LAZY_TYPE && resolveLazy(elementType) === current.type))
         return current = useFiber(current, element.props), coerceRef(current, element), current.return = returnFiber, current;
       current = createFiberFromTypeAndProps(
@@ -25931,9 +30211,7 @@ function requireReactDomClient_production() {
           newIdx,
           newChildren[newIdx],
           lanes
-        ), null !== nextOldFiber && (shouldTrackSideEffects && null !== nextOldFiber.alternate && oldFiber.delete(
-          null === nextOldFiber.key ? newIdx : nextOldFiber.key
-        ), currentFirstChild = placeChild(
+        ), null !== nextOldFiber && (shouldTrackSideEffects && (newFiber = nextOldFiber.alternate, null !== newFiber && oldFiber.delete(null === newFiber.key ? newIdx : newFiber.key)), currentFirstChild = placeChild(
           nextOldFiber,
           currentFirstChild,
           newIdx
@@ -25968,7 +30246,9 @@ function requireReactDomClient_production() {
         return resultingFirstChild;
       }
       for (oldFiber = mapRemainingChildren(oldFiber); !step.done; newIdx++, step = newChildren.next())
-        step = updateFromMap(oldFiber, returnFiber, newIdx, step.value, lanes), null !== step && (shouldTrackSideEffects && null !== step.alternate && oldFiber.delete(null === step.key ? newIdx : step.key), currentFirstChild = placeChild(step, currentFirstChild, newIdx), null === previousNewFiber ? resultingFirstChild = step : previousNewFiber.sibling = step, previousNewFiber = step);
+        step = updateFromMap(oldFiber, returnFiber, newIdx, step.value, lanes), null !== step && (shouldTrackSideEffects && (nextOldFiber = step.alternate, null !== nextOldFiber && oldFiber.delete(
+          null === nextOldFiber.key ? newIdx : nextOldFiber.key
+        )), currentFirstChild = placeChild(step, currentFirstChild, newIdx), null === previousNewFiber ? resultingFirstChild = step : previousNewFiber.sibling = step, previousNewFiber = step);
       shouldTrackSideEffects && oldFiber.forEach(function(child) {
         return deleteChild(returnFiber, child);
       });
@@ -25976,7 +30256,7 @@ function requireReactDomClient_production() {
       return resultingFirstChild;
     }
     function reconcileChildFibersImpl(returnFiber, currentFirstChild, newChild, lanes) {
-      "object" === typeof newChild && null !== newChild && newChild.type === REACT_FRAGMENT_TYPE && null === newChild.key && (newChild = newChild.props.children);
+      "object" === typeof newChild && null !== newChild && newChild.type === REACT_FRAGMENT_TYPE && null === newChild.key && void 0 === newChild.props.ref && (newChild = newChild.props.children);
       if ("object" === typeof newChild && null !== newChild) {
         switch (newChild.$$typeof) {
           case REACT_ELEMENT_TYPE:
@@ -25994,6 +30274,7 @@ function requireReactDomClient_production() {
                         currentFirstChild,
                         newChild.props.children
                       );
+                      coerceRef(lanes, newChild);
                       lanes.return = returnFiber;
                       returnFiber = lanes;
                       break a;
@@ -26019,7 +30300,7 @@ function requireReactDomClient_production() {
                 returnFiber.mode,
                 lanes,
                 newChild.key
-              ), lanes.return = returnFiber, returnFiber = lanes) : (lanes = createFiberFromTypeAndProps(
+              ), coerceRef(lanes, newChild), lanes.return = returnFiber, returnFiber = lanes) : (lanes = createFiberFromTypeAndProps(
                 newChild.type,
                 newChild.key,
                 newChild.props,
@@ -26341,13 +30622,22 @@ function requireReactDomClient_production() {
     pop(suspenseStackCursor);
   }
   var suspenseStackCursor = createCursor(0);
+  function pushSuspenseListContext(fiber, newContext) {
+    push(suspenseHandlerStackCursor, suspenseHandlerStackCursor.current);
+    push(suspenseStackCursor, newContext);
+  }
+  function popSuspenseListContext(fiber) {
+    pop(suspenseStackCursor);
+    pop(suspenseHandlerStackCursor);
+    shellBoundary === fiber && (shellBoundary = null);
+  }
   function findFirstSuspended(row) {
     for (var node2 = row; null !== node2; ) {
       if (13 === node2.tag) {
         var state = node2.memoizedState;
         if (null !== state && (state = state.dehydrated, null === state || isSuspenseInstancePending(state) || isSuspenseInstanceFallback(state)))
           return node2;
-      } else if (19 === node2.tag && ("forwards" === node2.memoizedProps.revealOrder || "backwards" === node2.memoizedProps.revealOrder || "unstable_legacy-backwards" === node2.memoizedProps.revealOrder || "together" === node2.memoizedProps.revealOrder)) {
+      } else if (19 === node2.tag && "independent" !== node2.memoizedProps.revealOrder) {
         if (0 !== (node2.flags & 128)) return node2;
       } else if (null !== node2.child) {
         node2.child.return = node2;
@@ -26510,6 +30800,7 @@ function requireReactDomClient_production() {
   function use(usable) {
     if (null !== usable && "object" === typeof usable) {
       if ("function" === typeof usable.then) return useThenable(usable);
+      if (usable.$$typeof === REACT_RECOVERABLE_TYPE) return;
       if (usable.$$typeof === REACT_CONTEXT_TYPE) return readContext(usable);
     }
     throw Error(formatProdErrorMessage(438, String(usable)));
@@ -26561,7 +30852,7 @@ function requireReactDomClient_production() {
     if (null === baseQueue) hook.memoizedState = pendingQueue;
     else {
       current = baseQueue.next;
-      var newBaseQueueFirst = baseFirst = null, newBaseQueueLast = null, update = current, didReadFromEntangledAsyncAction$60 = false;
+      var newBaseQueueFirst = baseFirst = null, newBaseQueueLast = null, update = current, didReadFromEntangledAsyncAction$64 = false;
       do {
         var updateLane = update.lane & -536870913;
         if (updateLane !== update.lane ? (workInProgressRootRenderLanes & updateLane) === updateLane : (renderLanes & updateLane) === updateLane) {
@@ -26575,10 +30866,10 @@ function requireReactDomClient_production() {
               hasEagerState: update.hasEagerState,
               eagerState: update.eagerState,
               next: null
-            }), updateLane === currentEntangledLane && (didReadFromEntangledAsyncAction$60 = true);
+            }), updateLane === currentEntangledLane && (didReadFromEntangledAsyncAction$64 = true);
           else if ((renderLanes & revertLane) === revertLane) {
             update = update.next;
-            revertLane === currentEntangledLane && (didReadFromEntangledAsyncAction$60 = true);
+            revertLane === currentEntangledLane && (didReadFromEntangledAsyncAction$64 = true);
             continue;
           } else
             updateLane = {
@@ -26606,7 +30897,7 @@ function requireReactDomClient_production() {
         update = update.next;
       } while (null !== update && update !== current);
       null === newBaseQueueLast ? baseFirst = pendingQueue : newBaseQueueLast.next = newBaseQueueFirst;
-      if (!objectIs(pendingQueue, hook.memoizedState) && (didReceiveUpdate = true, didReadFromEntangledAsyncAction$60 && (reducer = currentEntangledActionThenable, null !== reducer)))
+      if (!objectIs(pendingQueue, hook.memoizedState) && (didReceiveUpdate = true, didReadFromEntangledAsyncAction$64 && (reducer = currentEntangledActionThenable, null !== reducer)))
         throw reducer;
       hook.memoizedState = pendingQueue;
       hook.baseState = baseFirst;
@@ -26649,20 +30940,15 @@ function requireReactDomClient_production() {
     updateEffect(subscribeToStore.bind(null, fiber, hook, subscribe), [
       subscribe
     ]);
-    if (hook.getSnapshot !== getSnapshot || snapshotChanged || null !== workInProgressHook && workInProgressHook.memoizedState.tag & 1) {
+    subscribe = hook.getSnapshot !== getSnapshot || snapshotChanged || null !== workInProgressHook && 0 !== (workInProgressHook.memoizedState.tag & 1);
+    pushSimpleEffect(
+      subscribe ? 9 : 8,
+      { destroy: void 0 },
+      updateStoreInstance.bind(null, fiber, hook, getServerSnapshot, getSnapshot),
+      null
+    );
+    if (subscribe) {
       fiber.flags |= 2048;
-      pushSimpleEffect(
-        9,
-        { destroy: void 0 },
-        updateStoreInstance.bind(
-          null,
-          fiber,
-          hook,
-          getServerSnapshot,
-          getSnapshot
-        ),
-        null
-      );
       if (null === workInProgressRoot) throw Error(formatProdErrorMessage(349));
       isHydrating$jscomp$0 || 0 !== (renderLanes & 127) || pushStoreConsistencyCheck(fiber, getSnapshot, getServerSnapshot);
     }
@@ -26757,6 +31043,7 @@ function requireReactDomClient_production() {
     var action = node2.action, payload = node2.payload, prevState = actionQueue.state;
     if (node2.isTransition) {
       var prevTransition = ReactSharedInternals.T, currentTransition = {};
+      currentTransition.types = null !== prevTransition ? prevTransition.types : null;
       ReactSharedInternals.T = currentTransition;
       try {
         var returnValue = action(prevState, payload), onStartTransitionFinish = ReactSharedInternals.S;
@@ -26770,8 +31057,8 @@ function requireReactDomClient_production() {
     } else
       try {
         prevTransition = action(prevState, payload), handleActionReturnValue(actionQueue, node2, prevTransition);
-      } catch (error$66) {
-        onActionError(actionQueue, node2, error$66);
+      } catch (error$70) {
+        onActionError(actionQueue, node2, error$70);
       }
   }
   function handleActionReturnValue(actionQueue, node2, returnValue) {
@@ -27057,7 +31344,7 @@ function requireReactDomClient_production() {
     if (objectIs(value, prevValue)) return value;
     if (null !== currentTreeHiddenStackCursor.current)
       return hook = mountDeferredValueImpl(hook, value, initialValue), objectIs(hook, prevValue) || (didReceiveUpdate = true), hook;
-    if (0 === (renderLanes & 42) || 0 !== (renderLanes & 1073741824) && 0 === (workInProgressRootRenderLanes & 261930))
+    if (0 === (renderLanes & 106) || 0 !== (renderLanes & 1073741824) && 0 === (workInProgressRootRenderLanes & 261930))
       return didReceiveUpdate = true, hook.memoizedState = value;
     hook = requestDeferredLane();
     currentlyRenderingFiber.lanes |= hook;
@@ -27068,6 +31355,7 @@ function requireReactDomClient_production() {
     var previousPriority = ReactDOMSharedInternals.p;
     ReactDOMSharedInternals.p = 0 !== previousPriority && 8 > previousPriority ? previousPriority : 8;
     var prevTransition = ReactSharedInternals.T, currentTransition = {};
+    currentTransition.types = null !== prevTransition ? prevTransition.types : null;
     ReactSharedInternals.T = currentTransition;
     dispatchOptimisticSetState(fiber, false, queue, pendingState);
     try {
@@ -27180,8 +31468,8 @@ function requireReactDomClient_production() {
         case 3:
           var lane = requestUpdateLane();
           fiber = createUpdate(lane);
-          var root$69 = enqueueUpdate(provider, fiber, lane);
-          null !== root$69 && (scheduleUpdateOnFiber(root$69, provider, lane), entangleTransitions(root$69, provider, lane));
+          var root$73 = enqueueUpdate(provider, fiber, lane);
+          null !== root$73 && (scheduleUpdateOnFiber(root$73, provider, lane), entangleTransitions(root$73, provider, lane));
           provider = { cache: createCache3() };
           fiber.payload = provider;
           return;
@@ -27297,10 +31585,9 @@ function requireReactDomClient_production() {
     useActionState: throwInvalidHookError,
     useOptimistic: throwInvalidHookError,
     useMemoCache: throwInvalidHookError,
-    useCacheRefresh: throwInvalidHookError
-  };
-  ContextOnlyDispatcher.useEffectEvent = throwInvalidHookError;
-  var HooksDispatcherOnMount = {
+    useCacheRefresh: throwInvalidHookError,
+    useEffectEvent: throwInvalidHookError
+  }, HooksDispatcherOnMount = {
     readContext,
     use,
     useCallback: function(callback, deps) {
@@ -27527,10 +31814,9 @@ function requireReactDomClient_production() {
       return updateOptimisticImpl(hook, currentHook, passthrough, reducer);
     },
     useMemoCache,
-    useCacheRefresh: updateRefresh
-  };
-  HooksDispatcherOnUpdate.useEffectEvent = updateEvent;
-  var HooksDispatcherOnRerender = {
+    useCacheRefresh: updateRefresh,
+    useEffectEvent: updateEvent
+  }, HooksDispatcherOnRerender = {
     readContext,
     use,
     useCallback: updateCallback,
@@ -27575,9 +31861,9 @@ function requireReactDomClient_production() {
       return [passthrough, hook.queue.dispatch];
     },
     useMemoCache,
-    useCacheRefresh: updateRefresh
+    useCacheRefresh: updateRefresh,
+    useEffectEvent: updateEvent
   };
-  HooksDispatcherOnRerender.useEffectEvent = updateEvent;
   function applyDerivedStateFromProps(workInProgress2, ctor, getDerivedStateFromProps, nextProps) {
     ctor = workInProgress2.memoizedState;
     getDerivedStateFromProps = getDerivedStateFromProps(nextProps, ctor);
@@ -27631,8 +31917,8 @@ function requireReactDomClient_production() {
     }
     if (Component = Component.defaultProps) {
       newProps === baseProps && (newProps = assign2({}, newProps));
-      for (var propName$73 in Component)
-        void 0 === newProps[propName$73] && (newProps[propName$73] = Component[propName$73]);
+      for (var propName$77 in Component)
+        void 0 === newProps[propName$77] && (newProps[propName$77] = Component[propName$77]);
     }
     return newProps;
   }
@@ -27649,9 +31935,9 @@ function requireReactDomClient_production() {
     try {
       var onUncaughtError = root2.onUncaughtError;
       onUncaughtError(errorInfo.value, { componentStack: errorInfo.stack });
-    } catch (e$74) {
+    } catch (e$78) {
       setTimeout(function() {
-        throw e$74;
+        throw e$78;
       });
     }
   }
@@ -27662,9 +31948,9 @@ function requireReactDomClient_production() {
         componentStack: errorInfo.stack,
         errorBoundary: 1 === boundary.tag ? boundary.stateNode : null
       });
-    } catch (e$75) {
+    } catch (e$79) {
       setTimeout(function() {
-        throw e$75;
+        throw e$79;
       });
     }
   }
@@ -27718,6 +32004,7 @@ function requireReactDomClient_production() {
         switch (sourceFiber.tag) {
           case 31:
           case 13:
+          case 19:
             return null === shellBoundary ? renderDidSuspendDelayIfPossible() : null === sourceFiber.alternate && 0 === workInProgressRootExitStatus && (workInProgressRootExitStatus = 3), sourceFiber.flags &= -257, sourceFiber.flags |= 65536, sourceFiber.lanes = rootRenderLanes, value === noopSuspenseyCommitThenable ? sourceFiber.flags |= 16384 : (returnFiber = sourceFiber.updateQueue, null === returnFiber ? sourceFiber.updateQueue = /* @__PURE__ */ new Set([value]) : returnFiber.add(value), attachPingListener(root2, value, rootRenderLanes)), false;
           case 22:
             return sourceFiber.flags |= 65536, value === noopSuspenseyCommitThenable ? sourceFiber.flags |= 16384 : (returnFiber = sourceFiber.updateQueue, null === returnFiber ? (returnFiber = {
@@ -27754,13 +32041,19 @@ function requireReactDomClient_production() {
         case 3:
           return sourceFiber.flags |= 65536, root2 = rootRenderLanes & -rootRenderLanes, sourceFiber.lanes |= root2, root2 = createRootErrorUpdate(sourceFiber.stateNode, value, root2), enqueueCapturedUpdate(sourceFiber, root2), false;
         case 1:
-          if (returnFiber = sourceFiber.type, wrapperError = sourceFiber.stateNode, 0 === (sourceFiber.flags & 128) && ("function" === typeof returnFiber.getDerivedStateFromError || null !== wrapperError && "function" === typeof wrapperError.componentDidCatch && (null === legacyErrorBoundariesThatAlreadyFailed || !legacyErrorBoundariesThatAlreadyFailed.has(wrapperError))))
+          returnFiber = sourceFiber.type;
+          wrapperError = sourceFiber.stateNode;
+          if (0 === (sourceFiber.flags & 128) && ("function" === typeof returnFiber.getDerivedStateFromError || null !== wrapperError && "function" === typeof wrapperError.componentDidCatch && (null === legacyErrorBoundariesThatAlreadyFailed || !legacyErrorBoundariesThatAlreadyFailed.has(wrapperError))))
             return sourceFiber.flags |= 65536, rootRenderLanes &= -rootRenderLanes, sourceFiber.lanes |= rootRenderLanes, rootRenderLanes = createClassErrorUpdate(rootRenderLanes), initializeClassErrorUpdate(
               rootRenderLanes,
               root2,
               sourceFiber,
               value
             ), enqueueCapturedUpdate(sourceFiber, rootRenderLanes), false;
+          break;
+        case 22:
+          if (null !== sourceFiber.memoizedState)
+            return sourceFiber.flags |= 65536, false;
       }
       sourceFiber = sourceFiber.return;
     } while (null !== sourceFiber);
@@ -27944,7 +32237,7 @@ function requireReactDomClient_production() {
     if (null === current) {
       if (isHydrating) {
         if ("hidden" === nextProps.mode)
-          return current = mountActivityChildren(workInProgress2, nextProps), workInProgress2.lanes = 536870912, bailoutOffscreenComponent(null, current);
+          return current = mountActivityChildren(workInProgress2, nextProps), workInProgress2.lanes = 536870912, current.memoizedState = { baseLanes: 0, cachePool: null }, bailoutOffscreenComponent(null, current);
         pushDehydratedActivitySuspenseHandler(workInProgress2);
         (current = nextHydratableInstance) ? (current = canHydrateHydrationBoundary(
           current,
@@ -27976,17 +32269,19 @@ function requireReactDomClient_production() {
           workInProgress2.child = current.child, workInProgress2.flags |= 128, workInProgress2 = null;
         else throw Error(formatProdErrorMessage(558));
       else if (didReceiveUpdate || propagateParentContextChanges(current, workInProgress2, renderLanes2, false), didSuspend = 0 !== (renderLanes2 & current.childLanes), didReceiveUpdate || didSuspend) {
-        nextProps = workInProgressRoot;
-        if (null !== nextProps && (dehydrated = getBumpedLaneForHydration(nextProps, renderLanes2), 0 !== dehydrated && dehydrated !== prevState.retryLane))
-          throw prevState.retryLane = dehydrated, enqueueConcurrentRenderForLane(current, dehydrated), scheduleUpdateOnFiber(nextProps, current, dehydrated), SelectiveHydrationException;
-        renderDidSuspendDelayIfPossible();
+        if (null === currentTreeHiddenStackCursor.current) {
+          nextProps = workInProgressRoot;
+          if (null !== nextProps && (dehydrated = getBumpedLaneForHydration(nextProps, renderLanes2), 0 !== dehydrated && dehydrated !== prevState.retryLane))
+            throw prevState.retryLane = dehydrated, enqueueConcurrentRenderForLane(current, dehydrated), scheduleUpdateOnFiber(nextProps, current, dehydrated), SelectiveHydrationException;
+          renderDidSuspendDelayIfPossible();
+        }
         workInProgress2 = retryActivityComponentWithoutHydrating(
           current,
           workInProgress2,
           renderLanes2
         );
       } else
-        current = prevState.treeContext, nextHydratableInstance = getNextHydratable(dehydrated.nextSibling), hydrationParentFiber = workInProgress2, isHydrating = true, hydrationErrors = null, rootOrSingletonContext = false, null !== current && restoreSuspendedTreeContext(workInProgress2, current), workInProgress2 = mountActivityChildren(workInProgress2, nextProps), workInProgress2.flags |= 4096;
+        current = prevState.treeContext, nextHydratableInstance = getNextHydratable(dehydrated.nextSibling), hydrationParentFiber = workInProgress2, isHydrating = true, hydrationErrors = null, rootOrSingletonContext = false, null !== current && restoreSuspendedTreeContext(workInProgress2, current), workInProgress2 = mountActivityChildren(workInProgress2, nextProps), workInProgress2.flags |= 134221824;
       return workInProgress2;
     }
     current = createWorkInProgress(current.child, {
@@ -28214,98 +32509,53 @@ function requireReactDomClient_production() {
         isSuspenseInstanceFallback(current) ? workInProgress2.lanes = 32 : workInProgress2.lanes = 536870912;
         return null;
       }
-      var nextPrimaryChildren = nextProps.children;
+      didSuspend = nextProps.children;
       nextProps = nextProps.fallback;
       if (showFallback)
-        return reuseSuspenseHandlerOnStack(), showFallback = workInProgress2.mode, nextPrimaryChildren = mountWorkInProgressOffscreenFiber(
-          { mode: "hidden", children: nextPrimaryChildren },
+        return reuseSuspenseHandlerOnStack(), showFallback = workInProgress2.mode, didSuspend = mountWorkInProgressOffscreenFiber(
+          { mode: "hidden", children: didSuspend },
           showFallback
         ), nextProps = createFiberFromFragment(
           nextProps,
           showFallback,
           renderLanes2,
           null
-        ), nextPrimaryChildren.return = workInProgress2, nextProps.return = workInProgress2, nextPrimaryChildren.sibling = nextProps, workInProgress2.child = nextPrimaryChildren, nextProps = workInProgress2.child, nextProps.memoizedState = mountSuspenseOffscreenState(renderLanes2), nextProps.childLanes = getRemainingWorkInPrimaryTree(
+        ), didSuspend.return = workInProgress2, nextProps.return = workInProgress2, didSuspend.sibling = nextProps, workInProgress2.child = didSuspend, nextProps = workInProgress2.child, nextProps.memoizedState = mountSuspenseOffscreenState(renderLanes2), nextProps.childLanes = getRemainingWorkInPrimaryTree(
           current,
           JSCompiler_temp,
           renderLanes2
         ), workInProgress2.memoizedState = SUSPENDED_MARKER, bailoutOffscreenComponent(null, nextProps);
       pushPrimaryTreeSuspenseHandler(workInProgress2);
-      return mountSuspensePrimaryChildren(workInProgress2, nextPrimaryChildren);
+      return mountSuspensePrimaryChildren(workInProgress2, didSuspend);
     }
     var prevState = current.memoizedState;
-    if (null !== prevState && (nextPrimaryChildren = prevState.dehydrated, null !== nextPrimaryChildren)) {
-      if (didSuspend)
-        workInProgress2.flags & 256 ? (pushPrimaryTreeSuspenseHandler(workInProgress2), workInProgress2.flags &= -257, workInProgress2 = retrySuspenseComponentWithoutHydrating(
+    if (null !== prevState) {
+      var dehydrated$96 = prevState.dehydrated;
+      if (null !== dehydrated$96)
+        return updateDehydratedSuspenseComponent(
           current,
           workInProgress2,
-          renderLanes2
-        )) : null !== workInProgress2.memoizedState ? (reuseSuspenseHandlerOnStack(), workInProgress2.child = current.child, workInProgress2.flags |= 128, workInProgress2 = null) : (reuseSuspenseHandlerOnStack(), nextPrimaryChildren = nextProps.fallback, showFallback = workInProgress2.mode, nextProps = mountWorkInProgressOffscreenFiber(
-          { mode: "visible", children: nextProps.children },
-          showFallback
-        ), nextPrimaryChildren = createFiberFromFragment(
-          nextPrimaryChildren,
-          showFallback,
-          renderLanes2,
-          null
-        ), nextPrimaryChildren.flags |= 2, nextProps.return = workInProgress2, nextPrimaryChildren.return = workInProgress2, nextProps.sibling = nextPrimaryChildren, workInProgress2.child = nextProps, reconcileChildFibers(
-          workInProgress2,
-          current.child,
-          null,
-          renderLanes2
-        ), nextProps = workInProgress2.child, nextProps.memoizedState = mountSuspenseOffscreenState(renderLanes2), nextProps.childLanes = getRemainingWorkInPrimaryTree(
-          current,
+          didSuspend,
           JSCompiler_temp,
-          renderLanes2
-        ), workInProgress2.memoizedState = SUSPENDED_MARKER, workInProgress2 = bailoutOffscreenComponent(null, nextProps));
-      else if (pushPrimaryTreeSuspenseHandler(workInProgress2), isSuspenseInstanceFallback(nextPrimaryChildren)) {
-        JSCompiler_temp = nextPrimaryChildren.nextSibling && nextPrimaryChildren.nextSibling.dataset;
-        if (JSCompiler_temp) var digest = JSCompiler_temp.dgst;
-        JSCompiler_temp = digest;
-        nextProps = Error(formatProdErrorMessage(419));
-        nextProps.stack = "";
-        nextProps.digest = JSCompiler_temp;
-        queueHydrationError({ value: nextProps, source: null, stack: null });
-        workInProgress2 = retrySuspenseComponentWithoutHydrating(
-          current,
-          workInProgress2,
+          nextProps,
+          dehydrated$96,
+          prevState,
           renderLanes2
         );
-      } else if (didReceiveUpdate || propagateParentContextChanges(current, workInProgress2, renderLanes2, false), JSCompiler_temp = 0 !== (renderLanes2 & current.childLanes), didReceiveUpdate || JSCompiler_temp) {
-        JSCompiler_temp = workInProgressRoot;
-        if (null !== JSCompiler_temp && (nextProps = getBumpedLaneForHydration(JSCompiler_temp, renderLanes2), 0 !== nextProps && nextProps !== prevState.retryLane))
-          throw prevState.retryLane = nextProps, enqueueConcurrentRenderForLane(current, nextProps), scheduleUpdateOnFiber(JSCompiler_temp, current, nextProps), SelectiveHydrationException;
-        isSuspenseInstancePending(nextPrimaryChildren) || renderDidSuspendDelayIfPossible();
-        workInProgress2 = retrySuspenseComponentWithoutHydrating(
-          current,
-          workInProgress2,
-          renderLanes2
-        );
-      } else
-        isSuspenseInstancePending(nextPrimaryChildren) ? (workInProgress2.flags |= 192, workInProgress2.child = current.child, workInProgress2 = null) : (current = prevState.treeContext, nextHydratableInstance = getNextHydratable(
-          nextPrimaryChildren.nextSibling
-        ), hydrationParentFiber = workInProgress2, isHydrating = true, hydrationErrors = null, rootOrSingletonContext = false, null !== current && restoreSuspendedTreeContext(workInProgress2, current), workInProgress2 = mountSuspensePrimaryChildren(
-          workInProgress2,
-          nextProps.children
-        ), workInProgress2.flags |= 4096);
-      return workInProgress2;
     }
     if (showFallback)
-      return reuseSuspenseHandlerOnStack(), nextPrimaryChildren = nextProps.fallback, showFallback = workInProgress2.mode, prevState = current.child, digest = prevState.sibling, nextProps = createWorkInProgress(prevState, {
+      return reuseSuspenseHandlerOnStack(), showFallback = nextProps.fallback, didSuspend = workInProgress2.mode, prevState = current.child, dehydrated$96 = prevState.sibling, nextProps = createWorkInProgress(prevState, {
         mode: "hidden",
         children: nextProps.children
-      }), nextProps.subtreeFlags = prevState.subtreeFlags & 65011712, null !== digest ? nextPrimaryChildren = createWorkInProgress(
-        digest,
-        nextPrimaryChildren
-      ) : (nextPrimaryChildren = createFiberFromFragment(
-        nextPrimaryChildren,
+      }), nextProps.subtreeFlags = prevState.subtreeFlags & 1206910976, null !== dehydrated$96 ? showFallback = createWorkInProgress(dehydrated$96, showFallback) : (showFallback = createFiberFromFragment(
         showFallback,
+        didSuspend,
         renderLanes2,
         null
-      ), nextPrimaryChildren.flags |= 2), nextPrimaryChildren.return = workInProgress2, nextProps.return = workInProgress2, nextProps.sibling = nextPrimaryChildren, workInProgress2.child = nextProps, bailoutOffscreenComponent(null, nextProps), nextProps = workInProgress2.child, nextPrimaryChildren = current.child.memoizedState, null === nextPrimaryChildren ? nextPrimaryChildren = mountSuspenseOffscreenState(renderLanes2) : (showFallback = nextPrimaryChildren.cachePool, null !== showFallback ? (prevState = CacheContext._currentValue, showFallback = showFallback.parent !== prevState ? { parent: prevState, pool: prevState } : showFallback) : showFallback = getSuspendedCache(), nextPrimaryChildren = {
-        baseLanes: nextPrimaryChildren.baseLanes | renderLanes2,
-        cachePool: showFallback
-      }), nextProps.memoizedState = nextPrimaryChildren, nextProps.childLanes = getRemainingWorkInPrimaryTree(
+      ), showFallback.flags |= 2), showFallback.return = workInProgress2, nextProps.return = workInProgress2, nextProps.sibling = showFallback, workInProgress2.child = nextProps, bailoutOffscreenComponent(null, nextProps), nextProps = workInProgress2.child, showFallback = current.child.memoizedState, null === showFallback ? showFallback = mountSuspenseOffscreenState(renderLanes2) : (didSuspend = showFallback.cachePool, null !== didSuspend ? (prevState = CacheContext._currentValue, didSuspend = didSuspend.parent !== prevState ? { parent: prevState, pool: prevState } : didSuspend) : didSuspend = getSuspendedCache(), showFallback = {
+        baseLanes: showFallback.baseLanes | renderLanes2,
+        cachePool: didSuspend
+      }), nextProps.memoizedState = showFallback, nextProps.childLanes = getRemainingWorkInPrimaryTree(
         current,
         JSCompiler_temp,
         renderLanes2
@@ -28347,11 +32597,108 @@ function requireReactDomClient_production() {
     workInProgress2.memoizedState = null;
     return current;
   }
+  function updateDehydratedSuspenseComponent(current, workInProgress2, didSuspend, didPrimaryChildrenDefer, nextProps, suspenseInstance, suspenseState, renderLanes2) {
+    if (didSuspend) {
+      if (workInProgress2.flags & 256)
+        return pushPrimaryTreeSuspenseHandler(workInProgress2), workInProgress2.flags &= -257, retrySuspenseComponentWithoutHydrating(
+          current,
+          workInProgress2,
+          renderLanes2
+        );
+      if (null !== workInProgress2.memoizedState)
+        return reuseSuspenseHandlerOnStack(), workInProgress2.child = current.child, workInProgress2.flags |= 128, null;
+      reuseSuspenseHandlerOnStack();
+      suspenseInstance = nextProps.fallback;
+      suspenseState = workInProgress2.mode;
+      nextProps = mountWorkInProgressOffscreenFiber(
+        { mode: "visible", children: nextProps.children },
+        suspenseState
+      );
+      suspenseInstance = createFiberFromFragment(
+        suspenseInstance,
+        suspenseState,
+        renderLanes2,
+        null
+      );
+      suspenseInstance.flags |= 2;
+      nextProps.return = workInProgress2;
+      suspenseInstance.return = workInProgress2;
+      nextProps.sibling = suspenseInstance;
+      workInProgress2.child = nextProps;
+      reconcileChildFibers(workInProgress2, current.child, null, renderLanes2);
+      nextProps = workInProgress2.child;
+      nextProps.memoizedState = mountSuspenseOffscreenState(renderLanes2);
+      nextProps.childLanes = getRemainingWorkInPrimaryTree(
+        current,
+        didPrimaryChildrenDefer,
+        renderLanes2
+      );
+      workInProgress2.memoizedState = SUSPENDED_MARKER;
+      return bailoutOffscreenComponent(null, nextProps);
+    }
+    pushPrimaryTreeSuspenseHandler(workInProgress2);
+    if (isSuspenseInstanceFallback(suspenseInstance)) {
+      didPrimaryChildrenDefer = suspenseInstance.nextSibling && suspenseInstance.nextSibling.dataset;
+      if (didPrimaryChildrenDefer) var digest = didPrimaryChildrenDefer.dgst;
+      didPrimaryChildrenDefer = digest;
+      "" !== didPrimaryChildrenDefer && (nextProps = Error(formatProdErrorMessage(419)), nextProps.stack = "", nextProps.digest = didPrimaryChildrenDefer, queueHydrationError({ value: nextProps, source: null, stack: null }));
+      return retrySuspenseComponentWithoutHydrating(
+        current,
+        workInProgress2,
+        renderLanes2
+      );
+    }
+    didReceiveUpdate || propagateParentContextChanges(current, workInProgress2, renderLanes2, false);
+    didPrimaryChildrenDefer = 0 !== (renderLanes2 & current.childLanes);
+    if (didReceiveUpdate || didPrimaryChildrenDefer) {
+      if (null !== currentTreeHiddenStackCursor.current)
+        return retrySuspenseComponentWithoutHydrating(
+          current,
+          workInProgress2,
+          renderLanes2
+        );
+      didPrimaryChildrenDefer = workInProgressRoot;
+      if (null !== didPrimaryChildrenDefer && (nextProps = getBumpedLaneForHydration(
+        didPrimaryChildrenDefer,
+        renderLanes2
+      ), 0 !== nextProps && nextProps !== suspenseState.retryLane))
+        throw suspenseState.retryLane = nextProps, enqueueConcurrentRenderForLane(current, nextProps), scheduleUpdateOnFiber(didPrimaryChildrenDefer, current, nextProps), SelectiveHydrationException;
+      isSuspenseInstancePending(suspenseInstance) || renderDidSuspendDelayIfPossible();
+      return retrySuspenseComponentWithoutHydrating(
+        current,
+        workInProgress2,
+        renderLanes2
+      );
+    }
+    if (isSuspenseInstancePending(suspenseInstance))
+      return workInProgress2.flags |= 192, workInProgress2.child = current.child, null;
+    current = suspenseState.treeContext;
+    nextHydratableInstance = getNextHydratable(suspenseInstance.nextSibling);
+    hydrationParentFiber = workInProgress2;
+    isHydrating = true;
+    hydrationErrors = null;
+    rootOrSingletonContext = false;
+    null !== current && restoreSuspendedTreeContext(workInProgress2, current);
+    workInProgress2 = mountSuspensePrimaryChildren(
+      workInProgress2,
+      nextProps.children
+    );
+    workInProgress2.flags |= 134221824;
+    return workInProgress2;
+  }
   function scheduleSuspenseWorkOnFiber(fiber, renderLanes2, propagationRoot) {
     fiber.lanes |= renderLanes2;
     var alternate = fiber.alternate;
     null !== alternate && (alternate.lanes |= renderLanes2);
     scheduleContextWorkOnParentPath(fiber.return, renderLanes2, propagationRoot);
+  }
+  function findLastContentRow(firstChild) {
+    for (var lastContentRow = null; null !== firstChild; ) {
+      var currentRow = firstChild.alternate;
+      null !== currentRow && null === findFirstSuspended(currentRow) && (lastContentRow = firstChild);
+      firstChild = firstChild.sibling;
+    }
+    return lastContentRow;
   }
   function initSuspenseListRenderState(workInProgress2, isBackwards, tail, lastContentRow, tailMode, treeForkCount2) {
     var renderState = workInProgress2.memoizedState;
@@ -28365,13 +32712,25 @@ function requireReactDomClient_production() {
       treeForkCount: treeForkCount2
     } : (renderState.isBackwards = isBackwards, renderState.rendering = null, renderState.renderingStartTime = 0, renderState.last = lastContentRow, renderState.tail = tail, renderState.tailMode = tailMode, renderState.treeForkCount = treeForkCount2);
   }
+  function reverseChildren(fiber) {
+    var row = fiber.child;
+    for (fiber.child = null; null !== row; ) {
+      var nextRow = row.sibling;
+      row.sibling = fiber.child;
+      fiber.child = row;
+      row = nextRow;
+    }
+  }
   function updateSuspenseListComponent(current, workInProgress2, renderLanes2) {
     var nextProps = workInProgress2.pendingProps, revealOrder = nextProps.revealOrder, tailMode = nextProps.tail;
     nextProps = nextProps.children;
-    var suspenseContext = suspenseStackCursor.current, shouldForceFallback = 0 !== (suspenseContext & 2);
+    var suspenseContext = suspenseStackCursor.current;
+    if (workInProgress2.flags & 128)
+      return pushSuspenseListContext(workInProgress2, suspenseContext), null;
+    var shouldForceFallback = 0 !== (suspenseContext & 2);
     shouldForceFallback ? (suspenseContext = suspenseContext & 1 | 2, workInProgress2.flags |= 128) : suspenseContext &= 1;
-    push(suspenseStackCursor, suspenseContext);
-    reconcileChildren(current, workInProgress2, nextProps, renderLanes2);
+    pushSuspenseListContext(workInProgress2, suspenseContext);
+    "backwards" === revealOrder && null !== current ? (reverseChildren(current), reconcileChildren(current, workInProgress2, nextProps, renderLanes2), reverseChildren(current)) : reconcileChildren(current, workInProgress2, nextProps, renderLanes2);
     nextProps = isHydrating ? treeForkCount : 0;
     if (!shouldForceFallback && null !== current && 0 !== (current.flags & 128))
       a: for (current = workInProgress2.child; null !== current; ) {
@@ -28394,22 +32753,18 @@ function requireReactDomClient_production() {
         current = current.sibling;
       }
     switch (revealOrder) {
-      case "forwards":
-        renderLanes2 = workInProgress2.child;
-        for (revealOrder = null; null !== renderLanes2; )
-          current = renderLanes2.alternate, null !== current && null === findFirstSuspended(current) && (revealOrder = renderLanes2), renderLanes2 = renderLanes2.sibling;
-        renderLanes2 = revealOrder;
-        null === renderLanes2 ? (revealOrder = workInProgress2.child, workInProgress2.child = null) : (revealOrder = renderLanes2.sibling, renderLanes2.sibling = null);
+      case "backwards":
+        renderLanes2 = findLastContentRow(workInProgress2.child);
+        null === renderLanes2 ? (revealOrder = workInProgress2.child, workInProgress2.child = null) : (revealOrder = renderLanes2.sibling, renderLanes2.sibling = null, reverseChildren(workInProgress2));
         initSuspenseListRenderState(
           workInProgress2,
-          false,
+          true,
           revealOrder,
-          renderLanes2,
+          null,
           tailMode,
           nextProps
         );
         break;
-      case "backwards":
       case "unstable_legacy-backwards":
         renderLanes2 = null;
         revealOrder = workInProgress2.child;
@@ -28443,9 +32798,25 @@ function requireReactDomClient_production() {
           nextProps
         );
         break;
-      default:
+      case "independent":
         workInProgress2.memoizedState = null;
+        break;
+      default:
+        renderLanes2 = findLastContentRow(workInProgress2.child), null === renderLanes2 ? (revealOrder = workInProgress2.child, workInProgress2.child = null) : (revealOrder = renderLanes2.sibling, renderLanes2.sibling = null), initSuspenseListRenderState(
+          workInProgress2,
+          false,
+          revealOrder,
+          renderLanes2,
+          tailMode,
+          nextProps
+        );
     }
+    return workInProgress2.child;
+  }
+  function updateContextProvider(current, workInProgress2, renderLanes2) {
+    var newProps = workInProgress2.pendingProps;
+    pushProvider(workInProgress2, workInProgress2.type, newProps.value);
+    reconcileChildren(current, workInProgress2, newProps.children, renderLanes2);
     return workInProgress2.child;
   }
   function bailoutOnAlreadyFinishedWork(current, workInProgress2, renderLanes2) {
@@ -28504,11 +32875,18 @@ function requireReactDomClient_production() {
           return workInProgress2.flags |= 128, pushDehydratedActivitySuspenseHandler(workInProgress2), null;
         break;
       case 13:
-        var state$102 = workInProgress2.memoizedState;
-        if (null !== state$102) {
-          if (null !== state$102.dehydrated)
+        var state$108 = workInProgress2.memoizedState;
+        if (null !== state$108) {
+          if (null !== state$108.dehydrated)
             return pushPrimaryTreeSuspenseHandler(workInProgress2), workInProgress2.flags |= 128, null;
-          if (0 !== (renderLanes2 & workInProgress2.child.childLanes))
+          state$108 = propagateParentContextChanges(
+            current,
+            workInProgress2,
+            renderLanes2,
+            false
+          );
+          var primaryChildLanes = workInProgress2.child.childLanes;
+          if (state$108 || 0 !== (renderLanes2 & primaryChildLanes))
             return updateSuspenseComponent(current, workInProgress2, renderLanes2);
           pushPrimaryTreeSuspenseHandler(workInProgress2);
           current = bailoutOnAlreadyFinishedWork(
@@ -28521,16 +32899,22 @@ function requireReactDomClient_production() {
         pushPrimaryTreeSuspenseHandler(workInProgress2);
         break;
       case 19:
-        var didSuspendBefore = 0 !== (current.flags & 128);
-        state$102 = 0 !== (renderLanes2 & workInProgress2.childLanes);
-        state$102 || (propagateParentContextChanges(
+        if (workInProgress2.flags & 128)
+          return updateSuspenseListComponent(
+            current,
+            workInProgress2,
+            renderLanes2
+          );
+        primaryChildLanes = 0 !== (current.flags & 128);
+        state$108 = 0 !== (renderLanes2 & workInProgress2.childLanes);
+        state$108 || (propagateParentContextChanges(
           current,
           workInProgress2,
           renderLanes2,
           false
-        ), state$102 = 0 !== (renderLanes2 & workInProgress2.childLanes));
-        if (didSuspendBefore) {
-          if (state$102)
+        ), state$108 = 0 !== (renderLanes2 & workInProgress2.childLanes));
+        if (primaryChildLanes) {
+          if (state$108)
             return updateSuspenseListComponent(
               current,
               workInProgress2,
@@ -28538,10 +32922,10 @@ function requireReactDomClient_production() {
             );
           workInProgress2.flags |= 128;
         }
-        didSuspendBefore = workInProgress2.memoizedState;
-        null !== didSuspendBefore && (didSuspendBefore.rendering = null, didSuspendBefore.tail = null, didSuspendBefore.lastEffect = null);
-        push(suspenseStackCursor, suspenseStackCursor.current);
-        if (state$102) break;
+        primaryChildLanes = workInProgress2.memoizedState;
+        null !== primaryChildLanes && (primaryChildLanes.rendering = null, primaryChildLanes.tail = null, primaryChildLanes.lastEffect = null);
+        pushSuspenseListContext(workInProgress2, suspenseStackCursor.current);
+        if (state$108) break;
         else return null;
       case 22:
         return workInProgress2.lanes = 0, updateOffscreenComponent(
@@ -28611,6 +32995,15 @@ function requireReactDomClient_production() {
                   workInProgress2,
                   current,
                   props,
+                  renderLanes2
+                );
+                break a;
+              } else if ($$typeof === REACT_CONTEXT_TYPE) {
+                workInProgress2.tag = 10;
+                workInProgress2.type = current;
+                workInProgress2 = updateContextProvider(
+                  null,
+                  workInProgress2,
                   renderLanes2
                 );
                 break a;
@@ -28710,7 +33103,7 @@ function requireReactDomClient_production() {
                 renderLanes2
               );
               for (workInProgress2.child = renderLanes2; renderLanes2; )
-                renderLanes2.flags = renderLanes2.flags & -3 | 4096, renderLanes2 = renderLanes2.sibling;
+                renderLanes2.flags = renderLanes2.flags & -3 | 134221824, renderLanes2 = renderLanes2.sibling;
             }
           else {
             resetHydrationState();
@@ -28733,9 +33126,12 @@ function requireReactDomClient_production() {
           null,
           workInProgress2.pendingProps,
           null
-        )) ? workInProgress2.memoizedState = renderLanes2 : isHydrating || (renderLanes2 = workInProgress2.type, current = workInProgress2.pendingProps, props = getOwnerDocumentFromRootContainer(
-          rootInstanceStackCursor.current
-        ).createElement(renderLanes2), props[internalInstanceKey] = workInProgress2, props[internalPropsKey] = current, setInitialProperties(props, renderLanes2, current), markNodeAsHoistable(props), workInProgress2.stateNode = props) : workInProgress2.memoizedState = getResource(
+        )) ? workInProgress2.memoizedState = renderLanes2 : isHydrating || (workInProgress2.stateNode = createHoistableInstance(
+          workInProgress2.type,
+          workInProgress2.pendingProps,
+          rootInstanceStackCursor.current,
+          workInProgress2
+        )) : workInProgress2.memoizedState = getResource(
           workInProgress2.type,
           current.memoizedProps,
           workInProgress2.pendingProps,
@@ -28812,12 +33208,7 @@ function requireReactDomClient_production() {
           renderLanes2
         );
       case 7:
-        return reconcileChildren(
-          current,
-          workInProgress2,
-          workInProgress2.pendingProps,
-          renderLanes2
-        ), workInProgress2.child;
+        return props = workInProgress2.pendingProps, markRef(current, workInProgress2), reconcileChildren(current, workInProgress2, props, renderLanes2), workInProgress2.child;
       case 8:
         return reconcileChildren(
           current,
@@ -28833,7 +33224,7 @@ function requireReactDomClient_production() {
           renderLanes2
         ), workInProgress2.child;
       case 10:
-        return props = workInProgress2.pendingProps, pushProvider(workInProgress2, workInProgress2.type, props.value), reconcileChildren(current, workInProgress2, props.children, renderLanes2), workInProgress2.child;
+        return updateContextProvider(current, workInProgress2, renderLanes2);
       case 9:
         return $$typeof = workInProgress2.type._context, props = workInProgress2.pendingProps.children, prepareToReadContext(workInProgress2), $$typeof = readContext($$typeof), props = props($$typeof), workInProgress2.flags |= 1, reconcileChildren(current, workInProgress2, props, renderLanes2), workInProgress2.child;
       case 14:
@@ -28875,6 +33266,13 @@ function requireReactDomClient_production() {
           workInProgress2.pendingProps.children,
           renderLanes2
         ), workInProgress2.child;
+      case 30:
+        return null === workInProgress2.stateNode && (workInProgress2.stateNode = {
+          autoName: null,
+          paired: null,
+          clones: null,
+          ref: null
+        }), props = workInProgress2.pendingProps, null != props.name && "auto" !== props.name ? workInProgress2.flags |= null === current ? 18882560 : 18874368 : isHydrating && pushMaterializedTreeId(workInProgress2), null !== current && current.memoizedProps.name !== props.name ? workInProgress2.flags |= 4194816 : markRef(current, workInProgress2), reconcileChildren(current, workInProgress2, props.children, renderLanes2), workInProgress2.child;
       case 29:
         throw workInProgress2.pendingProps;
     }
@@ -28884,8 +33282,10 @@ function requireReactDomClient_production() {
     workInProgress2.flags |= 4;
   }
   function preloadInstanceAndSuspendIfNeeded(workInProgress2, type, oldProps, newProps, renderLanes2) {
-    if (type = 0 !== (workInProgress2.mode & 32)) type = false;
-    if (type) {
+    var JSCompiler_temp;
+    if (JSCompiler_temp = 0 !== (workInProgress2.mode & 32))
+      JSCompiler_temp = null === oldProps ? maySuspendCommit(type, newProps) : maySuspendCommit(type, newProps) && (newProps.src !== oldProps.src || newProps.srcSet !== oldProps.srcSet);
+    if (JSCompiler_temp) {
       if (workInProgress2.flags |= 16777216, (renderLanes2 & 335544128) === renderLanes2)
         if (workInProgress2.stateNode.complete) workInProgress2.flags |= 8192;
         else if (shouldRemainOnPreviousScreen()) workInProgress2.flags |= 8192;
@@ -28908,27 +33308,28 @@ function requireReactDomClient_production() {
   function cutOffTailIfNeeded(renderState, hasRenderedATailFallback) {
     if (!isHydrating)
       switch (renderState.tailMode) {
-        case "hidden":
-          hasRenderedATailFallback = renderState.tail;
-          for (var lastTailNode = null; null !== hasRenderedATailFallback; )
-            null !== hasRenderedATailFallback.alternate && (lastTailNode = hasRenderedATailFallback), hasRenderedATailFallback = hasRenderedATailFallback.sibling;
-          null === lastTailNode ? renderState.tail = null : lastTailNode.sibling = null;
+        case "visible":
           break;
         case "collapsed":
-          lastTailNode = renderState.tail;
-          for (var lastTailNode$106 = null; null !== lastTailNode; )
-            null !== lastTailNode.alternate && (lastTailNode$106 = lastTailNode), lastTailNode = lastTailNode.sibling;
-          null === lastTailNode$106 ? hasRenderedATailFallback || null === renderState.tail ? renderState.tail = null : renderState.tail.sibling = null : lastTailNode$106.sibling = null;
+          for (var tailNode = renderState.tail, lastTailNode = null; null !== tailNode; )
+            null !== tailNode.alternate && (lastTailNode = tailNode), tailNode = tailNode.sibling;
+          null === lastTailNode ? hasRenderedATailFallback || null === renderState.tail ? renderState.tail = null : renderState.tail.sibling = null : lastTailNode.sibling = null;
+          break;
+        default:
+          hasRenderedATailFallback = renderState.tail;
+          for (tailNode = null; null !== hasRenderedATailFallback; )
+            null !== hasRenderedATailFallback.alternate && (tailNode = hasRenderedATailFallback), hasRenderedATailFallback = hasRenderedATailFallback.sibling;
+          null === tailNode ? renderState.tail = null : tailNode.sibling = null;
       }
   }
   function bubbleProperties(completedWork) {
     var didBailout = null !== completedWork.alternate && completedWork.alternate.child === completedWork.child, newChildLanes = 0, subtreeFlags = 0;
     if (didBailout)
-      for (var child$107 = completedWork.child; null !== child$107; )
-        newChildLanes |= child$107.lanes | child$107.childLanes, subtreeFlags |= child$107.subtreeFlags & 65011712, subtreeFlags |= child$107.flags & 65011712, child$107.return = completedWork, child$107 = child$107.sibling;
+      for (var child$113 = completedWork.child; null !== child$113; )
+        newChildLanes |= child$113.lanes | child$113.childLanes, subtreeFlags |= child$113.subtreeFlags & 1206910976, subtreeFlags |= child$113.flags & 1206910976, child$113.return = completedWork, child$113 = child$113.sibling;
     else
-      for (child$107 = completedWork.child; null !== child$107; )
-        newChildLanes |= child$107.lanes | child$107.childLanes, subtreeFlags |= child$107.subtreeFlags, subtreeFlags |= child$107.flags, child$107.return = completedWork, child$107 = child$107.sibling;
+      for (child$113 = completedWork.child; null !== child$113; )
+        newChildLanes |= child$113.lanes | child$113.childLanes, subtreeFlags |= child$113.subtreeFlags, subtreeFlags |= child$113.flags, child$113.return = completedWork, child$113 = child$113.sibling;
     completedWork.subtreeFlags |= subtreeFlags;
     completedWork.childLanes = newChildLanes;
     return didBailout;
@@ -28988,12 +33389,14 @@ function requireReactDomClient_production() {
             if (null === workInProgress2.stateNode)
               throw Error(formatProdErrorMessage(166));
             bubbleProperties(workInProgress2);
+            workInProgress2.subtreeFlags &= -33554433;
             return null;
           }
           current = contextStackCursor.current;
           popHydrationState(workInProgress2) ? prepareToHydrateHostInstance(workInProgress2) : (current = resolveSingletonInstance(type, newProps, renderLanes2), workInProgress2.stateNode = current, markUpdate(workInProgress2));
         }
         bubbleProperties(workInProgress2);
+        workInProgress2.subtreeFlags &= -33554433;
         return null;
       case 5:
         popHostContext(workInProgress2);
@@ -29005,6 +33408,7 @@ function requireReactDomClient_production() {
             if (null === workInProgress2.stateNode)
               throw Error(formatProdErrorMessage(166));
             bubbleProperties(workInProgress2);
+            workInProgress2.subtreeFlags &= -33554433;
             return null;
           }
           nextResource = contextStackCursor.current;
@@ -29095,6 +33499,7 @@ function requireReactDomClient_production() {
           }
         }
         bubbleProperties(workInProgress2);
+        workInProgress2.subtreeFlags &= -33554433;
         preloadInstanceAndSuspendIfNeeded(
           workInProgress2,
           workInProgress2.type,
@@ -29194,11 +33599,11 @@ function requireReactDomClient_production() {
         bubbleProperties(workInProgress2);
         return null;
       case 4:
-        return popHostContainer(), null === current && listenToAllSupportedEvents(workInProgress2.stateNode.containerInfo), bubbleProperties(workInProgress2), null;
+        return popHostContainer(), null === current && listenToAllSupportedEvents(workInProgress2.stateNode.containerInfo), workInProgress2.flags |= 67108864, bubbleProperties(workInProgress2), null;
       case 10:
         return popProvider(workInProgress2.type), bubbleProperties(workInProgress2), null;
       case 19:
-        pop(suspenseStackCursor);
+        popSuspenseListContext(workInProgress2);
         newProps = workInProgress2.memoizedState;
         if (null === newProps) return bubbleProperties(workInProgress2), null;
         type = 0 !== (workInProgress2.flags & 128);
@@ -29219,8 +33624,8 @@ function requireReactDomClient_production() {
                   current = renderLanes2;
                   for (renderLanes2 = workInProgress2.child; null !== renderLanes2; )
                     resetWorkInProgress(renderLanes2, current), renderLanes2 = renderLanes2.sibling;
-                  push(
-                    suspenseStackCursor,
+                  pushSuspenseListContext(
+                    workInProgress2,
                     suspenseStackCursor.current & 1 | 2
                   );
                   isHydrating && pushTreeFork(workInProgress2, newProps.treeForkCount);
@@ -29233,17 +33638,34 @@ function requireReactDomClient_production() {
         else {
           if (!type)
             if (current = findFirstSuspended(nextResource), null !== current) {
-              if (workInProgress2.flags |= 128, type = true, current = current.updateQueue, workInProgress2.updateQueue = current, scheduleRetryEffect(workInProgress2, current), cutOffTailIfNeeded(newProps, true), null === newProps.tail && "hidden" === newProps.tailMode && !nextResource.alternate && !isHydrating)
+              if (workInProgress2.flags |= 128, type = true, current = current.updateQueue, workInProgress2.updateQueue = current, scheduleRetryEffect(workInProgress2, current), cutOffTailIfNeeded(newProps, true), null === newProps.tail && "collapsed" !== newProps.tailMode && "visible" !== newProps.tailMode && !nextResource.alternate && !isHydrating)
                 return bubbleProperties(workInProgress2), null;
             } else
               2 * now() - newProps.renderingStartTime > workInProgressRootRenderTargetTime && 536870912 !== renderLanes2 && (workInProgress2.flags |= 128, type = true, cutOffTailIfNeeded(newProps, false), workInProgress2.lanes = 4194304);
           newProps.isBackwards ? (nextResource.sibling = workInProgress2.child, workInProgress2.child = nextResource) : (current = newProps.last, null !== current ? current.sibling = nextResource : workInProgress2.child = nextResource, newProps.last = nextResource);
         }
-        if (null !== newProps.tail)
-          return current = newProps.tail, newProps.rendering = current, newProps.tail = current.sibling, newProps.renderingStartTime = now(), current.sibling = null, renderLanes2 = suspenseStackCursor.current, push(
-            suspenseStackCursor,
-            type ? renderLanes2 & 1 | 2 : renderLanes2 & 1
-          ), isHydrating && pushTreeFork(workInProgress2, newProps.treeForkCount), current;
+        if (null !== newProps.tail) {
+          current = newProps.tail;
+          a: {
+            for (renderLanes2 = current; null !== renderLanes2; ) {
+              if (null !== renderLanes2.alternate) {
+                renderLanes2 = false;
+                break a;
+              }
+              renderLanes2 = renderLanes2.sibling;
+            }
+            renderLanes2 = true;
+          }
+          newProps.rendering = current;
+          newProps.tail = current.sibling;
+          newProps.renderingStartTime = now();
+          current.sibling = null;
+          nextResource = suspenseStackCursor.current;
+          nextResource = type ? nextResource & 1 | 2 : nextResource & 1;
+          "visible" === newProps.tailMode || "collapsed" === newProps.tailMode || !renderLanes2 || isHydrating ? pushSuspenseListContext(workInProgress2, nextResource) : (renderLanes2 = nextResource, push(suspenseHandlerStackCursor, workInProgress2), push(suspenseStackCursor, renderLanes2), null === shellBoundary && (shellBoundary = workInProgress2));
+          isHydrating && pushTreeFork(workInProgress2, newProps.treeForkCount);
+          return current;
+        }
         bubbleProperties(workInProgress2);
         return null;
       case 22:
@@ -29254,7 +33676,7 @@ function requireReactDomClient_production() {
       case 25:
         return null;
       case 30:
-        return null;
+        return workInProgress2.flags |= 33554432, bubbleProperties(workInProgress2), null;
     }
     throw Error(formatProdErrorMessage(156, workInProgress2.tag));
   }
@@ -29289,7 +33711,7 @@ function requireReactDomClient_production() {
         current = workInProgress2.flags;
         return current & 65536 ? (workInProgress2.flags = current & -65537 | 128, workInProgress2) : null;
       case 19:
-        return pop(suspenseStackCursor), null;
+        return popSuspenseListContext(workInProgress2), current = workInProgress2.flags, current & 65536 ? (workInProgress2.flags = current & -65537 | 128, current = workInProgress2.memoizedState, null !== current && (current.rendering = null, current.tail = null), workInProgress2.flags |= 4, workInProgress2) : null;
       case 4:
         return popHostContainer(), null;
       case 10:
@@ -29327,7 +33749,7 @@ function requireReactDomClient_production() {
         popSuspenseHandler(interruptedWork);
         break;
       case 19:
-        pop(suspenseStackCursor);
+        popSuspenseListContext(interruptedWork);
         break;
       case 10:
         popProvider(interruptedWork.type);
@@ -29427,6 +33849,24 @@ function requireReactDomClient_production() {
             var instanceToUse = current.stateNode;
             break;
           case 30:
+            var instance = current.stateNode, name = getViewTransitionName(current.memoizedProps, instance);
+            if (null === instance.ref || instance.ref.name !== name)
+              instance.ref = createViewTransitionInstance(name);
+            instanceToUse = instance.ref;
+            break;
+          case 7:
+            if (null === current.stateNode) {
+              var fragmentInstance = new FragmentInstance(current);
+              traverseVisibleInstancesAndTextInstances(
+                current.child,
+                false,
+                addFragmentHandleToFiber,
+                fragmentInstance,
+                void 0,
+                void 0
+              );
+              current.stateNode = fragmentInstance;
+            }
             instanceToUse = current.stateNode;
             break;
           default:
@@ -29452,10 +33892,38 @@ function requireReactDomClient_production() {
       else if ("function" === typeof ref)
         try {
           ref(null);
-        } catch (error$140) {
-          captureCommitPhaseError(current, nearestMountedAncestor, error$140);
+        } catch (error$148) {
+          captureCommitPhaseError(current, nearestMountedAncestor, error$148);
         }
       else ref.current = null;
+  }
+  function commitNewChildToFragmentInstances(fiber, parentFragmentInstances) {
+    if ((5 === fiber.tag || 27 === fiber.tag || 6 === fiber.tag) && null === fiber.alternate && null !== parentFragmentInstances)
+      for (var i = 0; i < parentFragmentInstances.length; i++)
+        commitNewChildToFragmentInstance(
+          fiber.stateNode,
+          parentFragmentInstances[i]
+        );
+  }
+  function commitFragmentInstanceInsertionEffects(fiber) {
+    for (var parent = fiber.return; null !== parent; ) {
+      isFragmentInstanceParent(parent) && commitNewChildToFragmentInstance(fiber.stateNode, parent.stateNode);
+      if (isFragmentInstanceHostBoundary(parent)) break;
+      parent = parent.return;
+    }
+  }
+  function commitFragmentInstanceDeletionEffects(fiber) {
+    for (var parent = fiber.return; null !== parent; ) {
+      isFragmentInstanceParent(parent) && deleteChildFromFragmentInstance(fiber.stateNode, parent.stateNode);
+      if (isFragmentInstanceHostBoundary(parent)) break;
+      parent = parent.return;
+    }
+  }
+  function isFragmentInstanceHostBoundary(fiber) {
+    return 5 === fiber.tag || 3 === fiber.tag || 27 === fiber.tag;
+  }
+  function isFragmentInstanceParent(fiber) {
+    return fiber && 7 === fiber.tag && null !== fiber.stateNode;
   }
   function commitHostMount(finishedWork) {
     var type = finishedWork.type, props = finishedWork.memoizedProps, instance = finishedWork.stateNode;
@@ -29502,21 +33970,41 @@ function requireReactDomClient_production() {
       if (!(fiber.flags & 2)) return fiber.stateNode;
     }
   }
-  function insertOrAppendPlacementNodeIntoContainer(node2, before, parent) {
+  function insertOrAppendPlacementNodeIntoContainer(node2, before, parent, parentFragmentInstances) {
     var tag = node2.tag;
     if (5 === tag || 6 === tag)
-      node2 = node2.stateNode, before ? (9 === parent.nodeType ? parent.body : "HTML" === parent.nodeName ? parent.ownerDocument.body : parent).insertBefore(node2, before) : (before = 9 === parent.nodeType ? parent.body : "HTML" === parent.nodeName ? parent.ownerDocument.body : parent, before.appendChild(node2), parent = parent._reactRootContainer, null !== parent && void 0 !== parent || null !== before.onclick || (before.onclick = noop$12));
-    else if (4 !== tag && (27 === tag && isSingletonScope(node2.type) && (parent = node2.stateNode, before = null), node2 = node2.child, null !== node2))
-      for (insertOrAppendPlacementNodeIntoContainer(node2, before, parent), node2 = node2.sibling; null !== node2; )
-        insertOrAppendPlacementNodeIntoContainer(node2, before, parent), node2 = node2.sibling;
+      tag = node2.stateNode, before ? (9 === parent.nodeType ? parent.body : "HTML" === parent.nodeName ? parent.ownerDocument.body : parent).insertBefore(tag, before) : (before = 9 === parent.nodeType ? parent.body : "HTML" === parent.nodeName ? parent.ownerDocument.body : parent, before.appendChild(tag), parent = parent._reactRootContainer, null !== parent && void 0 !== parent || null !== before.onclick || (before.onclick = noop$12)), commitNewChildToFragmentInstances(node2, parentFragmentInstances), viewTransitionMutationContext = true;
+    else if (4 !== tag && (27 === tag && (commitNewChildToFragmentInstances(node2, parentFragmentInstances), parentFragmentInstances = null, isSingletonScope(node2.type) && (parent = node2.stateNode, before = null)), node2 = node2.child, null !== node2))
+      for (insertOrAppendPlacementNodeIntoContainer(
+        node2,
+        before,
+        parent,
+        parentFragmentInstances
+      ), node2 = node2.sibling; null !== node2; )
+        insertOrAppendPlacementNodeIntoContainer(
+          node2,
+          before,
+          parent,
+          parentFragmentInstances
+        ), node2 = node2.sibling;
   }
-  function insertOrAppendPlacementNode(node2, before, parent) {
+  function insertOrAppendPlacementNode(node2, before, parent, parentFragmentInstances) {
     var tag = node2.tag;
     if (5 === tag || 6 === tag)
-      node2 = node2.stateNode, before ? parent.insertBefore(node2, before) : parent.appendChild(node2);
-    else if (4 !== tag && (27 === tag && isSingletonScope(node2.type) && (parent = node2.stateNode), node2 = node2.child, null !== node2))
-      for (insertOrAppendPlacementNode(node2, before, parent), node2 = node2.sibling; null !== node2; )
-        insertOrAppendPlacementNode(node2, before, parent), node2 = node2.sibling;
+      tag = node2.stateNode, before ? parent.insertBefore(tag, before) : parent.appendChild(tag), commitNewChildToFragmentInstances(node2, parentFragmentInstances), viewTransitionMutationContext = true;
+    else if (4 !== tag && (27 === tag && (commitNewChildToFragmentInstances(node2, parentFragmentInstances), parentFragmentInstances = null, isSingletonScope(node2.type) && (parent = node2.stateNode)), node2 = node2.child, null !== node2))
+      for (insertOrAppendPlacementNode(
+        node2,
+        before,
+        parent,
+        parentFragmentInstances
+      ), node2 = node2.sibling; null !== node2; )
+        insertOrAppendPlacementNode(
+          node2,
+          before,
+          parent,
+          parentFragmentInstances
+        ), node2 = node2.sibling;
   }
   function commitHostSingletonAcquisition(finishedWork) {
     var singleton = finishedWork.stateNode, props = finishedWork.memoizedProps;
@@ -29530,8 +34018,263 @@ function requireReactDomClient_production() {
       captureCommitPhaseError(finishedWork, finishedWork.return, error);
     }
   }
-  var offscreenSubtreeIsHidden = false, offscreenSubtreeWasHidden = false, needsFormReset = false, PossiblyWeakSet = "function" === typeof WeakSet ? WeakSet : Set, nextEffect = null;
-  function commitBeforeMutationEffects(root2, firstChild) {
+  var shouldStartViewTransition = false, appearingViewTransitions = null;
+  function trackEnterViewTransitions(placement) {
+    if (30 === placement.tag || 0 !== (placement.subtreeFlags & 33554432))
+      shouldStartViewTransition = true;
+  }
+  var viewTransitionCancelableChildren = null;
+  function pushViewTransitionCancelableScope() {
+    var prevChildren = viewTransitionCancelableChildren;
+    viewTransitionCancelableChildren = null;
+    return prevChildren;
+  }
+  var viewTransitionHostInstanceIdx = 0;
+  function applyViewTransitionToHostInstances(fiber, name, className, collectMeasurements, stopAtNestedViewTransitions) {
+    viewTransitionHostInstanceIdx = 0;
+    return applyViewTransitionToHostInstancesRecursive(
+      fiber.child,
+      name,
+      className,
+      collectMeasurements,
+      stopAtNestedViewTransitions
+    );
+  }
+  function applyViewTransitionToHostInstancesRecursive(child, name, className, collectMeasurements, stopAtNestedViewTransitions) {
+    for (var inViewport = false; null !== child; ) {
+      if (5 === child.tag) {
+        var instance = child.stateNode;
+        if (null !== collectMeasurements) {
+          var measurement = measureInstance(instance);
+          collectMeasurements.push(measurement);
+          measurement.view && (inViewport = true);
+        } else
+          inViewport || measureInstance(instance).view && (inViewport = true);
+        shouldStartViewTransition = true;
+        applyViewTransitionName(
+          instance,
+          0 === viewTransitionHostInstanceIdx ? name : name + "_" + viewTransitionHostInstanceIdx,
+          className
+        );
+        viewTransitionHostInstanceIdx++;
+      } else if (22 !== child.tag || null === child.memoizedState)
+        30 === child.tag && stopAtNestedViewTransitions || applyViewTransitionToHostInstancesRecursive(
+          child.child,
+          name,
+          className,
+          collectMeasurements,
+          stopAtNestedViewTransitions
+        ) && (inViewport = true);
+      child = child.sibling;
+    }
+    return inViewport;
+  }
+  function restoreViewTransitionOnHostInstances(child, stopAtNestedViewTransitions) {
+    for (; null !== child; ) {
+      if (5 === child.tag)
+        restoreViewTransitionName(child.stateNode, child.memoizedProps);
+      else if (22 !== child.tag || null === child.memoizedState)
+        30 === child.tag && stopAtNestedViewTransitions || restoreViewTransitionOnHostInstances(
+          child.child,
+          stopAtNestedViewTransitions
+        );
+      child = child.sibling;
+    }
+  }
+  function commitAppearingPairViewTransitions(placement) {
+    if (0 !== (placement.subtreeFlags & 18874368))
+      for (placement = placement.child; null !== placement; ) {
+        if (22 !== placement.tag || null === placement.memoizedState) {
+          if (commitAppearingPairViewTransitions(placement), 30 === placement.tag && 0 !== (placement.flags & 18874368) && placement.stateNode.paired) {
+            var props = placement.memoizedProps;
+            if (null == props.name || "auto" === props.name)
+              throw Error(formatProdErrorMessage(544));
+            var name = props.name;
+            props = getViewTransitionClassName(props.default, props.share);
+            "none" !== props && (applyViewTransitionToHostInstances(
+              placement,
+              name,
+              props,
+              null,
+              false
+            ) || restoreViewTransitionOnHostInstances(placement.child, false));
+          }
+        }
+        placement = placement.sibling;
+      }
+  }
+  function commitEnterViewTransitions(placement, gesture) {
+    if (30 === placement.tag) {
+      var state = placement.stateNode, props = placement.memoizedProps, name = getViewTransitionName(props, state), className = getViewTransitionClassName(
+        props.default,
+        state.paired ? props.share : props.enter
+      );
+      "none" !== className ? applyViewTransitionToHostInstances(placement, name, className, null, false) ? (commitAppearingPairViewTransitions(placement), state.paired || gesture || scheduleViewTransitionEvent(placement, props.onEnter)) : restoreViewTransitionOnHostInstances(placement.child, false) : commitAppearingPairViewTransitions(placement);
+    } else if (0 !== (placement.subtreeFlags & 33554432))
+      for (placement = placement.child; null !== placement; )
+        commitEnterViewTransitions(placement, gesture), placement = placement.sibling;
+    else commitAppearingPairViewTransitions(placement);
+  }
+  function commitDeletedPairViewTransitions(deletion) {
+    if (null !== appearingViewTransitions && 0 !== appearingViewTransitions.size) {
+      var pairs = appearingViewTransitions;
+      if (0 !== (deletion.subtreeFlags & 18874368))
+        for (deletion = deletion.child; null !== deletion; ) {
+          if (22 !== deletion.tag || null === deletion.memoizedState) {
+            if (30 === deletion.tag && 0 !== (deletion.flags & 18874368)) {
+              var props = deletion.memoizedProps, name = props.name;
+              if (null != name && "auto" !== name) {
+                var pair = pairs.get(name);
+                if (void 0 !== pair) {
+                  var className = getViewTransitionClassName(
+                    props.default,
+                    props.share
+                  );
+                  "none" !== className && (applyViewTransitionToHostInstances(
+                    deletion,
+                    name,
+                    className,
+                    null,
+                    false
+                  ) ? (className = deletion.stateNode, pair.paired = className, className.paired = pair, scheduleViewTransitionEvent(deletion, props.onShare)) : restoreViewTransitionOnHostInstances(deletion.child, false));
+                  pairs.delete(name);
+                  if (0 === pairs.size) break;
+                }
+              }
+            }
+            commitDeletedPairViewTransitions(deletion);
+          }
+          deletion = deletion.sibling;
+        }
+    }
+  }
+  function commitExitViewTransitions(deletion) {
+    if (30 === deletion.tag) {
+      var props = deletion.memoizedProps, name = getViewTransitionName(props, deletion.stateNode), pair = null !== appearingViewTransitions ? appearingViewTransitions.get(name) : void 0, className = getViewTransitionClassName(
+        props.default,
+        void 0 !== pair ? props.share : props.exit
+      );
+      "none" !== className && (applyViewTransitionToHostInstances(deletion, name, className, null, false) ? void 0 !== pair ? (className = deletion.stateNode, pair.paired = className, className.paired = pair, appearingViewTransitions.delete(name), scheduleViewTransitionEvent(deletion, props.onShare)) : scheduleViewTransitionEvent(deletion, props.onExit) : restoreViewTransitionOnHostInstances(deletion.child, false));
+      null !== appearingViewTransitions && commitDeletedPairViewTransitions(deletion);
+    } else if (0 !== (deletion.subtreeFlags & 33554432))
+      for (deletion = deletion.child; null !== deletion; )
+        commitExitViewTransitions(deletion), deletion = deletion.sibling;
+    else
+      null !== appearingViewTransitions && commitDeletedPairViewTransitions(deletion);
+  }
+  function commitNestedViewTransitions(changedParent) {
+    for (changedParent = changedParent.child; null !== changedParent; ) {
+      if (30 === changedParent.tag) {
+        var props = changedParent.memoizedProps, name = getViewTransitionName(props, changedParent.stateNode);
+        props = getViewTransitionClassName(props.default, props.update);
+        changedParent.flags &= -5;
+        "none" !== props && applyViewTransitionToHostInstances(
+          changedParent,
+          name,
+          props,
+          changedParent.memoizedState = [],
+          false
+        );
+      } else
+        0 !== (changedParent.subtreeFlags & 33554432) && commitNestedViewTransitions(changedParent);
+      changedParent = changedParent.sibling;
+    }
+  }
+  function restorePairedViewTransitions(parent) {
+    if (0 !== (parent.subtreeFlags & 18874368))
+      for (parent = parent.child; null !== parent; ) {
+        if (22 !== parent.tag || null === parent.memoizedState) {
+          if (30 === parent.tag && 0 !== (parent.flags & 18874368)) {
+            var instance = parent.stateNode;
+            null !== instance.paired && (instance.paired = null, restoreViewTransitionOnHostInstances(parent.child, false));
+          }
+          restorePairedViewTransitions(parent);
+        }
+        parent = parent.sibling;
+      }
+  }
+  function restoreEnterOrExitViewTransitions(fiber) {
+    if (30 === fiber.tag)
+      fiber.stateNode.paired = null, restoreViewTransitionOnHostInstances(fiber.child, false), restorePairedViewTransitions(fiber);
+    else if (0 !== (fiber.subtreeFlags & 33554432))
+      for (fiber = fiber.child; null !== fiber; )
+        restoreEnterOrExitViewTransitions(fiber), fiber = fiber.sibling;
+    else restorePairedViewTransitions(fiber);
+  }
+  function restoreNestedViewTransitions(changedParent) {
+    for (changedParent = changedParent.child; null !== changedParent; )
+      30 === changedParent.tag ? restoreViewTransitionOnHostInstances(changedParent.child, false) : 0 !== (changedParent.subtreeFlags & 33554432) && restoreNestedViewTransitions(changedParent), changedParent = changedParent.sibling;
+  }
+  function measureViewTransitionHostInstancesRecursive(parentViewTransition, child, newName, oldName, className, previousMeasurements, stopAtNestedViewTransitions) {
+    for (var inViewport = false; null !== child; ) {
+      if (5 === child.tag) {
+        var instance = child.stateNode;
+        if (null !== previousMeasurements && viewTransitionHostInstanceIdx < previousMeasurements.length) {
+          var previousMeasurement = previousMeasurements[viewTransitionHostInstanceIdx], nextMeasurement = measureInstance(instance);
+          if (previousMeasurement.view || nextMeasurement.view) inViewport = true;
+          var JSCompiler_temp;
+          if (JSCompiler_temp = 0 === (parentViewTransition.flags & 4))
+            if (nextMeasurement.clip) JSCompiler_temp = true;
+            else {
+              JSCompiler_temp = previousMeasurement.rect;
+              var newRect = nextMeasurement.rect;
+              JSCompiler_temp = JSCompiler_temp.y !== newRect.y || JSCompiler_temp.x !== newRect.x || JSCompiler_temp.height !== newRect.height || JSCompiler_temp.width !== newRect.width;
+            }
+          JSCompiler_temp && (parentViewTransition.flags |= 4);
+          nextMeasurement.abs ? nextMeasurement = !previousMeasurement.abs : (previousMeasurement = previousMeasurement.rect, nextMeasurement = nextMeasurement.rect, nextMeasurement = previousMeasurement.height !== nextMeasurement.height || previousMeasurement.width !== nextMeasurement.width);
+          nextMeasurement && (parentViewTransition.flags |= 32);
+        } else parentViewTransition.flags |= 32;
+        0 !== (parentViewTransition.flags & 4) && applyViewTransitionName(
+          instance,
+          0 === viewTransitionHostInstanceIdx ? newName : newName + "_" + viewTransitionHostInstanceIdx,
+          className
+        );
+        inViewport && 0 !== (parentViewTransition.flags & 4) || (null === viewTransitionCancelableChildren && (viewTransitionCancelableChildren = []), viewTransitionCancelableChildren.push(
+          instance,
+          0 === viewTransitionHostInstanceIdx ? oldName : oldName + "_" + viewTransitionHostInstanceIdx,
+          child.memoizedProps
+        ));
+        viewTransitionHostInstanceIdx++;
+      } else if (22 !== child.tag || null === child.memoizedState)
+        30 === child.tag && stopAtNestedViewTransitions ? parentViewTransition.flags |= child.flags & 32 : measureViewTransitionHostInstancesRecursive(
+          parentViewTransition,
+          child.child,
+          newName,
+          oldName,
+          className,
+          previousMeasurements,
+          stopAtNestedViewTransitions
+        ) && (inViewport = true);
+      child = child.sibling;
+    }
+    return inViewport;
+  }
+  function measureNestedViewTransitions(changedParent, gesture) {
+    for (changedParent = changedParent.child; null !== changedParent; ) {
+      if (30 === changedParent.tag) {
+        var props = changedParent.memoizedProps, state = changedParent.stateNode, name = getViewTransitionName(props, state), className = getViewTransitionClassName(props.default, props.update);
+        var previousMeasurements;
+        previousMeasurements = changedParent.memoizedState, changedParent.memoizedState = null;
+        state = changedParent;
+        var child = changedParent.child;
+        viewTransitionHostInstanceIdx = 0;
+        name = measureViewTransitionHostInstancesRecursive(
+          state,
+          child,
+          name,
+          name,
+          className,
+          previousMeasurements,
+          false
+        );
+        0 !== (changedParent.flags & 4) && name && scheduleViewTransitionEvent(changedParent, props.onUpdate);
+      } else
+        0 !== (changedParent.subtreeFlags & 33554432) && measureNestedViewTransitions(changedParent);
+      changedParent = changedParent.sibling;
+    }
+  }
+  var offscreenSubtreeIsHidden = false, offscreenSubtreeWasHidden = false, offscreenDirectParentIsHidden = false, needsFormReset = false, PossiblyWeakSet = "function" === typeof WeakSet ? WeakSet : Set, nextEffect = null, viewTransitionContextChanged = false, inUpdateViewTransition = false, rootViewTransitionAffected = false, rootViewTransitionNameCanceled = false;
+  function commitBeforeMutationEffects(root2, firstChild, committedLanes) {
     root2 = root2.containerInfo;
     eventsEnabled = _enabled;
     root2 = getActiveElementDeep(root2);
@@ -29551,7 +34294,7 @@ function requireReactDomClient_production() {
             selection = selection.focusOffset;
             try {
               JSCompiler_temp.nodeType, focusNode.nodeType;
-            } catch (e$20) {
+            } catch (e$21) {
               JSCompiler_temp = null;
               break a;
             }
@@ -29582,83 +34325,108 @@ function requireReactDomClient_production() {
     } else JSCompiler_temp = null;
     selectionInformation = { focusedElem: root2, selectionRange: JSCompiler_temp };
     _enabled = false;
-    for (nextEffect = firstChild; null !== nextEffect; )
-      if (firstChild = nextEffect, root2 = firstChild.child, 0 !== (firstChild.subtreeFlags & 1028) && null !== root2)
-        root2.return = firstChild, nextEffect = root2;
-      else
-        for (; null !== nextEffect; ) {
-          firstChild = nextEffect;
-          focusNode = firstChild.alternate;
-          root2 = firstChild.flags;
-          switch (firstChild.tag) {
-            case 0:
-              if (0 !== (root2 & 4) && (root2 = firstChild.updateQueue, root2 = null !== root2 ? root2.events : null, null !== root2))
-                for (JSCompiler_temp = 0; JSCompiler_temp < root2.length; JSCompiler_temp++)
-                  anchorOffset = root2[JSCompiler_temp], anchorOffset.ref.impl = anchorOffset.nextImpl;
-              break;
-            case 11:
-            case 15:
-              break;
-            case 1:
-              if (0 !== (root2 & 1024) && null !== focusNode) {
-                root2 = void 0;
-                JSCompiler_temp = firstChild;
-                anchorOffset = focusNode.memoizedProps;
-                focusNode = focusNode.memoizedState;
-                selection = JSCompiler_temp.stateNode;
-                try {
-                  var resolvedPrevProps = resolveClassComponentProps(
-                    JSCompiler_temp.type,
-                    anchorOffset
-                  );
-                  root2 = selection.getSnapshotBeforeUpdate(
-                    resolvedPrevProps,
-                    focusNode
-                  );
-                  selection.__reactInternalSnapshotBeforeUpdate = root2;
-                } catch (error) {
-                  captureCommitPhaseError(
-                    JSCompiler_temp,
-                    JSCompiler_temp.return,
-                    error
-                  );
-                }
-              }
-              break;
-            case 3:
-              if (0 !== (root2 & 1024)) {
-                if (root2 = firstChild.stateNode.containerInfo, JSCompiler_temp = root2.nodeType, 9 === JSCompiler_temp)
-                  clearContainerSparingly(root2);
-                else if (1 === JSCompiler_temp)
-                  switch (root2.nodeName) {
-                    case "HEAD":
-                    case "HTML":
-                    case "BODY":
-                      clearContainerSparingly(root2);
-                      break;
-                    default:
-                      root2.textContent = "";
-                  }
-              }
-              break;
-            case 5:
-            case 26:
-            case 27:
-            case 6:
-            case 4:
-            case 17:
-              break;
-            default:
-              if (0 !== (root2 & 1024)) throw Error(formatProdErrorMessage(163));
+    committedLanes = (committedLanes & 335544064) === committedLanes;
+    nextEffect = firstChild;
+    for (firstChild = committedLanes ? 9270 : 1024; null !== nextEffect; ) {
+      root2 = nextEffect;
+      if (committedLanes && (JSCompiler_temp = root2.deletions, null !== JSCompiler_temp))
+        for (anchorOffset = 0; anchorOffset < JSCompiler_temp.length; anchorOffset++)
+          committedLanes && commitExitViewTransitions(JSCompiler_temp[anchorOffset]);
+      if (null === root2.alternate && 0 !== (root2.flags & 2))
+        committedLanes && trackEnterViewTransitions(root2), commitBeforeMutationEffects_complete(committedLanes);
+      else {
+        if (22 === root2.tag) {
+          if (JSCompiler_temp = root2.alternate, null !== root2.memoizedState) {
+            null !== JSCompiler_temp && null === JSCompiler_temp.memoizedState && committedLanes && commitExitViewTransitions(JSCompiler_temp);
+            commitBeforeMutationEffects_complete(committedLanes);
+            continue;
+          } else if (null !== JSCompiler_temp && null !== JSCompiler_temp.memoizedState) {
+            committedLanes && trackEnterViewTransitions(root2);
+            commitBeforeMutationEffects_complete(committedLanes);
+            continue;
           }
-          root2 = firstChild.sibling;
-          if (null !== root2) {
-            root2.return = firstChild.return;
-            nextEffect = root2;
-            break;
-          }
-          nextEffect = firstChild.return;
         }
+        JSCompiler_temp = root2.child;
+        0 !== (root2.subtreeFlags & firstChild) && null !== JSCompiler_temp ? (JSCompiler_temp.return = root2, nextEffect = JSCompiler_temp) : (committedLanes && commitNestedViewTransitions(root2), commitBeforeMutationEffects_complete(committedLanes));
+      }
+    }
+    appearingViewTransitions = null;
+  }
+  function commitBeforeMutationEffects_complete(isViewTransitionEligible$jscomp$0) {
+    for (; null !== nextEffect; ) {
+      var fiber = nextEffect, isViewTransitionEligible = isViewTransitionEligible$jscomp$0, current = fiber.alternate, flags = fiber.flags;
+      switch (fiber.tag) {
+        case 0:
+        case 11:
+        case 15:
+          break;
+        case 1:
+          if (0 !== (flags & 1024) && null !== current) {
+            isViewTransitionEligible = void 0;
+            flags = current.memoizedProps;
+            current = current.memoizedState;
+            var instance = fiber.stateNode;
+            try {
+              var resolvedPrevProps = resolveClassComponentProps(
+                fiber.type,
+                flags
+              );
+              isViewTransitionEligible = instance.getSnapshotBeforeUpdate(
+                resolvedPrevProps,
+                current
+              );
+              instance.__reactInternalSnapshotBeforeUpdate = isViewTransitionEligible;
+            } catch (error) {
+              captureCommitPhaseError(fiber, fiber.return, error);
+            }
+          }
+          break;
+        case 3:
+          if (0 !== (flags & 1024)) {
+            if (current = fiber.stateNode.containerInfo, isViewTransitionEligible = current.nodeType, 9 === isViewTransitionEligible)
+              clearContainerSparingly(current);
+            else if (1 === isViewTransitionEligible)
+              switch (current.nodeName) {
+                case "HEAD":
+                case "HTML":
+                case "BODY":
+                  clearContainerSparingly(current);
+                  break;
+                default:
+                  current.textContent = "";
+              }
+          }
+          break;
+        case 5:
+        case 26:
+        case 27:
+        case 6:
+        case 4:
+        case 17:
+          break;
+        case 30:
+          isViewTransitionEligible && null !== current && (isViewTransitionEligible = getViewTransitionName(
+            current.memoizedProps,
+            current.stateNode
+          ), flags = fiber.memoizedProps, flags = getViewTransitionClassName(flags.default, flags.update), "none" !== flags && applyViewTransitionToHostInstances(
+            current,
+            isViewTransitionEligible,
+            flags,
+            current.memoizedState = [],
+            true
+          ));
+          break;
+        default:
+          if (0 !== (flags & 1024)) throw Error(formatProdErrorMessage(163));
+      }
+      current = fiber.sibling;
+      if (null !== current) {
+        current.return = fiber.return;
+        nextEffect = current;
+        break;
+      }
+      nextEffect = fiber.return;
+    }
   }
   function commitLayoutEffectOnFiber(finishedRoot, current, finishedWork) {
     var flags = finishedWork.flags;
@@ -29690,11 +34458,11 @@ function requireReactDomClient_production() {
                 current,
                 finishedRoot.__reactInternalSnapshotBeforeUpdate
               );
-            } catch (error$139) {
+            } catch (error$146) {
               captureCommitPhaseError(
                 finishedWork,
                 finishedWork.return,
-                error$139
+                error$146
               );
             }
           }
@@ -29747,24 +34515,92 @@ function requireReactDomClient_production() {
       case 22:
         flags = null !== finishedWork.memoizedState || offscreenSubtreeIsHidden;
         if (!flags) {
-          current = null !== current && null !== current.memoizedState || offscreenSubtreeWasHidden;
-          prevProps = offscreenSubtreeIsHidden;
-          var prevOffscreenSubtreeWasHidden = offscreenSubtreeWasHidden;
+          var newOffscreenSubtreeWasHidden = null !== current && null !== current.memoizedState || offscreenSubtreeWasHidden;
+          current = offscreenSubtreeIsHidden;
+          prevProps = offscreenSubtreeWasHidden;
           offscreenSubtreeIsHidden = flags;
-          (offscreenSubtreeWasHidden = current) && !prevOffscreenSubtreeWasHidden ? recursivelyTraverseReappearLayoutEffects(
+          (offscreenSubtreeWasHidden = newOffscreenSubtreeWasHidden) && !prevProps ? (flags = 2, 0 !== (finishedWork.subtreeFlags & 8772) && (flags |= 1), recursivelyTraverseReappearLayoutEffects(
             finishedRoot,
             finishedWork,
-            0 !== (finishedWork.subtreeFlags & 8772)
-          ) : recursivelyTraverseLayoutEffects(finishedRoot, finishedWork);
-          offscreenSubtreeIsHidden = prevProps;
-          offscreenSubtreeWasHidden = prevOffscreenSubtreeWasHidden;
+            flags
+          )) : recursivelyTraverseLayoutEffects(finishedRoot, finishedWork);
+          offscreenSubtreeIsHidden = current;
+          offscreenSubtreeWasHidden = prevProps;
         }
         break;
       case 30:
+        recursivelyTraverseLayoutEffects(finishedRoot, finishedWork);
+        flags & 512 && safelyAttachRef(finishedWork, finishedWork.return);
         break;
+      case 7:
+        flags & 512 && safelyAttachRef(finishedWork, finishedWork.return);
       default:
         recursivelyTraverseLayoutEffects(finishedRoot, finishedWork);
     }
+  }
+  function hideOrUnhideAllChildren(parentFiber, isHidden) {
+    for (parentFiber = parentFiber.child; null !== parentFiber; )
+      hideOrUnhideAllChildrenOnFiber(parentFiber, isHidden), parentFiber = parentFiber.sibling;
+  }
+  function hideOrUnhideAllChildrenOnFiber(fiber, isHidden) {
+    switch (fiber.tag) {
+      case 5:
+      case 26:
+        try {
+          var instance = fiber.stateNode;
+          if (isHidden) {
+            var style3 = instance.style;
+            "function" === typeof style3.setProperty ? style3.setProperty("display", "none", "important") : style3.display = "none";
+          } else {
+            var instance$jscomp$0 = fiber.stateNode, styleProp = fiber.memoizedProps.style, display = void 0 !== styleProp && null !== styleProp && styleProp.hasOwnProperty("display") ? styleProp.display : null;
+            instance$jscomp$0.style.display = null == display || "boolean" === typeof display ? "" : ("" + display).trim();
+          }
+        } catch (error) {
+          captureCommitPhaseError(fiber, fiber.return, error);
+        }
+        hideOrUnhideNearestPortals(fiber, isHidden);
+        break;
+      case 6:
+        try {
+          fiber.stateNode.nodeValue = isHidden ? "" : fiber.memoizedProps, viewTransitionMutationContext = true;
+        } catch (error) {
+          captureCommitPhaseError(fiber, fiber.return, error);
+        }
+        break;
+      case 18:
+        try {
+          var instance$jscomp$1 = fiber.stateNode;
+          isHidden ? hideOrUnhideDehydratedBoundary(instance$jscomp$1, true) : hideOrUnhideDehydratedBoundary(fiber.stateNode, false);
+        } catch (error) {
+          captureCommitPhaseError(fiber, fiber.return, error);
+        }
+        break;
+      case 22:
+      case 23:
+        null === fiber.memoizedState && hideOrUnhideAllChildren(fiber, isHidden);
+        break;
+      default:
+        hideOrUnhideAllChildren(fiber, isHidden);
+    }
+  }
+  function hideOrUnhideNearestPortals(parentFiber, isHidden$jscomp$0) {
+    if (parentFiber.subtreeFlags & 67108864)
+      for (parentFiber = parentFiber.child; null !== parentFiber; ) {
+        a: {
+          var fiber = parentFiber, isHidden = isHidden$jscomp$0;
+          switch (fiber.tag) {
+            case 4:
+              hideOrUnhideAllChildrenOnFiber(fiber, isHidden);
+              break a;
+            case 22:
+              null === fiber.memoizedState && hideOrUnhideNearestPortals(fiber, isHidden);
+              break a;
+            default:
+              hideOrUnhideNearestPortals(fiber, isHidden);
+          }
+        }
+        parentFiber = parentFiber.sibling;
+      }
   }
   function detachFiberAfterEffects(fiber) {
     var alternate = fiber.alternate;
@@ -29801,10 +34637,11 @@ function requireReactDomClient_production() {
           nearestMountedAncestor,
           deletedFiber
         );
-        deletedFiber.memoizedState ? deletedFiber.memoizedState.count-- : deletedFiber.stateNode && (deletedFiber = deletedFiber.stateNode, deletedFiber.parentNode.removeChild(deletedFiber));
+        deletedFiber.memoizedState ? deletedFiber.memoizedState.count-- : deletedFiber.stateNode && !offscreenSubtreeWasHidden && (deletedFiber = deletedFiber.stateNode, deletedFiber.parentNode.removeChild(deletedFiber));
         break;
       case 27:
         offscreenSubtreeWasHidden || safelyDetachRef(deletedFiber, nearestMountedAncestor);
+        commitFragmentInstanceDeletionEffects(deletedFiber);
         var prevHostParent = hostParent, prevHostParentIsContainer = hostParentIsContainer;
         isSingletonScope(deletedFiber.type) && (hostParent = deletedFiber.stateNode, hostParentIsContainer = false);
         recursivelyTraverseDeletionEffects(
@@ -29812,13 +34649,18 @@ function requireReactDomClient_production() {
           nearestMountedAncestor,
           deletedFiber
         );
-        releaseSingletonInstance(deletedFiber.stateNode);
+        releaseSingletonInstance(
+          deletedFiber.stateNode,
+          deletedFiber.type,
+          deletedFiber.memoizedProps
+        );
         hostParent = prevHostParent;
         hostParentIsContainer = prevHostParentIsContainer;
         break;
       case 5:
-        offscreenSubtreeWasHidden || safelyDetachRef(deletedFiber, nearestMountedAncestor);
+        offscreenSubtreeWasHidden || safelyDetachRef(deletedFiber, nearestMountedAncestor), commitFragmentInstanceDeletionEffects(deletedFiber);
       case 6:
+        6 === deletedFiber.tag && commitFragmentInstanceDeletionEffects(deletedFiber);
         prevHostParent = hostParent;
         prevHostParentIsContainer = hostParentIsContainer;
         hostParent = null;
@@ -29832,7 +34674,7 @@ function requireReactDomClient_production() {
         if (null !== hostParent)
           if (hostParentIsContainer)
             try {
-              (9 === hostParent.nodeType ? hostParent.body : "HTML" === hostParent.nodeName ? hostParent.ownerDocument.body : hostParent).removeChild(deletedFiber.stateNode);
+              (9 === hostParent.nodeType ? hostParent.body : "HTML" === hostParent.nodeName ? hostParent.ownerDocument.body : hostParent).removeChild(deletedFiber.stateNode), viewTransitionMutationContext = true;
             } catch (error) {
               captureCommitPhaseError(
                 deletedFiber,
@@ -29842,7 +34684,7 @@ function requireReactDomClient_production() {
             }
           else
             try {
-              hostParent.removeChild(deletedFiber.stateNode);
+              hostParent.removeChild(deletedFiber.stateNode), viewTransitionMutationContext = true;
             } catch (error) {
               captureCommitPhaseError(
                 deletedFiber,
@@ -29910,6 +34752,22 @@ function requireReactDomClient_production() {
         );
         offscreenSubtreeWasHidden = prevHostParent;
         break;
+      case 30:
+        safelyDetachRef(deletedFiber, nearestMountedAncestor);
+        recursivelyTraverseDeletionEffects(
+          finishedRoot,
+          nearestMountedAncestor,
+          deletedFiber
+        );
+        break;
+      case 7:
+        offscreenSubtreeWasHidden || safelyDetachRef(deletedFiber, nearestMountedAncestor);
+        recursivelyTraverseDeletionEffects(
+          finishedRoot,
+          nearestMountedAncestor,
+          deletedFiber
+        );
+        break;
       default:
         recursivelyTraverseDeletionEffects(
           finishedRoot,
@@ -29960,7 +34818,7 @@ function requireReactDomClient_production() {
       }
     });
   }
-  function recursivelyTraverseMutationEffects(root$jscomp$0, parentFiber) {
+  function recursivelyTraverseMutationEffects(root$jscomp$0, parentFiber, lanes) {
     var deletions = parentFiber.deletions;
     if (null !== deletions)
       for (var i = 0; i < deletions.length; i++) {
@@ -29996,125 +34854,123 @@ function requireReactDomClient_production() {
       }
     if (parentFiber.subtreeFlags & 13886)
       for (parentFiber = parentFiber.child; null !== parentFiber; )
-        commitMutationEffectsOnFiber(parentFiber, root$jscomp$0), parentFiber = parentFiber.sibling;
+        commitMutationEffectsOnFiber(parentFiber, root$jscomp$0, lanes), parentFiber = parentFiber.sibling;
   }
   var currentHoistableRoot = null;
-  function commitMutationEffectsOnFiber(finishedWork, root2) {
+  function commitMutationEffectsOnFiber(finishedWork, root2, lanes) {
     var current = finishedWork.alternate, flags = finishedWork.flags;
     switch (finishedWork.tag) {
       case 0:
       case 11:
       case 14:
       case 15:
-        recursivelyTraverseMutationEffects(root2, finishedWork);
+        if (flags & 4 && (current = finishedWork.updateQueue, current = null !== current ? current.events : null, null !== current))
+          for (var ii = 0; ii < current.length; ii++) {
+            var _eventPayloads$ii2 = current[ii];
+            _eventPayloads$ii2.ref.impl = _eventPayloads$ii2.nextImpl;
+          }
+        recursivelyTraverseMutationEffects(root2, finishedWork, lanes);
         commitReconciliationEffects(finishedWork);
         flags & 4 && (commitHookEffectListUnmount(3, finishedWork, finishedWork.return), commitHookEffectListMount(3, finishedWork), commitHookEffectListUnmount(5, finishedWork, finishedWork.return));
         break;
       case 1:
-        recursivelyTraverseMutationEffects(root2, finishedWork);
+        recursivelyTraverseMutationEffects(root2, finishedWork, lanes);
         commitReconciliationEffects(finishedWork);
         flags & 512 && (offscreenSubtreeWasHidden || null === current || safelyDetachRef(current, current.return));
-        flags & 64 && offscreenSubtreeIsHidden && (finishedWork = finishedWork.updateQueue, null !== finishedWork && (flags = finishedWork.callbacks, null !== flags && (current = finishedWork.shared.hiddenCallbacks, finishedWork.shared.hiddenCallbacks = null === current ? flags : current.concat(flags))));
+        flags & 64 && offscreenSubtreeIsHidden && (finishedWork = finishedWork.updateQueue, null !== finishedWork && (root2 = finishedWork.callbacks, null !== root2 && (lanes = finishedWork.shared.hiddenCallbacks, finishedWork.shared.hiddenCallbacks = null === lanes ? root2 : lanes.concat(root2))));
         break;
       case 26:
-        var hoistableRoot = currentHoistableRoot;
-        recursivelyTraverseMutationEffects(root2, finishedWork);
+        ii = currentHoistableRoot;
+        recursivelyTraverseMutationEffects(root2, finishedWork, lanes);
         commitReconciliationEffects(finishedWork);
         flags & 512 && (offscreenSubtreeWasHidden || null === current || safelyDetachRef(current, current.return));
-        if (flags & 4) {
-          var currentResource = null !== current ? current.memoizedState : null;
-          flags = finishedWork.memoizedState;
-          if (null === current)
-            if (null === flags)
-              if (null === finishedWork.stateNode) {
-                a: {
-                  flags = finishedWork.type;
-                  current = finishedWork.memoizedProps;
-                  hoistableRoot = hoistableRoot.ownerDocument || hoistableRoot;
-                  b: switch (flags) {
-                    case "title":
-                      currentResource = hoistableRoot.getElementsByTagName("title")[0];
-                      if (!currentResource || currentResource[internalHoistableMarker] || currentResource[internalInstanceKey] || "http://www.w3.org/2000/svg" === currentResource.namespaceURI || currentResource.hasAttribute("itemprop"))
-                        currentResource = hoistableRoot.createElement(flags), hoistableRoot.head.insertBefore(
-                          currentResource,
-                          hoistableRoot.querySelector("head > title")
-                        );
-                      setInitialProperties(currentResource, flags, current);
-                      currentResource[internalInstanceKey] = finishedWork;
-                      markNodeAsHoistable(currentResource);
-                      flags = currentResource;
-                      break a;
-                    case "link":
-                      var maybeNodes = getHydratableHoistableCache(
-                        "link",
-                        "href",
-                        hoistableRoot
-                      ).get(flags + (current.href || ""));
-                      if (maybeNodes) {
-                        for (var i = 0; i < maybeNodes.length; i++)
-                          if (currentResource = maybeNodes[i], currentResource.getAttribute("href") === (null == current.href || "" === current.href ? null : current.href) && currentResource.getAttribute("rel") === (null == current.rel ? null : current.rel) && currentResource.getAttribute("title") === (null == current.title ? null : current.title) && currentResource.getAttribute("crossorigin") === (null == current.crossOrigin ? null : current.crossOrigin)) {
-                            maybeNodes.splice(i, 1);
-                            break b;
-                          }
-                      }
-                      currentResource = hoistableRoot.createElement(flags);
-                      setInitialProperties(currentResource, flags, current);
-                      hoistableRoot.head.appendChild(currentResource);
-                      break;
-                    case "meta":
-                      if (maybeNodes = getHydratableHoistableCache(
-                        "meta",
-                        "content",
-                        hoistableRoot
-                      ).get(flags + (current.content || ""))) {
-                        for (i = 0; i < maybeNodes.length; i++)
-                          if (currentResource = maybeNodes[i], currentResource.getAttribute("content") === (null == current.content ? null : "" + current.content) && currentResource.getAttribute("name") === (null == current.name ? null : current.name) && currentResource.getAttribute("property") === (null == current.property ? null : current.property) && currentResource.getAttribute("http-equiv") === (null == current.httpEquiv ? null : current.httpEquiv) && currentResource.getAttribute("charset") === (null == current.charSet ? null : current.charSet)) {
-                            maybeNodes.splice(i, 1);
-                            break b;
-                          }
-                      }
-                      currentResource = hoistableRoot.createElement(flags);
-                      setInitialProperties(currentResource, flags, current);
-                      hoistableRoot.head.appendChild(currentResource);
-                      break;
-                    default:
-                      throw Error(formatProdErrorMessage(468, flags));
+        if (flags & 4)
+          if (flags = null !== current ? current.memoizedState : null, lanes = finishedWork.memoizedState, null === current)
+            if (null === lanes)
+              if (null === finishedWork.stateNode)
+                if (offscreenSubtreeIsHidden)
+                  finishedWork.stateNode = createHoistableInstance(
+                    finishedWork.type,
+                    finishedWork.memoizedProps,
+                    root2.containerInfo,
+                    finishedWork
+                  );
+                else {
+                  a: {
+                    root2 = finishedWork.type;
+                    lanes = finishedWork.memoizedProps;
+                    flags = ii.ownerDocument || ii;
+                    b: switch (root2) {
+                      case "title":
+                        current = flags.getElementsByTagName("title")[0];
+                        if (!current || current[internalHoistableMarker] || current[internalInstanceKey] || "http://www.w3.org/2000/svg" === current.namespaceURI || current.hasAttribute("itemprop"))
+                          current = flags.createElement(root2), flags.head.insertBefore(
+                            current,
+                            flags.querySelector("head > title")
+                          );
+                        setInitialProperties(current, root2, lanes);
+                        current[internalInstanceKey] = finishedWork;
+                        markNodeAsHoistable(current);
+                        root2 = current;
+                        break a;
+                      case "link":
+                        if (ii = getHydratableHoistableCache(
+                          "link",
+                          "href",
+                          flags
+                        ).get(root2 + (lanes.href || ""))) {
+                          for (_eventPayloads$ii2 = 0; _eventPayloads$ii2 < ii.length; _eventPayloads$ii2++)
+                            if (current = ii[_eventPayloads$ii2], current.getAttribute("href") === (null == lanes.href || "" === lanes.href ? null : lanes.href) && current.getAttribute("rel") === (null == lanes.rel ? null : lanes.rel) && current.getAttribute("title") === (null == lanes.title ? null : lanes.title) && current.getAttribute("crossorigin") === (null == lanes.crossOrigin ? null : lanes.crossOrigin)) {
+                              ii.splice(_eventPayloads$ii2, 1);
+                              break b;
+                            }
+                        }
+                        current = flags.createElement(root2);
+                        setInitialProperties(current, root2, lanes);
+                        flags.head.appendChild(current);
+                        break;
+                      case "meta":
+                        if (ii = getHydratableHoistableCache(
+                          "meta",
+                          "content",
+                          flags
+                        ).get(root2 + (lanes.content || ""))) {
+                          for (_eventPayloads$ii2 = 0; _eventPayloads$ii2 < ii.length; _eventPayloads$ii2++)
+                            if (current = ii[_eventPayloads$ii2], current.getAttribute("content") === (null == lanes.content ? null : "" + lanes.content) && current.getAttribute("name") === (null == lanes.name ? null : lanes.name) && current.getAttribute("property") === (null == lanes.property ? null : lanes.property) && current.getAttribute("http-equiv") === (null == lanes.httpEquiv ? null : lanes.httpEquiv) && current.getAttribute("charset") === (null == lanes.charSet ? null : lanes.charSet)) {
+                              ii.splice(_eventPayloads$ii2, 1);
+                              break b;
+                            }
+                        }
+                        current = flags.createElement(root2);
+                        setInitialProperties(current, root2, lanes);
+                        flags.head.appendChild(current);
+                        break;
+                      default:
+                        throw Error(formatProdErrorMessage(468, root2));
+                    }
+                    current[internalInstanceKey] = finishedWork;
+                    markNodeAsHoistable(current);
+                    root2 = current;
                   }
-                  currentResource[internalInstanceKey] = finishedWork;
-                  markNodeAsHoistable(currentResource);
-                  flags = currentResource;
+                  finishedWork.stateNode = root2;
                 }
-                finishedWork.stateNode = flags;
-              } else
-                mountHoistable(
-                  hoistableRoot,
-                  finishedWork.type,
-                  finishedWork.stateNode
-                );
+              else
+                offscreenSubtreeIsHidden || mountHoistable(ii, finishedWork.type, finishedWork.stateNode);
             else
               finishedWork.stateNode = acquireResource(
-                hoistableRoot,
-                flags,
+                ii,
+                lanes,
                 finishedWork.memoizedProps
               );
           else
-            currentResource !== flags ? (null === currentResource ? null !== current.stateNode && (current = current.stateNode, current.parentNode.removeChild(current)) : currentResource.count--, null === flags ? mountHoistable(
-              hoistableRoot,
-              finishedWork.type,
-              finishedWork.stateNode
-            ) : acquireResource(
-              hoistableRoot,
-              flags,
-              finishedWork.memoizedProps
-            )) : null === flags && null !== finishedWork.stateNode && commitHostUpdate(
+            flags !== lanes ? (null === flags ? (root2 = current.stateNode, null === root2 || offscreenSubtreeWasHidden || root2.parentNode.removeChild(root2)) : flags.count--, null === lanes ? offscreenSubtreeIsHidden || mountHoistable(ii, finishedWork.type, finishedWork.stateNode) : acquireResource(ii, lanes, finishedWork.memoizedProps)) : null === lanes && null !== finishedWork.stateNode && commitHostUpdate(
               finishedWork,
               finishedWork.memoizedProps,
               current.memoizedProps
             );
-        }
         break;
       case 27:
-        recursivelyTraverseMutationEffects(root2, finishedWork);
+        recursivelyTraverseMutationEffects(root2, finishedWork, lanes);
         commitReconciliationEffects(finishedWork);
         flags & 512 && (offscreenSubtreeWasHidden || null === current || safelyDetachRef(current, current.return));
         null !== current && flags & 4 && commitHostUpdate(
@@ -30124,45 +34980,49 @@ function requireReactDomClient_production() {
         );
         break;
       case 5:
-        recursivelyTraverseMutationEffects(root2, finishedWork);
+        ii = offscreenDirectParentIsHidden;
+        offscreenDirectParentIsHidden = false;
+        recursivelyTraverseMutationEffects(root2, finishedWork, lanes);
+        offscreenDirectParentIsHidden = ii;
         commitReconciliationEffects(finishedWork);
         flags & 512 && (offscreenSubtreeWasHidden || null === current || safelyDetachRef(current, current.return));
         if (finishedWork.flags & 32) {
-          hoistableRoot = finishedWork.stateNode;
+          root2 = finishedWork.stateNode;
           try {
-            setTextContent(hoistableRoot, "");
+            setTextContent(root2, ""), viewTransitionMutationContext = true;
           } catch (error) {
             captureCommitPhaseError(finishedWork, finishedWork.return, error);
           }
         }
-        flags & 4 && null != finishedWork.stateNode && (hoistableRoot = finishedWork.memoizedProps, commitHostUpdate(
+        flags & 4 && null != finishedWork.stateNode && (root2 = finishedWork.memoizedProps, commitHostUpdate(
           finishedWork,
-          hoistableRoot,
-          null !== current ? current.memoizedProps : hoistableRoot
+          root2,
+          null !== current ? current.memoizedProps : root2
         ));
         flags & 1024 && (needsFormReset = true);
         break;
       case 6:
-        recursivelyTraverseMutationEffects(root2, finishedWork);
+        recursivelyTraverseMutationEffects(root2, finishedWork, lanes);
         commitReconciliationEffects(finishedWork);
         if (flags & 4) {
           if (null === finishedWork.stateNode)
             throw Error(formatProdErrorMessage(162));
-          flags = finishedWork.memoizedProps;
-          current = finishedWork.stateNode;
+          root2 = finishedWork.memoizedProps;
+          lanes = finishedWork.stateNode;
           try {
-            current.nodeValue = flags;
+            lanes.nodeValue = root2, viewTransitionMutationContext = true;
           } catch (error) {
             captureCommitPhaseError(finishedWork, finishedWork.return, error);
           }
         }
         break;
       case 3:
+        viewTransitionMutationContext = false;
         tagCaches = null;
-        hoistableRoot = currentHoistableRoot;
+        ii = currentHoistableRoot;
         currentHoistableRoot = getHoistableRoot(root2.containerInfo);
-        recursivelyTraverseMutationEffects(root2, finishedWork);
-        currentHoistableRoot = hoistableRoot;
+        recursivelyTraverseMutationEffects(root2, finishedWork, lanes);
+        currentHoistableRoot = ii;
         commitReconciliationEffects(finishedWork);
         if (flags & 4 && null !== current && current.memoizedState.isDehydrated)
           try {
@@ -30171,104 +35031,80 @@ function requireReactDomClient_production() {
             captureCommitPhaseError(finishedWork, finishedWork.return, error);
           }
         needsFormReset && (needsFormReset = false, recursivelyResetForms(finishedWork));
+        viewTransitionMutationContext = false;
         break;
       case 4:
-        flags = currentHoistableRoot;
+        flags = offscreenDirectParentIsHidden;
+        offscreenDirectParentIsHidden = offscreenSubtreeIsHidden;
+        current = pushMutationContext();
+        ii = currentHoistableRoot;
         currentHoistableRoot = getHoistableRoot(
           finishedWork.stateNode.containerInfo
         );
-        recursivelyTraverseMutationEffects(root2, finishedWork);
+        recursivelyTraverseMutationEffects(root2, finishedWork, lanes);
         commitReconciliationEffects(finishedWork);
-        currentHoistableRoot = flags;
+        currentHoistableRoot = ii;
+        viewTransitionMutationContext && inUpdateViewTransition && (rootViewTransitionAffected = true);
+        viewTransitionMutationContext = current;
+        offscreenDirectParentIsHidden = flags;
         break;
       case 12:
-        recursivelyTraverseMutationEffects(root2, finishedWork);
+        recursivelyTraverseMutationEffects(root2, finishedWork, lanes);
         commitReconciliationEffects(finishedWork);
         break;
       case 31:
-        recursivelyTraverseMutationEffects(root2, finishedWork);
+        recursivelyTraverseMutationEffects(root2, finishedWork, lanes);
         commitReconciliationEffects(finishedWork);
-        flags & 4 && (flags = finishedWork.updateQueue, null !== flags && (finishedWork.updateQueue = null, attachSuspenseRetryListeners(finishedWork, flags)));
+        flags & 4 && (root2 = finishedWork.updateQueue, null !== root2 && (finishedWork.updateQueue = null, attachSuspenseRetryListeners(finishedWork, root2)));
         break;
       case 13:
-        recursivelyTraverseMutationEffects(root2, finishedWork);
+        recursivelyTraverseMutationEffects(root2, finishedWork, lanes);
         commitReconciliationEffects(finishedWork);
         finishedWork.child.flags & 8192 && null !== finishedWork.memoizedState !== (null !== current && null !== current.memoizedState) && (globalMostRecentFallbackTime = now());
-        flags & 4 && (flags = finishedWork.updateQueue, null !== flags && (finishedWork.updateQueue = null, attachSuspenseRetryListeners(finishedWork, flags)));
+        flags & 4 && (root2 = finishedWork.updateQueue, null !== root2 && (finishedWork.updateQueue = null, attachSuspenseRetryListeners(finishedWork, root2)));
         break;
       case 22:
-        hoistableRoot = null !== finishedWork.memoizedState;
-        var wasHidden = null !== current && null !== current.memoizedState, prevOffscreenSubtreeIsHidden = offscreenSubtreeIsHidden, prevOffscreenSubtreeWasHidden = offscreenSubtreeWasHidden;
-        offscreenSubtreeIsHidden = prevOffscreenSubtreeIsHidden || hoistableRoot;
-        offscreenSubtreeWasHidden = prevOffscreenSubtreeWasHidden || wasHidden;
-        recursivelyTraverseMutationEffects(root2, finishedWork);
+        ii = null !== finishedWork.memoizedState;
+        _eventPayloads$ii2 = null !== current && null !== current.memoizedState;
+        var prevOffscreenSubtreeIsHidden = offscreenSubtreeIsHidden, prevOffscreenSubtreeWasHidden = offscreenSubtreeWasHidden, prevOffscreenDirectParentIsHidden$166 = offscreenDirectParentIsHidden;
+        offscreenSubtreeIsHidden = prevOffscreenSubtreeIsHidden || ii;
+        offscreenDirectParentIsHidden = prevOffscreenDirectParentIsHidden$166 || ii;
+        offscreenSubtreeWasHidden = prevOffscreenSubtreeWasHidden || _eventPayloads$ii2;
+        recursivelyTraverseMutationEffects(root2, finishedWork, lanes);
         offscreenSubtreeWasHidden = prevOffscreenSubtreeWasHidden;
+        offscreenDirectParentIsHidden = prevOffscreenDirectParentIsHidden$166;
         offscreenSubtreeIsHidden = prevOffscreenSubtreeIsHidden;
         commitReconciliationEffects(finishedWork);
-        if (flags & 8192)
-          a: for (root2 = finishedWork.stateNode, root2._visibility = hoistableRoot ? root2._visibility & -2 : root2._visibility | 1, hoistableRoot && (null === current || wasHidden || offscreenSubtreeIsHidden || offscreenSubtreeWasHidden || recursivelyTraverseDisappearLayoutEffects(finishedWork)), current = null, root2 = finishedWork; ; ) {
-            if (5 === root2.tag || 26 === root2.tag) {
-              if (null === current) {
-                wasHidden = current = root2;
-                try {
-                  if (currentResource = wasHidden.stateNode, hoistableRoot)
-                    maybeNodes = currentResource.style, "function" === typeof maybeNodes.setProperty ? maybeNodes.setProperty("display", "none", "important") : maybeNodes.display = "none";
-                  else {
-                    i = wasHidden.stateNode;
-                    var styleProp = wasHidden.memoizedProps.style, display = void 0 !== styleProp && null !== styleProp && styleProp.hasOwnProperty("display") ? styleProp.display : null;
-                    i.style.display = null == display || "boolean" === typeof display ? "" : ("" + display).trim();
-                  }
-                } catch (error) {
-                  captureCommitPhaseError(wasHidden, wasHidden.return, error);
-                }
-              }
-            } else if (6 === root2.tag) {
-              if (null === current) {
-                wasHidden = root2;
-                try {
-                  wasHidden.stateNode.nodeValue = hoistableRoot ? "" : wasHidden.memoizedProps;
-                } catch (error) {
-                  captureCommitPhaseError(wasHidden, wasHidden.return, error);
-                }
-              }
-            } else if (18 === root2.tag) {
-              if (null === current) {
-                wasHidden = root2;
-                try {
-                  var instance = wasHidden.stateNode;
-                  hoistableRoot ? hideOrUnhideDehydratedBoundary(instance, true) : hideOrUnhideDehydratedBoundary(wasHidden.stateNode, false);
-                } catch (error) {
-                  captureCommitPhaseError(wasHidden, wasHidden.return, error);
-                }
-              }
-            } else if ((22 !== root2.tag && 23 !== root2.tag || null === root2.memoizedState || root2 === finishedWork) && null !== root2.child) {
-              root2.child.return = root2;
-              root2 = root2.child;
-              continue;
-            }
-            if (root2 === finishedWork) break a;
-            for (; null === root2.sibling; ) {
-              if (null === root2.return || root2.return === finishedWork) break a;
-              current === root2 && (current = null);
-              root2 = root2.return;
-            }
-            current === root2 && (current = null);
-            root2.sibling.return = root2.return;
-            root2 = root2.sibling;
-          }
-        flags & 4 && (flags = finishedWork.updateQueue, null !== flags && (current = flags.retryQueue, null !== current && (flags.retryQueue = null, attachSuspenseRetryListeners(finishedWork, current))));
+        flags & 8192 && (root2 = finishedWork.stateNode, root2._visibility = ii ? root2._visibility & -2 : root2._visibility | 1, !ii || null === current || _eventPayloads$ii2 || offscreenSubtreeIsHidden || offscreenSubtreeWasHidden || (root2 = _eventPayloads$ii2 || offscreenSubtreeWasHidden, lanes = offscreenSubtreeIsHidden, current = offscreenSubtreeWasHidden, offscreenSubtreeIsHidden = ii || offscreenSubtreeIsHidden, offscreenSubtreeWasHidden = root2, recursivelyTraverseDisappearLayoutEffects(finishedWork, 2), offscreenSubtreeIsHidden = lanes, offscreenSubtreeWasHidden = current), !ii && offscreenDirectParentIsHidden || hideOrUnhideAllChildren(finishedWork, ii));
+        flags & 4 && (root2 = finishedWork.updateQueue, null !== root2 && (lanes = root2.retryQueue, null !== lanes && (root2.retryQueue = null, attachSuspenseRetryListeners(finishedWork, lanes))));
         break;
       case 19:
-        recursivelyTraverseMutationEffects(root2, finishedWork);
+        recursivelyTraverseMutationEffects(root2, finishedWork, lanes);
         commitReconciliationEffects(finishedWork);
-        flags & 4 && (flags = finishedWork.updateQueue, null !== flags && (finishedWork.updateQueue = null, attachSuspenseRetryListeners(finishedWork, flags)));
+        flags & 4 && (root2 = finishedWork.updateQueue, null !== root2 && (finishedWork.updateQueue = null, attachSuspenseRetryListeners(finishedWork, root2)));
         break;
       case 30:
+        flags & 512 && (offscreenSubtreeWasHidden || null === current || safelyDetachRef(current, current.return));
+        flags = pushMutationContext();
+        ii = inUpdateViewTransition;
+        _eventPayloads$ii2 = (lanes & 335544064) === lanes;
+        prevOffscreenSubtreeIsHidden = finishedWork.memoizedProps;
+        inUpdateViewTransition = _eventPayloads$ii2 && "none" !== getViewTransitionClassName(
+          prevOffscreenSubtreeIsHidden.default,
+          prevOffscreenSubtreeIsHidden.update
+        );
+        recursivelyTraverseMutationEffects(root2, finishedWork, lanes);
+        commitReconciliationEffects(finishedWork);
+        _eventPayloads$ii2 && null !== current && viewTransitionMutationContext && (finishedWork.flags |= 4);
+        inUpdateViewTransition = ii;
+        viewTransitionMutationContext = flags;
         break;
       case 21:
         break;
+      case 7:
+        flags & 512 && (offscreenSubtreeWasHidden || null === current || safelyDetachRef(current, current.return)), current && null !== current.stateNode && (current.stateNode._fragmentFiber = finishedWork);
       default:
-        recursivelyTraverseMutationEffects(root2, finishedWork), commitReconciliationEffects(finishedWork);
+        recursivelyTraverseMutationEffects(root2, finishedWork, lanes), commitReconciliationEffects(finishedWork);
     }
   }
   function commitReconciliationEffects(finishedWork) {
@@ -30282,25 +35118,46 @@ function requireReactDomClient_production() {
           }
           parentFiber = parentFiber.return;
         }
+        parentFiber = null;
+        for (var parent = finishedWork.return; null !== parent; ) {
+          if (isFragmentInstanceParent(parent)) {
+            var fragmentInstance = parent.stateNode;
+            null === parentFiber ? parentFiber = [fragmentInstance] : parentFiber.push(fragmentInstance);
+          }
+          if (isFragmentInstanceHostBoundary(parent)) break;
+          parent = parent.return;
+        }
+        var JSCompiler_inline_result = parentFiber;
         if (null == hostParentFiber) throw Error(formatProdErrorMessage(160));
         switch (hostParentFiber.tag) {
           case 27:
-            var parent = hostParentFiber.stateNode, before = getHostSibling(finishedWork);
-            insertOrAppendPlacementNode(finishedWork, before, parent);
+            var parent$jscomp$0 = hostParentFiber.stateNode, before = getHostSibling(finishedWork);
+            insertOrAppendPlacementNode(
+              finishedWork,
+              before,
+              parent$jscomp$0,
+              JSCompiler_inline_result
+            );
             break;
           case 5:
-            var parent$141 = hostParentFiber.stateNode;
-            hostParentFiber.flags & 32 && (setTextContent(parent$141, ""), hostParentFiber.flags &= -33);
-            var before$142 = getHostSibling(finishedWork);
-            insertOrAppendPlacementNode(finishedWork, before$142, parent$141);
+            var parent$149 = hostParentFiber.stateNode;
+            hostParentFiber.flags & 32 && (setTextContent(parent$149, ""), hostParentFiber.flags &= -33);
+            var before$150 = getHostSibling(finishedWork);
+            insertOrAppendPlacementNode(
+              finishedWork,
+              before$150,
+              parent$149,
+              JSCompiler_inline_result
+            );
             break;
           case 3:
           case 4:
-            var parent$143 = hostParentFiber.stateNode.containerInfo, before$144 = getHostSibling(finishedWork);
+            var parent$151 = hostParentFiber.stateNode.containerInfo, before$152 = getHostSibling(finishedWork);
             insertOrAppendPlacementNodeIntoContainer(
               finishedWork,
-              before$144,
-              parent$143
+              before$152,
+              parent$151,
+              JSCompiler_inline_result
             );
             break;
           default:
@@ -30318,8 +35175,103 @@ function requireReactDomClient_production() {
       for (parentFiber = parentFiber.child; null !== parentFiber; ) {
         var fiber = parentFiber;
         recursivelyResetForms(fiber);
-        5 === fiber.tag && fiber.flags & 1024 && fiber.stateNode.reset();
+        5 === fiber.tag && fiber.flags & 1024 && (fiber = fiber.stateNode, _enabled = true, fiber.reset(), _enabled = false);
         parentFiber = parentFiber.sibling;
+      }
+  }
+  function recursivelyTraverseAfterMutationEffects(root2, parentFiber) {
+    if (parentFiber.subtreeFlags & 9270)
+      for (parentFiber = parentFiber.child; null !== parentFiber; )
+        commitAfterMutationEffectsOnFiber(parentFiber, root2), parentFiber = parentFiber.sibling;
+    else measureNestedViewTransitions(parentFiber);
+  }
+  function commitAfterMutationEffectsOnFiber(finishedWork, root2) {
+    var current = finishedWork.alternate;
+    if (null === current) commitEnterViewTransitions(finishedWork, false);
+    else
+      switch (finishedWork.tag) {
+        case 3:
+          rootViewTransitionNameCanceled = viewTransitionContextChanged = false;
+          pushViewTransitionCancelableScope();
+          recursivelyTraverseAfterMutationEffects(root2, finishedWork);
+          if (!viewTransitionContextChanged && !rootViewTransitionAffected) {
+            finishedWork = viewTransitionCancelableChildren;
+            if (null !== finishedWork)
+              for (var i = 0; i < finishedWork.length; i += 3) {
+                current = finishedWork[i];
+                var oldName = finishedWork[i + 1];
+                restoreViewTransitionName(current, finishedWork[i + 2]);
+                current = current.ownerDocument.documentElement;
+                null !== current && current.animate(
+                  { opacity: [0, 0], pointerEvents: ["none", "none"] },
+                  {
+                    duration: 0,
+                    fill: "forwards",
+                    pseudoElement: "::view-transition-group(" + oldName + ")"
+                  }
+                );
+              }
+            finishedWork = root2.containerInfo;
+            finishedWork = 9 === finishedWork.nodeType ? finishedWork.documentElement : finishedWork.ownerDocument.documentElement;
+            null !== finishedWork && "" === finishedWork.style.viewTransitionName && (finishedWork.style.viewTransitionName = "none", finishedWork.animate(
+              { opacity: [0, 0], pointerEvents: ["none", "none"] },
+              {
+                duration: 0,
+                fill: "forwards",
+                pseudoElement: "::view-transition-group(root)"
+              }
+            ), finishedWork.animate(
+              { width: [0, 0], height: [0, 0] },
+              {
+                duration: 0,
+                fill: "forwards",
+                pseudoElement: "::view-transition"
+              }
+            ));
+            rootViewTransitionNameCanceled = true;
+          }
+          viewTransitionCancelableChildren = null;
+          break;
+        case 5:
+          recursivelyTraverseAfterMutationEffects(root2, finishedWork);
+          break;
+        case 4:
+          i = viewTransitionContextChanged;
+          viewTransitionContextChanged = false;
+          recursivelyTraverseAfterMutationEffects(root2, finishedWork);
+          viewTransitionContextChanged && (rootViewTransitionAffected = true);
+          viewTransitionContextChanged = i;
+          break;
+        case 22:
+          null === finishedWork.memoizedState && (null !== current.memoizedState ? commitEnterViewTransitions(finishedWork, false) : recursivelyTraverseAfterMutationEffects(root2, finishedWork));
+          break;
+        case 30:
+          i = viewTransitionContextChanged;
+          oldName = pushViewTransitionCancelableScope();
+          viewTransitionContextChanged = false;
+          recursivelyTraverseAfterMutationEffects(root2, finishedWork);
+          viewTransitionContextChanged && (finishedWork.flags |= 4);
+          var props = finishedWork.memoizedProps, state = finishedWork.stateNode;
+          root2 = getViewTransitionName(props, state);
+          state = getViewTransitionName(current.memoizedProps, state);
+          var className = getViewTransitionClassName(props.default, props.update);
+          "none" === className ? root2 = false : (props = current.memoizedState, current.memoizedState = null, current = finishedWork.child, viewTransitionHostInstanceIdx = 0, root2 = measureViewTransitionHostInstancesRecursive(
+            finishedWork,
+            current,
+            root2,
+            state,
+            className,
+            props,
+            true
+          ), viewTransitionHostInstanceIdx !== (null === props ? 0 : props.length) && (finishedWork.flags |= 32));
+          0 !== (finishedWork.flags & 4) && root2 ? (scheduleViewTransitionEvent(
+            finishedWork,
+            finishedWork.memoizedProps.onUpdate
+          ), viewTransitionCancelableChildren = oldName) : null !== oldName && (oldName.push.apply(oldName, viewTransitionCancelableChildren), viewTransitionCancelableChildren = oldName);
+          viewTransitionContextChanged = 0 !== (finishedWork.flags & 32) ? true : i;
+          break;
+        default:
+          recursivelyTraverseAfterMutationEffects(root2, finishedWork);
       }
   }
   function recursivelyTraverseLayoutEffects(root2, parentFiber) {
@@ -30327,16 +35279,19 @@ function requireReactDomClient_production() {
       for (parentFiber = parentFiber.child; null !== parentFiber; )
         commitLayoutEffectOnFiber(root2, parentFiber.alternate, parentFiber), parentFiber = parentFiber.sibling;
   }
-  function recursivelyTraverseDisappearLayoutEffects(parentFiber) {
+  function recursivelyTraverseDisappearLayoutEffects(parentFiber, layoutEffectTraversalFlags$jscomp$0) {
     for (parentFiber = parentFiber.child; null !== parentFiber; ) {
-      var finishedWork = parentFiber;
+      var finishedWork = parentFiber, layoutEffectTraversalFlags = layoutEffectTraversalFlags$jscomp$0;
       switch (finishedWork.tag) {
         case 0:
         case 11:
         case 14:
         case 15:
           commitHookEffectListUnmount(4, finishedWork, finishedWork.return);
-          recursivelyTraverseDisappearLayoutEffects(finishedWork);
+          recursivelyTraverseDisappearLayoutEffects(
+            finishedWork,
+            layoutEffectTraversalFlags
+          );
           break;
         case 1:
           safelyDetachRef(finishedWork, finishedWork.return);
@@ -30346,31 +35301,65 @@ function requireReactDomClient_production() {
             finishedWork.return,
             instance
           );
-          recursivelyTraverseDisappearLayoutEffects(finishedWork);
+          recursivelyTraverseDisappearLayoutEffects(
+            finishedWork,
+            layoutEffectTraversalFlags
+          );
           break;
         case 27:
-          releaseSingletonInstance(finishedWork.stateNode);
-        case 26:
+          0 !== (layoutEffectTraversalFlags & 2) && releaseSingletonInstance(
+            finishedWork.stateNode,
+            finishedWork.type,
+            finishedWork.memoizedProps
+          );
         case 5:
           safelyDetachRef(finishedWork, finishedWork.return);
-          recursivelyTraverseDisappearLayoutEffects(finishedWork);
+          5 !== finishedWork.tag && 27 !== finishedWork.tag || commitFragmentInstanceDeletionEffects(finishedWork);
+          recursivelyTraverseDisappearLayoutEffects(
+            finishedWork,
+            layoutEffectTraversalFlags
+          );
+          break;
+        case 6:
+          commitFragmentInstanceDeletionEffects(finishedWork);
+          break;
+        case 26:
+          safelyDetachRef(finishedWork, finishedWork.return);
+          instance = finishedWork.stateNode;
+          null !== finishedWork.memoizedState || null === instance || offscreenSubtreeWasHidden || instance.parentNode.removeChild(instance);
+          recursivelyTraverseDisappearLayoutEffects(
+            finishedWork,
+            layoutEffectTraversalFlags
+          );
           break;
         case 22:
-          null === finishedWork.memoizedState && recursivelyTraverseDisappearLayoutEffects(finishedWork);
+          null === finishedWork.memoizedState && recursivelyTraverseDisappearLayoutEffects(
+            finishedWork,
+            layoutEffectTraversalFlags
+          );
           break;
         case 30:
-          recursivelyTraverseDisappearLayoutEffects(finishedWork);
+          safelyDetachRef(finishedWork, finishedWork.return);
+          recursivelyTraverseDisappearLayoutEffects(
+            finishedWork,
+            layoutEffectTraversalFlags
+          );
           break;
+        case 7:
+          safelyDetachRef(finishedWork, finishedWork.return);
         default:
-          recursivelyTraverseDisappearLayoutEffects(finishedWork);
+          recursivelyTraverseDisappearLayoutEffects(
+            finishedWork,
+            layoutEffectTraversalFlags
+          );
       }
       parentFiber = parentFiber.sibling;
     }
   }
-  function recursivelyTraverseReappearLayoutEffects(finishedRoot$jscomp$0, parentFiber, includeWorkInProgressEffects) {
-    includeWorkInProgressEffects = includeWorkInProgressEffects && 0 !== (parentFiber.subtreeFlags & 8772);
+  function recursivelyTraverseReappearLayoutEffects(finishedRoot$jscomp$0, parentFiber, layoutEffectTraversalFlags) {
+    layoutEffectTraversalFlags = 0 !== (parentFiber.subtreeFlags & 8772) ? layoutEffectTraversalFlags : layoutEffectTraversalFlags & -2;
     for (parentFiber = parentFiber.child; null !== parentFiber; ) {
-      var current = parentFiber.alternate, finishedRoot = finishedRoot$jscomp$0, finishedWork = parentFiber, flags = finishedWork.flags;
+      var current = parentFiber.alternate, finishedRoot = finishedRoot$jscomp$0, finishedWork = parentFiber, flags = finishedWork.flags, includeWorkInProgressEffects = 0 !== (layoutEffectTraversalFlags & 1);
       switch (finishedWork.tag) {
         case 0:
         case 11:
@@ -30378,7 +35367,7 @@ function requireReactDomClient_production() {
           recursivelyTraverseReappearLayoutEffects(
             finishedRoot,
             finishedWork,
-            includeWorkInProgressEffects
+            layoutEffectTraversalFlags
           );
           commitHookEffectListMount(4, finishedWork);
           break;
@@ -30386,7 +35375,7 @@ function requireReactDomClient_production() {
           recursivelyTraverseReappearLayoutEffects(
             finishedRoot,
             finishedWork,
-            includeWorkInProgressEffects
+            layoutEffectTraversalFlags
           );
           current = finishedWork;
           finishedRoot = current.stateNode;
@@ -30413,13 +35402,31 @@ function requireReactDomClient_production() {
           safelyAttachRef(finishedWork, finishedWork.return);
           break;
         case 27:
-          commitHostSingletonAcquisition(finishedWork);
-        case 26:
+          0 !== (layoutEffectTraversalFlags & 2) && commitHostSingletonAcquisition(finishedWork);
         case 5:
+          5 !== finishedWork.tag && 27 !== finishedWork.tag || commitFragmentInstanceInsertionEffects(finishedWork);
           recursivelyTraverseReappearLayoutEffects(
             finishedRoot,
             finishedWork,
-            includeWorkInProgressEffects
+            layoutEffectTraversalFlags
+          );
+          includeWorkInProgressEffects && null === current && flags & 4 && commitHostMount(finishedWork);
+          safelyAttachRef(finishedWork, finishedWork.return);
+          break;
+        case 6:
+          commitFragmentInstanceInsertionEffects(finishedWork);
+          break;
+        case 26:
+          instance = finishedWork.stateNode;
+          null !== finishedWork.memoizedState || null === instance || offscreenSubtreeIsHidden || mountHoistable(
+            getHoistableRoot(instance.ownerDocument),
+            finishedWork.type,
+            instance
+          );
+          recursivelyTraverseReappearLayoutEffects(
+            finishedRoot,
+            finishedWork,
+            layoutEffectTraversalFlags
           );
           includeWorkInProgressEffects && null === current && flags & 4 && commitHostMount(finishedWork);
           safelyAttachRef(finishedWork, finishedWork.return);
@@ -30428,14 +35435,14 @@ function requireReactDomClient_production() {
           recursivelyTraverseReappearLayoutEffects(
             finishedRoot,
             finishedWork,
-            includeWorkInProgressEffects
+            layoutEffectTraversalFlags
           );
           break;
         case 31:
           recursivelyTraverseReappearLayoutEffects(
             finishedRoot,
             finishedWork,
-            includeWorkInProgressEffects
+            layoutEffectTraversalFlags
           );
           includeWorkInProgressEffects && flags & 4 && commitActivityHydrationCallbacks(finishedRoot, finishedWork);
           break;
@@ -30443,7 +35450,7 @@ function requireReactDomClient_production() {
           recursivelyTraverseReappearLayoutEffects(
             finishedRoot,
             finishedWork,
-            includeWorkInProgressEffects
+            layoutEffectTraversalFlags
           );
           includeWorkInProgressEffects && flags & 4 && commitSuspenseHydrationCallbacks(finishedRoot, finishedWork);
           break;
@@ -30451,17 +35458,25 @@ function requireReactDomClient_production() {
           null === finishedWork.memoizedState && recursivelyTraverseReappearLayoutEffects(
             finishedRoot,
             finishedWork,
-            includeWorkInProgressEffects
+            layoutEffectTraversalFlags
           );
           safelyAttachRef(finishedWork, finishedWork.return);
           break;
         case 30:
+          recursivelyTraverseReappearLayoutEffects(
+            finishedRoot,
+            finishedWork,
+            layoutEffectTraversalFlags
+          );
+          safelyAttachRef(finishedWork, finishedWork.return);
           break;
+        case 7:
+          safelyAttachRef(finishedWork, finishedWork.return);
         default:
           recursivelyTraverseReappearLayoutEffects(
             finishedRoot,
             finishedWork,
-            includeWorkInProgressEffects
+            layoutEffectTraversalFlags
           );
       }
       parentFiber = parentFiber.sibling;
@@ -30481,7 +35496,8 @@ function requireReactDomClient_production() {
     finishedWork !== current && (finishedWork.refCount++, null != current && releaseCache(current));
   }
   function recursivelyTraversePassiveMountEffects(root2, parentFiber, committedLanes, committedTransitions) {
-    if (parentFiber.subtreeFlags & 10256)
+    var isViewTransitionEligible = (committedLanes & 335544064) === committedLanes;
+    if (parentFiber.subtreeFlags & (isViewTransitionEligible ? 10262 : 10256))
       for (parentFiber = parentFiber.child; null !== parentFiber; )
         commitPassiveMountOnFiber(
           root2,
@@ -30489,8 +35505,11 @@ function requireReactDomClient_production() {
           committedLanes,
           committedTransitions
         ), parentFiber = parentFiber.sibling;
+    else isViewTransitionEligible && restoreNestedViewTransitions(parentFiber);
   }
   function commitPassiveMountOnFiber(finishedRoot, finishedWork, committedLanes, committedTransitions) {
+    var isViewTransitionEligible = (committedLanes & 335544064) === committedLanes;
+    isViewTransitionEligible && null === finishedWork.alternate && null !== finishedWork.return && null !== finishedWork.return.alternate && restoreEnterOrExitViewTransitions(finishedWork);
     var flags = finishedWork.flags;
     switch (finishedWork.tag) {
       case 0:
@@ -30519,7 +35538,8 @@ function requireReactDomClient_production() {
           committedLanes,
           committedTransitions
         );
-        flags & 2048 && (finishedRoot = null, null !== finishedWork.alternate && (finishedRoot = finishedWork.alternate.memoizedState.cache), finishedWork = finishedWork.memoizedState.cache, finishedWork !== finishedRoot && (finishedWork.refCount++, null != finishedRoot && releaseCache(finishedRoot)));
+        isViewTransitionEligible && rootViewTransitionNameCanceled && (finishedRoot = finishedRoot.containerInfo, finishedRoot = 9 === finishedRoot.nodeType ? finishedRoot.body : "HTML" === finishedRoot.nodeName ? finishedRoot.ownerDocument.body : finishedRoot, "root" === finishedRoot.style.viewTransitionName && (finishedRoot.style.viewTransitionName = ""), finishedRoot = finishedRoot.ownerDocument.documentElement, null !== finishedRoot && "none" === finishedRoot.style.viewTransitionName && (finishedRoot.style.viewTransitionName = ""));
+        flags & 2048 && (flags = null, null !== finishedWork.alternate && (flags = finishedWork.alternate.memoizedState.cache), finishedWork = finishedWork.memoizedState.cache, finishedWork !== flags && (finishedWork.refCount++, null != flags && releaseCache(flags)));
         break;
       case 12:
         if (flags & 2048) {
@@ -30529,13 +35549,13 @@ function requireReactDomClient_production() {
             committedLanes,
             committedTransitions
           );
-          finishedRoot = finishedWork.stateNode;
+          flags = finishedWork.stateNode;
           try {
             var _finishedWork$memoize2 = finishedWork.memoizedProps, id = _finishedWork$memoize2.id, onPostCommit = _finishedWork$memoize2.onPostCommit;
             "function" === typeof onPostCommit && onPostCommit(
               id,
               null === finishedWork.alternate ? "mount" : "update",
-              finishedRoot.passiveEffectDuration,
+              flags.passiveEffectDuration,
               -0
             );
           } catch (error) {
@@ -30570,12 +35590,15 @@ function requireReactDomClient_production() {
       case 22:
         _finishedWork$memoize2 = finishedWork.stateNode;
         id = finishedWork.alternate;
-        null !== finishedWork.memoizedState ? _finishedWork$memoize2._visibility & 2 ? recursivelyTraversePassiveMountEffects(
+        null !== finishedWork.memoizedState ? (isViewTransitionEligible && null !== id && null === id.memoizedState && restoreEnterOrExitViewTransitions(id), _finishedWork$memoize2._visibility & 2 ? recursivelyTraversePassiveMountEffects(
           finishedRoot,
           finishedWork,
           committedLanes,
           committedTransitions
-        ) : recursivelyTraverseAtomicPassiveEffects(finishedRoot, finishedWork) : _finishedWork$memoize2._visibility & 2 ? recursivelyTraversePassiveMountEffects(
+        ) : recursivelyTraverseAtomicPassiveEffects(
+          finishedRoot,
+          finishedWork
+        )) : (isViewTransitionEligible && null !== id && null !== id.memoizedState && restoreEnterOrExitViewTransitions(finishedWork), _finishedWork$memoize2._visibility & 2 ? recursivelyTraversePassiveMountEffects(
           finishedRoot,
           finishedWork,
           committedLanes,
@@ -30586,7 +35609,7 @@ function requireReactDomClient_production() {
           committedLanes,
           committedTransitions,
           0 !== (finishedWork.subtreeFlags & 10256) || false
-        ));
+        )));
         flags & 2048 && commitOffscreenPassiveMountEffects(id, finishedWork);
         break;
       case 24:
@@ -30597,6 +35620,15 @@ function requireReactDomClient_production() {
           committedTransitions
         );
         flags & 2048 && commitCachePassiveMountEffect(finishedWork.alternate, finishedWork);
+        break;
+      case 30:
+        isViewTransitionEligible && (flags = finishedWork.alternate, null !== flags && (restoreViewTransitionOnHostInstances(flags.child, true), restoreViewTransitionOnHostInstances(finishedWork.child, true)));
+        recursivelyTraversePassiveMountEffects(
+          finishedRoot,
+          finishedWork,
+          committedLanes,
+          committedTransitions
+        );
         break;
       default:
         recursivelyTraversePassiveMountEffects(
@@ -30711,12 +35743,12 @@ function requireReactDomClient_production() {
           committedLanes,
           suspendedState
         );
-        fiber.flags & suspenseyCommitFlag && null !== fiber.memoizedState && suspendResource(
+        fiber.flags & suspenseyCommitFlag && (null !== fiber.memoizedState ? suspendResource(
           suspendedState,
           currentHoistableRoot,
           fiber.memoizedState,
           fiber.memoizedProps
-        );
+        ) : (fiber = fiber.stateNode, (committedLanes & 335544128) === committedLanes && suspendInstance(suspendedState, fiber)));
         break;
       case 5:
         recursivelyAccumulateSuspenseyCommit(
@@ -30724,6 +35756,7 @@ function requireReactDomClient_production() {
           committedLanes,
           suspendedState
         );
+        fiber.flags & suspenseyCommitFlag && (fiber = fiber.stateNode, (committedLanes & 335544128) === committedLanes && suspendInstance(suspendedState, fiber));
         break;
       case 3:
       case 4:
@@ -30746,6 +35779,19 @@ function requireReactDomClient_production() {
           committedLanes,
           suspendedState
         ));
+        break;
+      case 30:
+        if (0 !== (fiber.flags & suspenseyCommitFlag) && (previousHoistableRoot = fiber.memoizedProps.name, null != previousHoistableRoot && "auto" !== previousHoistableRoot)) {
+          var state = fiber.stateNode;
+          state.paired = null;
+          null === appearingViewTransitions && (appearingViewTransitions = /* @__PURE__ */ new Map());
+          appearingViewTransitions.set(previousHoistableRoot, state);
+        }
+        recursivelyAccumulateSuspenseyCommit(
+          fiber,
+          committedLanes,
+          suspendedState
+        );
         break;
       default:
         recursivelyAccumulateSuspenseyCommit(
@@ -30885,7 +35931,7 @@ function requireReactDomClient_production() {
     cacheSignal: function() {
       return readContext(CacheContext).controller.signal;
     }
-  }, PossiblyWeakMap = "function" === typeof WeakMap ? WeakMap : Map, executionContext = 0, workInProgressRoot = null, workInProgress = null, workInProgressRootRenderLanes = 0, workInProgressSuspendedReason = 0, workInProgressThrownValue = null, workInProgressRootDidSkipSuspendedSiblings = false, workInProgressRootIsPrerendering = false, workInProgressRootDidAttachPingListener = false, entangledRenderLanes = 0, workInProgressRootExitStatus = 0, workInProgressRootSkippedLanes = 0, workInProgressRootInterleavedUpdatedLanes = 0, workInProgressRootPingedLanes = 0, workInProgressDeferredLane = 0, workInProgressSuspendedRetryLanes = 0, workInProgressRootConcurrentErrors = null, workInProgressRootRecoverableErrors = null, workInProgressRootDidIncludeRecursiveRenderUpdate = false, globalMostRecentFallbackTime = 0, globalMostRecentTransitionTime = 0, workInProgressRootRenderTargetTime = Infinity, workInProgressTransitions = null, legacyErrorBoundariesThatAlreadyFailed = null, pendingEffectsStatus = 0, pendingEffectsRoot = null, pendingFinishedWork = null, pendingEffectsLanes = 0, pendingEffectsRemainingLanes = 0, pendingPassiveTransitions = null, pendingRecoverableErrors = null, nestedUpdateCount = 0, rootWithNestedUpdates = null;
+  }, PossiblyWeakMap = "function" === typeof WeakMap ? WeakMap : Map, executionContext = 0, workInProgressRoot = null, workInProgress = null, workInProgressRootRenderLanes = 0, workInProgressSuspendedReason = 0, workInProgressThrownValue = null, workInProgressRootDidSkipSuspendedSiblings = false, workInProgressRootIsPrerendering = false, workInProgressRootDidAttachPingListener = false, entangledRenderLanes = 0, workInProgressRootExitStatus = 0, workInProgressRootSkippedLanes = 0, workInProgressRootInterleavedUpdatedLanes = 0, workInProgressRootPingedLanes = 0, workInProgressDeferredLane = 0, workInProgressSuspendedRetryLanes = 0, workInProgressRootConcurrentErrors = null, workInProgressRootRecoverableErrors = null, workInProgressRootDidIncludeRecursiveRenderUpdate = false, globalMostRecentFallbackTime = 0, globalMostRecentTransitionTime = 0, workInProgressRootRenderTargetTime = Infinity, workInProgressTransitions = null, legacyErrorBoundariesThatAlreadyFailed = null, pendingEffectsStatus = 0, pendingEffectsRoot = null, pendingFinishedWork = null, pendingEffectsLanes = 0, pendingEffectsRemainingLanes = 0, pendingPassiveTransitions = null, pendingRecoverableErrors = null, pendingViewTransition = null, pendingViewTransitionEvents = null, pendingTransitionTypes = null, nestedUpdateCount = 0, rootWithNestedUpdates = null;
   function requestUpdateLane() {
     return 0 !== (executionContext & 2) && 0 !== workInProgressRootRenderLanes ? workInProgressRootRenderLanes & -workInProgressRootRenderLanes : null !== ReactSharedInternals.T ? requestTransitionLane() : resolveUpdatePriority();
   }
@@ -30900,6 +35946,16 @@ function requireReactDomClient_production() {
     lane = suspenseHandlerStackCursor.current;
     null !== lane && (lane.flags |= 32);
     return workInProgressDeferredLane;
+  }
+  function scheduleViewTransitionEvent(fiber, callback) {
+    if (null != callback) {
+      var state = fiber.stateNode, instance = state.ref;
+      null === instance && (instance = state.ref = createViewTransitionInstance(
+        getViewTransitionName(fiber.memoizedProps, state)
+      ));
+      null === pendingViewTransitionEvents && (pendingViewTransitionEvents = []);
+      pendingViewTransitionEvents.push(callback.bind(null, instance));
+    }
   }
   function scheduleUpdateOnFiber(root2, fiber, lane) {
     if (root2 === workInProgressRoot && (2 === workInProgressSuspendedReason || 9 === workInProgressSuspendedReason) || null !== root2.cancelPendingCommit)
@@ -30950,7 +36006,7 @@ function requireReactDomClient_production() {
                 JSCompiler_inline_result,
                 false
               );
-              if (2 !== JSCompiler_inline_result) {
+              if (2 !== JSCompiler_inline_result && 6 !== JSCompiler_inline_result) {
                 if (workInProgressRootDidAttachPingListener && !wasRootDehydrated) {
                   root2.errorRecoveryDisabledLanes |= renderWasConcurrent;
                   workInProgressRootInterleavedUpdatedLanes |= renderWasConcurrent;
@@ -30983,7 +36039,8 @@ function requireReactDomClient_production() {
             case 1:
               throw Error(formatProdErrorMessage(345));
             case 4:
-              if ((lanes & 4194048) !== lanes) break;
+              if ((lanes & 4194048) !== lanes && (lanes & 62914560) !== lanes)
+                break;
             case 6:
               markRootSuspended(
                 shouldTimeSlice,
@@ -31011,7 +36068,7 @@ function requireReactDomClient_production() {
             if (0 !== getNextLanes(shouldTimeSlice, 0, true)) break a;
             pendingEffectsLanes = lanes;
             shouldTimeSlice.timeoutHandle = scheduleTimeout(
-              commitRootWhenReady.bind(
+              completeRootWhenReady.bind(
                 null,
                 shouldTimeSlice,
                 forceSync,
@@ -31032,7 +36089,7 @@ function requireReactDomClient_production() {
             );
             break a;
           }
-          commitRootWhenReady(
+          completeRootWhenReady(
             shouldTimeSlice,
             forceSync,
             workInProgressRootRecoverableErrors,
@@ -31054,11 +36111,12 @@ function requireReactDomClient_production() {
     } while (1);
     ensureRootIsScheduled(root$jscomp$0);
   }
-  function commitRootWhenReady(root2, finishedWork, recoverableErrors, transitions, didIncludeRenderPhaseUpdate, lanes, spawnedLane, updatedLanes, suspendedRetryLanes, didSkipSuspendedSiblings, exitStatus, suspendedCommitReason, completedRenderStartTime, completedRenderEndTime) {
+  function completeRootWhenReady(root2, finishedWork, recoverableErrors, transitions, didIncludeRenderPhaseUpdate, lanes, spawnedLane, updatedLanes, suspendedRetryLanes, didSkipSuspendedSiblings, exitStatus, suspendedCommitReason, completedRenderStartTime, completedRenderEndTime) {
     root2.timeoutHandle = -1;
-    suspendedCommitReason = finishedWork.subtreeFlags;
-    if (suspendedCommitReason & 8192 || 16785408 === (suspendedCommitReason & 16785408)) {
-      suspendedCommitReason = {
+    var subtreeFlags = finishedWork.subtreeFlags, isViewTransitionEligible = (lanes & 335544064) === lanes;
+    suspendedCommitReason = null;
+    if (isViewTransitionEligible || subtreeFlags & 8192 || 16785408 === (subtreeFlags & 16785408)) {
+      if (suspendedCommitReason = {
         stylesheets: null,
         count: 0,
         imgCount: 0,
@@ -31067,21 +36125,17 @@ function requireReactDomClient_production() {
         waitingForImages: true,
         waitingForViewTransition: false,
         unsuspend: noop$12
-      };
-      accumulateSuspenseyCommitOnFiber(
+      }, appearingViewTransitions = null, accumulateSuspenseyCommitOnFiber(
         finishedWork,
         lanes,
         suspendedCommitReason
-      );
-      var timeoutOffset = (lanes & 62914560) === lanes ? globalMostRecentFallbackTime - now() : (lanes & 4194048) === lanes ? globalMostRecentTransitionTime - now() : 0;
-      timeoutOffset = waitForCommitToBeReady(
+      ), isViewTransitionEligible && (subtreeFlags = suspendedCommitReason, isViewTransitionEligible = root2.containerInfo, isViewTransitionEligible = (9 === isViewTransitionEligible.nodeType ? isViewTransitionEligible : isViewTransitionEligible.ownerDocument).__reactViewTransition, null != isViewTransitionEligible && (subtreeFlags.count++, subtreeFlags.waitingForViewTransition = true, subtreeFlags = onUnsuspend.bind(subtreeFlags), isViewTransitionEligible.finished.then(subtreeFlags, subtreeFlags))), subtreeFlags = (lanes & 62914560) === lanes ? globalMostRecentFallbackTime - now() : (lanes & 4194048) === lanes ? globalMostRecentTransitionTime - now() : 0, subtreeFlags = waitForCommitToBeReady(
         suspendedCommitReason,
-        timeoutOffset
-      );
-      if (null !== timeoutOffset) {
+        subtreeFlags
+      ), null !== subtreeFlags) {
         pendingEffectsLanes = lanes;
-        root2.cancelPendingCommit = timeoutOffset(
-          commitRoot.bind(
+        root2.cancelPendingCommit = subtreeFlags(
+          completeRoot.bind(
             null,
             root2,
             finishedWork,
@@ -31092,6 +36146,7 @@ function requireReactDomClient_production() {
             spawnedLane,
             updatedLanes,
             suspendedRetryLanes,
+            didSkipSuspendedSiblings,
             exitStatus,
             suspendedCommitReason,
             null,
@@ -31103,7 +36158,7 @@ function requireReactDomClient_production() {
         return;
       }
     }
-    commitRoot(
+    completeRoot(
       root2,
       finishedWork,
       lanes,
@@ -31112,7 +36167,10 @@ function requireReactDomClient_production() {
       didIncludeRenderPhaseUpdate,
       spawnedLane,
       updatedLanes,
-      suspendedRetryLanes
+      suspendedRetryLanes,
+      didSkipSuspendedSiblings,
+      exitStatus,
+      suspendedCommitReason
     );
   }
   function isRenderConsistentWithExternalStores(finishedWork) {
@@ -31144,6 +36202,7 @@ function requireReactDomClient_production() {
     return true;
   }
   function markRootSuspended(root2, suspendedLanes, spawnedLane, didAttemptEntireTree) {
+    suspendedLanes = getEntangledLanes(root2, suspendedLanes);
     suspendedLanes &= ~workInProgressRootPingedLanes;
     suspendedLanes &= ~workInProgressRootInterleavedUpdatedLanes;
     root2.suspendedLanes |= suspendedLanes;
@@ -31189,15 +36248,7 @@ function requireReactDomClient_production() {
     workInProgressSuspendedRetryLanes = workInProgressDeferredLane = workInProgressRootPingedLanes = workInProgressRootInterleavedUpdatedLanes = workInProgressRootSkippedLanes = workInProgressRootExitStatus = 0;
     workInProgressRootRecoverableErrors = workInProgressRootConcurrentErrors = null;
     workInProgressRootDidIncludeRecursiveRenderUpdate = false;
-    0 !== (lanes & 8) && (lanes |= lanes & 32);
-    var allEntangledLanes = root2.entangledLanes;
-    if (0 !== allEntangledLanes)
-      for (root2 = root2.entanglements, allEntangledLanes &= lanes; 0 < allEntangledLanes; ) {
-        var index$4 = 31 - clz32(allEntangledLanes), lane = 1 << index$4;
-        lanes |= root2[index$4];
-        allEntangledLanes &= ~lane;
-      }
-    entangledRenderLanes = lanes;
+    entangledRenderLanes = getEntangledLanes(root2, lanes);
     finishQueueingConcurrentUpdates();
     return timeoutHandle;
   }
@@ -31273,8 +36324,8 @@ function requireReactDomClient_production() {
         workLoopSync();
         exitStatus = workInProgressRootExitStatus;
         break;
-      } catch (thrownValue$165) {
-        handleThrow(root2, thrownValue$165);
+      } catch (thrownValue$184) {
+        handleThrow(root2, thrownValue$184);
       }
     while (1);
     lanes && root2.shellSuspendCounter++;
@@ -31369,8 +36420,8 @@ function requireReactDomClient_production() {
         }
         workLoopConcurrentByScheduler();
         break;
-      } catch (thrownValue$167) {
-        handleThrow(root2, thrownValue$167);
+      } catch (thrownValue$186) {
+        handleThrow(root2, thrownValue$186);
       }
     while (1);
     lastContextDependency = currentlyRenderingFiber$1 = null;
@@ -31419,6 +36470,8 @@ function requireReactDomClient_production() {
         break;
       case 5:
         resetHooksOnUnwind(next2);
+        var fiber = next2;
+        fiber === hydrationParentFiber && (isHydrating ? (popToNextHostParent(fiber), 5 === fiber.tag && null != fiber.stateNode && (nextHydratableInstance = fiber.stateNode)) : (popToNextHostParent(fiber), isHydrating = true));
       default:
         unwindInterruptedWork(current, next2), next2 = workInProgress = resetWorkInProgress(next2, entangledRenderLanes), next2 = beginWork(current, next2, entangledRenderLanes);
     }
@@ -31514,7 +36567,7 @@ function requireReactDomClient_production() {
     workInProgressRootExitStatus = 6;
     workInProgress = null;
   }
-  function commitRoot(root2, finishedWork, lanes, recoverableErrors, transitions, didIncludeRenderPhaseUpdate, spawnedLane, updatedLanes, suspendedRetryLanes) {
+  function completeRoot(root2, finishedWork, lanes, recoverableErrors, transitions, didIncludeRenderPhaseUpdate, spawnedLane, updatedLanes, suspendedRetryLanes, didSkipSuspendedSiblings, exitStatus, suspendedState) {
     root2.cancelPendingCommit = null;
     do
       flushPendingEffects();
@@ -31522,51 +36575,82 @@ function requireReactDomClient_production() {
     if (0 !== (executionContext & 6)) throw Error(formatProdErrorMessage(327));
     if (null !== finishedWork) {
       if (finishedWork === root2.current) throw Error(formatProdErrorMessage(177));
-      didIncludeRenderPhaseUpdate = finishedWork.lanes | finishedWork.childLanes;
-      didIncludeRenderPhaseUpdate |= concurrentlyUpdatedLanes;
-      markRootFinished(
-        root2,
-        lanes,
-        didIncludeRenderPhaseUpdate,
-        spawnedLane,
-        updatedLanes,
-        suspendedRetryLanes
-      );
       root2 === workInProgressRoot && (workInProgress = workInProgressRoot = null, workInProgressRootRenderLanes = 0);
       pendingFinishedWork = finishedWork;
       pendingEffectsRoot = root2;
       pendingEffectsLanes = lanes;
-      pendingEffectsRemainingLanes = didIncludeRenderPhaseUpdate;
       pendingPassiveTransitions = transitions;
       pendingRecoverableErrors = recoverableErrors;
-      0 !== (finishedWork.subtreeFlags & 10256) || 0 !== (finishedWork.flags & 10256) ? (root2.callbackNode = null, root2.callbackPriority = 0, scheduleCallback$1(NormalPriority$1, function() {
-        flushPassiveEffects();
-        return null;
-      })) : (root2.callbackNode = null, root2.callbackPriority = 0);
-      recoverableErrors = 0 !== (finishedWork.flags & 13878);
-      if (0 !== (finishedWork.subtreeFlags & 13878) || recoverableErrors) {
-        recoverableErrors = ReactSharedInternals.T;
-        ReactSharedInternals.T = null;
-        transitions = ReactDOMSharedInternals.p;
-        ReactDOMSharedInternals.p = 2;
-        spawnedLane = executionContext;
-        executionContext |= 4;
-        try {
-          commitBeforeMutationEffects(root2, finishedWork, lanes);
-        } finally {
-          executionContext = spawnedLane, ReactDOMSharedInternals.p = transitions, ReactSharedInternals.T = recoverableErrors;
-        }
-      }
-      pendingEffectsStatus = 1;
-      flushMutationEffects();
-      flushLayoutEffects();
-      flushSpawnedWork();
+      commitRoot(
+        root2,
+        finishedWork,
+        lanes,
+        spawnedLane,
+        updatedLanes,
+        suspendedRetryLanes,
+        suspendedState
+      );
     }
+  }
+  function commitRoot(root2, finishedWork, lanes, spawnedLane, updatedLanes, suspendedRetryLanes, suspendedState) {
+    var remainingLanes = finishedWork.lanes | finishedWork.childLanes;
+    pendingEffectsRemainingLanes = remainingLanes;
+    remainingLanes |= concurrentlyUpdatedLanes;
+    markRootFinished(
+      root2,
+      lanes,
+      remainingLanes,
+      spawnedLane,
+      updatedLanes,
+      suspendedRetryLanes
+    );
+    pendingViewTransitionEvents = null;
+    (lanes & 335544064) === lanes ? (pendingTransitionTypes = claimQueuedTransitionTypes(root2), spawnedLane = 10262) : (pendingTransitionTypes = null, spawnedLane = 10256);
+    0 !== (finishedWork.subtreeFlags & spawnedLane) || 0 !== (finishedWork.flags & spawnedLane) ? (root2.callbackNode = null, root2.callbackPriority = 0, scheduleCallback$1(NormalPriority$1, function() {
+      flushPassiveEffects();
+      return null;
+    })) : (root2.callbackNode = null, root2.callbackPriority = 0);
+    shouldStartViewTransition = false;
+    spawnedLane = 0 !== (finishedWork.flags & 13878);
+    if (0 !== (finishedWork.subtreeFlags & 13878) || spawnedLane) {
+      spawnedLane = ReactSharedInternals.T;
+      ReactSharedInternals.T = null;
+      updatedLanes = ReactDOMSharedInternals.p;
+      ReactDOMSharedInternals.p = 2;
+      suspendedRetryLanes = executionContext;
+      executionContext |= 4;
+      try {
+        commitBeforeMutationEffects(root2, finishedWork, lanes);
+      } finally {
+        executionContext = suspendedRetryLanes, ReactDOMSharedInternals.p = updatedLanes, ReactSharedInternals.T = spawnedLane;
+      }
+    }
+    pendingEffectsStatus = 1;
+    shouldStartViewTransition ? pendingViewTransition = startViewTransition(
+      suspendedState,
+      root2.containerInfo,
+      pendingTransitionTypes,
+      flushMutationEffects,
+      flushLayoutEffects,
+      flushAfterMutationEffects,
+      flushSpawnedWork,
+      flushPassiveEffects,
+      reportViewTransitionError
+    ) : (flushMutationEffects(), flushLayoutEffects(), flushSpawnedWork());
+  }
+  function reportViewTransitionError(error) {
+    if (0 !== pendingEffectsStatus) {
+      var onRecoverableError = pendingEffectsRoot.onRecoverableError;
+      onRecoverableError(error, { componentStack: null });
+    }
+  }
+  function flushAfterMutationEffects() {
+    3 === pendingEffectsStatus && (pendingEffectsStatus = 0, commitAfterMutationEffectsOnFiber(pendingFinishedWork, pendingEffectsRoot), pendingEffectsStatus = 4);
   }
   function flushMutationEffects() {
     if (1 === pendingEffectsStatus) {
       pendingEffectsStatus = 0;
-      var root2 = pendingEffectsRoot, finishedWork = pendingFinishedWork, rootMutationHasEffect = 0 !== (finishedWork.flags & 13878);
+      var root2 = pendingEffectsRoot, finishedWork = pendingFinishedWork, lanes = pendingEffectsLanes, rootMutationHasEffect = 0 !== (finishedWork.flags & 13878);
       if (0 !== (finishedWork.subtreeFlags & 13878) || rootMutationHasEffect) {
         rootMutationHasEffect = ReactSharedInternals.T;
         ReactSharedInternals.T = null;
@@ -31575,8 +36659,10 @@ function requireReactDomClient_production() {
         var prevExecutionContext = executionContext;
         executionContext |= 4;
         try {
-          commitMutationEffectsOnFiber(finishedWork, root2);
-          var priorSelectionInformation = selectionInformation, curFocusedElem = getActiveElementDeep(root2.containerInfo), priorFocusedElem = priorSelectionInformation.focusedElem, priorSelectionRange = priorSelectionInformation.selectionRange;
+          inUpdateViewTransition = rootViewTransitionAffected = false;
+          commitMutationEffectsOnFiber(finishedWork, root2, lanes);
+          lanes = selectionInformation;
+          var curFocusedElem = getActiveElementDeep(root2.containerInfo), priorFocusedElem = lanes.focusedElem, priorSelectionRange = lanes.selectionRange;
           if (curFocusedElem !== priorFocusedElem && priorFocusedElem && priorFocusedElem.ownerDocument && containsNode(
             priorFocusedElem.ownerDocument.documentElement,
             priorFocusedElem
@@ -31657,11 +36743,13 @@ function requireReactDomClient_production() {
   function flushSpawnedWork() {
     if (4 === pendingEffectsStatus || 3 === pendingEffectsStatus) {
       pendingEffectsStatus = 0;
+      var committedViewTransition = pendingViewTransition;
+      pendingViewTransition = null;
       requestPaint();
-      var root2 = pendingEffectsRoot, finishedWork = pendingFinishedWork, lanes = pendingEffectsLanes, recoverableErrors = pendingRecoverableErrors;
-      0 !== (finishedWork.subtreeFlags & 10256) || 0 !== (finishedWork.flags & 10256) ? pendingEffectsStatus = 5 : (pendingEffectsStatus = 0, pendingFinishedWork = pendingEffectsRoot = null, releaseRootPooledCache(root2, root2.pendingLanes));
-      var remainingLanes = root2.pendingLanes;
-      0 === remainingLanes && (legacyErrorBoundariesThatAlreadyFailed = null);
+      var root2 = pendingEffectsRoot, finishedWork = pendingFinishedWork, lanes = pendingEffectsLanes, recoverableErrors = pendingRecoverableErrors, passiveSubtreeMask = (lanes & 335544064) === lanes ? 10262 : 10256;
+      0 !== (finishedWork.subtreeFlags & passiveSubtreeMask) || 0 !== (finishedWork.flags & passiveSubtreeMask) ? pendingEffectsStatus = 5 : (pendingEffectsStatus = 0, pendingFinishedWork = pendingEffectsRoot = null, releaseRootPooledCache(root2, root2.pendingLanes));
+      passiveSubtreeMask = root2.pendingLanes;
+      0 === passiveSubtreeMask && (legacyErrorBoundariesThatAlreadyFailed = null);
       lanesToEventPriority(lanes);
       finishedWork = finishedWork.stateNode;
       if (injectedHook && "function" === typeof injectedHook.onCommitFiberRoot)
@@ -31676,7 +36764,7 @@ function requireReactDomClient_production() {
         }
       if (null !== recoverableErrors) {
         finishedWork = ReactSharedInternals.T;
-        remainingLanes = ReactDOMSharedInternals.p;
+        passiveSubtreeMask = ReactDOMSharedInternals.p;
         ReactDOMSharedInternals.p = 2;
         ReactSharedInternals.T = null;
         try {
@@ -31687,13 +36775,21 @@ function requireReactDomClient_production() {
             });
           }
         } finally {
-          ReactSharedInternals.T = finishedWork, ReactDOMSharedInternals.p = remainingLanes;
+          ReactSharedInternals.T = finishedWork, ReactDOMSharedInternals.p = passiveSubtreeMask;
         }
       }
+      recoverableErrors = pendingViewTransitionEvents;
+      onRecoverableError = pendingTransitionTypes;
+      pendingTransitionTypes = null;
+      if (null !== recoverableErrors && (pendingViewTransitionEvents = null, null === onRecoverableError && (onRecoverableError = []), null !== committedViewTransition))
+        for (recoverableError = 0; recoverableError < recoverableErrors.length; recoverableError++)
+          finishedWork = (0, recoverableErrors[recoverableError])(
+            onRecoverableError
+          ), void 0 !== finishedWork && committedViewTransition.finished.finally(finishedWork);
       0 !== (pendingEffectsLanes & 3) && flushPendingEffects();
       ensureRootIsScheduled(root2);
-      remainingLanes = root2.pendingLanes;
-      0 !== (lanes & 261930) && 0 !== (remainingLanes & 42) ? root2 === rootWithNestedUpdates ? nestedUpdateCount++ : (nestedUpdateCount = 0, rootWithNestedUpdates = root2) : nestedUpdateCount = 0;
+      passiveSubtreeMask = root2.pendingLanes;
+      0 !== (lanes & 261930) && 0 !== (passiveSubtreeMask & 42) ? root2 === rootWithNestedUpdates ? nestedUpdateCount++ : (nestedUpdateCount = 0, rootWithNestedUpdates = root2) : (nestedUpdateCount = 0, rootWithNestedUpdates = null);
       flushSyncWorkAcrossRoots_impl(0);
     }
   }
@@ -31701,6 +36797,7 @@ function requireReactDomClient_production() {
     0 === (root2.pooledCacheLanes &= remainingLanes) && (remainingLanes = root2.pooledCache, null != remainingLanes && (root2.pooledCache = null, releaseCache(remainingLanes)));
   }
   function flushPendingEffects() {
+    null !== pendingViewTransition && (pendingViewTransition.skipTransition(), pendingViewTransition = null);
     flushMutationEffects();
     flushLayoutEffects();
     flushSpawnedWork();
@@ -31793,7 +36890,7 @@ function requireReactDomClient_production() {
     null !== pingCache && pingCache.delete(wakeable);
     root2.pingedLanes |= root2.suspendedLanes & pingedLanes;
     root2.warmLanes &= ~pingedLanes;
-    workInProgressRoot === root2 && (workInProgressRootRenderLanes & pingedLanes) === pingedLanes && (4 === workInProgressRootExitStatus || 3 === workInProgressRootExitStatus && (workInProgressRootRenderLanes & 62914560) === workInProgressRootRenderLanes && 300 > now() - globalMostRecentFallbackTime ? 0 === (executionContext & 2) && prepareFreshStack(root2, 0) : workInProgressRootPingedLanes |= pingedLanes, workInProgressSuspendedRetryLanes === workInProgressRootRenderLanes && (workInProgressSuspendedRetryLanes = 0));
+    workInProgressRoot === root2 && (workInProgressRootRenderLanes & pingedLanes) === pingedLanes && (4 === workInProgressRootExitStatus || 3 === workInProgressRootExitStatus && (workInProgressRootRenderLanes & 62914560) === workInProgressRootRenderLanes && 300 > now() - globalMostRecentFallbackTime ? 0 === (executionContext & 2) ? prepareFreshStack(root2, 0) : workInProgressRootPingedLanes |= pingedLanes : workInProgressRootPingedLanes |= pingedLanes, workInProgressSuspendedRetryLanes === workInProgressRootRenderLanes && (workInProgressSuspendedRetryLanes = 0));
     ensureRootIsScheduled(root2);
   }
   function retryTimedOutBoundary(boundaryFiber, retryLane) {
@@ -31841,24 +36938,24 @@ function requireReactDomClient_production() {
       isFlushingWork = true;
       do {
         var didPerformSomeWork = false;
-        for (var root$170 = firstScheduledRoot; null !== root$170; ) {
+        for (var root$190 = firstScheduledRoot; null !== root$190; ) {
           if (0 !== syncTransitionLanes) {
-            var pendingLanes = root$170.pendingLanes;
+            var pendingLanes = root$190.pendingLanes;
             if (0 === pendingLanes) var JSCompiler_inline_result = 0;
             else {
-              var suspendedLanes = root$170.suspendedLanes, pingedLanes = root$170.pingedLanes;
+              var suspendedLanes = root$190.suspendedLanes, pingedLanes = root$190.pingedLanes;
               JSCompiler_inline_result = (1 << 31 - clz32(42 | syncTransitionLanes) + 1) - 1;
               JSCompiler_inline_result &= pendingLanes & ~(suspendedLanes & ~pingedLanes);
               JSCompiler_inline_result = JSCompiler_inline_result & 201326741 ? JSCompiler_inline_result & 201326741 | 1 : JSCompiler_inline_result ? JSCompiler_inline_result | 2 : 0;
             }
-            0 !== JSCompiler_inline_result && (didPerformSomeWork = true, performSyncWorkOnRoot(root$170, JSCompiler_inline_result));
+            0 !== JSCompiler_inline_result && (didPerformSomeWork = true, performSyncWorkOnRoot(root$190, JSCompiler_inline_result));
           } else
             JSCompiler_inline_result = workInProgressRootRenderLanes, JSCompiler_inline_result = getNextLanes(
-              root$170,
-              root$170 === workInProgressRoot ? JSCompiler_inline_result : 0,
-              null !== root$170.cancelPendingCommit || -1 !== root$170.timeoutHandle
-            ), 0 === (JSCompiler_inline_result & 3) || checkIfRootIsPrerendering(root$170, JSCompiler_inline_result) || (didPerformSomeWork = true, performSyncWorkOnRoot(root$170, JSCompiler_inline_result));
-          root$170 = root$170.next;
+              root$190,
+              root$190 === workInProgressRoot ? JSCompiler_inline_result : 0,
+              null !== root$190.cancelPendingCommit || -1 !== root$190.timeoutHandle
+            ), 0 === (JSCompiler_inline_result & 3) || checkIfRootIsPrerendering(root$190, JSCompiler_inline_result) || (didPerformSomeWork = true, performSyncWorkOnRoot(root$190, JSCompiler_inline_result));
+          root$190 = root$190.next;
         }
       } while (didPerformSomeWork);
       isFlushingWork = false;
@@ -31968,17 +37065,7 @@ function requireReactDomClient_production() {
     return currentEventTransitionLane;
   }
   function coerceFormActionProp(actionProp) {
-    return null == actionProp || "symbol" === typeof actionProp || "boolean" === typeof actionProp ? null : "function" === typeof actionProp ? actionProp : sanitizeURL("" + actionProp);
-  }
-  function createFormDataWithSubmitter(form, submitter) {
-    var temp = submitter.ownerDocument.createElement("input");
-    temp.name = submitter.name;
-    temp.value = submitter.value;
-    form.id && temp.setAttribute("form", form.id);
-    submitter.parentNode.insertBefore(temp, submitter);
-    form = new FormData(form);
-    temp.parentNode.removeChild(temp);
-    return form;
+    return null == actionProp || "symbol" === typeof actionProp || "boolean" === typeof actionProp ? null : "function" === typeof actionProp ? actionProp : sanitizeURL(actionProp);
   }
   function extractEvents$1(dispatchQueue, domEventName, maybeTargetInst, nativeEvent, nativeEventTarget) {
     if ("submit" === domEventName && maybeTargetInst && maybeTargetInst.stateNode === nativeEventTarget) {
@@ -32001,7 +37088,7 @@ function requireReactDomClient_production() {
             listener: function() {
               if (nativeEvent.defaultPrevented) {
                 if (0 !== currentEventTransitionLane) {
-                  var formData = submitter ? createFormDataWithSubmitter(nativeEventTarget, submitter) : new FormData(nativeEventTarget);
+                  var formData = new FormData(nativeEventTarget, submitter);
                   startHostTransition(
                     maybeTargetInst,
                     {
@@ -32015,7 +37102,7 @@ function requireReactDomClient_production() {
                   );
                 }
               } else
-                "function" === typeof action && (event.preventDefault(), formData = submitter ? createFormDataWithSubmitter(nativeEventTarget, submitter) : new FormData(nativeEventTarget), startHostTransition(
+                "function" === typeof action && (event.preventDefault(), formData = new FormData(nativeEventTarget, submitter), startHostTransition(
                   maybeTargetInst,
                   {
                     pending: true,
@@ -32033,11 +37120,11 @@ function requireReactDomClient_production() {
       });
     }
   }
-  for (var i$jscomp$inline_1577 = 0; i$jscomp$inline_1577 < simpleEventPluginEvents.length; i$jscomp$inline_1577++) {
-    var eventName$jscomp$inline_1578 = simpleEventPluginEvents[i$jscomp$inline_1577], domEventName$jscomp$inline_1579 = eventName$jscomp$inline_1578.toLowerCase(), capitalizedEvent$jscomp$inline_1580 = eventName$jscomp$inline_1578[0].toUpperCase() + eventName$jscomp$inline_1578.slice(1);
+  for (var i$jscomp$inline_1667 = 0; i$jscomp$inline_1667 < simpleEventPluginEvents.length; i$jscomp$inline_1667++) {
+    var eventName$jscomp$inline_1668 = simpleEventPluginEvents[i$jscomp$inline_1667], domEventName$jscomp$inline_1669 = eventName$jscomp$inline_1668.toLowerCase(), capitalizedEvent$jscomp$inline_1670 = eventName$jscomp$inline_1668[0].toUpperCase() + eventName$jscomp$inline_1668.slice(1);
     registerSimpleEvent(
-      domEventName$jscomp$inline_1579,
-      "on" + capitalizedEvent$jscomp$inline_1580
+      domEventName$jscomp$inline_1669,
+      "on" + capitalizedEvent$jscomp$inline_1670
     );
   }
   registerSimpleEvent(ANIMATION_END, "onAnimationEnd");
@@ -32296,6 +37383,9 @@ function requireReactDomClient_production() {
             case "pointerup":
               SyntheticEventCtor = SyntheticPointerEvent;
               break;
+            case "submit":
+              SyntheticEventCtor = SyntheticSubmitEvent;
+              break;
             case "toggle":
             case "beforetoggle":
               SyntheticEventCtor = SyntheticToggleEvent;
@@ -32303,11 +37393,11 @@ function requireReactDomClient_production() {
           var inCapturePhase = 0 !== (eventSystemFlags & 4), accumulateTargetOnly = !inCapturePhase && ("scroll" === domEventName || "scrollend" === domEventName), reactEventName = inCapturePhase ? null !== reactName ? reactName + "Capture" : null : reactName;
           inCapturePhase = [];
           for (var instance = targetInst, lastHostComponent; null !== instance; ) {
-            var _instance4 = instance;
-            lastHostComponent = _instance4.stateNode;
-            _instance4 = _instance4.tag;
-            5 !== _instance4 && 26 !== _instance4 && 27 !== _instance4 || null === lastHostComponent || null === reactEventName || (_instance4 = getListener(instance, reactEventName), null != _instance4 && inCapturePhase.push(
-              createDispatchListener(instance, _instance4, lastHostComponent)
+            var _instance7 = instance;
+            lastHostComponent = _instance7.stateNode;
+            _instance7 = _instance7.tag;
+            5 !== _instance7 && 26 !== _instance7 && 27 !== _instance7 || null === lastHostComponent || null === reactEventName || (_instance7 = getListener(instance, reactEventName), null != _instance7 && inCapturePhase.push(
+              createDispatchListener(instance, _instance7, lastHostComponent)
             ));
             if (accumulateTargetOnly) break;
             instance = instance.return;
@@ -32323,80 +37413,59 @@ function requireReactDomClient_production() {
       }
       if (0 === (eventSystemFlags & 7)) {
         a: {
-          reactName = "mouseover" === domEventName || "pointerover" === domEventName;
-          SyntheticEventCtor = "mouseout" === domEventName || "pointerout" === domEventName;
-          if (reactName && nativeEvent !== currentReplayingEvent && (reactEventType = nativeEvent.relatedTarget || nativeEvent.fromElement) && (getClosestInstanceFromNode(reactEventType) || reactEventType[internalContainerInstanceKey]))
+          SyntheticEventCtor = "mouseover" === domEventName || "pointerover" === domEventName;
+          reactName = "mouseout" === domEventName || "pointerout" === domEventName;
+          if (SyntheticEventCtor && nativeEvent !== currentReplayingEvent && (reactEventType = nativeEvent.relatedTarget || nativeEvent.fromElement) && (getClosestInstanceFromNode(reactEventType) || reactEventType[internalContainerInstanceKey]))
             break a;
-          if (SyntheticEventCtor || reactName) {
-            reactName = nativeEventTarget.window === nativeEventTarget ? nativeEventTarget : (reactName = nativeEventTarget.ownerDocument) ? reactName.defaultView || reactName.parentWindow : window;
-            if (SyntheticEventCtor) {
-              if (reactEventType = nativeEvent.relatedTarget || nativeEvent.toElement, SyntheticEventCtor = targetInst, reactEventType = reactEventType ? getClosestInstanceFromNode(reactEventType) : null, null !== reactEventType && (accumulateTargetOnly = getNearestMountedFiber(reactEventType), inCapturePhase = reactEventType.tag, reactEventType !== accumulateTargetOnly || 5 !== inCapturePhase && 27 !== inCapturePhase && 6 !== inCapturePhase))
-                reactEventType = null;
-            } else SyntheticEventCtor = null, reactEventType = targetInst;
-            if (SyntheticEventCtor !== reactEventType) {
+          if (reactName || SyntheticEventCtor) {
+            reactEventType = nativeEventTarget.window === nativeEventTarget ? nativeEventTarget : (SyntheticEventCtor = nativeEventTarget.ownerDocument) ? SyntheticEventCtor.defaultView || SyntheticEventCtor.parentWindow : window;
+            if (reactName) {
+              if (SyntheticEventCtor = nativeEvent.relatedTarget || nativeEvent.toElement, reactName = targetInst, SyntheticEventCtor = SyntheticEventCtor ? getClosestInstanceFromNode(SyntheticEventCtor) : null, null !== SyntheticEventCtor && (accumulateTargetOnly = getNearestMountedFiber(SyntheticEventCtor), inCapturePhase = SyntheticEventCtor.tag, SyntheticEventCtor !== accumulateTargetOnly || 5 !== inCapturePhase && 27 !== inCapturePhase && 6 !== inCapturePhase))
+                SyntheticEventCtor = null;
+            } else reactName = null, SyntheticEventCtor = targetInst;
+            if (reactName !== SyntheticEventCtor) {
               inCapturePhase = SyntheticMouseEvent;
-              _instance4 = "onMouseLeave";
+              _instance7 = "onMouseLeave";
               reactEventName = "onMouseEnter";
               instance = "mouse";
               if ("pointerout" === domEventName || "pointerover" === domEventName)
-                inCapturePhase = SyntheticPointerEvent, _instance4 = "onPointerLeave", reactEventName = "onPointerEnter", instance = "pointer";
-              accumulateTargetOnly = null == SyntheticEventCtor ? reactName : getNodeFromInstance(SyntheticEventCtor);
-              lastHostComponent = null == reactEventType ? reactName : getNodeFromInstance(reactEventType);
-              reactName = new inCapturePhase(
-                _instance4,
+                inCapturePhase = SyntheticPointerEvent, _instance7 = "onPointerLeave", reactEventName = "onPointerEnter", instance = "pointer";
+              accumulateTargetOnly = null == reactName ? reactEventType : getNodeFromInstance(reactName);
+              lastHostComponent = null == SyntheticEventCtor ? reactEventType : getNodeFromInstance(SyntheticEventCtor);
+              reactEventType = new inCapturePhase(
+                _instance7,
                 instance + "leave",
-                SyntheticEventCtor,
+                reactName,
                 nativeEvent,
                 nativeEventTarget
               );
-              reactName.target = accumulateTargetOnly;
-              reactName.relatedTarget = lastHostComponent;
-              _instance4 = null;
+              reactEventType.target = accumulateTargetOnly;
+              reactEventType.relatedTarget = lastHostComponent;
+              _instance7 = null;
               getClosestInstanceFromNode(nativeEventTarget) === targetInst && (inCapturePhase = new inCapturePhase(
                 reactEventName,
                 instance + "enter",
-                reactEventType,
+                SyntheticEventCtor,
                 nativeEvent,
                 nativeEventTarget
-              ), inCapturePhase.target = lastHostComponent, inCapturePhase.relatedTarget = accumulateTargetOnly, _instance4 = inCapturePhase);
-              accumulateTargetOnly = _instance4;
-              if (SyntheticEventCtor && reactEventType)
-                b: {
-                  inCapturePhase = getParent;
-                  reactEventName = SyntheticEventCtor;
-                  instance = reactEventType;
-                  lastHostComponent = 0;
-                  for (_instance4 = reactEventName; _instance4; _instance4 = inCapturePhase(_instance4))
-                    lastHostComponent++;
-                  _instance4 = 0;
-                  for (var tempB = instance; tempB; tempB = inCapturePhase(tempB))
-                    _instance4++;
-                  for (; 0 < lastHostComponent - _instance4; )
-                    reactEventName = inCapturePhase(reactEventName), lastHostComponent--;
-                  for (; 0 < _instance4 - lastHostComponent; )
-                    instance = inCapturePhase(instance), _instance4--;
-                  for (; lastHostComponent--; ) {
-                    if (reactEventName === instance || null !== instance && reactEventName === instance.alternate) {
-                      inCapturePhase = reactEventName;
-                      break b;
-                    }
-                    reactEventName = inCapturePhase(reactEventName);
-                    instance = inCapturePhase(instance);
-                  }
-                  inCapturePhase = null;
-                }
-              else inCapturePhase = null;
-              null !== SyntheticEventCtor && accumulateEnterLeaveListenersForEvent(
-                dispatchQueue,
+              ), inCapturePhase.target = lastHostComponent, inCapturePhase.relatedTarget = accumulateTargetOnly, _instance7 = inCapturePhase);
+              accumulateTargetOnly = _instance7;
+              inCapturePhase = reactName && SyntheticEventCtor ? getLowestCommonAncestor(
                 reactName,
                 SyntheticEventCtor,
+                getParent
+              ) : null;
+              null !== reactName && accumulateEnterLeaveListenersForEvent(
+                dispatchQueue,
+                reactEventType,
+                reactName,
                 inCapturePhase,
                 false
               );
-              null !== reactEventType && null !== accumulateTargetOnly && accumulateEnterLeaveListenersForEvent(
+              null !== SyntheticEventCtor && null !== accumulateTargetOnly && accumulateEnterLeaveListenersForEvent(
                 dispatchQueue,
                 accumulateTargetOnly,
-                reactEventType,
+                SyntheticEventCtor,
                 inCapturePhase,
                 true
               );
@@ -32427,7 +37496,6 @@ function requireReactDomClient_production() {
             break a;
           }
           handleEventFunc && handleEventFunc(domEventName, reactName, targetInst);
-          "focusout" === domEventName && targetInst && "number" === reactName.type && null != targetInst.memoizedProps.value && setDefaultValue(reactName, "number", reactName.value);
         }
         handleEventFunc = targetInst ? getNodeFromInstance(targetInst) : window;
         switch (domEventName) {
@@ -32553,7 +37621,11 @@ function requireReactDomClient_production() {
   function setProp(domElement, tag, key, value, props, prevValue) {
     switch (key) {
       case "children":
-        "string" === typeof value ? "body" === tag || "textarea" === tag && "" === value || setTextContent(domElement, value) : ("number" === typeof value || "bigint" === typeof value) && "body" !== tag && setTextContent(domElement, "" + value);
+        if ("string" === typeof value)
+          "body" === tag || "textarea" === tag && "" === value || setTextContent(domElement, value);
+        else if ("number" === typeof value || "bigint" === typeof value)
+          "body" !== tag && setTextContent(domElement, "" + value);
+        else return;
         break;
       case "className":
         setValueForKnownAttribute(domElement, "class", value);
@@ -32570,7 +37642,7 @@ function requireReactDomClient_production() {
         break;
       case "style":
         setValueForStyles(domElement, value, prevValue);
-        break;
+        return;
       case "data":
         if ("object" !== tag) {
           setValueForKnownAttribute(domElement, "data", value);
@@ -32586,7 +37658,7 @@ function requireReactDomClient_production() {
           domElement.removeAttribute(key);
           break;
         }
-        value = sanitizeURL("" + value);
+        value = sanitizeURL(value);
         domElement.setAttribute(key, value);
         break;
       case "action":
@@ -32624,18 +37696,18 @@ function requireReactDomClient_production() {
           domElement.removeAttribute(key);
           break;
         }
-        value = sanitizeURL("" + value);
+        value = sanitizeURL(value);
         domElement.setAttribute(key, value);
         break;
       case "onClick":
         null != value && (domElement.onclick = noop$12);
-        break;
+        return;
       case "onScroll":
         null != value && listenToNonDelegatedEvent("scroll", domElement);
-        break;
+        return;
       case "onScrollEnd":
         null != value && listenToNonDelegatedEvent("scrollend", domElement);
-        break;
+        return;
       case "dangerouslySetInnerHTML":
         if (null != value) {
           if ("object" !== typeof value || !("__html" in value))
@@ -32643,7 +37715,7 @@ function requireReactDomClient_production() {
           key = value.__html;
           if (null != key) {
             if (null != props.children) throw Error(formatProdErrorMessage(60));
-            domElement.innerHTML = key;
+            (null != prevValue ? prevValue.__html : void 0) !== key && (domElement.innerHTML = key);
           }
         }
         break;
@@ -32667,7 +37739,7 @@ function requireReactDomClient_production() {
           domElement.removeAttribute("xlink:href");
           break;
         }
-        key = sanitizeURL("" + value);
+        key = sanitizeURL(value);
         domElement.setAttributeNS(
           "http://www.w3.org/1999/xlink",
           "xlink:href",
@@ -32682,13 +37754,14 @@ function requireReactDomClient_production() {
       case "externalResourcesRequired":
       case "focusable":
       case "preserveAlpha":
-        null != value && "function" !== typeof value && "symbol" !== typeof value ? domElement.setAttribute(key, "" + value) : domElement.removeAttribute(key);
+        null != value && "function" !== typeof value && "symbol" !== typeof value ? domElement.setAttribute(key, value) : domElement.removeAttribute(key);
         break;
       case "inert":
       case "allowFullScreen":
       case "async":
       case "autoPlay":
       case "controls":
+      case "credentialless":
       case "default":
       case "defer":
       case "disabled":
@@ -32805,17 +37878,19 @@ function requireReactDomClient_production() {
         break;
       case "innerText":
       case "textContent":
-        break;
+        return;
       default:
         if (!(2 < key.length) || "o" !== key[0] && "O" !== key[0] || "n" !== key[1] && "N" !== key[1])
           key = aliases2.get(key) || key, setValueForAttribute(domElement, key, value);
+        else return;
     }
+    viewTransitionMutationContext = true;
   }
   function setPropOnCustomElement(domElement, tag, key, value, props, prevValue) {
     switch (key) {
       case "style":
         setValueForStyles(domElement, value, prevValue);
-        break;
+        return;
       case "dangerouslySetInnerHTML":
         if (null != value) {
           if ("object" !== typeof value || !("__html" in value))
@@ -32823,41 +37898,47 @@ function requireReactDomClient_production() {
           key = value.__html;
           if (null != key) {
             if (null != props.children) throw Error(formatProdErrorMessage(60));
-            domElement.innerHTML = key;
+            (null != prevValue ? prevValue.__html : void 0) !== key && (domElement.innerHTML = key);
           }
         }
         break;
       case "children":
-        "string" === typeof value ? setTextContent(domElement, value) : ("number" === typeof value || "bigint" === typeof value) && setTextContent(domElement, "" + value);
+        if ("string" === typeof value) setTextContent(domElement, value);
+        else if ("number" === typeof value || "bigint" === typeof value)
+          setTextContent(domElement, "" + value);
+        else return;
         break;
       case "onScroll":
         null != value && listenToNonDelegatedEvent("scroll", domElement);
-        break;
+        return;
       case "onScrollEnd":
         null != value && listenToNonDelegatedEvent("scrollend", domElement);
-        break;
+        return;
       case "onClick":
         null != value && (domElement.onclick = noop$12);
-        break;
+        return;
       case "suppressContentEditableWarning":
       case "suppressHydrationWarning":
       case "innerHTML":
       case "ref":
-        break;
+        return;
       case "innerText":
       case "textContent":
-        break;
+        return;
       default:
         if (!registrationNameDependencies.hasOwnProperty(key))
           a: {
-            if ("o" === key[0] && "n" === key[1] && (props = key.endsWith("Capture"), tag = key.slice(2, props ? key.length - 7 : void 0), prevValue = domElement[internalPropsKey] || null, prevValue = null != prevValue ? prevValue[key] : null, "function" === typeof prevValue && domElement.removeEventListener(tag, prevValue, props), "function" === typeof value)) {
-              "function" !== typeof prevValue && null !== prevValue && (key in domElement ? domElement[key] = null : domElement.hasAttribute(key) && domElement.removeAttribute(key));
-              domElement.addEventListener(tag, value, props);
+            if ("o" === key[0] && "n" === key[1] && (props = key.endsWith("Capture"), prevValue = key.slice(2, props ? key.length - 7 : void 0), tag = domElement[internalPropsKey] || null, tag = null != tag ? tag[key] : null, "function" === typeof tag && domElement.removeEventListener(prevValue, tag, props), "function" === typeof value)) {
+              "function" !== typeof tag && null !== tag && (key in domElement ? domElement[key] = null : domElement.hasAttribute(key) && domElement.removeAttribute(key));
+              domElement.addEventListener(prevValue, value, props);
               break a;
             }
+            viewTransitionMutationContext = true;
             key in domElement ? domElement[key] = value : true === value ? domElement.setAttribute(key, "") : setValueForAttribute(domElement, key, value);
           }
+        return;
     }
+    viewTransitionMutationContext = true;
   }
   function setInitialProperties(domElement, tag, props) {
     switch (tag) {
@@ -32900,34 +37981,34 @@ function requireReactDomClient_production() {
         var defaultValue = propKey = propValue = hasSrcSet = null, checked = null, defaultChecked = null;
         for (hasSrc in props)
           if (props.hasOwnProperty(hasSrc)) {
-            var propValue$184 = props[hasSrc];
-            if (null != propValue$184)
+            var propValue$204 = props[hasSrc];
+            if (null != propValue$204)
               switch (hasSrc) {
                 case "name":
-                  hasSrcSet = propValue$184;
+                  hasSrcSet = propValue$204;
                   break;
                 case "type":
-                  propValue = propValue$184;
+                  propValue = propValue$204;
                   break;
                 case "checked":
-                  checked = propValue$184;
+                  checked = propValue$204;
                   break;
                 case "defaultChecked":
-                  defaultChecked = propValue$184;
+                  defaultChecked = propValue$204;
                   break;
                 case "value":
-                  propKey = propValue$184;
+                  propKey = propValue$204;
                   break;
                 case "defaultValue":
-                  defaultValue = propValue$184;
+                  defaultValue = propValue$204;
                   break;
                 case "children":
                 case "dangerouslySetInnerHTML":
-                  if (null != propValue$184)
+                  if (null != propValue$204)
                     throw Error(formatProdErrorMessage(137, tag));
                   break;
                 default:
-                  setProp(domElement, tag, hasSrc, propValue$184, props, null);
+                  setProp(domElement, tag, hasSrc, propValue$204, props, null);
               }
           }
         initInput(
@@ -33046,11 +38127,11 @@ function requireReactDomClient_production() {
         return;
       default:
         if (isCustomElement(tag)) {
-          for (propValue$184 in props)
-            props.hasOwnProperty(propValue$184) && (hasSrc = props[propValue$184], void 0 !== hasSrc && setPropOnCustomElement(
+          for (propValue$204 in props)
+            props.hasOwnProperty(propValue$204) && (hasSrc = props[propValue$204], void 0 !== hasSrc && setPropOnCustomElement(
               domElement,
               tag,
-              propValue$184,
+              propValue$204,
               hasSrc,
               props,
               void 0
@@ -33061,6 +38142,7 @@ function requireReactDomClient_production() {
     for (defaultValue in props)
       props.hasOwnProperty(defaultValue) && (hasSrc = props[defaultValue], null != hasSrc && setProp(domElement, tag, defaultValue, hasSrc, props, null));
   }
+  var emptyProps = {};
   function updateProperties(domElement, tag, lastProps, nextProps) {
     switch (tag) {
       case "div":
@@ -33088,27 +38170,33 @@ function requireReactDomClient_production() {
                 nextProps.hasOwnProperty(propKey) || setProp(domElement, tag, propKey, null, nextProps, lastProp);
             }
         }
-        for (var propKey$201 in nextProps) {
-          var propKey = nextProps[propKey$201];
-          lastProp = lastProps[propKey$201];
-          if (nextProps.hasOwnProperty(propKey$201) && (null != propKey || null != lastProp))
-            switch (propKey$201) {
+        for (var propKey$221 in nextProps) {
+          var propKey = nextProps[propKey$221];
+          lastProp = lastProps[propKey$221];
+          if (nextProps.hasOwnProperty(propKey$221) && (null != propKey || null != lastProp))
+            switch (propKey$221) {
               case "type":
+                propKey !== lastProp && (viewTransitionMutationContext = true);
                 type = propKey;
                 break;
               case "name":
+                propKey !== lastProp && (viewTransitionMutationContext = true);
                 name = propKey;
                 break;
               case "checked":
+                propKey !== lastProp && (viewTransitionMutationContext = true);
                 checked = propKey;
                 break;
               case "defaultChecked":
+                propKey !== lastProp && (viewTransitionMutationContext = true);
                 defaultChecked = propKey;
                 break;
               case "value":
+                propKey !== lastProp && (viewTransitionMutationContext = true);
                 value = propKey;
                 break;
               case "defaultValue":
+                propKey !== lastProp && (viewTransitionMutationContext = true);
                 defaultValue = propKey;
                 break;
               case "children":
@@ -33120,7 +38208,7 @@ function requireReactDomClient_production() {
                 propKey !== lastProp && setProp(
                   domElement,
                   tag,
-                  propKey$201,
+                  propKey$221,
                   propKey,
                   nextProps,
                   lastProp
@@ -33139,7 +38227,7 @@ function requireReactDomClient_production() {
         );
         return;
       case "select":
-        propKey = value = defaultValue = propKey$201 = null;
+        propKey = value = defaultValue = propKey$221 = null;
         for (type in lastProps)
           if (lastDefaultValue = lastProps[type], lastProps.hasOwnProperty(type) && null != lastDefaultValue)
             switch (type) {
@@ -33161,13 +38249,15 @@ function requireReactDomClient_production() {
           if (type = nextProps[name], lastDefaultValue = lastProps[name], nextProps.hasOwnProperty(name) && (null != type || null != lastDefaultValue))
             switch (name) {
               case "value":
-                propKey$201 = type;
+                type !== lastDefaultValue && (viewTransitionMutationContext = true);
+                propKey$221 = type;
                 break;
               case "defaultValue":
+                type !== lastDefaultValue && (viewTransitionMutationContext = true);
                 defaultValue = type;
                 break;
               case "multiple":
-                value = type;
+                type !== lastDefaultValue && (viewTransitionMutationContext = true), value = type;
               default:
                 type !== lastDefaultValue && setProp(
                   domElement,
@@ -33181,10 +38271,10 @@ function requireReactDomClient_production() {
         tag = defaultValue;
         lastProps = value;
         nextProps = propKey;
-        null != propKey$201 ? updateOptions(domElement, !!lastProps, propKey$201, false) : !!nextProps !== !!lastProps && (null != tag ? updateOptions(domElement, !!lastProps, tag, true) : updateOptions(domElement, !!lastProps, lastProps ? [] : "", false));
+        null != propKey$221 ? updateOptions(domElement, !!lastProps, propKey$221, false) : !!nextProps !== !!lastProps && (null != tag ? updateOptions(domElement, !!lastProps, tag, true) : updateOptions(domElement, !!lastProps, lastProps ? [] : "", false));
         return;
       case "textarea":
-        propKey = propKey$201 = null;
+        propKey = propKey$221 = null;
         for (defaultValue in lastProps)
           if (name = lastProps[defaultValue], lastProps.hasOwnProperty(defaultValue) && null != name && !nextProps.hasOwnProperty(defaultValue))
             switch (defaultValue) {
@@ -33199,9 +38289,11 @@ function requireReactDomClient_production() {
           if (name = nextProps[value], type = lastProps[value], nextProps.hasOwnProperty(value) && (null != name || null != type))
             switch (value) {
               case "value":
-                propKey$201 = name;
+                name !== type && (viewTransitionMutationContext = true);
+                propKey$221 = name;
                 break;
               case "defaultValue":
+                name !== type && (viewTransitionMutationContext = true);
                 propKey = name;
                 break;
               case "children":
@@ -33212,12 +38304,12 @@ function requireReactDomClient_production() {
               default:
                 name !== type && setProp(domElement, tag, value, name, nextProps, type);
             }
-        updateTextarea(domElement, propKey$201, propKey);
+        updateTextarea(domElement, propKey$221, propKey);
         return;
       case "option":
-        for (var propKey$217 in lastProps)
-          if (propKey$201 = lastProps[propKey$217], lastProps.hasOwnProperty(propKey$217) && null != propKey$201 && !nextProps.hasOwnProperty(propKey$217))
-            switch (propKey$217) {
+        for (var propKey$237 in lastProps)
+          if (propKey$221 = lastProps[propKey$237], lastProps.hasOwnProperty(propKey$237) && null != propKey$221 && !nextProps.hasOwnProperty(propKey$237))
+            switch (propKey$237) {
               case "selected":
                 domElement.selected = false;
                 break;
@@ -33225,24 +38317,25 @@ function requireReactDomClient_production() {
                 setProp(
                   domElement,
                   tag,
-                  propKey$217,
+                  propKey$237,
                   null,
                   nextProps,
-                  propKey$201
+                  propKey$221
                 );
             }
         for (lastDefaultValue in nextProps)
-          if (propKey$201 = nextProps[lastDefaultValue], propKey = lastProps[lastDefaultValue], nextProps.hasOwnProperty(lastDefaultValue) && propKey$201 !== propKey && (null != propKey$201 || null != propKey))
+          if (propKey$221 = nextProps[lastDefaultValue], propKey = lastProps[lastDefaultValue], nextProps.hasOwnProperty(lastDefaultValue) && propKey$221 !== propKey && (null != propKey$221 || null != propKey))
             switch (lastDefaultValue) {
               case "selected":
-                domElement.selected = propKey$201 && "function" !== typeof propKey$201 && "symbol" !== typeof propKey$201;
+                propKey$221 !== propKey && (viewTransitionMutationContext = true);
+                domElement.selected = propKey$221 && "function" !== typeof propKey$221 && "symbol" !== typeof propKey$221;
                 break;
               default:
                 setProp(
                   domElement,
                   tag,
                   lastDefaultValue,
-                  propKey$201,
+                  propKey$221,
                   nextProps,
                   propKey
                 );
@@ -33263,14 +38356,14 @@ function requireReactDomClient_production() {
       case "track":
       case "wbr":
       case "menuitem":
-        for (var propKey$222 in lastProps)
-          propKey$201 = lastProps[propKey$222], lastProps.hasOwnProperty(propKey$222) && null != propKey$201 && !nextProps.hasOwnProperty(propKey$222) && setProp(domElement, tag, propKey$222, null, nextProps, propKey$201);
+        for (var propKey$242 in lastProps)
+          propKey$221 = lastProps[propKey$242], lastProps.hasOwnProperty(propKey$242) && null != propKey$221 && !nextProps.hasOwnProperty(propKey$242) && setProp(domElement, tag, propKey$242, null, nextProps, propKey$221);
         for (checked in nextProps)
-          if (propKey$201 = nextProps[checked], propKey = lastProps[checked], nextProps.hasOwnProperty(checked) && propKey$201 !== propKey && (null != propKey$201 || null != propKey))
+          if (propKey$221 = nextProps[checked], propKey = lastProps[checked], nextProps.hasOwnProperty(checked) && propKey$221 !== propKey && (null != propKey$221 || null != propKey))
             switch (checked) {
               case "children":
               case "dangerouslySetInnerHTML":
-                if (null != propKey$201)
+                if (null != propKey$221)
                   throw Error(formatProdErrorMessage(137, tag));
                 break;
               default:
@@ -33278,7 +38371,7 @@ function requireReactDomClient_production() {
                   domElement,
                   tag,
                   checked,
-                  propKey$201,
+                  propKey$221,
                   nextProps,
                   propKey
                 );
@@ -33286,31 +38379,31 @@ function requireReactDomClient_production() {
         return;
       default:
         if (isCustomElement(tag)) {
-          for (var propKey$227 in lastProps)
-            propKey$201 = lastProps[propKey$227], lastProps.hasOwnProperty(propKey$227) && void 0 !== propKey$201 && !nextProps.hasOwnProperty(propKey$227) && setPropOnCustomElement(
+          for (var propKey$247 in lastProps)
+            propKey$221 = lastProps[propKey$247], lastProps.hasOwnProperty(propKey$247) && void 0 !== propKey$221 && !nextProps.hasOwnProperty(propKey$247) && setPropOnCustomElement(
               domElement,
               tag,
-              propKey$227,
+              propKey$247,
               void 0,
               nextProps,
-              propKey$201
+              propKey$221
             );
           for (defaultChecked in nextProps)
-            propKey$201 = nextProps[defaultChecked], propKey = lastProps[defaultChecked], !nextProps.hasOwnProperty(defaultChecked) || propKey$201 === propKey || void 0 === propKey$201 && void 0 === propKey || setPropOnCustomElement(
+            propKey$221 = nextProps[defaultChecked], propKey = lastProps[defaultChecked], !nextProps.hasOwnProperty(defaultChecked) || propKey$221 === propKey || void 0 === propKey$221 && void 0 === propKey || setPropOnCustomElement(
               domElement,
               tag,
               defaultChecked,
-              propKey$201,
+              propKey$221,
               nextProps,
               propKey
             );
           return;
         }
     }
-    for (var propKey$232 in lastProps)
-      propKey$201 = lastProps[propKey$232], lastProps.hasOwnProperty(propKey$232) && null != propKey$201 && !nextProps.hasOwnProperty(propKey$232) && setProp(domElement, tag, propKey$232, null, nextProps, propKey$201);
+    for (var propKey$252 in lastProps)
+      propKey$221 = lastProps[propKey$252], lastProps.hasOwnProperty(propKey$252) && null != propKey$221 && !nextProps.hasOwnProperty(propKey$252) && setProp(domElement, tag, propKey$252, null, nextProps, propKey$221);
     for (lastProp in nextProps)
-      propKey$201 = nextProps[lastProp], propKey = lastProps[lastProp], !nextProps.hasOwnProperty(lastProp) || propKey$201 === propKey || null == propKey$201 && null == propKey || setProp(domElement, tag, lastProp, propKey$201, nextProps, propKey);
+      propKey$221 = nextProps[lastProp], propKey = lastProps[lastProp], !nextProps.hasOwnProperty(lastProp) || propKey$221 === propKey || null == propKey$221 && null == propKey || setProp(domElement, tag, lastProp, propKey$221, nextProps, propKey);
   }
   function isLikelyStaticResource(initiatorType) {
     switch (initiatorType) {
@@ -33375,6 +38468,16 @@ function requireReactDomClient_production() {
       }
     return 1 === parentNamespace && "foreignObject" === type ? 0 : parentNamespace;
   }
+  function createHoistableInstance(type, props, rootContainerInstance, internalInstanceHandle) {
+    rootContainerInstance = getOwnerDocumentFromRootContainer(
+      rootContainerInstance
+    ).createElement(type);
+    rootContainerInstance[internalInstanceKey] = internalInstanceHandle;
+    rootContainerInstance[internalPropsKey] = props;
+    setInitialProperties(rootContainerInstance, type, props);
+    markNodeAsHoistable(rootContainerInstance);
+    return rootContainerInstance;
+  }
   function shouldSetTextContent(type, props) {
     return "textarea" === type || "noscript" === type || "string" === typeof props.children || "number" === typeof props.children || "bigint" === typeof props.children || "object" === typeof props.dangerouslySetInnerHTML && null !== props.dangerouslySetInnerHTML && null != props.dangerouslySetInnerHTML.__html;
   }
@@ -33389,7 +38492,7 @@ function requireReactDomClient_production() {
     currentPopstateTransitionEvent = null;
     return false;
   }
-  var scheduleTimeout = "function" === typeof setTimeout ? setTimeout : void 0, cancelTimeout = "function" === typeof clearTimeout ? clearTimeout : void 0, localPromise = "function" === typeof Promise ? Promise : void 0, scheduleMicrotask = "function" === typeof queueMicrotask ? queueMicrotask : "undefined" !== typeof localPromise ? function(callback) {
+  var scheduleTimeout = "function" === typeof setTimeout ? setTimeout : void 0, cancelTimeout = "function" === typeof clearTimeout ? clearTimeout : void 0, localPromise = "function" === typeof Promise ? Promise : void 0, localRequestAnimationFrame = "function" === typeof requestAnimationFrame ? requestAnimationFrame : scheduleTimeout, scheduleMicrotask = "function" === typeof queueMicrotask ? queueMicrotask : "undefined" !== typeof localPromise ? function(callback) {
     return localPromise.resolve(null).then(callback).catch(handleErrorInNextTick);
   } : scheduleTimeout;
   function handleErrorInNextTick(error) {
@@ -33416,17 +38519,19 @@ function requireReactDomClient_production() {
         } else if ("$" === node2 || "$?" === node2 || "$~" === node2 || "$!" === node2 || "&" === node2)
           depth++;
         else if ("html" === node2)
-          releaseSingletonInstance(parentInstance.ownerDocument.documentElement);
+          clearSingletonPreambleContribution(
+            parentInstance.ownerDocument.documentElement
+          );
         else if ("head" === node2) {
           node2 = parentInstance.ownerDocument.head;
-          releaseSingletonInstance(node2);
+          clearSingletonPreambleContribution(node2);
           for (var node$jscomp$0 = node2.firstChild; node$jscomp$0; ) {
             var nextNode$jscomp$0 = node$jscomp$0.nextSibling, nodeName = node$jscomp$0.nodeName;
             node$jscomp$0[internalHoistableMarker] || "SCRIPT" === nodeName || "STYLE" === nodeName || "LINK" === nodeName && "stylesheet" === node$jscomp$0.rel.toLowerCase() || node2.removeChild(node$jscomp$0);
             node$jscomp$0 = nextNode$jscomp$0;
           }
         } else
-          "body" === node2 && releaseSingletonInstance(parentInstance.ownerDocument.body);
+          "body" === node2 && clearSingletonPreambleContribution(parentInstance.ownerDocument.body);
       node2 = nextNode;
     } while (node2);
     retryIfBlockedOn(hydrationInstance);
@@ -33445,6 +38550,664 @@ function requireReactDomClient_production() {
           "$" !== node2 && "$?" !== node2 && "$~" !== node2 && "$!" !== node2 || suspenseInstance++;
       node2 = nextNode;
     } while (node2);
+  }
+  function applyViewTransitionName(instance, name, className) {
+    name = CSS.escape(name) !== name ? "r-" + btoa(name).replace(/=/g, "") : name;
+    instance.style.viewTransitionName = name;
+    null != className && (instance.style.viewTransitionClass = className);
+    className = getComputedStyle(instance);
+    if ("inline" === className.display) {
+      name = instance.getClientRects();
+      if (1 === name.length) var JSCompiler_inline_result = 1;
+      else
+        for (var i = JSCompiler_inline_result = 0; i < name.length; i++) {
+          var rect = name[i];
+          0 < rect.width && 0 < rect.height && JSCompiler_inline_result++;
+        }
+      1 === JSCompiler_inline_result && (instance = instance.style, instance.display = 1 === name.length ? "inline-block" : "block", instance.marginTop = "-" + className.paddingTop, instance.marginBottom = "-" + className.paddingBottom);
+    }
+  }
+  function restoreViewTransitionName(instance, props) {
+    instance = instance.style;
+    props = props.style;
+    var viewTransitionName = null != props ? props.hasOwnProperty("viewTransitionName") ? props.viewTransitionName : props.hasOwnProperty("view-transition-name") ? props["view-transition-name"] : null : null;
+    instance.viewTransitionName = null == viewTransitionName || "boolean" === typeof viewTransitionName ? "" : ("" + viewTransitionName).trim();
+    viewTransitionName = null != props ? props.hasOwnProperty("viewTransitionClass") ? props.viewTransitionClass : props.hasOwnProperty("view-transition-class") ? props["view-transition-class"] : null : null;
+    instance.viewTransitionClass = null == viewTransitionName || "boolean" === typeof viewTransitionName ? "" : ("" + viewTransitionName).trim();
+    "inline-block" === instance.display && (null == props ? instance.display = instance.margin = "" : (viewTransitionName = props.display, instance.display = null == viewTransitionName || "boolean" === typeof viewTransitionName ? "" : viewTransitionName, viewTransitionName = props.margin, null != viewTransitionName ? instance.margin = viewTransitionName : (viewTransitionName = props.hasOwnProperty("marginTop") ? props.marginTop : props["margin-top"], instance.marginTop = null == viewTransitionName || "boolean" === typeof viewTransitionName ? "" : viewTransitionName, props = props.hasOwnProperty("marginBottom") ? props.marginBottom : props["margin-bottom"], instance.marginBottom = null == props || "boolean" === typeof props ? "" : props)));
+  }
+  function createMeasurement(rect, computedStyle, element) {
+    element = element.ownerDocument.defaultView;
+    return {
+      rect,
+      abs: "absolute" === computedStyle.position || "fixed" === computedStyle.position,
+      clip: "none" !== computedStyle.clipPath || "visible" !== computedStyle.overflow || "none" !== computedStyle.filter || "none" !== computedStyle.mask || "none" !== computedStyle.mask || "0px" !== computedStyle.borderRadius,
+      view: 0 <= rect.bottom && 0 <= rect.right && rect.top <= element.innerHeight && rect.left <= element.innerWidth
+    };
+  }
+  function measureInstance(instance) {
+    var rect = instance.getBoundingClientRect(), computedStyle = getComputedStyle(instance);
+    return createMeasurement(rect, computedStyle, instance);
+  }
+  function forceLayout(ownerDocument) {
+    return ownerDocument.documentElement.clientHeight;
+  }
+  function waitForImageToLoad(resolve) {
+    this.addEventListener("load", resolve);
+    this.addEventListener("error", resolve);
+  }
+  function startViewTransition(suspendedState, rootContainer, transitionTypes, mutationCallback, layoutCallback, afterMutationCallback, spawnedWorkCallback, passiveCallback, errorCallback) {
+    var ownerDocument = 9 === rootContainer.nodeType ? rootContainer : rootContainer.ownerDocument;
+    try {
+      var transition = ownerDocument.startViewTransition({
+        update: function() {
+          var ownerWindow = ownerDocument.defaultView, pendingNavigation = ownerWindow.navigation && ownerWindow.navigation.transition, previousFontLoadingStatus = ownerDocument.fonts.status;
+          mutationCallback();
+          var blockingPromises = [];
+          "loaded" === previousFontLoadingStatus && (forceLayout(ownerDocument), "loading" === ownerDocument.fonts.status && blockingPromises.push(ownerDocument.fonts.ready));
+          previousFontLoadingStatus = blockingPromises.length;
+          if (null !== suspendedState)
+            for (var suspenseyImages = suspendedState.suspenseyImages, imgBytes = 0, i = 0; i < suspenseyImages.length; i++) {
+              var suspenseyImage = suspenseyImages[i];
+              if (!suspenseyImage.complete) {
+                var rect = suspenseyImage.getBoundingClientRect();
+                if (0 < rect.bottom && 0 < rect.right && rect.top < ownerWindow.innerHeight && rect.left < ownerWindow.innerWidth) {
+                  imgBytes += estimateImageBytes(suspenseyImage);
+                  if (imgBytes > estimatedBytesWithinLimit) {
+                    blockingPromises.length = previousFontLoadingStatus;
+                    break;
+                  }
+                  suspenseyImage = new Promise(
+                    waitForImageToLoad.bind(suspenseyImage)
+                  );
+                  blockingPromises.push(suspenseyImage);
+                }
+              }
+            }
+          if (0 < blockingPromises.length)
+            return ownerWindow = Promise.race([
+              Promise.all(blockingPromises),
+              new Promise(function(resolve) {
+                return setTimeout(resolve, 500);
+              })
+            ]).then(layoutCallback, layoutCallback), (pendingNavigation ? Promise.allSettled([pendingNavigation.finished, ownerWindow]) : ownerWindow).then(afterMutationCallback, afterMutationCallback);
+          layoutCallback();
+          if (pendingNavigation)
+            return pendingNavigation.finished.then(
+              afterMutationCallback,
+              afterMutationCallback
+            );
+          afterMutationCallback();
+        },
+        types: transitionTypes
+      });
+      ownerDocument.__reactViewTransition = transition;
+      var viewTransitionAnimations = [];
+      transition.ready.then(
+        function() {
+          for (var animations = ownerDocument.documentElement.getAnimations({
+            subtree: true
+          }), i = 0; i < animations.length; i++) {
+            var animation = animations[i], effect = animation.effect, pseudoElement = effect.pseudoElement;
+            if (null != pseudoElement && pseudoElement.startsWith("::view-transition")) {
+              viewTransitionAnimations.push(animation);
+              animation = effect.getKeyframes();
+              for (var height2 = pseudoElement = void 0, unchangedDimensions = true, j = 0; j < animation.length; j++) {
+                var keyframe = animation[j], w = keyframe.width;
+                if (void 0 === pseudoElement) pseudoElement = w;
+                else if (pseudoElement !== w) {
+                  unchangedDimensions = false;
+                  break;
+                }
+                w = keyframe.height;
+                if (void 0 === height2) height2 = w;
+                else if (height2 !== w) {
+                  unchangedDimensions = false;
+                  break;
+                }
+                delete keyframe.width;
+                delete keyframe.height;
+                "none" === keyframe.transform && delete keyframe.transform;
+              }
+              unchangedDimensions && void 0 !== pseudoElement && void 0 !== height2 && (effect.setKeyframes(animation), unchangedDimensions = getComputedStyle(
+                effect.target,
+                effect.pseudoElement
+              ), unchangedDimensions.width !== pseudoElement || unchangedDimensions.height !== height2) && (unchangedDimensions = animation[0], unchangedDimensions.width = pseudoElement, unchangedDimensions.height = height2, unchangedDimensions = animation[animation.length - 1], unchangedDimensions.width = pseudoElement, unchangedDimensions.height = height2, effect.setKeyframes(animation));
+            }
+          }
+          spawnedWorkCallback();
+        },
+        function(error) {
+          ownerDocument.__reactViewTransition === transition && (ownerDocument.__reactViewTransition = null);
+          try {
+            if ("object" === typeof error && null !== error)
+              switch (error.name) {
+                case "InvalidStateError":
+                  if ("View transition was skipped because document visibility state is hidden." === error.message || "Skipping view transition because document visibility state has become hidden." === error.message || "Skipping view transition because viewport size changed." === error.message || "Transition was aborted because of invalid state" === error.message)
+                    error = null;
+              }
+            null !== error && errorCallback(error);
+          } finally {
+            mutationCallback(), layoutCallback(), spawnedWorkCallback();
+          }
+        }
+      );
+      transition.finished.finally(function() {
+        for (var i = 0; i < viewTransitionAnimations.length; i++)
+          viewTransitionAnimations[i].cancel();
+        ownerDocument.__reactViewTransition === transition && (ownerDocument.__reactViewTransition = null);
+        passiveCallback();
+      });
+      return transition;
+    } catch (x) {
+      return mutationCallback(), layoutCallback(), spawnedWorkCallback(), null;
+    }
+  }
+  function ViewTransitionPseudoElement(pseudo, name) {
+    this._scope = document.documentElement;
+    this._selector = "::view-transition-" + pseudo + "(" + name + ")";
+  }
+  ViewTransitionPseudoElement.prototype.animate = function(keyframes2, options2) {
+    options2 = "number" === typeof options2 ? { duration: options2 } : assign2({}, options2);
+    options2.pseudoElement = this._selector;
+    return this._scope.animate(keyframes2, options2);
+  };
+  ViewTransitionPseudoElement.prototype.getAnimations = function() {
+    for (var scope = this._scope, selector = this._selector, animations = scope.getAnimations({ subtree: true }), result = [], i = 0; i < animations.length; i++) {
+      var effect = animations[i].effect;
+      null !== effect && effect.target === scope && effect.pseudoElement === selector && result.push(animations[i]);
+    }
+    return result;
+  };
+  ViewTransitionPseudoElement.prototype.getComputedStyle = function() {
+    return getComputedStyle(this._scope, this._selector);
+  };
+  function createViewTransitionInstance(name) {
+    return {
+      name,
+      group: new ViewTransitionPseudoElement("group", name),
+      imagePair: new ViewTransitionPseudoElement("image-pair", name),
+      old: new ViewTransitionPseudoElement("old", name),
+      new: new ViewTransitionPseudoElement("new", name)
+    };
+  }
+  function FragmentInstance(fragmentFiber) {
+    this._fragmentFiber = fragmentFiber;
+    this._observers = this._eventListeners = null;
+  }
+  FragmentInstance.prototype.addEventListener = function(type, listener, optionsOrUseCapture) {
+    var signal = null, cleanup = null;
+    if (null != optionsOrUseCapture && "boolean" !== typeof optionsOrUseCapture && (signal = optionsOrUseCapture.signal || null, null !== signal && signal.aborted))
+      return;
+    null === this._eventListeners && (this._eventListeners = []);
+    var listeners = this._eventListeners;
+    if (-1 === indexOfEventListener(listeners, type, listener, optionsOrUseCapture)) {
+      var fragmentInstance = this, attachedListener = listener;
+      null != optionsOrUseCapture && "boolean" !== typeof optionsOrUseCapture && true === optionsOrUseCapture.once && (attachedListener = function(event) {
+        fragmentInstance.removeEventListener(
+          type,
+          listener,
+          optionsOrUseCapture
+        );
+        "function" === typeof listener ? listener.call(this, event) : listener.handleEvent(event);
+      });
+      null !== signal && (cleanup = fragmentInstance.removeEventListener.bind(
+        fragmentInstance,
+        type,
+        listener,
+        optionsOrUseCapture
+      ), signal.addEventListener("abort", cleanup, { once: true }), cleanup = signal.removeEventListener.bind(signal, "abort", cleanup));
+      signal = getAttachOptions(optionsOrUseCapture);
+      listeners.push({
+        type,
+        listener,
+        optionsOrUseCapture,
+        attachedListener,
+        cleanup
+      });
+      traverseVisibleInstancesAndTextInstances(
+        this._fragmentFiber.child,
+        false,
+        addEventListenerToChild,
+        type,
+        attachedListener,
+        signal
+      );
+    }
+    this._eventListeners = listeners;
+  };
+  function addEventListenerToChild(child, type, listener, optionsOrUseCapture) {
+    getInstanceFromHostFiber(child).addEventListener(
+      type,
+      listener,
+      optionsOrUseCapture
+    );
+    return false;
+  }
+  FragmentInstance.prototype.removeEventListener = function(type, listener, optionsOrUseCapture) {
+    var listeners = this._eventListeners;
+    if (null !== listeners && (listener = indexOfEventListener(
+      listeners,
+      type,
+      listener,
+      optionsOrUseCapture
+    ), -1 !== listener)) {
+      var _listeners$index = listeners[listener];
+      optionsOrUseCapture = _listeners$index.attachedListener;
+      var cleanup = _listeners$index.cleanup;
+      _listeners$index = getAttachOptions(_listeners$index.optionsOrUseCapture);
+      traverseVisibleInstancesAndTextInstances(
+        this._fragmentFiber.child,
+        false,
+        removeEventListenerFromChild,
+        type,
+        optionsOrUseCapture,
+        _listeners$index
+      );
+      listeners.splice(listener, 1);
+      null !== cleanup && cleanup();
+    }
+  };
+  function removeEventListenerFromChild(child, type, listener, optionsOrUseCapture) {
+    getInstanceFromHostFiber(child).removeEventListener(
+      type,
+      listener,
+      optionsOrUseCapture
+    );
+    return false;
+  }
+  function getAttachOptions(opts) {
+    return null != opts && "boolean" !== typeof opts && (true === opts.once || opts.signal instanceof AbortSignal) ? { capture: opts.capture, passive: opts.passive } : opts;
+  }
+  function normalizeListenerOptions(opts) {
+    return null == opts ? "c=0" : "boolean" === typeof opts ? "c=" + (opts ? "1" : "0") : "c=" + (opts.capture ? "1" : "0");
+  }
+  function indexOfEventListener(eventListeners, type, listener, optionsOrUseCapture) {
+    if (0 === eventListeners.length) return -1;
+    optionsOrUseCapture = normalizeListenerOptions(optionsOrUseCapture);
+    for (var i = 0; i < eventListeners.length; i++) {
+      var item = eventListeners[i];
+      if (item.type === type && item.listener === listener && normalizeListenerOptions(item.optionsOrUseCapture) === optionsOrUseCapture)
+        return i;
+    }
+    return -1;
+  }
+  FragmentInstance.prototype.dispatchEvent = function(event) {
+    var parentHostFiber = getFragmentParentInstanceOrContainerFiber(
+      this._fragmentFiber
+    );
+    if (null === parentHostFiber) return true;
+    parentHostFiber = getInstanceFromHostFiber(parentHostFiber);
+    var eventListeners = this._eventListeners;
+    if (null !== eventListeners && 0 < eventListeners.length || !event.bubbles) {
+      var temp = 9 === parentHostFiber.nodeType ? parentHostFiber.createComment("") : document.createTextNode("");
+      if (eventListeners)
+        for (var i = 0; i < eventListeners.length; i++) {
+          var _eventListeners$i = eventListeners[i];
+          temp.addEventListener(
+            _eventListeners$i.type,
+            _eventListeners$i.attachedListener,
+            getAttachOptions(_eventListeners$i.optionsOrUseCapture)
+          );
+        }
+      parentHostFiber.appendChild(temp);
+      event = temp.dispatchEvent(event);
+      if (eventListeners)
+        for (i = 0; i < eventListeners.length; i++)
+          _eventListeners$i = eventListeners[i], temp.removeEventListener(
+            _eventListeners$i.type,
+            _eventListeners$i.attachedListener,
+            getAttachOptions(_eventListeners$i.optionsOrUseCapture)
+          );
+      parentHostFiber.removeChild(temp);
+      return event;
+    }
+    return parentHostFiber.dispatchEvent(event);
+  };
+  FragmentInstance.prototype.focus = function(focusOptions) {
+    traverseVisibleInstancesAndTextInstances(
+      this._fragmentFiber.child,
+      true,
+      setFocusOnFiberIfFocusable,
+      focusOptions,
+      void 0,
+      void 0
+    );
+  };
+  function setFocusOnFiberIfFocusable(fiber, focusOptions) {
+    if (6 === fiber.tag) return false;
+    fiber = getInstanceFromHostFiber(fiber);
+    return setFocusIfFocusable(fiber, focusOptions);
+  }
+  FragmentInstance.prototype.focusLast = function(focusOptions) {
+    var children = [];
+    traverseVisibleInstancesAndTextInstances(
+      this._fragmentFiber.child,
+      true,
+      collectChildren,
+      children,
+      void 0,
+      void 0
+    );
+    for (var i = children.length - 1; 0 <= i && !setFocusOnFiberIfFocusable(children[i], focusOptions); i--) ;
+  };
+  function collectChildren(child, collection) {
+    collection.push(child);
+    return false;
+  }
+  FragmentInstance.prototype.blur = function() {
+    var parentHostFiber = getFragmentParentInstanceOrContainerFiber(
+      this._fragmentFiber
+    );
+    null !== parentHostFiber && (parentHostFiber = getInstanceFromHostFiber(parentHostFiber), parentHostFiber = getOwnerDocumentFromRootContainer(parentHostFiber).activeElement, null !== parentHostFiber && traverseVisibleInstancesAndTextInstances(
+      this._fragmentFiber.child,
+      false,
+      blurActiveElementWithinFragment,
+      parentHostFiber,
+      void 0,
+      void 0
+    ));
+  };
+  function blurActiveElementWithinFragment(child, activeElement2) {
+    if (6 === child.tag) return false;
+    child = getInstanceFromHostFiber(child);
+    return child === activeElement2 || child.contains(activeElement2) ? (activeElement2.blur(), true) : false;
+  }
+  FragmentInstance.prototype.observeUsing = function(observer) {
+    null === this._observers && (this._observers = /* @__PURE__ */ new Set());
+    this._observers.add(observer);
+    traverseVisibleInstancesAndTextInstances(
+      this._fragmentFiber.child,
+      false,
+      observeChild,
+      observer,
+      void 0,
+      void 0
+    );
+  };
+  function observeChild(child, observer) {
+    if (6 === child.tag) return false;
+    child = getInstanceFromHostFiber(child);
+    observer.observe(child);
+    return false;
+  }
+  FragmentInstance.prototype.unobserveUsing = function(observer) {
+    var observers = this._observers;
+    if (null !== observers && observers.has(observer)) {
+      observers.delete(observer);
+      traverseVisibleInstancesAndTextInstances(
+        this._fragmentFiber.child,
+        false,
+        unobserveChild,
+        observer,
+        void 0,
+        void 0
+      );
+      for (var i = observers = 0; i < pendingIntersectionUnobserves.length; i++) {
+        var pending = pendingIntersectionUnobserves[i];
+        pending.fragmentInstance === this && pending.observer === observer ? observer.unobserve(pending.instance) : pendingIntersectionUnobserves[observers++] = pending;
+      }
+      pendingIntersectionUnobserves.length = observers;
+    }
+  };
+  function unobserveChild(child, observer) {
+    if (6 === child.tag) return false;
+    child = getInstanceFromHostFiber(child);
+    observer.unobserve(child);
+    return false;
+  }
+  var pendingIntersectionUnobserves = [], intersectionUnobserveScheduled = false;
+  function schedulePendingIntersectionUnobserve(fragmentInstance, observer, instance) {
+    pendingIntersectionUnobserves.push({
+      fragmentInstance,
+      observer,
+      instance
+    });
+    intersectionUnobserveScheduled || (intersectionUnobserveScheduled = true, requestPostPaintCallback(function() {
+      intersectionUnobserveScheduled = false;
+      var pending = pendingIntersectionUnobserves;
+      pendingIntersectionUnobserves = [];
+      for (var i = 0; i < pending.length; i++) {
+        var item = pending[i];
+        item.observer.unobserve(item.instance);
+      }
+    }));
+  }
+  FragmentInstance.prototype.getClientRects = function() {
+    var rects = [];
+    traverseVisibleInstancesAndTextInstances(
+      this._fragmentFiber.child,
+      false,
+      collectClientRects,
+      rects,
+      void 0,
+      void 0
+    );
+    return rects;
+  };
+  function collectClientRects(child, rects) {
+    if (6 === child.tag) {
+      child = child.stateNode;
+      var range = child.ownerDocument.createRange();
+      range.selectNodeContents(child);
+      rects.push.apply(rects, range.getClientRects());
+    } else
+      child = getInstanceFromHostFiber(child), rects.push.apply(rects, child.getClientRects());
+    return false;
+  }
+  FragmentInstance.prototype.getRootNode = function(getRootNodeOptions) {
+    var parentHostFiber = getFragmentParentInstanceOrContainerFiber(
+      this._fragmentFiber
+    );
+    return null === parentHostFiber ? this : getInstanceFromHostFiber(parentHostFiber).getRootNode(getRootNodeOptions);
+  };
+  FragmentInstance.prototype.compareDocumentPosition = function(otherNode) {
+    var parentHostFiber = getFragmentParentInstanceOrContainerFiber(
+      this._fragmentFiber
+    );
+    if (null === parentHostFiber) return Node.DOCUMENT_POSITION_DISCONNECTED;
+    var children = [];
+    traverseVisibleInstancesAndTextInstances(
+      this._fragmentFiber.child,
+      false,
+      collectChildren,
+      children,
+      void 0,
+      void 0
+    );
+    var parentHostInstance = getInstanceFromHostFiber(parentHostFiber);
+    if (0 === children.length) {
+      children = parentHostInstance;
+      if (fiberIsPortaledIntoHost(this._fragmentFiber)) {
+        a: {
+          for (parentHostFiber = this._fragmentFiber.return; null !== parentHostFiber; ) {
+            if (4 === parentHostFiber.tag) {
+              parentHostFiber = parentHostFiber.stateNode.containerInfo;
+              break a;
+            }
+            if (3 === parentHostFiber.tag || 5 === parentHostFiber.tag || 27 === parentHostFiber.tag)
+              break;
+            parentHostFiber = parentHostFiber.return;
+          }
+          parentHostFiber = null;
+        }
+        null != parentHostFiber && (children = parentHostFiber);
+      }
+      parentHostFiber = this._fragmentFiber;
+      var result = parentHostInstance = children.compareDocumentPosition(otherNode);
+      children === otherNode ? result = Node.DOCUMENT_POSITION_CONTAINS : parentHostInstance & Node.DOCUMENT_POSITION_CONTAINED_BY && (children = getFragmentInstanceOrTextInstanceSiblings(parentHostFiber)[1], null === children ? result = Node.DOCUMENT_POSITION_PRECEDING : (otherNode = getInstanceFromHostFiber(children).compareDocumentPosition(
+        otherNode
+      ), result = 0 === otherNode || otherNode & Node.DOCUMENT_POSITION_FOLLOWING ? Node.DOCUMENT_POSITION_FOLLOWING : Node.DOCUMENT_POSITION_PRECEDING));
+      return result |= Node.DOCUMENT_POSITION_IMPLEMENTATION_SPECIFIC;
+    }
+    parentHostFiber = getInstanceFromHostFiber(children[0]);
+    result = getInstanceFromHostFiber(children[children.length - 1]);
+    var parentHostInstanceFromDOM = fiberIsPortaledIntoHost(this._fragmentFiber) ? parentHostFiber.parentElement : parentHostInstance;
+    if (null == parentHostInstanceFromDOM)
+      return Node.DOCUMENT_POSITION_DISCONNECTED;
+    parentHostInstance = parentHostInstanceFromDOM.compareDocumentPosition(parentHostFiber) & Node.DOCUMENT_POSITION_CONTAINED_BY;
+    parentHostInstanceFromDOM = parentHostInstanceFromDOM.compareDocumentPosition(result) & Node.DOCUMENT_POSITION_CONTAINED_BY;
+    var firstResult = parentHostFiber.compareDocumentPosition(otherNode), lastResult = result.compareDocumentPosition(otherNode), otherNodeIsWithinFirstOrLastChild = firstResult & Node.DOCUMENT_POSITION_CONTAINED_BY || lastResult & Node.DOCUMENT_POSITION_CONTAINED_BY;
+    lastResult = parentHostInstance && parentHostInstanceFromDOM && firstResult & Node.DOCUMENT_POSITION_FOLLOWING && lastResult & Node.DOCUMENT_POSITION_PRECEDING;
+    parentHostFiber = parentHostInstance && parentHostFiber === otherNode || parentHostInstanceFromDOM && result === otherNode || otherNodeIsWithinFirstOrLastChild || lastResult ? Node.DOCUMENT_POSITION_CONTAINED_BY : !parentHostInstance && parentHostFiber === otherNode || !parentHostInstanceFromDOM && result === otherNode ? Node.DOCUMENT_POSITION_IMPLEMENTATION_SPECIFIC : firstResult;
+    return parentHostFiber & Node.DOCUMENT_POSITION_DISCONNECTED || parentHostFiber & Node.DOCUMENT_POSITION_IMPLEMENTATION_SPECIFIC || validateDocumentPositionWithFiberTree(
+      parentHostFiber,
+      this._fragmentFiber,
+      children[0],
+      children[children.length - 1],
+      otherNode
+    ) ? parentHostFiber : Node.DOCUMENT_POSITION_IMPLEMENTATION_SPECIFIC;
+  };
+  function validateDocumentPositionWithFiberTree(documentPosition, fragmentFiber, precedingBoundaryFiber, followingBoundaryFiber, otherNode) {
+    var otherFiber = getClosestInstanceFromNode(otherNode);
+    if (documentPosition & Node.DOCUMENT_POSITION_CONTAINED_BY) {
+      if (precedingBoundaryFiber = !!otherFiber)
+        a: {
+          for (; null !== otherFiber; ) {
+            if (7 === otherFiber.tag && (otherFiber === fragmentFiber || otherFiber.alternate === fragmentFiber)) {
+              precedingBoundaryFiber = true;
+              break a;
+            }
+            otherFiber = otherFiber.return;
+          }
+          precedingBoundaryFiber = false;
+        }
+      return precedingBoundaryFiber;
+    }
+    if (documentPosition & Node.DOCUMENT_POSITION_CONTAINS) {
+      if (null === otherFiber)
+        return otherFiber = otherNode.ownerDocument, otherNode === otherFiber || otherNode === otherFiber.documentElement || otherNode === otherFiber.body;
+      a: {
+        otherFiber = fragmentFiber;
+        for (fragmentFiber = getFragmentParentInstanceOrContainerFiber(fragmentFiber); null !== otherFiber; ) {
+          if (!(5 !== otherFiber.tag && 3 !== otherFiber.tag && 27 !== otherFiber.tag || otherFiber !== fragmentFiber && otherFiber.alternate !== fragmentFiber)) {
+            otherFiber = true;
+            break a;
+          }
+          otherFiber = otherFiber.return;
+        }
+        otherFiber = false;
+      }
+      return otherFiber;
+    }
+    return documentPosition & Node.DOCUMENT_POSITION_PRECEDING ? ((fragmentFiber = !!otherFiber) && !(fragmentFiber = otherFiber === precedingBoundaryFiber) && (fragmentFiber = getLowestCommonAncestor(
+      precedingBoundaryFiber,
+      otherFiber,
+      getParentForFragmentAncestors
+    ), null === fragmentFiber ? fragmentFiber = false : (traverseVisibleInstancesAndTextInstances(
+      fragmentFiber,
+      true,
+      isFiberPrecedingCheck,
+      otherFiber,
+      precedingBoundaryFiber
+    ), otherFiber = searchTarget, searchTarget = null, fragmentFiber = null !== otherFiber)), fragmentFiber) : documentPosition & Node.DOCUMENT_POSITION_FOLLOWING ? ((fragmentFiber = !!otherFiber) && !(fragmentFiber = otherFiber === followingBoundaryFiber) && (fragmentFiber = getLowestCommonAncestor(
+      followingBoundaryFiber,
+      otherFiber,
+      getParentForFragmentAncestors
+    ), null === fragmentFiber ? fragmentFiber = false : (traverseVisibleInstancesAndTextInstances(
+      fragmentFiber,
+      true,
+      isFiberFollowingCheck,
+      otherFiber,
+      followingBoundaryFiber
+    ), otherFiber = searchTarget, searchBoundary = searchTarget = null, fragmentFiber = null !== otherFiber)), fragmentFiber) : false;
+  }
+  function scrollTextNodeIntoView(textNode, resolvedAlignToTop) {
+    var range = textNode.ownerDocument.createRange();
+    range.selectNodeContents(textNode);
+    textNode = range.getBoundingClientRect();
+    window.scrollTo(
+      window.scrollX + textNode.left,
+      resolvedAlignToTop ? window.scrollY + textNode.top : window.scrollY + textNode.bottom - window.innerHeight
+    );
+  }
+  FragmentInstance.prototype.scrollIntoView = function(alignToTop) {
+    if ("object" === typeof alignToTop) throw Error(formatProdErrorMessage(566));
+    var children = [];
+    traverseVisibleInstancesAndTextInstances(
+      this._fragmentFiber.child,
+      false,
+      collectChildren,
+      children,
+      void 0,
+      void 0
+    );
+    var resolvedAlignToTop = false !== alignToTop;
+    if (0 === children.length) {
+      var hostSiblings = getFragmentInstanceOrTextInstanceSiblings(
+        this._fragmentFiber
+      );
+      hostSiblings = resolvedAlignToTop ? hostSiblings[1] || hostSiblings[0] || getFragmentParentInstanceOrContainerFiber(this._fragmentFiber) : hostSiblings[0] || hostSiblings[1];
+      if (null === hostSiblings) return;
+      if (6 === hostSiblings.tag) {
+        alignToTop = getInstanceFromHostFiber(hostSiblings);
+        scrollTextNodeIntoView(alignToTop, resolvedAlignToTop);
+        return;
+      }
+      hostSiblings = getInstanceFromHostFiber(hostSiblings);
+      if (9 !== hostSiblings.nodeType) {
+        if (11 === hostSiblings.nodeType) {
+          resolvedAlignToTop = "host" in hostSiblings ? hostSiblings.host : null;
+          null !== resolvedAlignToTop && resolvedAlignToTop.scrollIntoView(alignToTop);
+          return;
+        }
+        hostSiblings.scrollIntoView(alignToTop);
+      }
+    }
+    for (hostSiblings = resolvedAlignToTop ? children.length - 1 : 0; hostSiblings !== (resolvedAlignToTop ? -1 : children.length); ) {
+      var child = children[hostSiblings];
+      6 === child.tag ? (child = getInstanceFromHostFiber(child), scrollTextNodeIntoView(child, resolvedAlignToTop)) : getInstanceFromHostFiber(child).scrollIntoView(alignToTop);
+      hostSiblings += resolvedAlignToTop ? -1 : 1;
+    }
+  };
+  function addFragmentHandleToFiber(child, fragmentInstance) {
+    child = getInstanceFromHostFiber(child);
+    addFragmentHandleToInstance(child, fragmentInstance);
+    return false;
+  }
+  function addFragmentHandleToInstance(instance, fragmentInstance) {
+    null == instance.reactFragments && (instance.reactFragments = /* @__PURE__ */ new Set());
+    instance.reactFragments.add(fragmentInstance);
+  }
+  function commitNewChildToFragmentInstance(childInstance, fragmentInstance) {
+    var eventListeners = fragmentInstance._eventListeners;
+    if (null !== eventListeners)
+      for (var i$jscomp$0 = 0; i$jscomp$0 < eventListeners.length; i$jscomp$0++) {
+        var _eventListeners$i3 = eventListeners[i$jscomp$0];
+        childInstance.addEventListener(
+          _eventListeners$i3.type,
+          _eventListeners$i3.attachedListener,
+          getAttachOptions(_eventListeners$i3.optionsOrUseCapture)
+        );
+      }
+    3 !== childInstance.nodeType && (eventListeners = fragmentInstance._observers, null !== eventListeners && eventListeners.forEach(function(observer) {
+      for (var writeIdx = 0, i = 0; i < pendingIntersectionUnobserves.length; i++) {
+        var pending = pendingIntersectionUnobserves[i];
+        if (pending.fragmentInstance !== fragmentInstance || pending.observer !== observer || pending.instance !== childInstance)
+          pendingIntersectionUnobserves[writeIdx++] = pending;
+      }
+      pendingIntersectionUnobserves.length = writeIdx;
+      observer.observe(childInstance);
+    }), addFragmentHandleToInstance(childInstance, fragmentInstance));
+  }
+  function deleteChildFromFragmentInstance(childInstance, fragmentInstance) {
+    var eventListeners = fragmentInstance._eventListeners;
+    if (null !== eventListeners)
+      for (var i = 0; i < eventListeners.length; i++) {
+        var _eventListeners$i4 = eventListeners[i];
+        childInstance.removeEventListener(
+          _eventListeners$i4.type,
+          _eventListeners$i4.attachedListener,
+          getAttachOptions(_eventListeners$i4.optionsOrUseCapture)
+        );
+      }
+    3 !== childInstance.nodeType && (eventListeners = fragmentInstance._observers, null !== eventListeners && eventListeners.forEach(function(observer) {
+      "string" === typeof observer.rootMargin ? schedulePendingIntersectionUnobserve(
+        fragmentInstance,
+        observer,
+        childInstance
+      ) : observer.unobserve(childInstance);
+    }), null != childInstance.reactFragments && childInstance.reactFragments.delete(fragmentInstance));
   }
   function clearContainerSparingly(container) {
     var nextNode = container.firstChild;
@@ -33591,6 +39354,26 @@ function requireReactDomClient_production() {
     }
     return null;
   }
+  function setFocusIfFocusable(node2, focusOptions) {
+    function handleFocus() {
+      didFocus = true;
+    }
+    if (node2.ownerDocument.activeElement === node2) return true;
+    var didFocus = false;
+    try {
+      node2.ownerDocument.addEventListener("focus", handleFocus, true), (node2.focus || HTMLElement.prototype.focus).call(node2, focusOptions);
+    } finally {
+      node2.ownerDocument.removeEventListener("focus", handleFocus, true);
+    }
+    return didFocus;
+  }
+  function requestPostPaintCallback(callback) {
+    localRequestAnimationFrame(function() {
+      localRequestAnimationFrame(function(time) {
+        return callback(time);
+      });
+    });
+  }
   function resolveSingletonInstance(type, props, rootContainerInstance) {
     props = getOwnerDocumentFromRootContainer(rootContainerInstance);
     switch (type) {
@@ -33610,14 +39393,27 @@ function requireReactDomClient_production() {
         throw Error(formatProdErrorMessage(451));
     }
   }
-  function releaseSingletonInstance(instance) {
+  function releaseSingletonInstance(instance, type, props) {
+    for (var propKey in props) {
+      var propValue = props[propKey];
+      props.hasOwnProperty(propKey) && null != propValue && setProp(instance, type, propKey, null, emptyProps, propValue);
+    }
+    null != props.dangerouslySetInnerHTML && (instance.textContent = "");
+    instance.onclick === noop$12 && (instance.onclick = null);
+    detachDeletedInstance(instance);
+  }
+  function clearSingletonPreambleContribution(instance) {
     for (var attributes = instance.attributes; attributes.length; )
       instance.removeAttributeNode(attributes[0]);
     detachDeletedInstance(instance);
   }
   var preloadPropsMap = /* @__PURE__ */ new Map(), preconnectsSet = /* @__PURE__ */ new Set();
   function getHoistableRoot(container) {
-    return "function" === typeof container.getRootNode ? container.getRootNode() : 9 === container.nodeType ? container : container.ownerDocument;
+    if ("function" === typeof container.getRootNode) {
+      var rootNode = container.getRootNode();
+      if (9 === rootNode.nodeType || 11 === rootNode.nodeType) return rootNode;
+    }
+    return 9 === container.nodeType ? container : container.ownerDocument;
   }
   var previousDispatcher = ReactDOMSharedInternals.d;
   ReactDOMSharedInternals.d = {
@@ -33675,14 +39471,22 @@ function requireReactDomClient_production() {
         case "script":
           key = getScriptKey(href);
       }
-      preloadPropsMap.has(key) || (href = assign2(
+      if (!(preloadPropsMap.has(key) || (href = assign2(
         {
           rel: "preload",
           href: "image" === as && options2 && options2.imageSrcSet ? void 0 : href,
           as
         },
         options2
-      ), preloadPropsMap.set(key, href), null !== ownerDocument.querySelector(preloadSelector) || "style" === as && ownerDocument.querySelector(getStylesheetSelectorFromKey(key)) || "script" === as && ownerDocument.querySelector(getScriptSelectorFromKey(key)) || (as = ownerDocument.createElement("link"), setInitialProperties(as, "link", href), markNodeAsHoistable(as), ownerDocument.head.appendChild(as)));
+      ), preloadPropsMap.set(key, href), null !== ownerDocument.querySelector(preloadSelector) || "style" === as && ownerDocument.querySelector(getStylesheetSelectorFromKey(key)) || "script" === as && ownerDocument.querySelector(getScriptSelectorFromKey(key))))) {
+        var instance = ownerDocument.createElement("link");
+        setInitialProperties(instance, "link", href);
+        "style" === as && (instance[internalLoadPendingKey] = true, instance.onload = instance.onerror = function() {
+          clearPendingLoadOnNode(instance);
+        });
+        markNodeAsHoistable(instance);
+        ownerDocument.head.appendChild(instance);
+      }
     }
   }
   function preloadModule(href, options2) {
@@ -33796,28 +39600,28 @@ function requireReactDomClient_production() {
       case "title":
         return null;
       case "style":
-        return "string" === typeof pendingProps.precedence && "string" === typeof pendingProps.href ? (currentProps = getStyleKey(pendingProps.href), pendingProps = getResourcesFromRoot(
+        return "string" === typeof pendingProps.precedence && "string" === typeof pendingProps.href ? (pendingProps = getStyleKey(pendingProps.href), currentProps = getResourcesFromRoot(
           JSCompiler_inline_result
-        ).hoistableStyles, currentResource = pendingProps.get(currentProps), currentResource || (currentResource = {
+        ).hoistableStyles, currentResource = currentProps.get(pendingProps), currentResource || (currentResource = {
           type: "style",
           instance: null,
           count: 0,
           state: null
-        }, pendingProps.set(currentProps, currentResource)), currentResource) : { type: "void", instance: null, count: 0, state: null };
+        }, currentProps.set(pendingProps, currentResource)), currentResource) : { type: "void", instance: null, count: 0, state: null };
       case "link":
         if ("stylesheet" === pendingProps.rel && "string" === typeof pendingProps.href && "string" === typeof pendingProps.precedence) {
           type = getStyleKey(pendingProps.href);
-          var styles$243 = getResourcesFromRoot(
+          var styles$268 = getResourcesFromRoot(
             JSCompiler_inline_result
-          ).hoistableStyles, resource$244 = styles$243.get(type);
-          resource$244 || (JSCompiler_inline_result = JSCompiler_inline_result.ownerDocument || JSCompiler_inline_result, resource$244 = {
+          ).hoistableStyles, resource$269 = styles$268.get(type);
+          resource$269 || (JSCompiler_inline_result = JSCompiler_inline_result.ownerDocument || JSCompiler_inline_result, resource$269 = {
             type: "stylesheet",
             instance: null,
             count: 0,
             state: { loading: 0, preload: null }
-          }, styles$243.set(type, resource$244), (styles$243 = JSCompiler_inline_result.querySelector(
+          }, styles$268.set(type, resource$269), (styles$268 = JSCompiler_inline_result.querySelector(
             getStylesheetSelectorFromKey(type)
-          )) && !styles$243._p && (resource$244.instance = styles$243, resource$244.state.loading = 5), preloadPropsMap.has(type) || (pendingProps = {
+          )) ? styles$268._p || (resource$269.instance = styles$268, resource$269.state.loading = 5) : (styles$268 = preloadPropsMap.get(type), styles$268 || (styles$268 = {
             rel: "preload",
             as: "style",
             href: pendingProps.href,
@@ -33826,28 +39630,28 @@ function requireReactDomClient_production() {
             media: pendingProps.media,
             hrefLang: pendingProps.hrefLang,
             referrerPolicy: pendingProps.referrerPolicy
-          }, preloadPropsMap.set(type, pendingProps), styles$243 || preloadStylesheet(
+          }, preloadPropsMap.set(type, styles$268)), preloadStylesheet(
             JSCompiler_inline_result,
             type,
-            pendingProps,
-            resource$244.state
+            styles$268,
+            resource$269.state
           )));
           if (currentProps && null === currentResource)
             throw Error(formatProdErrorMessage(528, ""));
-          return resource$244;
+          return resource$269;
         }
         if (currentProps && null !== currentResource)
           throw Error(formatProdErrorMessage(529, ""));
         return null;
       case "script":
-        return currentProps = pendingProps.async, pendingProps = pendingProps.src, "string" === typeof pendingProps && currentProps && "function" !== typeof currentProps && "symbol" !== typeof currentProps ? (currentProps = getScriptKey(pendingProps), pendingProps = getResourcesFromRoot(
+        return currentProps = pendingProps.async, pendingProps = pendingProps.src, "string" === typeof pendingProps && currentProps && "function" !== typeof currentProps && "symbol" !== typeof currentProps ? (pendingProps = getScriptKey(pendingProps), currentProps = getResourcesFromRoot(
           JSCompiler_inline_result
-        ).hoistableScripts, currentResource = pendingProps.get(currentProps), currentResource || (currentResource = {
+        ).hoistableScripts, currentResource = currentProps.get(pendingProps), currentResource || (currentResource = {
           type: "script",
           instance: null,
           count: 0,
           state: null
-        }, pendingProps.set(currentProps, currentResource)), currentResource) : { type: "void", instance: null, count: 0, state: null };
+        }, currentProps.set(pendingProps, currentResource)), currentResource) : { type: "void", instance: null, count: 0, state: null };
       default:
         throw Error(formatProdErrorMessage(444, type));
     }
@@ -33865,11 +39669,22 @@ function requireReactDomClient_production() {
     });
   }
   function preloadStylesheet(ownerDocument, key, preloadProps, state) {
-    ownerDocument.querySelector('link[rel="preload"][as="style"][' + key + "]") ? state.loading = 1 : (key = ownerDocument.createElement("link"), state.preload = key, key.addEventListener("load", function() {
+    if (key = ownerDocument.querySelector(
+      'link[rel="preload"][as="style"][' + key + "]"
+    )) {
+      if (true !== key[internalLoadPendingKey]) {
+        state.loading = 1;
+        return;
+      }
+    } else
+      key = ownerDocument.createElement("link"), key[internalLoadPendingKey] = true, key.onload = key.onerror = clearPendingLoadOnNode.bind(null, key), setInitialProperties(key, "link", preloadProps), markNodeAsHoistable(key), ownerDocument.head.appendChild(key);
+    state.preload = key;
+    key.addEventListener("load", function() {
       return state.loading |= 1;
-    }), key.addEventListener("error", function() {
+    });
+    key.addEventListener("error", function() {
       return state.loading |= 2;
-    }), setInitialProperties(key, "link", preloadProps), markNodeAsHoistable(key), ownerDocument.head.appendChild(key));
+    });
   }
   function getScriptKey(src) {
     return '[src="' + escapeSelectorAttributeValueInsideDoubleQuotes(src) + '"]';
@@ -33902,32 +39717,32 @@ function requireReactDomClient_production() {
           return resource.instance = instance;
         case "stylesheet":
           styleProps = getStyleKey(props.href);
-          var instance$249 = hoistableRoot.querySelector(
+          var instance$274 = hoistableRoot.querySelector(
             getStylesheetSelectorFromKey(styleProps)
           );
-          if (instance$249)
-            return resource.state.loading |= 4, resource.instance = instance$249, markNodeAsHoistable(instance$249), instance$249;
+          if (instance$274)
+            return resource.state.loading |= 4, resource.instance = instance$274, markNodeAsHoistable(instance$274), instance$274;
           instance = stylesheetPropsFromRawProps(props);
           (styleProps = preloadPropsMap.get(styleProps)) && adoptPreloadPropsForStylesheet(instance, styleProps);
-          instance$249 = (hoistableRoot.ownerDocument || hoistableRoot).createElement("link");
-          markNodeAsHoistable(instance$249);
-          var linkInstance = instance$249;
+          instance$274 = (hoistableRoot.ownerDocument || hoistableRoot).createElement("link");
+          markNodeAsHoistable(instance$274);
+          var linkInstance = instance$274;
           linkInstance._p = new Promise(function(resolve, reject) {
             linkInstance.onload = resolve;
             linkInstance.onerror = reject;
           });
-          setInitialProperties(instance$249, "link", instance);
+          setInitialProperties(instance$274, "link", instance);
           resource.state.loading |= 4;
-          insertStylesheet(instance$249, props.precedence, hoistableRoot);
-          return resource.instance = instance$249;
+          insertStylesheet(instance$274, props.precedence, hoistableRoot);
+          return resource.instance = instance$274;
         case "script":
-          instance$249 = getScriptKey(props.src);
+          instance$274 = getScriptKey(props.src);
           if (styleProps = hoistableRoot.querySelector(
-            getScriptSelectorFromKey(instance$249)
+            getScriptSelectorFromKey(instance$274)
           ))
             return resource.instance = styleProps, markNodeAsHoistable(styleProps), styleProps;
           instance = props;
-          if (styleProps = preloadPropsMap.get(instance$249))
+          if (styleProps = preloadPropsMap.get(instance$274))
             instance = assign2({}, props), adoptPreloadPropsForScript(instance, styleProps);
           hoistableRoot = hoistableRoot.ownerDocument || hoistableRoot;
           styleProps = hoistableRoot.createElement("script");
@@ -34018,8 +39833,17 @@ function requireReactDomClient_production() {
     }
     return false;
   }
+  function maySuspendCommit(type, props) {
+    return "img" === type && null != props.src && "" !== props.src && null == props.onLoad && "lazy" !== props.loading;
+  }
   function preloadResource(resource) {
     return "stylesheet" === resource.type && 0 === (resource.state.loading & 3) ? false : true;
+  }
+  function estimateImageBytes(instance) {
+    return (instance.width || 100) * (instance.height || 100) * ("number" === typeof devicePixelRatio ? devicePixelRatio : 1) * 0.25;
+  }
+  function suspendInstance(state, instance) {
+    "function" === typeof instance.decode && (state.imgCount++, instance.complete || (state.imgBytes += estimateImageBytes(instance), state.suspenseyImages.push(instance)), state = onUnsuspendImg.bind(state), instance.decode().then(state, state));
   }
   function suspendResource(state, hoistableRoot, resource, props) {
     if ("stylesheet" === resource.type && ("string" !== typeof props.media || false !== matchMedia(props.media).matches) && 0 === (resource.state.loading & 4)) {
@@ -34085,16 +39909,23 @@ function requireReactDomClient_production() {
       };
     } : null;
   }
-  function onUnsuspend() {
-    this.count--;
-    if (0 === this.count && (0 === this.imgCount || !this.waitingForImages)) {
-      if (this.stylesheets) insertSuspendedStylesheets(this, this.stylesheets);
-      else if (this.unsuspend) {
-        var unsuspend = this.unsuspend;
-        this.unsuspend = null;
+  function checkIfFullyUnsuspended(state) {
+    if (0 === state.count && (0 === state.imgCount || !state.waitingForImages)) {
+      if (state.stylesheets) insertSuspendedStylesheets(state, state.stylesheets);
+      else if (state.unsuspend) {
+        var unsuspend = state.unsuspend;
+        state.unsuspend = null;
         unsuspend();
       }
     }
+  }
+  function onUnsuspend() {
+    this.count--;
+    checkIfFullyUnsuspended(this);
+  }
+  function onUnsuspendImg() {
+    this.imgCount--;
+    checkIfFullyUnsuspended(this);
   }
   var precedencesByRoot = null;
   function insertSuspendedStylesheets(state, resources) {
@@ -34156,6 +39987,7 @@ function requireReactDomClient_production() {
     this.pooledCache = null;
     this.pooledCacheLanes = 0;
     this.formState = formState;
+    this.transitionTypes = null;
     this.incompleteTransitions = /* @__PURE__ */ new Map();
   }
   function createFiberRoot(containerInfo, tag, hydrate, initialChildren, hydrationCallbacks, isStrictMode, identifierPrefix, formState, onUncaughtError, onCaughtError, onRecoverableError, onDefaultTransitionIndicator) {
@@ -34379,7 +40211,6 @@ function requireReactDomClient_production() {
       case "pointerup":
       case "ratechange":
       case "reset":
-      case "resize":
       case "seeked":
       case "submit":
       case "toggle":
@@ -34398,6 +40229,7 @@ function requireReactDomClient_production() {
       case "beforeinput":
       case "blur":
       case "fullscreenchange":
+      case "fullscreenerror":
       case "focus":
       case "hashchange":
       case "popstate":
@@ -34415,6 +40247,7 @@ function requireReactDomClient_production() {
       case "pointermove":
       case "pointerout":
       case "pointerover":
+      case "resize":
       case "scroll":
       case "touchmove":
       case "wheel":
@@ -34739,13 +40572,13 @@ function requireReactDomClient_production() {
       0 === i && attemptExplicitHydrationTarget(target);
     }
   };
-  var isomorphicReactPackageVersion$jscomp$inline_1840 = React2.version;
-  if ("19.2.5" !== isomorphicReactPackageVersion$jscomp$inline_1840)
+  var isomorphicReactPackageVersion$jscomp$inline_2043 = React2.version;
+  if ("19.3.1" !== isomorphicReactPackageVersion$jscomp$inline_2043)
     throw Error(
       formatProdErrorMessage(
         527,
-        isomorphicReactPackageVersion$jscomp$inline_1840,
-        "19.2.5"
+        isomorphicReactPackageVersion$jscomp$inline_2043,
+        "19.3.1"
       )
     );
   ReactDOMSharedInternals.findDOMNode = function(componentOrElement) {
@@ -34761,20 +40594,20 @@ function requireReactDomClient_production() {
     componentOrElement = null === componentOrElement ? null : componentOrElement.stateNode;
     return componentOrElement;
   };
-  var internals$jscomp$inline_2347 = {
+  var internals$jscomp$inline_2586 = {
     bundleType: 0,
-    version: "19.2.5",
+    version: "19.3.1",
     rendererPackageName: "react-dom",
     currentDispatcherRef: ReactSharedInternals,
-    reconcilerVersion: "19.2.5"
+    reconcilerVersion: "19.3.1"
   };
   if ("undefined" !== typeof __REACT_DEVTOOLS_GLOBAL_HOOK__) {
-    var hook$jscomp$inline_2348 = __REACT_DEVTOOLS_GLOBAL_HOOK__;
-    if (!hook$jscomp$inline_2348.isDisabled && hook$jscomp$inline_2348.supportsFiber)
+    var hook$jscomp$inline_2587 = __REACT_DEVTOOLS_GLOBAL_HOOK__;
+    if (!hook$jscomp$inline_2587.isDisabled && hook$jscomp$inline_2587.supportsFiber)
       try {
-        rendererID = hook$jscomp$inline_2348.inject(
-          internals$jscomp$inline_2347
-        ), injectedHook = hook$jscomp$inline_2348;
+        rendererID = hook$jscomp$inline_2587.inject(
+          internals$jscomp$inline_2586
+        ), injectedHook = hook$jscomp$inline_2587;
       } catch (err) {
       }
   }
@@ -34833,7 +40666,7 @@ function requireReactDomClient_production() {
     listenToAllSupportedEvents(container);
     return new ReactDOMHydrationRoot(initialChildren);
   };
-  reactDomClient_production.version = "19.2.5";
+  reactDomClient_production.version = "19.3.1";
   return reactDomClient_production;
 }
 var hasRequiredClient;
@@ -34870,4 +40703,4 @@ clientExports.createRoot(document.getElementById("root")).render(
     /* @__PURE__ */ jsxRuntimeExports.jsx(App, {})
   ] }) })
 );
-//# sourceMappingURL=index-Cd01c2VP.js.map
+//# sourceMappingURL=index-DIvla6vU.js.map
