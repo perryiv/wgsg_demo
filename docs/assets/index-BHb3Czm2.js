@@ -16,7 +16,7 @@ var __privateWrapper = (obj, member, setter, getter) => ({
     return __privateGet(obj, member, getter);
   }
 });
-var _a, _id, _refCount, _b, _instance, _isInitializing, _options, _onLost, _autoRecover, _recovering, _recoveredCallbacks, _destroyedOnPurpose, _device, _preferredFormat, _adapterInfo, _totalBufferBytes, _values, _buffer, _device2, _c, _black, _blue, _gray, _green, _magenta, _orange, _red, _transparent, _white, _yellow, _min, _max, _c2, _planes, _p0, _p1, _c3, _r, _d, _state, _shapes, _matrices, _matrix, _stateGroupMap, _shader, _options2, _projMatrixMap, _device3, _querySet, _resolveBuffer, _freeBuffers, _numBuffers, _current, _destroyed, _code, _module, _pipelines, _device4, _buffer2, _bindGroup, _values2, _capacity, _count, _stride, _device5, _totalBytes, _image, _srgb, _mipmaps, _sampler, _texture, _view, _device6, _purgeFrames, _label, _layout, _size, _numTextures, _items, _index, _frame, _recent, _projMatrix, _camera, _material, _diffuseTexture, _emissiveTexture, _pipelineLayout, _ambient, _diffuse, _specular, _emission, _shininess, _alphaCutoff, _clearcoat, _clearcoatShininess, _twoSidedLight, _lightDir, _ambientLight, _camera2, _material2, _edgeColor, _edgeWidth, _verticesLayout, _pulled, _warned, _state2, _parents, _flags, _userData, _e, _children, _sphere, _outsideBounds, _matrix2, _topology, _first, _count2, _indices, _points, _normals, _colors, _texCoords, _primitives, _box, _center, _radius, _numSubdivisions, _ambient2, _diffuse2, _specular2, _emission2, _shininess2, _alphaMask, _alphaCutoff2, _clearcoat2, _clearcoatShininess2, _color, _mode, _write, _diffuse3, _emissive, _value, _name, _layer, _bin, _shader2, _topology2, _apply, _reset, _attributes, _singleton, _singleton2, _singleton3, _singleton4, _singleton5, _diffuse4, _alphaCutoff3, _camera3, _material3, _pipelines2, _bins, _layers, _matrices2, _numMatrices, _viewMatrix, _projMatrix2, _projMatrixKey, _root, _defaultState, _currentState, _info, _matrix3, _frustum, _topFrustum, _frustums, _depth, _allInside, _context, _texture2, _depthTexture, _clearColor, _renderPassEncoder, _commandEncoder, _geometry, _shader3, _vertexArrays, _texCoords2, _info2, _device7, _frame2, _gpuTimer, _onGpuTime, _objects, _offsets, _boundMatrix, _wasDirty, _shapeColor, _groupColor, _indices2, _points2, _colors2, _geom, _boxes, _scene, _viewer, _dirty, _data, _progress, _data2, _onProgress, _nodes, _meshes, _floats, _texCoords3, _colors3, _indices3, _flipped, _states, _transparentStates, _building, _numPrimitives, _numPrimitivesDone, _lastYield, _meshesDone, _skipped, _decoder, _textures, _images, _warnings, _maxVerticesPerGeometry, _points3, _normals2, _numVertices, _maxVertices, _maxTriangles, _localPoints, _localNormals, _localIndices, _localToGlobal, _numLocalVertices, _numLocalIndices, _globalToLocal, _scene2, _hasNormals, _state3, _color2, _near, _far, _onUpdateNearFar, _fov, _aspect, _matrix4, _inverse, _mode2, _localUp, _state4, _fun, _name2, _startTime, _duration, _axis, _angle, _space, _resetRotation, _scaleIn, _scaleOut, _scale, _scale2, _firstStart, _lastStart, _interval, _update, _cull, _draw, _cpu, _gpu, _gpuMethod, _samples, _window, _maxInterval, _lastStart2, _gpuMethod2, _update2, _cull2, _draw2, _cpu2, _gpu2, _interval2, _canvas, _context2, _observer, _viewport, _scene3, _projection, _handles, _frame3, _visitors, _root2, _defaultState2, _clearColor2, _info3, _flags2, _frameTimes, _renderContinuously, _frustumCulling, _device8, _onDeviceRecovered, _measurement, _recorder, _eventListeners, _f, _mouse, _navBase, _eventHandlers, _keyboardListeners, _mouseListeners, _clientListeners, _branches, _keysDown, _animations, _options3, _decorators, _g, _commands, _inputToCommand;
+var _a, _id, _refCount, _b, _instance, _isInitializing, _options, _onLost, _autoRecover, _recovering, _recoveredCallbacks, _destroyedOnPurpose, _device, _preferredFormat, _adapterInfo, _totalBufferBytes, _values, _buffer, _device2, _c, _black, _blue, _gray, _green, _magenta, _orange, _red, _transparent, _white, _yellow, _min, _max, _c2, _planes, _p0, _p1, _c3, _r, _d, _state, _shapes, _matrices, _matrix, _stateGroupMap, _shader, _options2, _projMatrixMap, _device3, _querySet, _resolveBuffer, _freeBuffers, _numBuffers, _current, _destroyed, _code, _module, _pipelines, _device4, _buffer2, _bindGroup, _values2, _capacity, _count, _stride, _device5, _totalBytes, _image, _srgb, _mipmaps, _sampler, _texture, _view, _device6, _purgeFrames, _label, _layout, _size, _numTextures, _items, _index, _frame, _recent, _projMatrix, _camera, _material, _diffuseTexture, _emissiveTexture, _pipelineLayout, _ambient, _diffuse, _specular, _emission, _shininess, _alphaCutoff, _clearcoat, _clearcoatShininess, _twoSidedLight, _lightDir, _ambientLight, _camera2, _material2, _edgeColor, _edgeWidth, _verticesLayout, _pulled, _warned, _state2, _parents, _flags, _userData, _e, _children, _sphere, _outsideBounds, _matrix2, _topology, _first, _count2, _indices, _points, _normals, _colors, _texCoords, _primitives, _box, _center, _radius, _numSubdivisions, _ambient2, _diffuse2, _specular2, _emission2, _shininess2, _alphaMask, _alphaCutoff2, _clearcoat2, _clearcoatShininess2, _color, _mode, _write, _diffuse3, _emissive, _value, _name, _layer, _bin, _shader2, _topology2, _apply, _reset, _attributes, _singleton, _singleton2, _singleton3, _singleton4, _singleton5, _diffuse4, _alphaCutoff3, _camera3, _material3, _pipelines2, _bins, _layers, _matrices2, _numMatrices, _viewMatrix, _projMatrix2, _projMatrixKey, _root, _defaultState, _currentState, _info, _matrix3, _frustum, _topFrustum, _frustums, _depth, _allInside, _context, _texture2, _depthTexture, _clearColor, _renderPassEncoder, _commandEncoder, _geometry, _shader3, _vertexArrays, _texCoords2, _info2, _device7, _frame2, _gpuTimer, _onGpuTime, _objects, _offsets, _boundMatrix, _wasDirty, _shapeColor, _groupColor, _indices2, _points2, _colors2, _geom, _boxes, _scene, _viewer, _dirty, _data, _progress, _data2, _onProgress, _nodes, _meshes, _floats, _texCoords3, _colors3, _indices3, _flipped, _triangles, _states, _transparentStates, _building, _numPrimitives, _numPrimitivesDone, _lastYield, _meshesDone, _skipped, _decoder, _textures, _images, _warnings, _maxVerticesPerGeometry, _points3, _normals2, _numVertices, _maxVertices, _maxTriangles, _localPoints, _localNormals, _localIndices, _localToGlobal, _numLocalVertices, _numLocalIndices, _globalToLocal, _scene2, _hasNormals, _state3, _color2, _near, _far, _onUpdateNearFar, _fov, _aspect, _matrix4, _inverse, _mode2, _localUp, _state4, _fun, _name2, _startTime, _duration, _axis, _angle, _space, _resetRotation, _scaleIn, _scaleOut, _scale, _scale2, _firstStart, _lastStart, _interval, _update, _cull, _draw, _cpu, _gpu, _gpuMethod, _samples, _window, _maxInterval, _lastStart2, _gpuMethod2, _update2, _cull2, _draw2, _cpu2, _gpu2, _interval2, _canvas, _context2, _observer, _viewport, _scene3, _projection, _handles, _frame3, _visitors, _root2, _defaultState2, _clearColor2, _info3, _flags2, _frameTimes, _renderContinuously, _frustumCulling, _device8, _onDeviceRecovered, _measurement, _recorder, _eventListeners, _f, _mouse, _navBase, _eventHandlers, _keyboardListeners, _mouseListeners, _clientListeners, _branches, _keysDown, _animations, _options3, _decorators, _g, _commands, _inputToCommand;
 function _mergeNamespaces(n, m) {
   for (var i = 0; i < m.length; i++) {
     const e = m[i];
@@ -10955,6 +10955,55 @@ const estimateSphereSizes = (n) => {
   const numPoints = 60 * Math.pow(4, n);
   const numIndices = numPoints;
   return { numPoints, numIndices };
+};
+const makeVertexSequence = (first, count) => {
+  const answer = first + count <= 65536 ? new Uint16Array(count) : new Uint32Array(count);
+  for (let i = 0; i < count; ++i) {
+    answer[i] = first + i;
+  }
+  return answer;
+};
+const toArray = (triangles) => {
+  const kept = [];
+  let largest = 0;
+  for (let i = 0; i + 2 < triangles.length; i += 3) {
+    const a = triangles[i];
+    const b = triangles[i + 1];
+    const c = triangles[i + 2];
+    if (a !== b && b !== c && a !== c) {
+      kept.push(a, b, c);
+      largest = Math.max(largest, a, b, c);
+    }
+  }
+  return largest <= 65535 ? new Uint16Array(kept) : new Uint32Array(kept);
+};
+const stripToTriangles = (vertices) => {
+  const triangles = [];
+  for (let i = 0; i + 2 < vertices.length; ++i) {
+    const odd = i % 2;
+    triangles.push(vertices[i], vertices[i + 1 + odd], vertices[i + 2 - odd]);
+  }
+  return toArray(triangles);
+};
+const fanToTriangles = (vertices) => {
+  const triangles = [];
+  for (let i = 0; i + 2 < vertices.length; ++i) {
+    triangles.push(vertices[i + 1], vertices[i + 2], vertices[0]);
+  }
+  return toArray(triangles);
+};
+const toTriangles = (topology, vertices) => {
+  switch (topology) {
+    case "triangle-strip":
+      return stripToTriangles(vertices);
+    case "triangle-fan":
+      return fanToTriangles(vertices);
+    case "triangle-list":
+      return toArray(Array.from(vertices));
+    default: {
+      throw new Error(`Unknown triangle topology '${topology}'`);
+    }
+  }
 };
 const __vite_import_meta_env__ = { "VITE_KEEP_PERFORMANCE_INFO": "true", "VITE_LOG_LEVEL": "2" };
 const BUILD_ENVIRONMENT = __vite_import_meta_env__;
@@ -21989,16 +22038,18 @@ const flipTriangles = (indices) => {
   }
   return answer;
 };
-const MAX_VERTICES_FOR_16_BIT_INDICES = 65536;
 const WORK_TIME = 50;
 const MIN_TRANSMISSION_ALPHA = 0.25;
 const SKIPPED_MODE_NAMES = {
   [GLTF_POINTS]: "points",
   [GLTF_LINES]: "lines",
   [GLTF_LINE_LOOP]: "line loops",
-  [GLTF_LINE_STRIP]: "line strips",
-  [GLTF_TRIANGLE_STRIP]: "triangle strips",
-  [GLTF_TRIANGLE_FAN]: "triangle fans"
+  [GLTF_LINE_STRIP]: "line strips"
+};
+const TRIANGLE_TOPOLOGIES = {
+  [GLTF_TRIANGLES]: "triangle-list",
+  [GLTF_TRIANGLE_STRIP]: "triangle-strip",
+  [GLTF_TRIANGLE_FAN]: "triangle-fan"
 };
 const checkExtensions = (data) => {
   const unsupported = (data.json.extensionsRequired ?? []).filter((name) => false === GLTF_SUPPORTED_EXTENSIONS.has(name) && false === name.startsWith(GLTF_MATERIAL_EXTENSION_PREFIX));
@@ -22045,6 +22096,7 @@ class Builder {
     __privateAdd(this, _colors3, /* @__PURE__ */ new Map());
     __privateAdd(this, _indices3, /* @__PURE__ */ new Map());
     __privateAdd(this, _flipped, /* @__PURE__ */ new Map());
+    __privateAdd(this, _triangles, /* @__PURE__ */ new Map());
     __privateAdd(this, _states, /* @__PURE__ */ new Map());
     __privateAdd(this, _transparentStates, /* @__PURE__ */ new Map());
     // The nodes being built, to find cycles.
@@ -22076,7 +22128,7 @@ class Builder {
   }
   /**
    * Get the number of primitives that were skipped because they are not
-   * triangle lists.
+   * triangles.
    * @returns {number} The number of primitives.
    */
   get numSkipped() {
@@ -22244,7 +22296,7 @@ class Builder {
   buildPrimitive(primitive, leftover) {
     var _a2, _b2, _c4, _d2, _e2, _f2, _g2, _h;
     const mode = primitive.mode ?? GLTF_TRIANGLES;
-    if (GLTF_TRIANGLES !== mode) {
+    if (!isTriangleMode(mode)) {
       __privateGet(this, _skipped).set(mode, (__privateGet(this, _skipped).get(mode) ?? 0) + 1);
       return null;
     }
@@ -22270,9 +22322,11 @@ class Builder {
     const topology = "triangle-list";
     const flip = null !== leftover && determinant33(leftover) < 0;
     let primitives;
-    if (void 0 === primitive.indices) {
+    if (GLTF_TRIANGLES !== mode) {
+      primitives = new Indexed({ topology, indices: this.getTriangles(primitive.indices, mode, numVertices, flip) });
+    } else if (void 0 === primitive.indices) {
       const count = numVertices - numVertices % 3;
-      primitives = flip ? new Indexed({ topology, indices: new Array1(flipTriangles(makeSequence(count, numVertices))) }) : new Arrays({ topology, first: 0, count });
+      primitives = flip ? new Indexed({ topology, indices: new Array1(flipTriangles(makeVertexSequence(0, count))) }) : new Arrays({ topology, first: 0, count });
     } else {
       const indices = this.getIndices(primitive.indices, numVertices);
       primitives = new Indexed({ topology, indices: flip ? this.getFlippedIndices(primitive.indices, indices) : indices });
@@ -22380,6 +22434,26 @@ class Builder {
     if (!array) {
       array = new Array1(flipTriangles(indices.values));
       __privateGet(this, _flipped).set(key, array);
+    }
+    return array;
+  }
+  /**
+   * Get the list of triangles of a strip or fan. Those with indices are
+   * shared like the other indices.
+   * @param {number | undefined} index The index of the accessor, if any.
+   * @param {number} mode The strip or fan mode.
+   * @param {number} numVertices The number of vertices.
+   * @param {boolean} flip Whether to turn each triangle around.
+   * @returns {IIndexArray} The array.
+   */
+  getTriangles(index, mode, numVertices, flip) {
+    const key = `${mode} ${index ?? "none"} ${numVertices} ${flip}`;
+    let array = __privateGet(this, _triangles).get(key);
+    if (!array) {
+      const vertices = void 0 === index ? makeVertexSequence(0, numVertices) : this.getIndices(index, numVertices).values;
+      const triangles = toTriangles(TRIANGLE_TOPOLOGIES[mode], vertices);
+      array = new Array1(flip ? flipTriangles(triangles) : triangles);
+      __privateGet(this, _triangles).set(key, array);
     }
     return array;
   }
@@ -22673,6 +22747,7 @@ _texCoords3 = new WeakMap();
 _colors3 = new WeakMap();
 _indices3 = new WeakMap();
 _flipped = new WeakMap();
+_triangles = new WeakMap();
 _states = new WeakMap();
 _transparentStates = new WeakMap();
 _building = new WeakMap();
@@ -22685,12 +22760,8 @@ _decoder = new WeakMap();
 _textures = new WeakMap();
 _images = new WeakMap();
 _warnings = new WeakMap();
-const makeSequence = (count, numVertices) => {
-  const answer = numVertices <= MAX_VERTICES_FOR_16_BIT_INDICES ? new Uint16Array(count) : new Uint32Array(count);
-  for (let i = 0; i < count; ++i) {
-    answer[i] = i;
-  }
-  return answer;
+const isTriangleMode = (mode) => {
+  return mode in TRIANGLE_TOPOLOGIES;
 };
 class GLTF extends Reader {
   /**
@@ -28331,7 +28402,7 @@ function App() {
   );
   const buildTimeStamp = reactExports.useMemo(
     () => {
-      const date = /* @__PURE__ */ new Date(1795850798102);
+      const date = /* @__PURE__ */ new Date(1795852044319);
       const Y = date.getFullYear();
       const M = String(date.getMonth() + 1).padStart(2, "0");
       const D = String(date.getDate()).padStart(2, "0");
@@ -42429,4 +42500,4 @@ clientExports.createRoot(document.getElementById("root")).render(
     /* @__PURE__ */ jsxRuntimeExports.jsx(App, {})
   ] }) })
 );
-//# sourceMappingURL=index-CSnKT2Eb.js.map
+//# sourceMappingURL=index-BHb3Czm2.js.map
