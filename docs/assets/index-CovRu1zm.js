@@ -16,7 +16,7 @@ var __privateWrapper = (obj, member, setter, getter) => ({
     return __privateGet(obj, member, getter);
   }
 });
-var _a, _id, _refCount, _b, _instance, _isInitializing, _options, _onLost, _autoRecover, _recovering, _recoveredCallbacks, _destroyedOnPurpose, _device, _preferredFormat, _adapterInfo, _totalBufferBytes, _values, _buffer, _device2, _min, _max, _c2, _planes, _p0, _p1, _c3, _r, _c, _d, _black, _blue, _gray, _green, _magenta, _orange, _red, _transparent, _white, _yellow, _device3, _querySet, _resolveBuffer, _freeBuffers, _numBuffers, _current, _destroyed, _state, _shapes, _matrices, _matrix, _stateGroupMap, _shader, _options2, _projMatrixMap, _code, _module, _pipelines, _device4, _buffer2, _bindGroup, _values2, _capacity, _count, _stride, _device5, _purgeFrames, _label, _layout, _size, _items, _index, _frame, _recent, _projMatrix, _camera, _material, _pipelineLayout, _ambient, _diffuse, _specular, _emission, _shininess, _twoSidedLight, _lightDir, _ambientLight, _camera2, _material2, _edgeColor, _edgeWidth, _verticesLayout, _pulled, _warned, _state2, _parents, _flags, _userData, _e, _children, _sphere, _outsideBounds, _matrix2, _topology, _first, _count2, _indices, _points, _normals, _colors, _texCoords, _primitives, _box, _center, _radius, _numSubdivisions, _ambient2, _diffuse2, _specular2, _emission2, _shininess2, _color, _mode, _write, _value, _name, _layer, _bin, _shader2, _topology2, _apply, _reset, _attributes, _instance2, _instance3, _instance4, _instance5, _instance6, _diffuse3, _camera3, _material3, _pipelines2, _bins, _layers, _matrices2, _numMatrices, _viewMatrix, _projMatrix2, _projMatrixKey, _root, _defaultState, _currentState, _info, _matrix3, _frustum, _topFrustum, _frustums, _depth, _allInside, _context, _texture, _depthTexture, _clearColor, _renderPassEncoder, _commandEncoder, _geometry, _shader3, _vertexArrays, _info2, _device6, _frame2, _gpuTimer, _onGpuTime, _objects, _offsets, _boundMatrix, _wasDirty, _shapeColor, _groupColor, _indices2, _points2, _colors2, _geom, _boxes, _scene, _viewer, _dirty, _data, _progress, _data2, _onProgress, _nodes, _meshes, _floats, _colors3, _indices3, _flipped, _states, _transparentStates, _building, _numPrimitives, _numPrimitivesDone, _lastYield, _meshesDone, _skipped, _maxVerticesPerGeometry, _points3, _normals2, _numVertices, _maxVertices, _maxTriangles, _localPoints, _localNormals, _localIndices, _localToGlobal, _numLocalVertices, _numLocalIndices, _globalToLocal, _scene2, _hasNormals, _state3, _color2, _near, _far, _onUpdateNearFar, _fov, _aspect, _matrix4, _inverse, _mode2, _localUp, _state4, _fun, _name2, _startTime, _duration, _axis, _angle, _space, _resetRotation, _scaleIn, _scaleOut, _scale, _scale2, _firstStart, _lastStart, _interval, _update, _cull, _draw, _cpu, _gpu, _gpuMethod, _samples, _window, _maxInterval, _lastStart2, _gpuMethod2, _update2, _cull2, _draw2, _cpu2, _gpu2, _interval2, _canvas, _context2, _observer, _viewport, _scene3, _projection, _handles, _frame3, _visitors, _root2, _defaultState2, _clearColor2, _info3, _flags2, _frameTimes, _renderContinuously, _frustumCulling, _device7, _onDeviceRecovered, _measurement, _recorder, _eventListeners, _f, _mouse, _navBase, _eventHandlers, _keyboardListeners, _mouseListeners, _clientListeners, _branches, _keysDown, _animations, _options3, _decorators, _g, _commands, _inputToCommand;
+var _a, _id, _refCount, _b, _instance, _isInitializing, _options, _onLost, _autoRecover, _recovering, _recoveredCallbacks, _destroyedOnPurpose, _device, _preferredFormat, _adapterInfo, _totalBufferBytes, _values, _buffer, _device2, _c, _black, _blue, _gray, _green, _magenta, _orange, _red, _transparent, _white, _yellow, _min, _max, _c2, _planes, _p0, _p1, _c3, _r, _d, _state, _shapes, _matrices, _matrix, _stateGroupMap, _shader, _options2, _projMatrixMap, _device3, _querySet, _resolveBuffer, _freeBuffers, _numBuffers, _current, _destroyed, _code, _module, _pipelines, _device4, _buffer2, _bindGroup, _values2, _capacity, _count, _stride, _device5, _totalBytes, _image, _srgb, _mipmaps, _sampler, _texture, _view, _device6, _purgeFrames, _label, _layout, _size, _textured, _items, _index, _frame, _recent, _projMatrix, _camera, _material, _diffuseTexture, _pipelineLayout, _ambient, _diffuse, _specular, _emission, _shininess, _twoSidedLight, _lightDir, _ambientLight, _camera2, _material2, _edgeColor, _edgeWidth, _verticesLayout, _pulled, _warned, _state2, _parents, _flags, _userData, _e, _children, _sphere, _outsideBounds, _matrix2, _topology, _first, _count2, _indices, _points, _normals, _colors, _texCoords, _primitives, _box, _center, _radius, _numSubdivisions, _ambient2, _diffuse2, _specular2, _emission2, _shininess2, _color, _mode, _write, _diffuse3, _value, _name, _layer, _bin, _shader2, _topology2, _apply, _reset, _attributes, _singleton, _singleton2, _singleton3, _singleton4, _singleton5, _diffuse4, _camera3, _material3, _pipelines2, _bins, _layers, _matrices2, _numMatrices, _viewMatrix, _projMatrix2, _projMatrixKey, _root, _defaultState, _currentState, _info, _matrix3, _frustum, _topFrustum, _frustums, _depth, _allInside, _context, _texture2, _depthTexture, _clearColor, _renderPassEncoder, _commandEncoder, _geometry, _shader3, _vertexArrays, _texCoords2, _info2, _device7, _frame2, _gpuTimer, _onGpuTime, _objects, _offsets, _boundMatrix, _wasDirty, _shapeColor, _groupColor, _indices2, _points2, _colors2, _geom, _boxes, _scene, _viewer, _dirty, _data, _progress, _data2, _onProgress, _nodes, _meshes, _floats, _texCoords3, _colors3, _indices3, _flipped, _states, _transparentStates, _building, _numPrimitives, _numPrimitivesDone, _lastYield, _meshesDone, _skipped, _decoder, _textures, _images, _warnings, _maxVerticesPerGeometry, _points3, _normals2, _numVertices, _maxVertices, _maxTriangles, _localPoints, _localNormals, _localIndices, _localToGlobal, _numLocalVertices, _numLocalIndices, _globalToLocal, _scene2, _hasNormals, _state3, _color2, _near, _far, _onUpdateNearFar, _fov, _aspect, _matrix4, _inverse, _mode2, _localUp, _state4, _fun, _name2, _startTime, _duration, _axis, _angle, _space, _resetRotation, _scaleIn, _scaleOut, _scale, _scale2, _firstStart, _lastStart, _interval, _update, _cull, _draw, _cpu, _gpu, _gpuMethod, _samples, _window, _maxInterval, _lastStart2, _gpuMethod2, _update2, _cull2, _draw2, _cpu2, _gpu2, _interval2, _canvas, _context2, _observer, _viewport, _scene3, _projection, _handles, _frame3, _visitors, _root2, _defaultState2, _clearColor2, _info3, _flags2, _frameTimes, _renderContinuously, _frustumCulling, _device8, _onDeviceRecovered, _measurement, _recorder, _eventListeners, _f, _mouse, _navBase, _eventHandlers, _keyboardListeners, _mouseListeners, _clientListeners, _branches, _keysDown, _animations, _options3, _decorators, _g, _commands, _inputToCommand;
 function _mergeNamespaces(n, m) {
   for (var i = 0; i < m.length; i++) {
     const e = m[i];
@@ -11369,12 +11369,39 @@ const _Device = class _Device extends Base$1 {
     if (!context) {
       throw new Error("Invalid WebGPU rendering context");
     }
+    const { device, preferredFormat, renderFormat } = this;
+    device.pushErrorScope("validation");
     context.configure({
-      device: this.device,
-      format: this.preferredFormat,
+      device,
+      format: preferredFormat,
+      viewFormats: [renderFormat],
       alphaMode: "premultiplied"
     });
+    void device.popErrorScope().then((error) => {
+      if (error) {
+        console.error(`This browser's WebGPU can't draw into the canvas through an ${renderFormat} view, which wgsg needs: ${error.message}`);
+      }
+    });
     return context;
+  }
+  /**
+   * Get the format the shaders draw in: the sRGB version of the preferred
+   * format. The shaders make linear colors, and the GPU turns them into
+   * sRGB when it writes them. Textures that are drawn into need this in
+   * their view formats.
+   * @returns {ITextureFormat} The format.
+   */
+  get renderFormat() {
+    const format = this.preferredFormat;
+    switch (format) {
+      case "bgra8unorm":
+        return "bgra8unorm-srgb";
+      case "rgba8unorm":
+        return "rgba8unorm-srgb";
+      default: {
+        throw new Error(`Canvas format ${format} has no sRGB version`);
+      }
+    }
   }
   /**
    * Get the preferred canvas format for WebGPU.
@@ -12330,6 +12357,313 @@ function equals(a, b) {
     return a;
   };
 })();
+const clampNumber = (n, mn, mx) => {
+  return Math.max(mn, Math.min(mx, n));
+};
+const clampVec4 = (v, mn, mx) => {
+  v[0] = clampNumber(v[0], mn, mx);
+  v[1] = clampNumber(v[1], mn, mx);
+  v[2] = clampNumber(v[2], mn, mx);
+  v[3] = clampNumber(v[3], mn, mx);
+};
+const normalizeVec3 = (input) => {
+  const answer = [0, 0, 0];
+  normalize$2(answer, input);
+  return answer;
+};
+const normalizeQuat = (input) => {
+  const answer = [0, 0, 0, 0];
+  normalize(answer, input);
+  return answer;
+};
+const midPoint = (out, a, b) => {
+  add(out, a, b);
+  scale$2(out, out, 0.5);
+  return out;
+};
+let Color$1 = (_c = class {
+  /**
+   * Make a random color.
+   * @param {number} low - The lower bound for the color components.
+   * @param {number} high - The upper bound for the color components.
+   * @returns {IVector4} A random color.
+   */
+  static makeRandomColor(low = 0.2, high = 0.8) {
+    const delta = high - low;
+    return [
+      low + delta * Math.random(),
+      low + delta * Math.random(),
+      low + delta * Math.random(),
+      1
+    ];
+  }
+  /**
+   * Get a random color.
+   * @returns {IVector4} A random color.
+   */
+  static get random() {
+    return this.makeRandomColor();
+  }
+  static sRGBToLinear(color2) {
+    if ("number" === typeof color2) {
+      return color2 <= 0.04045 ? color2 / 12.92 : Math.pow((color2 + 0.055) / 1.055, 2.4);
+    }
+    const rgb = [_c.sRGBToLinear(color2[0]), _c.sRGBToLinear(color2[1]), _c.sRGBToLinear(color2[2])];
+    return 4 === color2.length ? [...rgb, color2[3]] : rgb;
+  }
+  static linearToSRGB(color2) {
+    if ("number" === typeof color2) {
+      return color2 <= 31308e-7 ? color2 * 12.92 : 1.055 * Math.pow(color2, 1 / 2.4) - 0.055;
+    }
+    const rgb = [_c.linearToSRGB(color2[0]), _c.linearToSRGB(color2[1]), _c.linearToSRGB(color2[2])];
+    return 4 === color2.length ? [...rgb, color2[3]] : rgb;
+  }
+  /**
+   * Return the pre-multiplied color.
+   * @param {IVector4} color - The color to pre-multiply.
+   * @returns {IVector4} The pre-multiplied color.
+   */
+  static preMultiply(color2) {
+    const a = color2[3];
+    return [
+      color2[0] * a,
+      color2[1] * a,
+      color2[2] * a,
+      a
+    ];
+  }
+  /**
+   * Return the color as a CSS string.
+   * @param {IVector4} color - The color to convert.
+   * @returns {string} The color as a CSS string.
+   */
+  static toCSS(color2) {
+    const r2 = Math.round(clampNumber(color2[0], 0, 1) * 255);
+    const g = Math.round(clampNumber(color2[1], 0, 1) * 255);
+    const b = Math.round(clampNumber(color2[2], 0, 1) * 255);
+    const a = clampNumber(color2[3], 0, 1);
+    return `rgba(${r2}, ${g}, ${b}, ${a})`;
+  }
+  /**
+   * Return the color as a hex string.
+   * @param {IVector4} color - The color to convert.
+   * @returns {string} The color as a hex string.
+   */
+  static toHex(color2) {
+    const r2 = Math.round(clampNumber(color2[0], 0, 1) * 255);
+    const g = Math.round(clampNumber(color2[1], 0, 1) * 255);
+    const b = Math.round(clampNumber(color2[2], 0, 1) * 255);
+    const a = Math.round(clampNumber(color2[3], 0, 1) * 255);
+    return `#${r2.toString(16).padStart(2, "0")}${g.toString(16).padStart(2, "0")}${b.toString(16).padStart(2, "0")}${a.toString(16).padStart(2, "0")}`;
+  }
+  /**
+   * Convert a hex string to a color.
+   * @param {string} hex - The hex string to convert.
+   * @returns {Readonly<IVector4>} The color as an IVector4.
+   */
+  static fromHex(hex) {
+    if (hex.startsWith("#")) {
+      hex = hex.slice(1);
+    } else if (hex.startsWith("0x")) {
+      hex = hex.slice(2);
+    }
+    if (!/^[0-9a-fA-F]+$/.test(hex)) {
+      throw new Error(`Invalid hex color: ${hex}`);
+    }
+    switch (hex.length) {
+      case 3: {
+        const r2 = parseInt(hex[0] + hex[0], 16) / 255;
+        const g = parseInt(hex[1] + hex[1], 16) / 255;
+        const b = parseInt(hex[2] + hex[2], 16) / 255;
+        return [r2, g, b, 1];
+      }
+      case 4: {
+        const r2 = parseInt(hex[0] + hex[0], 16) / 255;
+        const g = parseInt(hex[1] + hex[1], 16) / 255;
+        const b = parseInt(hex[2] + hex[2], 16) / 255;
+        const a = parseInt(hex[3] + hex[3], 16) / 255;
+        return [r2, g, b, a];
+      }
+      case 6: {
+        const r2 = parseInt(hex.slice(0, 2), 16) / 255;
+        const g = parseInt(hex.slice(2, 4), 16) / 255;
+        const b = parseInt(hex.slice(4, 6), 16) / 255;
+        return [r2, g, b, 1];
+      }
+      case 8: {
+        const r2 = parseInt(hex.slice(0, 2), 16) / 255;
+        const g = parseInt(hex.slice(2, 4), 16) / 255;
+        const b = parseInt(hex.slice(4, 6), 16) / 255;
+        const a = parseInt(hex.slice(6, 8), 16) / 255;
+        return [r2, g, b, a];
+      }
+      default: {
+        throw new Error(`Invalid hex color: ${hex}`);
+      }
+    }
+  }
+  /**
+   * Convert a color from RGBA to HSLA.
+   * @param {IVector4} color - The RGBA color to convert.
+   * @returns {IVector4} The color in HSLA format.
+   */
+  static rgba_to_hsla(color2) {
+    const r2 = color2[0];
+    const g = color2[1];
+    const b = color2[2];
+    const a = color2[3];
+    const max = Math.max(r2, g, b);
+    const min = Math.min(r2, g, b);
+    const delta = max - min;
+    let h = 0;
+    let s = 0;
+    const l = (max + min) / 2;
+    if (delta !== 0) {
+      s = delta / (1 - Math.abs(2 * l - 1));
+      switch (max) {
+        case r2:
+          h = (g - b) / delta % 6;
+          break;
+        case g:
+          h = (b - r2) / delta + 2;
+          break;
+        case b:
+          h = (r2 - g) / delta + 4;
+          break;
+      }
+      h *= 60;
+      if (h < 0) {
+        h += 360;
+      }
+    }
+    return [h, s, l, a];
+  }
+  /**
+   * Convert a color from HSLA to RGBA.
+   * @param {IVector4} color - The HSLA color to convert.
+   * @returns {IVector4} The color in RGBA format.
+   */
+  static hsla_to_rgba(color2) {
+    const h = color2[0];
+    const s = color2[1];
+    const l = color2[2];
+    const a = color2[3];
+    const c = (1 - Math.abs(2 * l - 1)) * s;
+    const x = c * (1 - Math.abs(h / 60 % 2 - 1));
+    const m = l - c / 2;
+    let r2 = 0;
+    let g = 0;
+    let b = 0;
+    if (h < 60) {
+      r2 = c;
+      g = x;
+      b = 0;
+    } else if (h < 120) {
+      r2 = x;
+      g = c;
+      b = 0;
+    } else if (h < 180) {
+      r2 = 0;
+      g = c;
+      b = x;
+    } else if (h < 240) {
+      r2 = 0;
+      g = x;
+      b = c;
+    } else if (h < 300) {
+      r2 = x;
+      g = 0;
+      b = c;
+    } else {
+      r2 = c;
+      g = 0;
+      b = x;
+    }
+    return [r2 + m, g + m, b + m, a];
+  }
+  /**
+   * Return the color black.
+   * @returns {IVector4} The color black.
+   */
+  static get black() {
+    return __privateGet(this, _black);
+  }
+  /**
+   * Return the color blue.
+   * @returns {IVector4} The color blue.
+   */
+  static get blue() {
+    return __privateGet(this, _blue);
+  }
+  /**
+   * Return the color gray.
+   * @returns {IVector4} The color gray.
+   */
+  static get gray() {
+    return __privateGet(this, _gray);
+  }
+  /**
+   * Return the color green.
+   * @returns {IVector4} The color green.
+   */
+  static get green() {
+    return __privateGet(this, _green);
+  }
+  /**
+   * Return the color magenta.
+   * @returns {IVector4} The color magenta.
+   */
+  static get magenta() {
+    return __privateGet(this, _magenta);
+  }
+  /**
+   * Return the color orange.
+   * @returns {IVector4} The color orange.
+   */
+  static get orange() {
+    return __privateGet(this, _orange);
+  }
+  /**
+   * Return the color red.
+   * @returns {IVector4} The color red.
+   */
+  static get red() {
+    return __privateGet(this, _red);
+  }
+  /**
+   * Return the color transparent.
+   * @returns {IVector4} The color transparent.
+   */
+  static get transparent() {
+    return __privateGet(this, _transparent);
+  }
+  /**
+   * Return the color white.
+   * @returns {IVector4} The color white.
+   */
+  static get white() {
+    return __privateGet(this, _white);
+  }
+  /**
+   * Return the color yellow.
+   * @returns {IVector4} The color yellow.
+   */
+  static get yellow() {
+    return __privateGet(this, _yellow);
+  }
+}, _black = new WeakMap(), _blue = new WeakMap(), _gray = new WeakMap(), _green = new WeakMap(), _magenta = new WeakMap(), _orange = new WeakMap(), _red = new WeakMap(), _transparent = new WeakMap(), _white = new WeakMap(), _yellow = new WeakMap(), __privateAdd(_c, _black, [0, 0, 0, 1]), __privateAdd(_c, _blue, [0, 0, 1, 1]), __privateAdd(_c, _gray, [0.5, 0.5, 0.5, 1]), __privateAdd(_c, _green, [0, 1, 0, 1]), __privateAdd(_c, _magenta, [1, 0, 1, 1]), __privateAdd(_c, _orange, [1, 0.5, 0, 1]), __privateAdd(_c, _red, [1, 0, 0, 1]), __privateAdd(_c, _transparent, [0, 0, 0, 0]), __privateAdd(_c, _white, [1, 1, 1, 1]), __privateAdd(_c, _yellow, [1, 1, 0, 1]), _c);
+function hasBits(n, bits) {
+  return (n & bits) === bits;
+}
+function addBits(n, bits) {
+  return n | bits;
+}
+function removeBits(n, bits) {
+  return n & bits ? n ^ bits : n;
+}
+function setBits(n, bits, state) {
+  return state ? addBits(n, bits) : removeBits(n, bits);
+}
 const _Box = class _Box {
   /**
    * Construct the class.
@@ -12672,6 +13006,25 @@ const _Box = class _Box {
 _min = new WeakMap();
 _max = new WeakMap();
 let Box = _Box;
+const IDENTITY_MATRIX = [
+  1,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  1
+];
+const DEG_TO_RAD = Math.PI / 180;
 const scratchMatrix$1 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1];
 const _Plane = class _Plane {
   /**
@@ -13120,30 +13473,6 @@ const _Frustum = class _Frustum {
 };
 _planes = new WeakMap();
 let Frustum = _Frustum;
-const clampNumber = (n, mn, mx) => {
-  return Math.max(mn, Math.min(mx, n));
-};
-const clampVec4 = (v, mn, mx) => {
-  v[0] = clampNumber(v[0], mn, mx);
-  v[1] = clampNumber(v[1], mn, mx);
-  v[2] = clampNumber(v[2], mn, mx);
-  v[3] = clampNumber(v[3], mn, mx);
-};
-const normalizeVec3 = (input) => {
-  const answer = [0, 0, 0];
-  normalize$2(answer, input);
-  return answer;
-};
-const normalizeQuat = (input) => {
-  const answer = [0, 0, 0, 0];
-  normalize(answer, input);
-  return answer;
-};
-const midPoint = (out, a, b) => {
-  add(out, a, b);
-  scale$2(out, out, 0.5);
-  return out;
-};
 function intersectLineSphere(input) {
   const { line: line2, sphere, tolerance = 1e-6 } = input;
   const pt1 = line2.start;
@@ -13427,7 +13756,7 @@ const isPositiveFiniteNumber = (value) => {
   }
   return true;
 };
-let Sphere$1 = (_c = class {
+let Sphere$1 = (_d = class {
   // Invalid by default.
   /**
    * Construct the class.
@@ -13450,7 +13779,7 @@ let Sphere$1 = (_c = class {
    * @returns {Sphere} The cloned sphere.
    */
   clone() {
-    return new _c(this.center, this.radius);
+    return new _d(this.center, this.radius);
   }
   /**
    * Get the center.
@@ -13587,14 +13916,14 @@ let Sphere$1 = (_c = class {
   static transform(sphere, m) {
     const center = [0, 0, 0];
     transformMat4$1(center, sphere.center, m);
-    return new _c(center, sphere.radius);
+    return new _d(center, sphere.radius);
   }
   /**
    * Transform the sphere by a matrix in place.
    * @param {IMatrix44} m - The transformation matrix.
    */
   transform(m) {
-    const sphere = _c.transform(this, m);
+    const sphere = _d.transform(this, m);
     this.center = sphere.center;
     this.radius = sphere.radius;
   }
@@ -13655,7 +13984,7 @@ let Sphere$1 = (_c = class {
         r2 = d2;
       }
     }
-    const sphere = new _c([x, y, z], Math.sqrt(r2));
+    const sphere = new _d([x, y, z], Math.sqrt(r2));
     this.growBySphere(sphere);
   }
   /**
@@ -13706,39 +14035,7 @@ let Sphere$1 = (_c = class {
       radius: this.radius
     };
   }
-}, _c3 = new WeakMap(), _r = new WeakMap(), _c);
-const IDENTITY_MATRIX = [
-  1,
-  0,
-  0,
-  0,
-  0,
-  1,
-  0,
-  0,
-  0,
-  0,
-  1,
-  0,
-  0,
-  0,
-  0,
-  1
-];
-const DEG_TO_RAD = Math.PI / 180;
-const MIN_NEAR_DISTANCE = 1e-3;
-const MAX_FAR_DISTANCE = 1e6;
-const MAX_FAR_OVER_NEAR_RATIO = 1e4;
-const DEFAULT_NEAR_DISTANCE = 0.1;
-const DEFAULT_FAR_DISTANCE = 1e4;
-const TRANSPARENT_BIN = 1e3;
-const DEFAULT_AMBIENT = [0.2, 0.2, 0.2, 1];
-const DEFAULT_DIFFUSE = [0.8, 0.8, 0.8, 1];
-const DEFAULT_SPECULAR = [0, 0, 0, 1];
-const DEFAULT_EMISSION = [0, 0, 0, 1];
-const DEFAULT_SHININESS = 0;
-const MAX_SHININESS = 128;
-const DEFAULT_AMBIENT_LIGHT = [0.1, 0.1, 0.1, 1];
+}, _c3 = new WeakMap(), _r = new WeakMap(), _d);
 const LEFT = 0;
 const RIGHT = 1;
 const BOTTOM = 2;
@@ -13836,490 +14133,6 @@ class ViewFrustum extends Frustum {
   get far() {
     return this.getPlane(FAR);
   }
-}
-let Color$1 = (_d = class {
-  /**
-   * Make a random color.
-   * @param {number} low - The lower bound for the color components.
-   * @param {number} high - The upper bound for the color components.
-   * @returns {IVector4} A random color.
-   */
-  static makeRandomColor(low = 0.2, high = 0.8) {
-    const delta = high - low;
-    return [
-      low + delta * Math.random(),
-      low + delta * Math.random(),
-      low + delta * Math.random(),
-      1
-    ];
-  }
-  /**
-   * Get a random color.
-   * @returns {IVector4} A random color.
-   */
-  static get random() {
-    return this.makeRandomColor();
-  }
-  /**
-   * Return the pre-multiplied color.
-   * @param {IVector4} color - The color to pre-multiply.
-   * @returns {IVector4} The pre-multiplied color.
-   */
-  static preMultiply(color2) {
-    const a = color2[3];
-    return [
-      color2[0] * a,
-      color2[1] * a,
-      color2[2] * a,
-      a
-    ];
-  }
-  /**
-   * Return the color as a CSS string.
-   * @param {IVector4} color - The color to convert.
-   * @returns {string} The color as a CSS string.
-   */
-  static toCSS(color2) {
-    const r2 = Math.round(clampNumber(color2[0], 0, 1) * 255);
-    const g = Math.round(clampNumber(color2[1], 0, 1) * 255);
-    const b = Math.round(clampNumber(color2[2], 0, 1) * 255);
-    const a = clampNumber(color2[3], 0, 1);
-    return `rgba(${r2}, ${g}, ${b}, ${a})`;
-  }
-  /**
-   * Return the color as a hex string.
-   * @param {IVector4} color - The color to convert.
-   * @returns {string} The color as a hex string.
-   */
-  static toHex(color2) {
-    const r2 = Math.round(clampNumber(color2[0], 0, 1) * 255);
-    const g = Math.round(clampNumber(color2[1], 0, 1) * 255);
-    const b = Math.round(clampNumber(color2[2], 0, 1) * 255);
-    const a = Math.round(clampNumber(color2[3], 0, 1) * 255);
-    return `#${r2.toString(16).padStart(2, "0")}${g.toString(16).padStart(2, "0")}${b.toString(16).padStart(2, "0")}${a.toString(16).padStart(2, "0")}`;
-  }
-  /**
-   * Convert a hex string to a color.
-   * @param {string} hex - The hex string to convert.
-   * @returns {Readonly<IVector4>} The color as an IVector4.
-   */
-  static fromHex(hex) {
-    if (hex.startsWith("#")) {
-      hex = hex.slice(1);
-    } else if (hex.startsWith("0x")) {
-      hex = hex.slice(2);
-    }
-    if (!/^[0-9a-fA-F]+$/.test(hex)) {
-      throw new Error(`Invalid hex color: ${hex}`);
-    }
-    switch (hex.length) {
-      case 3: {
-        const r2 = parseInt(hex[0] + hex[0], 16) / 255;
-        const g = parseInt(hex[1] + hex[1], 16) / 255;
-        const b = parseInt(hex[2] + hex[2], 16) / 255;
-        return [r2, g, b, 1];
-      }
-      case 4: {
-        const r2 = parseInt(hex[0] + hex[0], 16) / 255;
-        const g = parseInt(hex[1] + hex[1], 16) / 255;
-        const b = parseInt(hex[2] + hex[2], 16) / 255;
-        const a = parseInt(hex[3] + hex[3], 16) / 255;
-        return [r2, g, b, a];
-      }
-      case 6: {
-        const r2 = parseInt(hex.slice(0, 2), 16) / 255;
-        const g = parseInt(hex.slice(2, 4), 16) / 255;
-        const b = parseInt(hex.slice(4, 6), 16) / 255;
-        return [r2, g, b, 1];
-      }
-      case 8: {
-        const r2 = parseInt(hex.slice(0, 2), 16) / 255;
-        const g = parseInt(hex.slice(2, 4), 16) / 255;
-        const b = parseInt(hex.slice(4, 6), 16) / 255;
-        const a = parseInt(hex.slice(6, 8), 16) / 255;
-        return [r2, g, b, a];
-      }
-      default: {
-        throw new Error(`Invalid hex color: ${hex}`);
-      }
-    }
-  }
-  /**
-   * Convert a color from RGBA to HSLA.
-   * @param {IVector4} color - The RGBA color to convert.
-   * @returns {IVector4} The color in HSLA format.
-   */
-  static rgba_to_hsla(color2) {
-    const r2 = color2[0];
-    const g = color2[1];
-    const b = color2[2];
-    const a = color2[3];
-    const max = Math.max(r2, g, b);
-    const min = Math.min(r2, g, b);
-    const delta = max - min;
-    let h = 0;
-    let s = 0;
-    const l = (max + min) / 2;
-    if (delta !== 0) {
-      s = delta / (1 - Math.abs(2 * l - 1));
-      switch (max) {
-        case r2:
-          h = (g - b) / delta % 6;
-          break;
-        case g:
-          h = (b - r2) / delta + 2;
-          break;
-        case b:
-          h = (r2 - g) / delta + 4;
-          break;
-      }
-      h *= 60;
-      if (h < 0) {
-        h += 360;
-      }
-    }
-    return [h, s, l, a];
-  }
-  /**
-   * Convert a color from HSLA to RGBA.
-   * @param {IVector4} color - The HSLA color to convert.
-   * @returns {IVector4} The color in RGBA format.
-   */
-  static hsla_to_rgba(color2) {
-    const h = color2[0];
-    const s = color2[1];
-    const l = color2[2];
-    const a = color2[3];
-    const c = (1 - Math.abs(2 * l - 1)) * s;
-    const x = c * (1 - Math.abs(h / 60 % 2 - 1));
-    const m = l - c / 2;
-    let r2 = 0;
-    let g = 0;
-    let b = 0;
-    if (h < 60) {
-      r2 = c;
-      g = x;
-      b = 0;
-    } else if (h < 120) {
-      r2 = x;
-      g = c;
-      b = 0;
-    } else if (h < 180) {
-      r2 = 0;
-      g = c;
-      b = x;
-    } else if (h < 240) {
-      r2 = 0;
-      g = x;
-      b = c;
-    } else if (h < 300) {
-      r2 = x;
-      g = 0;
-      b = c;
-    } else {
-      r2 = c;
-      g = 0;
-      b = x;
-    }
-    return [r2 + m, g + m, b + m, a];
-  }
-  /**
-   * Return the color black.
-   * @returns {IVector4} The color black.
-   */
-  static get black() {
-    return __privateGet(this, _black);
-  }
-  /**
-   * Return the color blue.
-   * @returns {IVector4} The color blue.
-   */
-  static get blue() {
-    return __privateGet(this, _blue);
-  }
-  /**
-   * Return the color gray.
-   * @returns {IVector4} The color gray.
-   */
-  static get gray() {
-    return __privateGet(this, _gray);
-  }
-  /**
-   * Return the color green.
-   * @returns {IVector4} The color green.
-   */
-  static get green() {
-    return __privateGet(this, _green);
-  }
-  /**
-   * Return the color magenta.
-   * @returns {IVector4} The color magenta.
-   */
-  static get magenta() {
-    return __privateGet(this, _magenta);
-  }
-  /**
-   * Return the color orange.
-   * @returns {IVector4} The color orange.
-   */
-  static get orange() {
-    return __privateGet(this, _orange);
-  }
-  /**
-   * Return the color red.
-   * @returns {IVector4} The color red.
-   */
-  static get red() {
-    return __privateGet(this, _red);
-  }
-  /**
-   * Return the color transparent.
-   * @returns {IVector4} The color transparent.
-   */
-  static get transparent() {
-    return __privateGet(this, _transparent);
-  }
-  /**
-   * Return the color white.
-   * @returns {IVector4} The color white.
-   */
-  static get white() {
-    return __privateGet(this, _white);
-  }
-  /**
-   * Return the color yellow.
-   * @returns {IVector4} The color yellow.
-   */
-  static get yellow() {
-    return __privateGet(this, _yellow);
-  }
-}, _black = new WeakMap(), _blue = new WeakMap(), _gray = new WeakMap(), _green = new WeakMap(), _magenta = new WeakMap(), _orange = new WeakMap(), _red = new WeakMap(), _transparent = new WeakMap(), _white = new WeakMap(), _yellow = new WeakMap(), __privateAdd(_d, _black, [0, 0, 0, 1]), __privateAdd(_d, _blue, [0, 0, 1, 1]), __privateAdd(_d, _gray, [0.5, 0.5, 0.5, 1]), __privateAdd(_d, _green, [0, 1, 0, 1]), __privateAdd(_d, _magenta, [1, 0, 1, 1]), __privateAdd(_d, _orange, [1, 0.5, 0, 1]), __privateAdd(_d, _red, [1, 0, 0, 1]), __privateAdd(_d, _transparent, [0, 0, 0, 0]), __privateAdd(_d, _white, [1, 1, 1, 1]), __privateAdd(_d, _yellow, [1, 1, 0, 1]), _d);
-function hasBits(n, bits) {
-  return (n & bits) === bits;
-}
-function addBits(n, bits) {
-  return n | bits;
-}
-function removeBits(n, bits) {
-  return n & bits ? n ^ bits : n;
-}
-function setBits(n, bits, state) {
-  return state ? addBits(n, bits) : removeBits(n, bits);
-}
-const NUM_BYTES = 16;
-const MAX_READ_BUFFERS = 4;
-class GpuTimer {
-  /**
-   * Construct the class.
-   * @param {GPUDevice} device - The device to use.
-   * @class
-   */
-  constructor(device) {
-    __privateAdd(this, _device3);
-    __privateAdd(this, _querySet, null);
-    __privateAdd(this, _resolveBuffer, null);
-    __privateAdd(this, _freeBuffers, []);
-    __privateAdd(this, _numBuffers, 0);
-    __privateAdd(this, _current, null);
-    __privateAdd(this, _destroyed, false);
-    __privateSet(this, _device3, device);
-  }
-  /**
-   * Get how the time is measured with this device.
-   * @returns {IGpuTimeMethod} How the time is measured.
-   */
-  get method() {
-    return __privateGet(this, _device3).features.has("timestamp-query") ? "timestamps" : "submitted";
-  }
-  /**
-   * Get what to give beginRenderPass() so that the GPU writes the times.
-   * @returns {GPURenderPassTimestampWrites | undefined} The timestamp writes,
-   * or undefined if this frame is not timed with timestamps.
-   */
-  timestampWrites() {
-    __privateSet(this, _current, null);
-    if ("timestamps" !== this.method) {
-      return void 0;
-    }
-    const buffer = this.getFreeBuffer();
-    if (!buffer) {
-      return void 0;
-    }
-    __privateSet(this, _current, buffer);
-    if (!__privateGet(this, _querySet)) {
-      __privateSet(this, _querySet, __privateGet(this, _device3).createQuerySet({
-        label: "Query set for GPU timer",
-        type: "timestamp",
-        count: 2
-      }));
-    }
-    return {
-      querySet: __privateGet(this, _querySet),
-      beginningOfPassWriteIndex: 0,
-      endOfPassWriteIndex: 1
-    };
-  }
-  /**
-   * Add the commands that copy the times to where we can read them.
-   * Call this after ending the render pass.
-   * @param {GPUCommandEncoder} encoder - The command encoder.
-   */
-  afterPass(encoder) {
-    const buffer = __privateGet(this, _current);
-    const querySet = __privateGet(this, _querySet);
-    if (!buffer || !querySet) {
-      return;
-    }
-    if (!__privateGet(this, _resolveBuffer)) {
-      __privateSet(this, _resolveBuffer, __privateGet(this, _device3).createBuffer({
-        label: "Resolve buffer for GPU timer",
-        size: NUM_BYTES,
-        usage: GPUBufferUsage.QUERY_RESOLVE | GPUBufferUsage.COPY_SRC
-      }));
-    }
-    encoder.resolveQuerySet(querySet, 0, 2, __privateGet(this, _resolveBuffer), 0);
-    encoder.copyBufferToBuffer(__privateGet(this, _resolveBuffer), 0, buffer, 0, NUM_BYTES);
-  }
-  /**
-   * Get the time when it's ready. Call this after submitting the commands.
-   * @param {IGpuTimeCallback} callback - Called with the time.
-   */
-  afterSubmit(callback) {
-    if ("submitted" === this.method) {
-      const start = performance.now();
-      __privateGet(this, _device3).queue.onSubmittedWorkDone().then(() => {
-        if (false === __privateGet(this, _destroyed)) {
-          callback(performance.now() - start, "submitted");
-        }
-      }).catch(() => {
-      });
-      return;
-    }
-    const buffer = __privateGet(this, _current);
-    __privateSet(this, _current, null);
-    if (!buffer) {
-      return;
-    }
-    buffer.mapAsync(GPUMapMode.READ).then(() => {
-      if (true === __privateGet(this, _destroyed)) {
-        return;
-      }
-      const [begin, end] = new BigUint64Array(buffer.getMappedRange());
-      buffer.unmap();
-      __privateGet(this, _freeBuffers).push(buffer);
-      if (begin > BigInt(0) && end >= begin) {
-        callback(Number(end - begin) / 1e6, "timestamps");
-      }
-    }).catch(() => {
-    });
-  }
-  /**
-   * Get a buffer to read the times into, making it if we have to.
-   * @returns {GPUBuffer | null} The buffer, or null if they are all in use.
-   */
-  getFreeBuffer() {
-    const buffer = __privateGet(this, _freeBuffers).pop();
-    if (buffer) {
-      return buffer;
-    }
-    if (__privateGet(this, _numBuffers) >= MAX_READ_BUFFERS) {
-      return null;
-    }
-    ++__privateWrapper(this, _numBuffers)._;
-    return __privateGet(this, _device3).createBuffer({
-      label: `Read buffer ${__privateGet(this, _numBuffers)} for GPU timer`,
-      size: NUM_BYTES,
-      usage: GPUBufferUsage.MAP_READ | GPUBufferUsage.COPY_DST
-    });
-  }
-  /**
-   * Destroy the GPU objects. Times that arrive after this are ignored.
-   */
-  destroy() {
-    var _a2, _b2;
-    __privateSet(this, _destroyed, true);
-    (_a2 = __privateGet(this, _querySet)) == null ? void 0 : _a2.destroy();
-    (_b2 = __privateGet(this, _resolveBuffer)) == null ? void 0 : _b2.destroy();
-    for (const buffer of __privateGet(this, _freeBuffers)) {
-      buffer.destroy();
-    }
-    __privateSet(this, _querySet, null);
-    __privateSet(this, _resolveBuffer, null);
-    __privateSet(this, _freeBuffers, []);
-    __privateSet(this, _current, null);
-  }
-}
-_device3 = new WeakMap();
-_querySet = new WeakMap();
-_resolveBuffer = new WeakMap();
-_freeBuffers = new WeakMap();
-_numBuffers = new WeakMap();
-_current = new WeakMap();
-_destroyed = new WeakMap();
-var LogLevel = /* @__PURE__ */ ((LogLevel2) => {
-  LogLevel2[LogLevel2["FATAL"] = 0] = "FATAL";
-  LogLevel2[LogLevel2["ERROR"] = 1] = "ERROR";
-  LogLevel2[LogLevel2["WARN"] = 2] = "WARN";
-  LogLevel2[LogLevel2["INFO"] = 3] = "INFO";
-  LogLevel2[LogLevel2["DEBUG"] = 4] = "DEBUG";
-  LogLevel2[LogLevel2["TRACE"] = 5] = "TRACE";
-  return LogLevel2;
-})(LogLevel || {});
-const BUILD_TIME_LOG_LEVEL = (() => {
-  const level = parseInt(String(BUILD_ENVIRONMENT.VITE_LOG_LEVEL));
-  return Number.isNaN(level) ? 3 : level;
-})();
-function unProject(input) {
-  const { viewMatrix, projMatrix, viewport } = input;
-  let { screenPoint } = input;
-  if (screenPoint.length < 2 || screenPoint.length > 3) {
-    return null;
-  }
-  if (2 === screenPoint.length) {
-    screenPoint = [screenPoint[0], screenPoint[1], 0];
-  }
-  const a = [
-    (screenPoint[0] - viewport.x) * 2 / viewport.width - 1,
-    (screenPoint[1] - viewport.y) * 2 / viewport.height - 1,
-    screenPoint[2],
-    1
-  ];
-  const m = [...IDENTITY_MATRIX];
-  multiply$1(m, m, projMatrix);
-  multiply$1(m, m, viewMatrix);
-  let { invViewMatrix } = input;
-  if (!invViewMatrix) {
-    const im = [...IDENTITY_MATRIX];
-    if (!invert(im, m)) {
-      return null;
-    }
-    invViewMatrix = im;
-  }
-  const b = [0, 0, 0, 0];
-  transformMat4(b, a, invViewMatrix);
-  if (0 == b[3]) {
-    return null;
-  }
-  const ib3 = 1 / b[3];
-  return [
-    b[0] * ib3,
-    b[1] * ib3,
-    b[2] * ib3
-  ];
-}
-function makeLine(input) {
-  const { screenPoint, viewMatrix, projMatrix, viewport } = input;
-  const x = screenPoint[0];
-  const y = viewport.height - screenPoint[1];
-  const near = unProject({ screenPoint: [x, y, 0], viewMatrix, projMatrix, viewport });
-  if (!near) {
-    return null;
-  }
-  const far = unProject({ screenPoint: [x, y, 1], viewMatrix, projMatrix, viewport });
-  if (!far) {
-    return null;
-  }
-  return new Line(near, far);
 }
 class StateGroup extends Base$1 {
   /**
@@ -14551,22 +14364,268 @@ class Pipeline extends Base$1 {
 _shader = new WeakMap();
 _options2 = new WeakMap();
 _projMatrixMap = new WeakMap();
+const MIN_NEAR_DISTANCE = 1e-3;
+const MAX_FAR_DISTANCE = 1e6;
+const MAX_FAR_OVER_NEAR_RATIO = 1e4;
+const DEFAULT_NEAR_DISTANCE = 0.1;
+const DEFAULT_FAR_DISTANCE = 1e4;
+const TRANSPARENT_BIN = 1e3;
+const DEFAULT_AMBIENT = [0.2, 0.2, 0.2, 1];
+const DEFAULT_DIFFUSE = [0.8, 0.8, 0.8, 1];
+const DEFAULT_SPECULAR = [0, 0, 0, 1];
+const DEFAULT_EMISSION = [0, 0, 0, 1];
+const DEFAULT_SHININESS = 0;
+const MAX_SHININESS = 128;
+const DEFAULT_AMBIENT_LIGHT = [0.1, 0.1, 0.1, 1];
+const NUM_BYTES = 16;
+const MAX_READ_BUFFERS = 4;
+class GpuTimer {
+  /**
+   * Construct the class.
+   * @param {GPUDevice} device - The device to use.
+   * @class
+   */
+  constructor(device) {
+    __privateAdd(this, _device3);
+    __privateAdd(this, _querySet, null);
+    __privateAdd(this, _resolveBuffer, null);
+    __privateAdd(this, _freeBuffers, []);
+    __privateAdd(this, _numBuffers, 0);
+    __privateAdd(this, _current, null);
+    __privateAdd(this, _destroyed, false);
+    __privateSet(this, _device3, device);
+  }
+  /**
+   * Get how the time is measured with this device.
+   * @returns {IGpuTimeMethod} How the time is measured.
+   */
+  get method() {
+    return __privateGet(this, _device3).features.has("timestamp-query") ? "timestamps" : "submitted";
+  }
+  /**
+   * Get what to give beginRenderPass() so that the GPU writes the times.
+   * @returns {GPURenderPassTimestampWrites | undefined} The timestamp writes,
+   * or undefined if this frame is not timed with timestamps.
+   */
+  timestampWrites() {
+    __privateSet(this, _current, null);
+    if ("timestamps" !== this.method) {
+      return void 0;
+    }
+    const buffer = this.getFreeBuffer();
+    if (!buffer) {
+      return void 0;
+    }
+    __privateSet(this, _current, buffer);
+    if (!__privateGet(this, _querySet)) {
+      __privateSet(this, _querySet, __privateGet(this, _device3).createQuerySet({
+        label: "Query set for GPU timer",
+        type: "timestamp",
+        count: 2
+      }));
+    }
+    return {
+      querySet: __privateGet(this, _querySet),
+      beginningOfPassWriteIndex: 0,
+      endOfPassWriteIndex: 1
+    };
+  }
+  /**
+   * Add the commands that copy the times to where we can read them.
+   * Call this after ending the render pass.
+   * @param {GPUCommandEncoder} encoder - The command encoder.
+   */
+  afterPass(encoder) {
+    const buffer = __privateGet(this, _current);
+    const querySet = __privateGet(this, _querySet);
+    if (!buffer || !querySet) {
+      return;
+    }
+    if (!__privateGet(this, _resolveBuffer)) {
+      __privateSet(this, _resolveBuffer, __privateGet(this, _device3).createBuffer({
+        label: "Resolve buffer for GPU timer",
+        size: NUM_BYTES,
+        usage: GPUBufferUsage.QUERY_RESOLVE | GPUBufferUsage.COPY_SRC
+      }));
+    }
+    encoder.resolveQuerySet(querySet, 0, 2, __privateGet(this, _resolveBuffer), 0);
+    encoder.copyBufferToBuffer(__privateGet(this, _resolveBuffer), 0, buffer, 0, NUM_BYTES);
+  }
+  /**
+   * Get the time when it's ready. Call this after submitting the commands.
+   * @param {IGpuTimeCallback} callback - Called with the time.
+   */
+  afterSubmit(callback) {
+    if ("submitted" === this.method) {
+      const start = performance.now();
+      __privateGet(this, _device3).queue.onSubmittedWorkDone().then(() => {
+        if (false === __privateGet(this, _destroyed)) {
+          callback(performance.now() - start, "submitted");
+        }
+      }).catch(() => {
+      });
+      return;
+    }
+    const buffer = __privateGet(this, _current);
+    __privateSet(this, _current, null);
+    if (!buffer) {
+      return;
+    }
+    buffer.mapAsync(GPUMapMode.READ).then(() => {
+      if (true === __privateGet(this, _destroyed)) {
+        return;
+      }
+      const [begin, end] = new BigUint64Array(buffer.getMappedRange());
+      buffer.unmap();
+      __privateGet(this, _freeBuffers).push(buffer);
+      if (begin > BigInt(0) && end >= begin) {
+        callback(Number(end - begin) / 1e6, "timestamps");
+      }
+    }).catch(() => {
+    });
+  }
+  /**
+   * Get a buffer to read the times into, making it if we have to.
+   * @returns {GPUBuffer | null} The buffer, or null if they are all in use.
+   */
+  getFreeBuffer() {
+    const buffer = __privateGet(this, _freeBuffers).pop();
+    if (buffer) {
+      return buffer;
+    }
+    if (__privateGet(this, _numBuffers) >= MAX_READ_BUFFERS) {
+      return null;
+    }
+    ++__privateWrapper(this, _numBuffers)._;
+    return __privateGet(this, _device3).createBuffer({
+      label: `Read buffer ${__privateGet(this, _numBuffers)} for GPU timer`,
+      size: NUM_BYTES,
+      usage: GPUBufferUsage.MAP_READ | GPUBufferUsage.COPY_DST
+    });
+  }
+  /**
+   * Destroy the GPU objects. Times that arrive after this are ignored.
+   */
+  destroy() {
+    var _a2, _b2;
+    __privateSet(this, _destroyed, true);
+    (_a2 = __privateGet(this, _querySet)) == null ? void 0 : _a2.destroy();
+    (_b2 = __privateGet(this, _resolveBuffer)) == null ? void 0 : _b2.destroy();
+    for (const buffer of __privateGet(this, _freeBuffers)) {
+      buffer.destroy();
+    }
+    __privateSet(this, _querySet, null);
+    __privateSet(this, _resolveBuffer, null);
+    __privateSet(this, _freeBuffers, []);
+    __privateSet(this, _current, null);
+  }
+}
+_device3 = new WeakMap();
+_querySet = new WeakMap();
+_resolveBuffer = new WeakMap();
+_freeBuffers = new WeakMap();
+_numBuffers = new WeakMap();
+_current = new WeakMap();
+_destroyed = new WeakMap();
+var LogLevel = /* @__PURE__ */ ((LogLevel2) => {
+  LogLevel2[LogLevel2["FATAL"] = 0] = "FATAL";
+  LogLevel2[LogLevel2["ERROR"] = 1] = "ERROR";
+  LogLevel2[LogLevel2["WARN"] = 2] = "WARN";
+  LogLevel2[LogLevel2["INFO"] = 3] = "INFO";
+  LogLevel2[LogLevel2["DEBUG"] = 4] = "DEBUG";
+  LogLevel2[LogLevel2["TRACE"] = 5] = "TRACE";
+  return LogLevel2;
+})(LogLevel || {});
+const BUILD_TIME_LOG_LEVEL = (() => {
+  const level = parseInt(String(BUILD_ENVIRONMENT.VITE_LOG_LEVEL));
+  return Number.isNaN(level) ? 3 : level;
+})();
+const makeSingleton = (create2) => {
+  let instance = null;
+  return {
+    get: () => {
+      instance ?? (instance = create2());
+      return instance;
+    },
+    destroy: () => {
+      instance == null ? void 0 : instance.destroy();
+      instance = null;
+    }
+  };
+};
+function unProject(input) {
+  const { viewMatrix, projMatrix, viewport } = input;
+  let { screenPoint } = input;
+  if (screenPoint.length < 2 || screenPoint.length > 3) {
+    return null;
+  }
+  if (2 === screenPoint.length) {
+    screenPoint = [screenPoint[0], screenPoint[1], 0];
+  }
+  const a = [
+    (screenPoint[0] - viewport.x) * 2 / viewport.width - 1,
+    (screenPoint[1] - viewport.y) * 2 / viewport.height - 1,
+    screenPoint[2],
+    1
+  ];
+  const m = [...IDENTITY_MATRIX];
+  multiply$1(m, m, projMatrix);
+  multiply$1(m, m, viewMatrix);
+  let { invViewMatrix } = input;
+  if (!invViewMatrix) {
+    const im = [...IDENTITY_MATRIX];
+    if (!invert(im, m)) {
+      return null;
+    }
+    invViewMatrix = im;
+  }
+  const b = [0, 0, 0, 0];
+  transformMat4(b, a, invViewMatrix);
+  if (0 == b[3]) {
+    return null;
+  }
+  const ib3 = 1 / b[3];
+  return [
+    b[0] * ib3,
+    b[1] * ib3,
+    b[2] * ib3
+  ];
+}
+function makeLine(input) {
+  const { screenPoint, viewMatrix, projMatrix, viewport } = input;
+  const x = screenPoint[0];
+  const y = viewport.height - screenPoint[1];
+  const near = unProject({ screenPoint: [x, y, 0], viewMatrix, projMatrix, viewport });
+  if (!near) {
+    return null;
+  }
+  const far = unProject({ screenPoint: [x, y, 1], viewMatrix, projMatrix, viewport });
+  if (!far) {
+    return null;
+  }
+  return new Line(near, far);
+}
 const makePipelineKey = (options) => {
   const key = `${options.topology} ${options.cullMode} ${options.depthWrite ? "depth-write" : "no-depth-write"}`;
-  return true === options.vertexColors ? `${key} vertex-colors` : key;
+  const colors = true === options.vertexColors ? " vertex-colors" : "";
+  const texCoords = true === options.texCoords ? " tex-coords" : "";
+  return `${key}${colors}${texCoords}`;
 };
 const VERTEX_ARRAY_FORMATS = {
   points: { shaderLocation: 0, format: "float32x3", arrayStride: 12 },
   // 3 floats * 4 bytes each.
   normals: { shaderLocation: 1, format: "float32x3", arrayStride: 12 },
   // 3 floats * 4 bytes each.
-  colors: { shaderLocation: 2, format: "float32x4", arrayStride: 16 }
+  colors: { shaderLocation: 2, format: "float32x4", arrayStride: 16 },
   // 4 floats * 4 bytes each.
+  texCoords: { shaderLocation: 3, format: "float32x2", arrayStride: 8 }
+  // 2 floats * 4 bytes each.
 };
-const makeVertexBufferLayouts = (names) => {
+const makeVertexBufferLayouts = (names, options) => {
   return names.map((name) => {
     const { shaderLocation, format, arrayStride } = VERTEX_ARRAY_FORMATS[name];
-    return { attributes: [{ shaderLocation, offset: 0, format }], arrayStride, stepMode: "vertex" };
+    const stepMode = "texCoords" === name && true !== (options == null ? void 0 : options.texCoords) ? "instance" : "vertex";
+    return { attributes: [{ shaderLocation, offset: 0, format }], arrayStride, stepMode };
   });
 };
 class ShaderBase extends Base$1 {
@@ -14814,6 +14873,383 @@ _count = new WeakMap();
 _stride = new WeakMap();
 _device5 = new WeakMap();
 let ObjectMatrices = _ObjectMatrices;
+const code$5 = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2026, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that makes one mipmap level from the one before it. One\n//	triangle covers the whole level, and each pixel samples the level before\n//	it at its center, where a linear sampler averages the four pixels it\n//	covers. With an sRGB texture, the GPU turns the pixels into linear values\n//	before averaging them, and back into sRGB after.\n//\n///////////////////////////////////////////////////////////////////////////////\n\n@group ( 0 ) @binding ( 0 ) var source : texture_2d<f32>;\n@group ( 0 ) @binding ( 1 ) var linearSampler : sampler;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) texCoord : vec2f,\n};\n\n// The three corners of a triangle that covers the whole level.\n@vertex fn vs ( @builtin ( vertex_index ) index: u32 ) -> VertexOut\n{\n	let corners = array ( vec2f ( -1.0, -1.0 ), vec2f ( 3.0, -1.0 ), vec2f ( -1.0, 3.0 ) );\n	let corner = corners[index];\n	var answer : VertexOut;\n	answer.position = vec4f ( corner, 0.0, 1.0 );\n\n	// The top of the texture is v = 0, and the top of the level is y = 1.\n	answer.texCoord = vec2f ( ( ( corner.x + 1.0 ) * 0.5 ), ( ( 1.0 - corner.y ) * 0.5 ) );\n	return answer;\n}\n\n@fragment fn fs ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	return textureSample ( source, linearSampler, fragData.texCoord );\n}\n";
+let module$1 = null;
+let sampler = null;
+const pipelines = /* @__PURE__ */ new Map();
+let madeWithDevice = 0;
+const getPipeline = (device, format) => {
+  const { id } = Device.instance;
+  if (madeWithDevice !== id) {
+    module$1 = null;
+    sampler = null;
+    pipelines.clear();
+    madeWithDevice = id;
+  }
+  module$1 ?? (module$1 = device.createShaderModule({ label: "Mipmaps", code: code$5 }));
+  sampler ?? (sampler = device.createSampler({ label: "Mipmaps", magFilter: "linear", minFilter: "linear" }));
+  let pipeline = pipelines.get(format);
+  if (!pipeline) {
+    pipeline = device.createRenderPipeline({
+      label: `Mipmaps in ${format}`,
+      layout: "auto",
+      vertex: { module: module$1, entryPoint: "vs" },
+      fragment: { module: module$1, entryPoint: "fs", targets: [{ format }] },
+      primitive: { topology: "triangle-list" }
+    });
+    pipelines.set(format, pipeline);
+  }
+  return pipeline;
+};
+const generateMipmaps = (texture) => {
+  const { device } = Device.instance;
+  const pipeline = getPipeline(device, texture.format);
+  const encoder = device.createCommandEncoder({ label: "Mipmaps" });
+  for (let level = 1; level < texture.mipLevelCount; ++level) {
+    const bindGroup = device.createBindGroup({
+      layout: pipeline.getBindGroupLayout(0),
+      entries: [
+        { binding: 0, resource: texture.createView({ baseMipLevel: level - 1, mipLevelCount: 1 }) },
+        { binding: 1, resource: sampler }
+      ]
+    });
+    const pass = encoder.beginRenderPass({
+      label: `Mipmap level ${level}`,
+      colorAttachments: [{
+        view: texture.createView({ baseMipLevel: level, mipLevelCount: 1 }),
+        loadOp: "clear",
+        storeOp: "store"
+      }]
+    });
+    pass.setPipeline(pipeline);
+    pass.setBindGroup(0, bindGroup);
+    pass.draw(3);
+    pass.end();
+  }
+  device.queue.submit([encoder.finish()]);
+};
+const samplers = /* @__PURE__ */ new Map();
+let samplersDevice = 0;
+const getSampler = (settings) => {
+  const { id, device } = Device.instance;
+  if (samplersDevice !== id) {
+    samplers.clear();
+    samplersDevice = id;
+  }
+  const { wrapU, wrapV, magFilter, minFilter, mipmapFilter } = settings;
+  const key = `${wrapU} ${wrapV} ${magFilter} ${minFilter} ${mipmapFilter}`;
+  let sampler2 = samplers.get(key);
+  if (!sampler2) {
+    sampler2 = device.createSampler({
+      label: `Sampler ${key}`,
+      addressModeU: wrapU,
+      addressModeV: wrapV,
+      magFilter,
+      minFilter,
+      mipmapFilter
+    });
+    samplers.set(key, sampler2);
+  }
+  return sampler2;
+};
+const isRawImage = (image) => {
+  return "data" in image;
+};
+const _Texture = class _Texture extends Base$1 {
+  // The id of the device the texture was made with.
+  /**
+   * Construct the class.
+   * @class
+   * @param {ITextureInput} input - The image, and how to sample it. The
+   * defaults are sRGB, mipmaps, repeat, and linear filtering, including
+   * between the mipmaps.
+   */
+  constructor(input) {
+    super();
+    __privateAdd(this, _image);
+    __privateAdd(this, _srgb, true);
+    __privateAdd(this, _mipmaps, true);
+    __privateAdd(this, _sampler, { wrapU: "repeat", wrapV: "repeat", magFilter: "linear", minFilter: "linear", mipmapFilter: "linear" });
+    __privateAdd(this, _texture, null);
+    __privateAdd(this, _view, null);
+    __privateAdd(this, _device6, 0);
+    _Texture.checkImage(input.image);
+    __privateSet(this, _image, input.image);
+    __privateSet(this, _srgb, input.srgb ?? true);
+    __privateSet(this, _mipmaps, input.mipmaps ?? true);
+    const { wrapU, wrapV, magFilter, minFilter, mipmapFilter } = input;
+    __privateSet(this, _sampler, {
+      wrapU: wrapU ?? "repeat",
+      wrapV: wrapV ?? "repeat",
+      magFilter: magFilter ?? "linear",
+      minFilter: minFilter ?? "linear",
+      mipmapFilter: mipmapFilter ?? "linear"
+    });
+  }
+  /**
+   * Return the class name.
+   * @returns {string} The class name.
+   */
+  getClassName() {
+    return "Textures.Texture";
+  }
+  /**
+   * Get the total size of all the GPU textures that exist, in bytes.
+   * @returns {number} The size in bytes.
+   */
+  static get totalBytes() {
+    return __privateGet(_Texture, _totalBytes);
+  }
+  /**
+   * Throw if the image can't be used.
+   * @param {ITextureImage} image - The image.
+   */
+  static checkImage(image) {
+    const { width: width2, height: height2 } = image;
+    if (!(width2 > 0 && height2 > 0 && Number.isInteger(width2) && Number.isInteger(height2))) {
+      throw new Error(`Texture image is ${width2} by ${height2} pixels`);
+    }
+    if (isRawImage(image) && image.data.length !== width2 * height2 * 4) {
+      throw new Error(`Texture image of ${width2} by ${height2} pixels has ${image.data.length} bytes instead of ${width2 * height2 * 4}`);
+    }
+  }
+  /**
+   * Get the image.
+   * @returns {ITextureImage} The image.
+   */
+  get image() {
+    return __privateGet(this, _image);
+  }
+  /**
+   * Set the image. The GPU texture is made again when it's next needed.
+   * Set it between frames, not during the draw stage.
+   * @param {ITextureImage} image - The image.
+   */
+  set image(image) {
+    _Texture.checkImage(image);
+    __privateSet(this, _image, image);
+    this.releaseGpuObjects();
+  }
+  /**
+   * Get the width of the image, in pixels.
+   * @returns {number} The width.
+   */
+  get width() {
+    return __privateGet(this, _image).width;
+  }
+  /**
+   * Get the height of the image, in pixels.
+   * @returns {number} The height.
+   */
+  get height() {
+    return __privateGet(this, _image).height;
+  }
+  /**
+   * See if this is a color texture, whose pixels are sRGB.
+   * @returns {boolean} True if the pixels are sRGB.
+   */
+  get srgb() {
+    return __privateGet(this, _srgb);
+  }
+  /**
+   * Set whether this is a color texture, whose pixels are sRGB, or data.
+   * @param {boolean} srgb - True if the pixels are sRGB.
+   */
+  set srgb(srgb) {
+    if (srgb !== __privateGet(this, _srgb)) {
+      __privateSet(this, _srgb, srgb);
+      this.releaseGpuObjects();
+    }
+  }
+  /**
+   * See if this texture has mipmaps.
+   * @returns {boolean} True if it has mipmaps.
+   */
+  get mipmaps() {
+    return __privateGet(this, _mipmaps);
+  }
+  /**
+   * Set whether this texture has mipmaps.
+   * @param {boolean} mipmaps - True if it has mipmaps.
+   */
+  set mipmaps(mipmaps) {
+    if (mipmaps !== __privateGet(this, _mipmaps)) {
+      __privateSet(this, _mipmaps, mipmaps);
+      this.releaseGpuObjects();
+    }
+  }
+  /**
+   * Get the number of levels of the GPU texture: one for the image, and
+   * with mipmaps, one more for each halving of its larger side down to one
+   * pixel.
+   * @returns {number} The number of levels.
+   */
+  get numLevels() {
+    const largest = Math.max(this.width, this.height);
+    return __privateGet(this, _mipmaps) ? Math.floor(Math.log2(largest)) + 1 : 1;
+  }
+  /**
+   * Get the format of the GPU texture.
+   * @returns {GPUTextureFormat} The format.
+   */
+  get format() {
+    return __privateGet(this, _srgb) ? "rgba8unorm-srgb" : "rgba8unorm";
+  }
+  /**
+   * Get how the texture is sampled.
+   * @returns {ISamplerSettings} The settings.
+   */
+  get samplerSettings() {
+    return __privateGet(this, _sampler);
+  }
+  /**
+   * Set how the texture is sampled. What's left out stays the same.
+   * @param {ISamplerSettings} settings - The settings to change.
+   */
+  set samplerSettings(settings) {
+    __privateSet(this, _sampler, { ...__privateGet(this, _sampler), ...settings });
+  }
+  /**
+   * Get the sampler. Samplers with the same settings are shared.
+   * @returns {GPUSampler} The sampler.
+   */
+  get sampler() {
+    return getSampler(__privateGet(this, _sampler));
+  }
+  /**
+   * Get the view of the GPU texture, making the texture if we have to.
+   * @returns {GPUTextureView} The view.
+   */
+  get view() {
+    this.makeTextureIfNeeded();
+    return __privateGet(this, _view);
+  }
+  /**
+   * Get the GPU texture, making it if we have to. It can be copied from,
+   * for example to read its pixels back.
+   * @returns {GPUTexture} The texture.
+   */
+  get gpuTexture() {
+    this.makeTextureIfNeeded();
+    return __privateGet(this, _texture);
+  }
+  /**
+   * Make the GPU texture if we don't have one for the current device.
+   */
+  makeTextureIfNeeded() {
+    if (__privateGet(this, _texture) && __privateGet(this, _device6) !== Device.instance.id) {
+      this.releaseGpuObjects();
+    }
+    if (!__privateGet(this, _texture) || !__privateGet(this, _view)) {
+      this.makeTexture();
+    }
+  }
+  /**
+   * Get the size of the GPU texture in bytes, with all its levels.
+   * @param {GPUTexture} texture - The texture.
+   * @returns {number} The size in bytes.
+   */
+  static getBytes(texture) {
+    let bytes = 0;
+    for (let level = 0; level < texture.mipLevelCount; ++level) {
+      bytes += Math.max(1, texture.width >> level) * Math.max(1, texture.height >> level) * 4;
+    }
+    return bytes;
+  }
+  /**
+   * Make the GPU texture and fill it with the image.
+   */
+  makeTexture() {
+    const { device } = Device.instance;
+    const image = __privateGet(this, _image);
+    const { width: width2, height: height2 } = image;
+    const max = device.limits.maxTextureDimension2D;
+    if (width2 > max || height2 > max) {
+      throw new Error(`Texture image of ${width2} by ${height2} pixels is larger than this GPU's limit of ${max}`);
+    }
+    const texture = device.createTexture({
+      label: `Texture ${this.id}`,
+      size: [width2, height2],
+      format: this.format,
+      mipLevelCount: this.numLevels,
+      usage: GPUTextureUsage.TEXTURE_BINDING | GPUTextureUsage.COPY_DST | GPUTextureUsage.COPY_SRC | GPUTextureUsage.RENDER_ATTACHMENT
+    });
+    if (isRawImage(image)) {
+      const { data } = image;
+      device.queue.writeTexture({ texture }, data.buffer, { offset: data.byteOffset, bytesPerRow: width2 * 4 }, [width2, height2]);
+    } else {
+      device.queue.copyExternalImageToTexture({ source: image }, { texture, premultipliedAlpha: false }, [width2, height2]);
+    }
+    if (texture.mipLevelCount > 1) {
+      generateMipmaps(texture);
+    }
+    __privateSet(this, _texture, texture);
+    __privateSet(this, _view, texture.createView({ label: `View of texture ${this.id}` }));
+    __privateSet(this, _device6, Device.instance.id);
+    __privateSet(_Texture, _totalBytes, __privateGet(_Texture, _totalBytes) + _Texture.getBytes(texture));
+  }
+  /**
+   * Destroy the GPU texture. A new one is made when needed.
+   */
+  releaseGpuObjects() {
+    const texture = __privateGet(this, _texture);
+    if (texture) {
+      __privateSet(_Texture, _totalBytes, __privateGet(_Texture, _totalBytes) - _Texture.getBytes(texture));
+      texture.destroy();
+      __privateSet(this, _texture, null);
+      __privateSet(this, _view, null);
+    }
+  }
+  /**
+   * Called when nothing uses this texture anymore. Destroy its GPU texture.
+   * The image is kept, so a new texture is made if it's used again.
+   */
+  onLastUnref() {
+    this.releaseGpuObjects();
+  }
+  /**
+   * Destroy this instance.
+   */
+  destroy() {
+    this.releaseGpuObjects();
+    super.destroy();
+  }
+};
+_totalBytes = new WeakMap();
+_image = new WeakMap();
+_srgb = new WeakMap();
+_mipmaps = new WeakMap();
+_sampler = new WeakMap();
+_texture = new WeakMap();
+_view = new WeakMap();
+_device6 = new WeakMap();
+// The total size of all the GPU textures that exist, in bytes.
+__privateAdd(_Texture, _totalBytes, 0);
+let Texture = _Texture;
+const white = makeSingleton(() => new Texture({
+  image: { width: 1, height: 1, data: new Uint8Array([255, 255, 255, 255]) },
+  magFilter: "nearest",
+  minFilter: "nearest",
+  mipmapFilter: "nearest",
+  mipmaps: false
+}));
+const getWhiteTexture = () => {
+  return white.get();
+};
+let zeroBuffer = null;
+let zeroBufferDevice = 0;
+const getZeroTexCoordsBuffer = () => {
+  const { id, device } = Device.instance;
+  if (!zeroBuffer || zeroBufferDevice !== id) {
+    zeroBuffer = device.createBuffer({
+      label: "Zero texture coordinates",
+      size: 8,
+      usage: GPUBufferUsage.VERTEX
+    });
+    zeroBufferDevice = id;
+  }
+  return zeroBuffer;
+};
 const _UniformPool = class _UniformPool {
   /**
    * Construct the class.
@@ -14822,11 +15258,14 @@ const _UniformPool = class _UniformPool {
    * @param {string} input.label - The label for the buffers and bind groups.
    * @param {GPUBindGroupLayout} input.layout - The layout for the bind groups.
    * @param {number} input.size - The size of each buffer in bytes.
+   * @param {boolean} [input.textured] - Whether bindings 1 and 2 are a
+   * texture and its sampler.
    */
-  constructor({ label, layout, size }) {
+  constructor({ label, layout, size, textured }) {
     __privateAdd(this, _label);
     __privateAdd(this, _layout);
     __privateAdd(this, _size);
+    __privateAdd(this, _textured);
     __privateAdd(this, _items, []);
     __privateAdd(this, _index, 0);
     __privateAdd(this, _frame, null);
@@ -14834,6 +15273,7 @@ const _UniformPool = class _UniformPool {
     __privateSet(this, _label, label);
     __privateSet(this, _layout, layout);
     __privateSet(this, _size, size);
+    __privateSet(this, _textured, true === textured);
   }
   /**
    * Get the number of frames. Buffers that none of this many recent frames
@@ -14867,15 +15307,17 @@ const _UniformPool = class _UniformPool {
    * @param {number} frame - The number of the frame being drawn.
    * @param {boolean} changed - Whether the values changed since the last call.
    * @param {ArrayBuffer} values - The uniform values.
+   * @param {IUniformPoolTexture} [texture] - The texture view and sampler,
+   * which a textured pool needs.
    * @returns {GPUBindGroup} The bind group.
    */
-  use(frame, changed, values2) {
+  use(frame, changed, values2, texture) {
     if (frame !== __privateGet(this, _frame)) {
       this.startFrame(frame);
     } else if (false === changed) {
-      return __privateGet(this, _items)[__privateGet(this, _index)].bindGroup;
+      return this.getBindGroup(__privateGet(this, _items)[__privateGet(this, _index)], texture);
     } else if (true === this.hasValues(__privateGet(this, _items)[__privateGet(this, _index)], values2)) {
-      return __privateGet(this, _items)[__privateGet(this, _index)].bindGroup;
+      return this.getBindGroup(__privateGet(this, _items)[__privateGet(this, _index)], texture);
     } else {
       ++__privateWrapper(this, _index)._;
     }
@@ -14884,7 +15326,41 @@ const _UniformPool = class _UniformPool {
       Device.instance.device.queue.writeBuffer(item.buffer, 0, values2);
       item.values = new Uint8Array(values2.slice(0));
     }
-    return item.bindGroup;
+    return this.getBindGroup(item, texture);
+  }
+  /**
+   * Get the item's bind group, with the texture if this pool is textured.
+   * @param {IUniformPoolItem} item - The item.
+   * @param {IUniformPoolTexture} [texture] - The texture view and sampler.
+   * @returns {GPUBindGroup} The bind group.
+   */
+  getBindGroup(item, texture) {
+    if (!__privateGet(this, _textured)) {
+      return item.bindGroup;
+    }
+    if (!texture) {
+      throw new Error(`Uniform pool ${__privateGet(this, _label)} needs a texture`);
+    }
+    const { view, sampler: sampler2 } = texture;
+    let bySampler = item.textured.get(view);
+    if (!bySampler) {
+      bySampler = /* @__PURE__ */ new WeakMap();
+      item.textured.set(view, bySampler);
+    }
+    let bindGroup = bySampler.get(sampler2);
+    if (!bindGroup) {
+      bindGroup = Device.instance.device.createBindGroup({
+        label: `Bind group for ${__privateGet(this, _label)} with a texture`,
+        layout: __privateGet(this, _layout),
+        entries: [
+          { binding: 0, resource: { buffer: item.buffer } },
+          { binding: 1, resource: view },
+          { binding: 2, resource: sampler2 }
+        ]
+      });
+      bySampler.set(sampler2, bindGroup);
+    }
+    return bindGroup;
   }
   /**
    * See if the buffer already has the values.
@@ -14952,7 +15428,7 @@ const _UniformPool = class _UniformPool {
         size: __privateGet(this, _size),
         usage: GPUBufferUsage.UNIFORM | GPUBufferUsage.COPY_DST
       });
-      const bindGroup = device.createBindGroup({
+      const bindGroup = __privateGet(this, _textured) ? null : device.createBindGroup({
         label: `Bind group for ${label}`,
         layout: __privateGet(this, _layout),
         entries: [{
@@ -14960,7 +15436,7 @@ const _UniformPool = class _UniformPool {
           resource: { buffer }
         }]
       });
-      __privateGet(this, _items).push({ buffer, bindGroup, values: null });
+      __privateGet(this, _items).push({ buffer, bindGroup, textured: /* @__PURE__ */ new WeakMap(), values: null });
     }
     return __privateGet(this, _items)[index];
   }
@@ -14969,6 +15445,7 @@ _purgeFrames = new WeakMap();
 _label = new WeakMap();
 _layout = new WeakMap();
 _size = new WeakMap();
+_textured = new WeakMap();
 _items = new WeakMap();
 _index = new WeakMap();
 _frame = new WeakMap();
@@ -14977,7 +15454,7 @@ _recent = new WeakMap();
 __privateAdd(_UniformPool, _purgeFrames, 120);
 let UniformPool = _UniformPool;
 const makeUniformGroup = () => {
-  return { pool: null, layout: null, changed: true };
+  return { pool: null, layout: null, changed: true, textured: false };
 };
 class WithMatrices extends ShaderBase {
   /**
@@ -14989,7 +15466,8 @@ class WithMatrices extends ShaderBase {
     super(input);
     __privateAdd(this, _projMatrix, [...IDENTITY_MATRIX]);
     __privateAdd(this, _camera, makeUniformGroup());
-    __privateAdd(this, _material, makeUniformGroup());
+    __privateAdd(this, _material, { ...makeUniformGroup(), textured: true });
+    __privateAdd(this, _diffuseTexture, null);
     __privateAdd(this, _pipelineLayout, null);
   }
   /**
@@ -15007,7 +15485,7 @@ class WithMatrices extends ShaderBase {
     (_a2 = __privateGet(this, _camera).pool) == null ? void 0 : _a2.destroy();
     (_b2 = __privateGet(this, _material).pool) == null ? void 0 : _b2.destroy();
     __privateSet(this, _camera, makeUniformGroup());
-    __privateSet(this, _material, makeUniformGroup());
+    __privateSet(this, _material, { ...makeUniformGroup(), textured: true });
     __privateSet(this, _pipelineLayout, null);
     super.releaseGpuObjects();
   }
@@ -15092,7 +15570,7 @@ class WithMatrices extends ShaderBase {
    * @returns {GPURenderPipeline} The render pipeline.
    */
   makePipeline(options) {
-    const { device, preferredFormat } = Device.instance;
+    const { device, renderFormat } = Device.instance;
     const { topology, cullMode, depthWrite } = options;
     const arrays = this.getVertexArrays(options);
     const colors = arrays.includes("colors");
@@ -15102,13 +15580,13 @@ class WithMatrices extends ShaderBase {
       vertex: {
         module: this.module,
         entryPoint: colors ? "vsColors" : "vs",
-        buffers: makeVertexBufferLayouts(arrays)
+        buffers: makeVertexBufferLayouts(arrays, options)
       },
       fragment: {
         module: this.module,
         entryPoint: colors ? "fsColors" : "fs",
         targets: [{
-          format: preferredFormat,
+          format: renderFormat,
           blend: {
             color: {
               srcFactor: "one",
@@ -15137,21 +15615,30 @@ class WithMatrices extends ShaderBase {
     return pipeline;
   }
   /**
-   * Get the layout of a bind group with one uniform buffer, making it if
-   * we have to.
+   * Get the layout of a bind group with one uniform buffer, and for a
+   * textured group, a texture and its sampler, making it if we have to.
    * @param {IUniformGroup} group - The uniforms.
    * @param {string} name - The name, for the label.
    * @returns {GPUBindGroupLayout} The bind group layout.
    */
   getLayout(group, name) {
-    group.layout ?? (group.layout = Device.instance.device.createBindGroupLayout({
-      label: `Bind group layout for the ${name} in shader ${this.type}`,
-      entries: [{
+    if (!group.layout) {
+      const entries = [{
         binding: 0,
         visibility: GPUShaderStage.VERTEX | GPUShaderStage.FRAGMENT,
         buffer: { type: "uniform" }
-      }]
-    }));
+      }];
+      if (group.textured) {
+        entries.push(
+          { binding: 1, visibility: GPUShaderStage.FRAGMENT, texture: { sampleType: "float" } },
+          { binding: 2, visibility: GPUShaderStage.FRAGMENT, sampler: { type: "filtering" } }
+        );
+      }
+      group.layout = Device.instance.device.createBindGroupLayout({
+        label: `Bind group layout for the ${name} in shader ${this.type}`,
+        entries
+      });
+    }
     return group.layout;
   }
   /**
@@ -15170,7 +15657,31 @@ class WithMatrices extends ShaderBase {
    */
   configureRenderPass(pass, frame) {
     this.useUniforms(pass, frame, 0, __privateGet(this, _camera), "camera", this.makeCameraUniforms());
-    this.useUniforms(pass, frame, 1, __privateGet(this, _material), "material", this.makeMaterialUniforms());
+    const texture = __privateGet(this, _diffuseTexture) ?? getWhiteTexture();
+    const textureInput = { view: texture.view, sampler: texture.sampler };
+    this.useUniforms(pass, frame, 1, __privateGet(this, _material), "material", this.makeMaterialUniforms(), textureInput);
+  }
+  /**
+   * Get the diffuse texture.
+   * @returns {Texture | null} The texture, or null for none.
+   */
+  get diffuseTexture() {
+    return __privateGet(this, _diffuseTexture);
+  }
+  /**
+   * Set the diffuse texture. Without one, a white texture is used, which
+   * doesn't change the colors.
+   * @param {Texture | null} texture - The texture, or null for none.
+   */
+  set diffuseTexture(texture) {
+    __privateSet(this, _diffuseTexture, texture);
+  }
+  /**
+   * Put back the default values of what state attributes set: no texture.
+   * Derived classes that override this call it too.
+   */
+  reset() {
+    __privateSet(this, _diffuseTexture, null);
   }
   /**
    * Get the bind group with the values, writing them if we have to, and set it.
@@ -15180,14 +15691,17 @@ class WithMatrices extends ShaderBase {
    * @param {IUniformGroup} group - The uniforms.
    * @param {string} name - The name, for the labels.
    * @param {ArrayBuffer} values - The values.
+   * @param {IUniformPoolTexture} [texture] - The texture view and sampler,
+   * for a textured group.
    */
-  useUniforms(pass, frame, index, group, name, values2) {
+  useUniforms(pass, frame, index, group, name, values2, texture) {
     group.pool ?? (group.pool = new UniformPool({
       label: `${name} in shader ${this.type}`,
       layout: this.getLayout(group, name),
-      size: values2.byteLength
+      size: values2.byteLength,
+      textured: group.textured
     }));
-    const bindGroup = group.pool.use(frame, group.changed, values2);
+    const bindGroup = group.pool.use(frame, group.changed, values2, texture);
     group.changed = false;
     pass.setBindGroup(index, bindGroup);
   }
@@ -15195,6 +15709,7 @@ class WithMatrices extends ShaderBase {
 _projMatrix = new WeakMap();
 _camera = new WeakMap();
 _material = new WeakMap();
+_diffuseTexture = new WeakMap();
 _pipelineLayout = new WeakMap();
 class Lighting extends WithMatrices {
   /**
@@ -15330,6 +15845,7 @@ class Lighting extends WithMatrices {
    * are not one of them.
    */
   reset() {
+    super.reset();
     this.ambient = DEFAULT_AMBIENT;
     this.diffuse = DEFAULT_DIFFUSE;
     this.specular = DEFAULT_SPECULAR;
@@ -15425,6 +15941,7 @@ const PULLED_INDICES_NONE = 0;
 const PULLED_INDICES_UINT16 = 1;
 const PULLED_INDICES_UINT32 = 2;
 const PULLED_COLORS = 4;
+const PULLED_TEX_COORDS = 8;
 const PULLED_VERTICES_BIND_GROUP = 3;
 class WithEdges extends Lighting {
   /**
@@ -15536,6 +16053,7 @@ class WithEdges extends Lighting {
         entries.push({ binding: 2, visibility, buffer });
       }
       entries.push({ binding: 3, visibility, buffer });
+      entries.push({ binding: 4, visibility, buffer });
       __privateSet(this, _verticesLayout, Device.instance.device.createBindGroupLayout({
         label: `Bind group layout for pulled vertices in shader ${this.type}`,
         entries
@@ -15560,7 +16078,7 @@ class WithEdges extends Lighting {
    * drawing, or null if the vertices cannot be drawn.
    */
   setPulledVertices(pass, input) {
-    var _a2, _b2, _c4, _d2;
+    var _a2, _b2, _c4, _d2, _e2;
     const { geometry, indices, key } = input;
     const points = (_a2 = geometry.points) == null ? void 0 : _a2.buffer;
     if (!points) {
@@ -15589,11 +16107,20 @@ class WithEdges extends Lighting {
       colors = buffer;
       mode += PULLED_COLORS;
     }
+    let texCoords = points;
+    if (geometry.hasTexCoords) {
+      const buffer = (_e2 = geometry.texCoords) == null ? void 0 : _e2.buffer;
+      if (!buffer) {
+        return null;
+      }
+      texCoords = buffer;
+      mode += PULLED_TEX_COORDS;
+    }
     let data = __privateGet(this, _pulled).get(key);
-    if ((data == null ? void 0 : data.indices) !== indexBuffer || data.points !== points || data.normals !== normals || data.colors !== colors) {
+    if ((data == null ? void 0 : data.indices) !== indexBuffer || data.points !== points || data.normals !== normals || data.colors !== colors || data.texCoords !== texCoords) {
       const { device } = Device.instance;
       const maxSize = device.limits.maxStorageBufferBindingSize;
-      const tooBig = [indexBuffer, points, normals, colors].find(
+      const tooBig = [indexBuffer, points, normals, colors, texCoords].find(
         (buffer) => ((buffer == null ? void 0 : buffer.size) ?? 0) > maxSize
       );
       if (tooBig) {
@@ -15611,12 +16138,13 @@ class WithEdges extends Lighting {
         entries.push({ binding: 2, resource: { buffer: normals } });
       }
       entries.push({ binding: 3, resource: { buffer: colors } });
+      entries.push({ binding: 4, resource: { buffer: texCoords } });
       const bindGroup = device.createBindGroup({
         label: `Bind group for pulled vertices in shader ${this.type}`,
         layout: this.verticesLayout,
         entries
       });
-      data = { bindGroup, indices: indexBuffer, points, normals, colors };
+      data = { bindGroup, indices: indexBuffer, points, normals, colors, texCoords };
       __privateGet(this, _pulled).set(key, data);
     }
     pass.setBindGroup(PULLED_VERTICES_BIND_GROUP, data.bindGroup);
@@ -15681,7 +16209,25 @@ let Node$1 = (_e = class extends Base$1 {
    * @param {State | null} state - State for this shape.
    */
   set state(state) {
+    replaceReference(this.refCount > 0, __privateGet(this, _state2), state);
     __privateSet(this, _state2, state);
+  }
+  /**
+   * Called when this node starts being used. Its state is now used too.
+   * Derived classes that override this call it too.
+   */
+  onFirstRef() {
+    var _a2;
+    (_a2 = __privateGet(this, _state2)) == null ? void 0 : _a2.ref();
+  }
+  /**
+   * Called when this node is no longer used. Neither is its state, but it
+   * stays the node's state so that the node can be used again later.
+   * Derived classes that override this call it too.
+   */
+  onLastUnref() {
+    var _a2;
+    (_a2 = __privateGet(this, _state2)) == null ? void 0 : _a2.unref();
   }
   /**
    * Get the user data.
@@ -16097,21 +16643,24 @@ class Group extends Node$1 {
     }
   }
   /**
-   * Called when this group starts being used. Its children are now used too.
+   * Called when this group starts being used. Its state and children are now
+   * used too.
    */
   onFirstRef() {
+    super.onFirstRef();
     this.forEachChild((child) => {
       child.ref();
     });
   }
   /**
-   * Called when this group is no longer used. Neither are its children, but
-   * they stay in the group so that it can be used again later.
+   * Called when this group is no longer used. Neither are its state and
+   * children, but they stay in the group so that it can be used again later.
    */
   onLastUnref() {
     this.forEachChild((child) => {
       child.unref();
     });
+    super.onLastUnref();
   }
   /**
    * Return an object used when converting to JSON.
@@ -16697,8 +17246,9 @@ class Geometry extends Shape {
   }
   /**
    * Get the colors. There are four for each point: red, green, blue, and
-   * alpha. When there is one for each point, they are used instead of
-   * the color of the state.
+   * alpha, and they are linear, like the material's colors. When there is
+   * one for each point, they multiply the material's ambient and diffuse
+   * colors.
    * @returns {IColorData | null} Colors for this geometry.
    */
   get colors() {
@@ -16727,6 +17277,17 @@ class Geometry extends Shape {
     const numPoints = (((_b2 = (_a2 = __privateGet(this, _points)) == null ? void 0 : _a2.values) == null ? void 0 : _b2.length) ?? 0) / 3;
     const numColors = (((_d2 = (_c4 = __privateGet(this, _colors)) == null ? void 0 : _c4.values) == null ? void 0 : _d2.length) ?? 0) / 4;
     return numPoints > 0 && numColors === numPoints;
+  }
+  /**
+   * See if there are texture coordinates for each point, two numbers (u and
+   * v) each, so that textures can be drawn on it.
+   * @returns {boolean} Whether there are texture coordinates.
+   */
+  get hasTexCoords() {
+    var _a2, _b2, _c4, _d2;
+    const numPoints = (((_b2 = (_a2 = __privateGet(this, _points)) == null ? void 0 : _a2.values) == null ? void 0 : _b2.length) ?? 0) / 3;
+    const numTexCoords = (((_d2 = (_c4 = __privateGet(this, _texCoords)) == null ? void 0 : _c4.values) == null ? void 0 : _d2.length) ?? 0) / 2;
+    return numPoints > 0 && numTexCoords === numPoints;
   }
   /**
    * Get the texture coordinates.
@@ -16777,10 +17338,12 @@ class Geometry extends Shape {
     this.dirtyBounds();
   }
   /**
-   * Called when this geometry starts being used. So do its arrays and primitives.
+   * Called when this geometry starts being used. So do its state, arrays,
+   * and primitives.
    */
   onFirstRef() {
     var _a2, _b2, _c4, _d2, _e2;
+    super.onFirstRef();
     (_a2 = __privateGet(this, _points)) == null ? void 0 : _a2.ref();
     (_b2 = __privateGet(this, _normals)) == null ? void 0 : _b2.ref();
     (_c4 = __privateGet(this, _colors)) == null ? void 0 : _c4.ref();
@@ -16790,8 +17353,9 @@ class Geometry extends Shape {
     });
   }
   /**
-   * Called when this geometry is no longer used. Neither are its arrays and
-   * primitives, which releases their GPU buffers if nothing else uses them.
+   * Called when this geometry is no longer used. Neither are its state,
+   * arrays, and primitives, which releases their GPU resources if nothing
+   * else uses them.
    */
   onLastUnref() {
     var _a2, _b2, _c4, _d2, _e2;
@@ -16802,6 +17366,7 @@ class Geometry extends Shape {
     (_e2 = __privateGet(this, _primitives)) == null ? void 0 : _e2.forEach((primitive) => {
       primitive.unref();
     });
+    super.onLastUnref();
   }
   /**
    * Get the primitive list at the given index. It throws if it does not exist.
@@ -17524,6 +18089,94 @@ const _Depth = class _Depth extends Attribute {
 };
 _write = new WeakMap();
 let Depth = _Depth;
+const _TextureSet = class _TextureSet extends Attribute {
+  /**
+   * Construct the class.
+   * @class
+   * @param {ITextureSetInput} [input] - The textures.
+   */
+  constructor(input) {
+    super();
+    __privateAdd(this, _diffuse3, null);
+    __privateSet(this, _diffuse3, (input == null ? void 0 : input.diffuse) ?? null);
+  }
+  /**
+   * Return the class name.
+   * @returns {string} The class name.
+   */
+  static getClassName() {
+    return "Scene.State.Attributes.TextureSet";
+  }
+  /**
+   * Return the class name.
+   * @returns {string} The class name.
+   */
+  getClassName() {
+    return _TextureSet.getClassName();
+  }
+  /**
+   * Get the diffuse texture.
+   * @returns {Texture | null} The texture, if any.
+   */
+  get diffuse() {
+    return __privateGet(this, _diffuse3);
+  }
+  /**
+   * Set the diffuse texture.
+   * @param {Texture | null} texture - The texture, or null for none.
+   */
+  set diffuse(texture) {
+    replaceReference(this.refCount > 0, __privateGet(this, _diffuse3), texture);
+    __privateSet(this, _diffuse3, texture);
+  }
+  /**
+   * Called when this starts being used. Its textures are now used too.
+   */
+  onFirstRef() {
+    var _a2;
+    (_a2 = __privateGet(this, _diffuse3)) == null ? void 0 : _a2.ref();
+  }
+  /**
+   * Called when this is no longer used. Neither are its textures, which
+   * frees their GPU memory if nothing else uses them.
+   */
+  onLastUnref() {
+    var _a2;
+    (_a2 = __privateGet(this, _diffuse3)) == null ? void 0 : _a2.unref();
+  }
+  /**
+   * Return the string representation of this attribute. It has the ids of
+   * the textures, so that states with different textures are told apart.
+   * @returns {string} The string representation of this attribute.
+   */
+  toString() {
+    var _a2;
+    return `${this.type} diffuse ${((_a2 = __privateGet(this, _diffuse3)) == null ? void 0 : _a2.id) ?? "none"}`;
+  }
+  /**
+   * Give the shader the textures, if it has a place for them.
+   * @param {IAttributeApplyInput} input - The input for applying the state attributes.
+   */
+  apply(input) {
+    const { shader } = input;
+    if ("diffuseTexture" in shader) {
+      shader.diffuseTexture = __privateGet(this, _diffuse3);
+    }
+  }
+  /**
+   * Return an object used when converting to JSON.
+   * @returns {object} An object used when converting to JSON.
+   */
+  toJSON() {
+    var _a2;
+    return {
+      ...super.toJSON(),
+      diffuse: ((_a2 = __privateGet(this, _diffuse3)) == null ? void 0 : _a2.id) ?? null
+    };
+  }
+};
+_diffuse3 = new WeakMap();
+let TextureSet = _TextureSet;
 const _TwoSidedLight = class _TwoSidedLight extends Attribute {
   /**
    * Construct the class.
@@ -17653,17 +18306,38 @@ class State extends Base$1 {
     return "Scene.State.State";
   }
   /**
-   * Get the state attributes.
-   * @returns {IStateAttributes} The state attributes.
+   * Get the state attributes. Use addAttribute() to change them, so that
+   * the ones in use are counted.
+   * @returns {ReadonlyMap<string, Attribute>} The state attributes.
    */
   get attributes() {
     return __privateGet(this, _attributes);
+  }
+  /**
+   * Called when this state starts being used. Its attributes are now used
+   * too, which matters for those that hold GPU resources.
+   */
+  onFirstRef() {
+    __privateGet(this, _attributes).forEach((attribute) => {
+      attribute.ref();
+    });
+  }
+  /**
+   * Called when this state is no longer used. Neither are its attributes,
+   * but they stay in the state so that it can be used again later.
+   */
+  onLastUnref() {
+    __privateGet(this, _attributes).forEach((attribute) => {
+      attribute.unref();
+    });
   }
   /**
    * Add an attribute to this state.
    * @param {Attribute} attribute - The attribute to add.
    */
   addAttribute(attribute) {
+    const old = __privateGet(this, _attributes).get(attribute.type);
+    replaceReference(this.refCount > 0, old, attribute);
     __privateGet(this, _attributes).set(attribute.type, attribute);
   }
   /**
@@ -17888,14 +18562,17 @@ struct Material
 @group ( 3 ) @binding ( 0 ) var<storage, read> indices : array<u32>;
 @group ( 3 ) @binding ( 1 ) var<storage, read> points : array<f32>;
 @group ( 3 ) @binding ( 3 ) var<storage, read> colors : array<f32>;
+@group ( 3 ) @binding ( 4 ) var<storage, read> texCoords : array<f32>;
 
-// How to read the indices, in the low bits of the mode, and the bit that
-// says there are vertex colors. These are the same as in WithEdges.ts.
+// How to read the indices, in the low bits of the mode, and the bits that
+// say there are vertex colors and texture coordinates. These are the same as
+// in WithEdges.ts.
 const PULLED_INDICES_NONE = 0u;
 const PULLED_INDICES_UINT16 = 1u;
 const PULLED_INDICES_UINT32 = 2u;
 const PULLED_INDICES_MASK = 3u;
 const PULLED_COLORS = 4u;
+const PULLED_TEX_COORDS = 8u;
 
 // Return the index of the vertex at the given corner. The corners are
 // counted from the start of the draw, three for each triangle.
@@ -17945,6 +18622,18 @@ fn getColor ( index: u32, mode: u32 ) -> vec4f
 	return vec4f ( colors[i], colors[i + 1u], colors[i + 2u], colors[i + 3u] );
 }
 
+// Return the texture coordinate of the vertex, or zero if there are no
+// texture coordinates.
+fn getTexCoord ( index: u32, mode: u32 ) -> vec2f
+{
+	if ( 0u == ( mode & PULLED_TEX_COORDS ) )
+	{
+		return vec2f ( 0.0 );
+	}
+	let i = index * 2u;
+	return vec2f ( texCoords[i], texCoords[i + 1u] );
+}
+
 // Return the vertex color for the lighting: the interpolated one if there
 // are vertex colors, and otherwise exactly white, since the interpolated
 // white can be off by a little.
@@ -17979,8 +18668,8 @@ fn addEdges ( color: vec4f, barycentric: vec3f, change: vec3f ) -> vec4f
 	return mix ( color, vec4f ( material.edgeColor.rgb * color.a, color.a ), coverage );
 }
 `;
-const lighting = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2026, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code shared by the shaders that use the Lighting class. Each of\n//	them starts with this code. It has the camera and the object, and the\n//	lighting, which is OpenGL's with one light:\n//\n//	color = emission\n//	      + ambientLight * ambient\n//	      + diffuse * max ( N.L, 0 )\n//	      + specular * max ( N.H, 0 ) ^ shininess, where N.L > 0\n//	alpha = the diffuse alpha\n//\n//	The viewer is infinitely far away, as in OpenGL by default, so H is\n//	halfway between the light and the view direction, (0, 0, 1).\n//\n//	Each shader declares its material in bind group 1. It starts with the\n//	surface below, and the shaders that draw edges add their values after it.\n//\n///////////////////////////////////////////////////////////////////////////////\n\n// The camera, in bind group 0. This has to match makeCameraUniforms().\nstruct Camera\n{\n	projMatrix: mat4x4f,\n	lightDir: vec3f,\n	ambientLight: vec4f,\n};\n\n// The surface's colors, at the start of the material in bind group 1. This\n// has to match makeMaterialUniforms().\nstruct Surface\n{\n	ambient: vec4f,\n	diffuse: vec4f,\n	specular: vec4f,\n	emission: vec4f,\n	shininess: f32,\n	twoSided: u32,\n};\n\n// The object, in bind group 2, from ObjectMatrices.\nstruct Object\n{\n	viewMatrix: mat4x4f,\n};\n\n@group ( 0 ) @binding ( 0 ) var<uniform> camera : Camera;\n@group ( 2 ) @binding ( 0 ) var<uniform> object : Object;\n\n// Return the lit color, pre-multiplied by its alpha, as the canvas is\n// configured. The normal is in view space and unit length, and points out\n// of the side being drawn when that side faces the light. The vertex color,\n// which is white without vertex colors, multiplies the ambient and diffuse\n// colors.\nfn light ( normalIn: vec3f, surface: Surface, vertexColor: vec4f ) -> vec4f\n{\n	// The colors.\n	let ambient = surface.ambient * vertexColor;\n	let diffuse = surface.diffuse * vertexColor;\n\n	// With two-sided lighting, the back of the surface is lit like the front.\n	let toLight = -camera.lightDir;\n	var normal = normalIn;\n	var nDotL = dot ( normal, toLight );\n	if ( ( surface.twoSided != 0u ) && ( nDotL < 0.0 ) )\n	{\n		normal = -normal;\n		nDotL = -nDotL;\n	}\n	nDotL = max ( nDotL, 0.0 );\n\n	// The emission, ambient, and diffuse light.\n	var rgb = surface.emission.rgb + ( camera.ambientLight.rgb * ambient.rgb ) + ( diffuse.rgb * nDotL );\n\n	// The highlight, only on the lit side. The halfway vector is zero when\n	// the light comes from straight behind, which is not lit anyway.\n	let halfway = toLight + vec3f ( 0.0, 0.0, 1.0 );\n	if ( ( nDotL > 0.0 ) && ( dot ( halfway, halfway ) > 1e-12 ) )\n	{\n		let nDotH = max ( dot ( normal, normalize ( halfway ) ), 0.0 );\n\n		// A shininess of zero makes the whole lit side the specular color, as\n		// in OpenGL. The power is not used then, since pow ( 0, 0 ) is undefined.\n		let factor = select ( pow ( nDotH, surface.shininess ), 1.0, ( surface.shininess <= 0.0 ) );\n		rgb += surface.specular.rgb * factor;\n	}\n\n	// Keep the color in range, and pre-multiply it.\n	rgb = clamp ( rgb, vec3f ( 0.0 ), vec3f ( 1.0 ) );\n	let alpha = diffuse.a;\n	return vec4f ( rgb * alpha, alpha );\n}\n";
-const code$4 = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2026, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders with flat shading and draws the triangle edges.\n//	It is appended to Lighting.wgsl and Edges.wgsl. The lighting is the same\n//	as FlatShading.wgsl.\n//\n///////////////////////////////////////////////////////////////////////////////\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) viewPosition : vec3f,\n	@location ( 1 ) barycentric : vec3f,\n	@location ( 2 ) color : vec4f,\n	@location ( 3 ) @interpolate ( flat ) hasColors : u32,\n};\n\n@vertex fn vs ( @builtin ( vertex_index ) corner: u32, @builtin ( instance_index ) mode: u32 ) -> VertexOut\n{\n	// The answer.\n	var answer : VertexOut;\n\n	// Get the point.\n	let index = getIndex ( corner, mode );\n	let position = getPoint ( index );\n\n	// The vertex color, if there are any.\n	answer.color = getColor ( index, mode );\n	answer.hasColors = hasColors ( mode );\n\n	// Transform the position to view space, and pass it to the fragment\n	// shader so that it can calculate the normal vector.\n	let viewPosition = object.viewMatrix * position;\n	answer.viewPosition = viewPosition.xyz;\n\n	// Transform the position to clip space.\n	answer.position = camera.projMatrix * viewPosition;\n\n	// The fragment shader uses this to find the edges.\n	answer.barycentric = getBarycentric ( corner );\n\n	// Return the answer.\n	return answer;\n}\n\n@fragment fn fs ( fragData: VertexOut, @builtin ( front_facing ) frontFacing: bool ) -> @location ( 0 ) vec4f\n{\n	// These have to be called before any branching.\n	let dx = dpdx ( fragData.viewPosition );\n	let dy = dpdy ( fragData.viewPosition );\n	let change = fwidth ( fragData.barycentric );\n\n	// The normal of the triangle. See FlatShading.wgsl.\n	var normal = normalize ( cross ( dy, dx ) );\n	if ( !frontFacing )\n	{\n		normal = -normal;\n	}\n\n	// Light it.\n	let vertexColor = getVertexColor ( fragData.color, fragData.hasColors );\n	let color = light ( normal, material.surface, vertexColor );\n\n	// Add the edges.\n	return addEdges ( color, fragData.barycentric, change );\n}\n";
+const lighting = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2026, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code shared by the shaders that use the Lighting class. Each of\n//	them starts with this code. It has the camera and the object, and the\n//	lighting, which is OpenGL's with one light:\n//\n//	color = emission\n//	      + ambientLight * ambient\n//	      + diffuse * max ( N.L, 0 )\n//	      + specular * max ( N.H, 0 ) ^ shininess, where N.L > 0\n//	alpha = the diffuse alpha\n//\n//	The viewer is infinitely far away, as in OpenGL by default, so H is\n//	halfway between the light and the view direction, (0, 0, 1).\n//\n//	Each shader declares its material in bind group 1. It starts with the\n//	surface below, and the shaders that draw edges add their values after it.\n//\n///////////////////////////////////////////////////////////////////////////////\n\n// The camera, in bind group 0. This has to match makeCameraUniforms().\nstruct Camera\n{\n	projMatrix: mat4x4f,\n	lightDir: vec3f,\n	ambientLight: vec4f,\n};\n\n// The surface's colors, at the start of the material in bind group 1. This\n// has to match makeMaterialUniforms().\nstruct Surface\n{\n	ambient: vec4f,\n	diffuse: vec4f,\n	specular: vec4f,\n	emission: vec4f,\n	shininess: f32,\n	twoSided: u32,\n};\n\n// The object, in bind group 2, from ObjectMatrices.\nstruct Object\n{\n	viewMatrix: mat4x4f,\n};\n\n@group ( 0 ) @binding ( 0 ) var<uniform> camera : Camera;\n@group ( 2 ) @binding ( 0 ) var<uniform> object : Object;\n\n// The diffuse texture and its sampler, after the material in bind group 1.\n// Without a texture, it's a white one that gives exactly 1.\n@group ( 1 ) @binding ( 1 ) var diffuseTexture : texture_2d<f32>;\n@group ( 1 ) @binding ( 2 ) var diffuseSampler : sampler;\n\n// Return the lit color, pre-multiplied by its alpha, as the canvas is\n// configured. The normal is in view space and unit length, and points out\n// of the side being drawn when that side faces the light. The vertex color,\n// which is white without vertex colors, multiplies the ambient and diffuse\n// colors. The shaders multiply it by the diffuse texture's color first.\nfn light ( normalIn: vec3f, surface: Surface, vertexColor: vec4f ) -> vec4f\n{\n	// The colors.\n	let ambient = surface.ambient * vertexColor;\n	let diffuse = surface.diffuse * vertexColor;\n\n	// With two-sided lighting, the back of the surface is lit like the front.\n	let toLight = -camera.lightDir;\n	var normal = normalIn;\n	var nDotL = dot ( normal, toLight );\n	if ( ( surface.twoSided != 0u ) && ( nDotL < 0.0 ) )\n	{\n		normal = -normal;\n		nDotL = -nDotL;\n	}\n	nDotL = max ( nDotL, 0.0 );\n\n	// The emission, ambient, and diffuse light.\n	var rgb = surface.emission.rgb + ( camera.ambientLight.rgb * ambient.rgb ) + ( diffuse.rgb * nDotL );\n\n	// The highlight, only on the lit side. The halfway vector is zero when\n	// the light comes from straight behind, which is not lit anyway.\n	let halfway = toLight + vec3f ( 0.0, 0.0, 1.0 );\n	if ( ( nDotL > 0.0 ) && ( dot ( halfway, halfway ) > 1e-12 ) )\n	{\n		let nDotH = max ( dot ( normal, normalize ( halfway ) ), 0.0 );\n\n		// A shininess of zero makes the whole lit side the specular color, as\n		// in OpenGL. The power is not used then, since pow ( 0, 0 ) is undefined.\n		let factor = select ( pow ( nDotH, surface.shininess ), 1.0, ( surface.shininess <= 0.0 ) );\n		rgb += surface.specular.rgb * factor;\n	}\n\n	// Keep the color in range, and pre-multiply it.\n	rgb = clamp ( rgb, vec3f ( 0.0 ), vec3f ( 1.0 ) );\n	let alpha = diffuse.a;\n	return vec4f ( rgb * alpha, alpha );\n}\n";
+const code$4 = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2026, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders with flat shading and draws the triangle edges.\n//	It is appended to Lighting.wgsl and Edges.wgsl. The lighting is the same\n//	as FlatShading.wgsl.\n//\n///////////////////////////////////////////////////////////////////////////////\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) viewPosition : vec3f,\n	@location ( 1 ) barycentric : vec3f,\n	@location ( 2 ) color : vec4f,\n	@location ( 3 ) @interpolate ( flat ) hasColors : u32,\n	@location ( 4 ) texCoord : vec2f,\n};\n\n@vertex fn vs ( @builtin ( vertex_index ) corner: u32, @builtin ( instance_index ) mode: u32 ) -> VertexOut\n{\n	// The answer.\n	var answer : VertexOut;\n\n	// Get the point.\n	let index = getIndex ( corner, mode );\n	let position = getPoint ( index );\n\n	// The vertex color, if there are any.\n	answer.color = getColor ( index, mode );\n	answer.hasColors = hasColors ( mode );\n	answer.texCoord = getTexCoord ( index, mode );\n\n	// Transform the position to view space, and pass it to the fragment\n	// shader so that it can calculate the normal vector.\n	let viewPosition = object.viewMatrix * position;\n	answer.viewPosition = viewPosition.xyz;\n\n	// Transform the position to clip space.\n	answer.position = camera.projMatrix * viewPosition;\n\n	// The fragment shader uses this to find the edges.\n	answer.barycentric = getBarycentric ( corner );\n\n	// Return the answer.\n	return answer;\n}\n\n@fragment fn fs ( fragData: VertexOut, @builtin ( front_facing ) frontFacing: bool ) -> @location ( 0 ) vec4f\n{\n	// These have to be called before any branching.\n	let dx = dpdx ( fragData.viewPosition );\n	let dy = dpdy ( fragData.viewPosition );\n	let change = fwidth ( fragData.barycentric );\n	let texel = textureSample ( diffuseTexture, diffuseSampler, fragData.texCoord );\n\n	// The normal of the triangle. See FlatShading.wgsl.\n	var normal = normalize ( cross ( dy, dx ) );\n	if ( !frontFacing )\n	{\n		normal = -normal;\n	}\n\n	// Light it. The diffuse texture multiplies the vertex color.\n	let vertexColor = getVertexColor ( fragData.color, fragData.hasColors ) * texel;\n	let color = light ( normal, material.surface, vertexColor );\n\n	// Add the edges.\n	return addEdges ( color, fragData.barycentric, change );\n}\n";
 const _FlatEdges = class _FlatEdges extends WithEdges {
   /**
    * Construct the class.
@@ -18000,19 +18689,13 @@ const _FlatEdges = class _FlatEdges extends WithEdges {
    * @returns {FlatEdges} The singleton instance.
    */
   static get instance() {
-    if (!__privateGet(_FlatEdges, _instance2)) {
-      __privateSet(_FlatEdges, _instance2, new _FlatEdges());
-    }
-    return __privateGet(_FlatEdges, _instance2);
+    return __privateGet(_FlatEdges, _singleton).get();
   }
   /**
    * Destroy the singleton instance.
    */
   static destroy() {
-    if (__privateGet(_FlatEdges, _instance2)) {
-      __privateGet(_FlatEdges, _instance2).destroy();
-      __privateSet(_FlatEdges, _instance2, null);
-    }
+    __privateGet(_FlatEdges, _singleton).destroy();
   }
   /**
    * Return the class name.
@@ -18022,14 +18705,14 @@ const _FlatEdges = class _FlatEdges extends WithEdges {
     return "Shaders.FlatEdges";
   }
 };
-_instance2 = new WeakMap();
-__privateAdd(_FlatEdges, _instance2, null);
+_singleton = new WeakMap();
+__privateAdd(_FlatEdges, _singleton, makeSingleton(() => new _FlatEdges()));
 _FlatEdges.makeState = ({ topology }) => {
   const shader = _FlatEdges.instance;
   return new State({ shader, topology });
 };
 let FlatEdges = _FlatEdges;
-const code$3 = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2026, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders with flat shading. The geometry does not need\n//	normal vectors. The fragment shader calculates the normal of the triangle\n//	from how the position changes between neighboring pixels. It is appended\n//	to Lighting.wgsl.\n//\n///////////////////////////////////////////////////////////////////////////////\n\n// The material, in bind group 1. This has to match makeMaterialUniforms().\n// The camera, the object, and the lighting are in Lighting.wgsl, which comes\n// first.\nstruct Material\n{\n	surface: Surface,\n};\n\n@group ( 1 ) @binding ( 0 ) var<uniform> material : Material;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) viewPosition : vec3f,\n	@location ( 1 ) color : vec4f,\n};\n\n// The vertex shader for geometry without vertex colors.\n@vertex fn vs ( @location ( 0 ) position: vec4f ) -> VertexOut\n{\n	return makeVertex ( position, vec4f ( 1.0 ) );\n}\n\n// The vertex shader for geometry with vertex colors.\n@vertex fn vsColors ( @location ( 0 ) position: vec4f, @location ( 2 ) color: vec4f ) -> VertexOut\n{\n	return makeVertex ( position, color );\n}\n\nfn makeVertex ( position: vec4f, color: vec4f ) -> VertexOut\n{\n	// The answer.\n	var answer : VertexOut;\n\n	// The vertex color, for the fragment shader.\n	answer.color = color;\n\n	// Transform the position to view space, and pass it to the fragment\n	// shader so that it can calculate the normal vector.\n	let viewPosition = object.viewMatrix * position;\n	answer.viewPosition = viewPosition.xyz;\n\n	// Transform the position to clip space.\n	answer.position = camera.projMatrix * viewPosition;\n\n	// Return the answer.\n	return answer;\n}\n\n// The fragment shader for geometry without vertex colors. It doesn't use the\n// interpolated white, which can be off by a little.\n@fragment fn fs ( fragData: VertexOut, @builtin ( front_facing ) frontFacing: bool ) -> @location ( 0 ) vec4f\n{\n	return light ( getNormal ( fragData, frontFacing ), material.surface, vec4f ( 1.0 ) );\n}\n\n// The fragment shader for geometry with vertex colors, which multiply the\n// material's ambient and diffuse colors.\n@fragment fn fsColors ( fragData: VertexOut, @builtin ( front_facing ) frontFacing: bool ) -> @location ( 0 ) vec4f\n{\n	return light ( getNormal ( fragData, frontFacing ), material.surface, fragData.color );\n}\n\n// Return the normal of the triangle, in view space.\nfn getNormal ( fragData: VertexOut, frontFacing: bool ) -> vec3f\n{\n	// How the view-space position changes from one pixel to the next, to the\n	// right (x) and down (y). Both vectors are in the plane of the triangle,\n	// so their cross product is the triangle's normal vector. In this order\n	// it points towards the camera, because the screen's y axis points down.\n	// These have to be called before any branching.\n	let dx = dpdx ( fragData.viewPosition );\n	let dy = dpdy ( fragData.viewPosition );\n	var normal = normalize ( cross ( dy, dx ) );\n\n	// The normal above always points towards the camera, no matter which way\n	// the triangle is wound. Flip it for the back of the triangle so that\n	// one-sided lighting works like it does with normal vectors.\n	if ( !frontFacing )\n	{\n		normal = -normal;\n	}\n	return normal;\n}\n";
+const code$3 = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2026, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders with flat shading. The geometry does not need\n//	normal vectors. The fragment shader calculates the normal of the triangle\n//	from how the position changes between neighboring pixels. It is appended\n//	to Lighting.wgsl.\n//\n///////////////////////////////////////////////////////////////////////////////\n\n// The material, in bind group 1. This has to match makeMaterialUniforms().\n// The camera, the object, and the lighting are in Lighting.wgsl, which comes\n// first.\nstruct Material\n{\n	surface: Surface,\n};\n\n@group ( 1 ) @binding ( 0 ) var<uniform> material : Material;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) viewPosition : vec3f,\n	@location ( 1 ) color : vec4f,\n	@location ( 2 ) texCoord : vec2f,\n};\n\n// The vertex shader for geometry without vertex colors.\n@vertex fn vs ( @location ( 0 ) position: vec4f, @location ( 3 ) texCoord: vec2f ) -> VertexOut\n{\n	return makeVertex ( position, vec4f ( 1.0 ), texCoord );\n}\n\n// The vertex shader for geometry with vertex colors.\n@vertex fn vsColors ( @location ( 0 ) position: vec4f, @location ( 2 ) color: vec4f, @location ( 3 ) texCoord: vec2f ) -> VertexOut\n{\n	return makeVertex ( position, color, texCoord );\n}\n\nfn makeVertex ( position: vec4f, color: vec4f, texCoord: vec2f ) -> VertexOut\n{\n	// The answer.\n	var answer : VertexOut;\n\n	// The vertex color, for the fragment shader.\n	answer.color = color;\n	answer.texCoord = texCoord;\n\n	// Transform the position to view space, and pass it to the fragment\n	// shader so that it can calculate the normal vector.\n	let viewPosition = object.viewMatrix * position;\n	answer.viewPosition = viewPosition.xyz;\n\n	// Transform the position to clip space.\n	answer.position = camera.projMatrix * viewPosition;\n\n	// Return the answer.\n	return answer;\n}\n\n// The fragment shader for geometry without vertex colors. It doesn't use the\n// interpolated white, which can be off by a little.\n@fragment fn fs ( fragData: VertexOut, @builtin ( front_facing ) frontFacing: bool ) -> @location ( 0 ) vec4f\n{\n	let normal = getNormal ( fragData, frontFacing );\n	let texel = textureSample ( diffuseTexture, diffuseSampler, fragData.texCoord );\n	return light ( normal, material.surface, texel );\n}\n\n// The fragment shader for geometry with vertex colors, which multiply the\n// material's ambient and diffuse colors.\n@fragment fn fsColors ( fragData: VertexOut, @builtin ( front_facing ) frontFacing: bool ) -> @location ( 0 ) vec4f\n{\n	let normal = getNormal ( fragData, frontFacing );\n	let texel = textureSample ( diffuseTexture, diffuseSampler, fragData.texCoord );\n	return light ( normal, material.surface, ( fragData.color * texel ) );\n}\n\n// Return the normal of the triangle, in view space.\nfn getNormal ( fragData: VertexOut, frontFacing: bool ) -> vec3f\n{\n	// How the view-space position changes from one pixel to the next, to the\n	// right (x) and down (y). Both vectors are in the plane of the triangle,\n	// so their cross product is the triangle's normal vector. In this order\n	// it points towards the camera, because the screen's y axis points down.\n	// These have to be called before any branching.\n	let dx = dpdx ( fragData.viewPosition );\n	let dy = dpdy ( fragData.viewPosition );\n	var normal = normalize ( cross ( dy, dx ) );\n\n	// The normal above always points towards the camera, no matter which way\n	// the triangle is wound. Flip it for the back of the triangle so that\n	// one-sided lighting works like it does with normal vectors.\n	if ( !frontFacing )\n	{\n		normal = -normal;\n	}\n	return normal;\n}\n";
 const _FlatShading = class _FlatShading extends Lighting {
   /**
    * Construct the class.
@@ -18048,19 +18731,13 @@ const _FlatShading = class _FlatShading extends Lighting {
    * @returns {FlatShading} The singleton instance.
    */
   static get instance() {
-    if (!__privateGet(_FlatShading, _instance3)) {
-      __privateSet(_FlatShading, _instance3, new _FlatShading());
-    }
-    return __privateGet(_FlatShading, _instance3);
+    return __privateGet(_FlatShading, _singleton2).get();
   }
   /**
    * Destroy the singleton instance.
    */
   static destroy() {
-    if (__privateGet(_FlatShading, _instance3)) {
-      __privateGet(_FlatShading, _instance3).destroy();
-      __privateSet(_FlatShading, _instance3, null);
-    }
+    __privateGet(_FlatShading, _singleton2).destroy();
   }
   /**
    * Return the class name.
@@ -18071,22 +18748,23 @@ const _FlatShading = class _FlatShading extends Lighting {
   }
   /**
    * Get the geometry's arrays that the pipeline reads as vertex buffers:
-   * the points, and the colors if there are vertex colors.
+   * the points, the colors if there are vertex colors, and the texture
+   * coordinates.
    * @param {IPipelineOptions} options - The pipeline options.
    * @returns {IVertexArrayName[]} The arrays.
    */
   getVertexArrays(options) {
-    return true === options.vertexColors ? ["points", "colors"] : ["points"];
+    return true === options.vertexColors ? ["points", "colors", "texCoords"] : ["points", "texCoords"];
   }
 };
-_instance3 = new WeakMap();
-__privateAdd(_FlatShading, _instance3, null);
+_singleton2 = new WeakMap();
+__privateAdd(_FlatShading, _singleton2, makeSingleton(() => new _FlatShading()));
 _FlatShading.makeState = ({ topology }) => {
   const shader = _FlatShading.instance;
   return new State({ shader, topology });
 };
 let FlatShading = _FlatShading;
-const code$2 = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2026, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders with Phong shading and draws the triangle edges.\n//	It is appended to Lighting.wgsl and Edges.wgsl. The lighting is the same\n//	as PhongShading.wgsl.\n//\n///////////////////////////////////////////////////////////////////////////////\n\n@group ( 3 ) @binding ( 2 ) var<storage, read> normals : array<f32>;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) normal : vec3f,\n	@location ( 1 ) barycentric : vec3f,\n	@location ( 2 ) color : vec4f,\n	@location ( 3 ) @interpolate ( flat ) hasColors : u32,\n};\n\n@vertex fn vs ( @builtin ( vertex_index ) corner: u32, @builtin ( instance_index ) mode: u32 ) -> VertexOut\n{\n	// The answer.\n	var answer : VertexOut;\n\n	// Get the point and normal vector.\n	let index = getIndex ( corner, mode );\n	let position = getPoint ( index );\n	let i = index * 3u;\n	let normal = vec3f ( normals[i], normals[i + 1u], normals[i + 2u] );\n\n	// The vertex color, if there are any.\n	answer.color = getColor ( index, mode );\n	answer.hasColors = hasColors ( mode );\n\n	// Transform the position to clip space.\n	answer.position = camera.projMatrix * object.viewMatrix * position;\n\n	// Transform the normal to view space. We ignore the translation.\n	answer.normal = normalize ( ( object.viewMatrix * vec4f ( normal, 0.0 ) ).xyz );\n\n	// The fragment shader uses this to find the edges.\n	answer.barycentric = getBarycentric ( corner );\n\n	// Return the answer.\n	return answer;\n}\n\n@fragment fn fs ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	// This has to be called before any branching.\n	let change = fwidth ( fragData.barycentric );\n\n	// Light it.\n	let vertexColor = getVertexColor ( fragData.color, fragData.hasColors );\n	let color = light ( normalize ( fragData.normal ), material.surface, vertexColor );\n\n	// Add the edges.\n	return addEdges ( color, fragData.barycentric, change );\n}\n";
+const code$2 = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2026, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders with Phong shading and draws the triangle edges.\n//	It is appended to Lighting.wgsl and Edges.wgsl. The lighting is the same\n//	as PhongShading.wgsl.\n//\n///////////////////////////////////////////////////////////////////////////////\n\n@group ( 3 ) @binding ( 2 ) var<storage, read> normals : array<f32>;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) normal : vec3f,\n	@location ( 1 ) barycentric : vec3f,\n	@location ( 2 ) color : vec4f,\n	@location ( 3 ) @interpolate ( flat ) hasColors : u32,\n	@location ( 4 ) texCoord : vec2f,\n};\n\n@vertex fn vs ( @builtin ( vertex_index ) corner: u32, @builtin ( instance_index ) mode: u32 ) -> VertexOut\n{\n	// The answer.\n	var answer : VertexOut;\n\n	// Get the point and normal vector.\n	let index = getIndex ( corner, mode );\n	let position = getPoint ( index );\n	let i = index * 3u;\n	let normal = vec3f ( normals[i], normals[i + 1u], normals[i + 2u] );\n\n	// The vertex color, if there are any.\n	answer.color = getColor ( index, mode );\n	answer.hasColors = hasColors ( mode );\n	answer.texCoord = getTexCoord ( index, mode );\n\n	// Transform the position to clip space.\n	answer.position = camera.projMatrix * object.viewMatrix * position;\n\n	// Transform the normal to view space. We ignore the translation.\n	answer.normal = normalize ( ( object.viewMatrix * vec4f ( normal, 0.0 ) ).xyz );\n\n	// The fragment shader uses this to find the edges.\n	answer.barycentric = getBarycentric ( corner );\n\n	// Return the answer.\n	return answer;\n}\n\n@fragment fn fs ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	// These have to be called before any branching.\n	let change = fwidth ( fragData.barycentric );\n	let texel = textureSample ( diffuseTexture, diffuseSampler, fragData.texCoord );\n\n	// Light it. The diffuse texture multiplies the vertex color.\n	let vertexColor = getVertexColor ( fragData.color, fragData.hasColors ) * texel;\n	let color = light ( normalize ( fragData.normal ), material.surface, vertexColor );\n\n	// Add the edges.\n	return addEdges ( color, fragData.barycentric, change );\n}\n";
 const _PhongEdges = class _PhongEdges extends WithEdges {
   /**
    * Construct the class.
@@ -18106,19 +18784,13 @@ const _PhongEdges = class _PhongEdges extends WithEdges {
    * @returns {PhongEdges} The singleton instance.
    */
   static get instance() {
-    if (!__privateGet(_PhongEdges, _instance4)) {
-      __privateSet(_PhongEdges, _instance4, new _PhongEdges());
-    }
-    return __privateGet(_PhongEdges, _instance4);
+    return __privateGet(_PhongEdges, _singleton3).get();
   }
   /**
    * Destroy the singleton instance.
    */
   static destroy() {
-    if (__privateGet(_PhongEdges, _instance4)) {
-      __privateGet(_PhongEdges, _instance4).destroy();
-      __privateSet(_PhongEdges, _instance4, null);
-    }
+    __privateGet(_PhongEdges, _singleton3).destroy();
   }
   /**
    * Return the class name.
@@ -18128,14 +18800,14 @@ const _PhongEdges = class _PhongEdges extends WithEdges {
     return "Shaders.PhongEdges";
   }
 };
-_instance4 = new WeakMap();
-__privateAdd(_PhongEdges, _instance4, null);
+_singleton3 = new WeakMap();
+__privateAdd(_PhongEdges, _singleton3, makeSingleton(() => new _PhongEdges()));
 _PhongEdges.makeState = ({ topology }) => {
   const shader = _PhongEdges.instance;
   return new State({ shader, topology });
 };
 let PhongEdges = _PhongEdges;
-const code$1 = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2025, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders with Phong shading. It is appended to\n//	Lighting.wgsl.\n//	https://gist.github.com/ccincotti3/f5bbfca9acd27c0efb9a2d22509b5aca\n//\n///////////////////////////////////////////////////////////////////////////////\n\n// The material, in bind group 1. This has to match makeMaterialUniforms().\n// The camera, the object, and the lighting are in Lighting.wgsl, which comes\n// first.\nstruct Material\n{\n	surface: Surface,\n};\n\n@group ( 1 ) @binding ( 0 ) var<uniform> material : Material;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) normal : vec3f,\n	@location ( 1 ) color : vec4f,\n};\n\n// The vertex shader for geometry without vertex colors.\n@vertex fn vs ( @location ( 0 ) position: vec4f, @location ( 1 ) normal: vec3f ) -> VertexOut\n{\n	return makeVertex ( position, normal, vec4f ( 1.0 ) );\n}\n\n// The vertex shader for geometry with vertex colors.\n@vertex fn vsColors ( @location ( 0 ) position: vec4f, @location ( 1 ) normal: vec3f, @location ( 2 ) color: vec4f ) -> VertexOut\n{\n	return makeVertex ( position, normal, color );\n}\n\nfn makeVertex ( position: vec4f, normal: vec3f, color: vec4f ) -> VertexOut\n{\n	// The answer.\n	var answer : VertexOut;\n\n	// The vertex color, for the fragment shader.\n	answer.color = color;\n\n	// Transform the position to view space.\n	answer.position = camera.projMatrix * object.viewMatrix * position;\n\n	// Transform the normal to view space. We ignore the translation.\n	answer.normal = normalize ( ( object.viewMatrix * vec4f ( normal, 0.0 ) ).xyz );\n\n	// Return the answer.\n	return answer;\n}\n\n// The fragment shader for geometry without vertex colors. It doesn't use the\n// interpolated white, which can be off by a little.\n@fragment fn fs ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	return light ( normalize ( fragData.normal ), material.surface, vec4f ( 1.0 ) );\n}\n\n// The fragment shader for geometry with vertex colors, which multiply the\n// material's ambient and diffuse colors.\n@fragment fn fsColors ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	return light ( normalize ( fragData.normal ), material.surface, fragData.color );\n}\n";
+const code$1 = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2025, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders with Phong shading. It is appended to\n//	Lighting.wgsl.\n//	https://gist.github.com/ccincotti3/f5bbfca9acd27c0efb9a2d22509b5aca\n//\n///////////////////////////////////////////////////////////////////////////////\n\n// The material, in bind group 1. This has to match makeMaterialUniforms().\n// The camera, the object, and the lighting are in Lighting.wgsl, which comes\n// first.\nstruct Material\n{\n	surface: Surface,\n};\n\n@group ( 1 ) @binding ( 0 ) var<uniform> material : Material;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) normal : vec3f,\n	@location ( 1 ) color : vec4f,\n	@location ( 2 ) texCoord : vec2f,\n};\n\n// The vertex shader for geometry without vertex colors.\n@vertex fn vs ( @location ( 0 ) position: vec4f, @location ( 1 ) normal: vec3f, @location ( 3 ) texCoord: vec2f ) -> VertexOut\n{\n	return makeVertex ( position, normal, vec4f ( 1.0 ), texCoord );\n}\n\n// The vertex shader for geometry with vertex colors.\n@vertex fn vsColors ( @location ( 0 ) position: vec4f, @location ( 1 ) normal: vec3f, @location ( 2 ) color: vec4f, @location ( 3 ) texCoord: vec2f ) -> VertexOut\n{\n	return makeVertex ( position, normal, color, texCoord );\n}\n\nfn makeVertex ( position: vec4f, normal: vec3f, color: vec4f, texCoord: vec2f ) -> VertexOut\n{\n	// The answer.\n	var answer : VertexOut;\n\n	// The vertex color, for the fragment shader.\n	answer.color = color;\n	answer.texCoord = texCoord;\n\n	// Transform the position to view space.\n	answer.position = camera.projMatrix * object.viewMatrix * position;\n\n	// Transform the normal to view space. We ignore the translation.\n	answer.normal = normalize ( ( object.viewMatrix * vec4f ( normal, 0.0 ) ).xyz );\n\n	// Return the answer.\n	return answer;\n}\n\n// The fragment shader for geometry without vertex colors. It doesn't use the\n// interpolated white, which can be off by a little.\n@fragment fn fs ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	let texel = textureSample ( diffuseTexture, diffuseSampler, fragData.texCoord );\n	return light ( normalize ( fragData.normal ), material.surface, texel );\n}\n\n// The fragment shader for geometry with vertex colors, which multiply the\n// material's ambient and diffuse colors.\n@fragment fn fsColors ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	let texel = textureSample ( diffuseTexture, diffuseSampler, fragData.texCoord );\n	return light ( normalize ( fragData.normal ), material.surface, ( fragData.color * texel ) );\n}\n";
 const _PhongShading = class _PhongShading extends Lighting {
   /**
    * Construct the class.
@@ -18154,19 +18826,13 @@ const _PhongShading = class _PhongShading extends Lighting {
    * @returns {PhongShading} The singleton instance.
    */
   static get instance() {
-    if (!__privateGet(_PhongShading, _instance5)) {
-      __privateSet(_PhongShading, _instance5, new _PhongShading());
-    }
-    return __privateGet(_PhongShading, _instance5);
+    return __privateGet(_PhongShading, _singleton4).get();
   }
   /**
    * Destroy the singleton instance.
    */
   static destroy() {
-    if (__privateGet(_PhongShading, _instance5)) {
-      __privateGet(_PhongShading, _instance5).destroy();
-      __privateSet(_PhongShading, _instance5, null);
-    }
+    __privateGet(_PhongShading, _singleton4).destroy();
   }
   /**
    * Return the class name.
@@ -18177,22 +18843,23 @@ const _PhongShading = class _PhongShading extends Lighting {
   }
   /**
    * Get the geometry's arrays that the pipeline reads as vertex buffers:
-   * the points and normals, and the colors if there are vertex colors.
+   * the points and normals, the colors if there are vertex colors, and the
+   * texture coordinates.
    * @param {IPipelineOptions} options - The pipeline options.
    * @returns {IVertexArrayName[]} The arrays.
    */
   getVertexArrays(options) {
-    return true === options.vertexColors ? ["points", "normals", "colors"] : ["points", "normals"];
+    return true === options.vertexColors ? ["points", "normals", "colors", "texCoords"] : ["points", "normals", "texCoords"];
   }
 };
-_instance5 = new WeakMap();
-__privateAdd(_PhongShading, _instance5, null);
+_singleton4 = new WeakMap();
+__privateAdd(_PhongShading, _singleton4, makeSingleton(() => new _PhongShading()));
 _PhongShading.makeState = ({ topology }) => {
   const shader = _PhongShading.instance;
   return new State({ shader, topology });
 };
 let PhongShading = _PhongShading;
-const code = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2025, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders a solid color, without lighting: the material's\n//	diffuse color, times the vertex colors if there are any.\n//	https://gist.github.com/ccincotti3/f5bbfca9acd27c0efb9a2d22509b5aca\n//\n///////////////////////////////////////////////////////////////////////////////\n\n// The camera, in bind group 0. This has to match makeCameraUniforms().\nstruct Camera\n{\n	projMatrix: mat4x4f,\n};\n\n// The material, in bind group 1. This has to match makeMaterialUniforms().\nstruct Material\n{\n	diffuse: vec4f,\n};\n\n// The object, in bind group 2, from ObjectMatrices.\nstruct Object\n{\n	viewMatrix: mat4x4f,\n};\n\n@group ( 0 ) @binding ( 0 ) var<uniform> camera : Camera;\n@group ( 1 ) @binding ( 0 ) var<uniform> material : Material;\n@group ( 2 ) @binding ( 0 ) var<uniform> object : Object;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) color : vec4f,\n};\n\n// The vertex shader for geometry without vertex colors.\n@vertex fn vs ( @location ( 0 ) position: vec4f ) -> VertexOut\n{\n	return makeVertex ( position, vec4f ( 1.0 ) );\n}\n\n// The vertex shader for geometry with vertex colors.\n@vertex fn vsColors ( @location ( 0 ) position: vec4f, @location ( 2 ) color: vec4f ) -> VertexOut\n{\n	return makeVertex ( position, color );\n}\n\nfn makeVertex ( position: vec4f, color: vec4f ) -> VertexOut\n{\n	var output : VertexOut;\n	output.position = camera.projMatrix * object.viewMatrix * position;\n\n	// The vertex color, for the fragment shader.\n	output.color = color;\n	return output;\n}\n\n// The fragment shader for geometry without vertex colors.\n@fragment fn fs ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	return shade ( material.diffuse );\n}\n\n// The fragment shader for geometry with vertex colors, which multiply the\n// material's diffuse color.\n@fragment fn fsColors ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	return shade ( material.diffuse * fragData.color );\n}\n\nfn shade ( color: vec4f ) -> vec4f\n{\n	// We assume that the canvas is configured for pre-multiplied alpha.\n	return vec4 ( color.rgb * color.a, color.a );\n}\n";
+const code = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2025, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders a solid color, without lighting: the material's\n//	diffuse color, times the vertex colors if there are any.\n//	https://gist.github.com/ccincotti3/f5bbfca9acd27c0efb9a2d22509b5aca\n//\n///////////////////////////////////////////////////////////////////////////////\n\n// The camera, in bind group 0. This has to match makeCameraUniforms().\nstruct Camera\n{\n	projMatrix: mat4x4f,\n};\n\n// The material, in bind group 1. This has to match makeMaterialUniforms().\nstruct Material\n{\n	diffuse: vec4f,\n};\n\n// The object, in bind group 2, from ObjectMatrices.\nstruct Object\n{\n	viewMatrix: mat4x4f,\n};\n\n@group ( 0 ) @binding ( 0 ) var<uniform> camera : Camera;\n@group ( 1 ) @binding ( 0 ) var<uniform> material : Material;\n@group ( 2 ) @binding ( 0 ) var<uniform> object : Object;\n\n// The diffuse texture and its sampler, after the material in bind group 1.\n// Without a texture, it's a white one that gives exactly 1.\n@group ( 1 ) @binding ( 1 ) var diffuseTexture : texture_2d<f32>;\n@group ( 1 ) @binding ( 2 ) var diffuseSampler : sampler;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) color : vec4f,\n	@location ( 1 ) texCoord : vec2f,\n};\n\n// The vertex shader for geometry without vertex colors.\n@vertex fn vs ( @location ( 0 ) position: vec4f, @location ( 3 ) texCoord: vec2f ) -> VertexOut\n{\n	return makeVertex ( position, vec4f ( 1.0 ), texCoord );\n}\n\n// The vertex shader for geometry with vertex colors.\n@vertex fn vsColors ( @location ( 0 ) position: vec4f, @location ( 2 ) color: vec4f, @location ( 3 ) texCoord: vec2f ) -> VertexOut\n{\n	return makeVertex ( position, color, texCoord );\n}\n\nfn makeVertex ( position: vec4f, color: vec4f, texCoord: vec2f ) -> VertexOut\n{\n	var output : VertexOut;\n	output.position = camera.projMatrix * object.viewMatrix * position;\n\n	// The vertex color and texture coordinate, for the fragment shader.\n	output.color = color;\n	output.texCoord = texCoord;\n	return output;\n}\n\n// The fragment shader for geometry without vertex colors. The diffuse\n// texture multiplies the material's diffuse color.\n@fragment fn fs ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	let texel = textureSample ( diffuseTexture, diffuseSampler, fragData.texCoord );\n	return shade ( material.diffuse * texel );\n}\n\n// The fragment shader for geometry with vertex colors. They and the diffuse\n// texture multiply the material's diffuse color.\n@fragment fn fsColors ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	let texel = textureSample ( diffuseTexture, diffuseSampler, fragData.texCoord );\n	return shade ( material.diffuse * fragData.color * texel );\n}\n\nfn shade ( color: vec4f ) -> vec4f\n{\n	// We assume that the canvas is configured for pre-multiplied alpha.\n	return vec4 ( color.rgb * color.a, color.a );\n}\n";
 const _SolidColor = class _SolidColor extends WithMatrices {
   /**
    * Construct the class.
@@ -18205,7 +18872,7 @@ const _SolidColor = class _SolidColor extends WithMatrices {
       code,
       topology: topology ?? "triangle-list"
     });
-    __privateAdd(this, _diffuse3, [...DEFAULT_DIFFUSE]);
+    __privateAdd(this, _diffuse4, [...DEFAULT_DIFFUSE]);
     // The uniform values. The camera's is the projection matrix, and the
     // material's is the diffuse color.
     __privateAdd(this, _camera3, new ArrayBuffer(16 * 4));
@@ -18216,19 +18883,13 @@ const _SolidColor = class _SolidColor extends WithMatrices {
    * @returns {SolidColor} The singleton instance.
    */
   static get instance() {
-    if (!__privateGet(_SolidColor, _instance6)) {
-      __privateSet(_SolidColor, _instance6, new _SolidColor());
-    }
-    return __privateGet(_SolidColor, _instance6);
+    return __privateGet(_SolidColor, _singleton5).get();
   }
   /**
    * Destroy the singleton instance.
    */
   static destroy() {
-    if (__privateGet(_SolidColor, _instance6)) {
-      __privateGet(_SolidColor, _instance6).destroy();
-      __privateSet(_SolidColor, _instance6, null);
-    }
+    __privateGet(_SolidColor, _singleton5).destroy();
   }
   /**
    * Return the class name.
@@ -18251,20 +18912,21 @@ const _SolidColor = class _SolidColor extends WithMatrices {
    * @returns {IVector4} The color.
    */
   get diffuse() {
-    return [...__privateGet(this, _diffuse3)];
+    return [...__privateGet(this, _diffuse4)];
   }
   /**
    * Set the diffuse color, which is the color drawn.
    * @param {IVector4} color - The color.
    */
   set diffuse(color2) {
-    copy(__privateGet(this, _diffuse3), color2);
+    copy(__privateGet(this, _diffuse4), color2);
     this.materialChanged();
   }
   /**
    * Put back the default values of what state attributes set.
    */
   reset() {
+    super.reset();
     this.diffuse = DEFAULT_DIFFUSE;
   }
   /**
@@ -18282,24 +18944,25 @@ const _SolidColor = class _SolidColor extends WithMatrices {
    * @returns {ArrayBuffer} The uniform values.
    */
   makeMaterialUniforms() {
-    new Float32Array(__privateGet(this, _material3)).set(__privateGet(this, _diffuse3), 0);
+    new Float32Array(__privateGet(this, _material3)).set(__privateGet(this, _diffuse4), 0);
     return __privateGet(this, _material3);
   }
   /**
    * Get the geometry's arrays that the pipeline reads as vertex buffers:
-   * the points, and the colors if there are vertex colors.
+   * the points, the colors if there are vertex colors, and the texture
+   * coordinates.
    * @param {IPipelineOptions} options - The pipeline options.
    * @returns {IVertexArrayName[]} The arrays.
    */
   getVertexArrays(options) {
-    return true === options.vertexColors ? ["points", "colors"] : ["points"];
+    return true === options.vertexColors ? ["points", "colors", "texCoords"] : ["points", "texCoords"];
   }
 };
-_instance6 = new WeakMap();
-_diffuse3 = new WeakMap();
+_singleton5 = new WeakMap();
+_diffuse4 = new WeakMap();
 _camera3 = new WeakMap();
 _material3 = new WeakMap();
-__privateAdd(_SolidColor, _instance6, null);
+__privateAdd(_SolidColor, _singleton5, makeSingleton(() => new _SolidColor()));
 _SolidColor.makeState = ({ topology }) => {
   const shader = _SolidColor.instance;
   return new State({ shader, topology });
@@ -18360,9 +19023,11 @@ class Bin extends Base$1 {
    * @param {State} state - The state.
    * @param {boolean} [vertexColors] - Whether the shapes have vertex
    * colors. The default is false.
+   * @param {boolean} [texCoords] - Whether the shapes have texture
+   * coordinates. The default is false.
    * @returns {Pipeline} The pipeline.
    */
-  getPipeline(info, state, vertexColors = false) {
+  getPipeline(info, state, vertexColors = false, texCoords = false) {
     const { shader } = state;
     if (!shader) {
       throw new Error(`State '${state.name}' has invalid shader when getting pipeline`);
@@ -18370,6 +19035,9 @@ class Bin extends Base$1 {
     const options = state.pipelineOptions;
     if (vertexColors) {
       options.vertexColors = true;
+    }
+    if (texCoords) {
+      options.texCoords = true;
     }
     const name = `${shader.type}, ${makePipelineKey(options)}`;
     let pipeline = __privateGet(this, _pipelines2).get(name);
@@ -19006,7 +19674,8 @@ class Cull extends Multiply {
     const layer = root.getLayer(info, state.layer);
     const bin = layer.getBin(info, state.bin);
     const vertexColors = shape2 instanceof Geometry && shape2.hasVertexColors;
-    const pipeline = bin.getPipeline(info, state, vertexColors);
+    const texCoords = shape2 instanceof Geometry && shape2.hasTexCoords;
+    const pipeline = bin.getPipeline(info, state, vertexColors, texCoords);
     const pmg = pipeline.getProjMatrixGroup(info, this.projMatrix, this.projMatrixKey);
     const sg = pmg.getStateGroup(info, state);
     if (__privateGet(this, _matrix3) < 0) {
@@ -19079,7 +19748,7 @@ class Draw extends Visitor {
   constructor({ context, texture }) {
     super();
     __privateAdd(this, _context, null);
-    __privateAdd(this, _texture, null);
+    __privateAdd(this, _texture2, null);
     __privateAdd(this, _depthTexture, null);
     __privateAdd(this, _clearColor, [...Color$1.gray]);
     __privateAdd(this, _renderPassEncoder, null);
@@ -19087,8 +19756,10 @@ class Draw extends Visitor {
     __privateAdd(this, _geometry, null);
     __privateAdd(this, _shader3, null);
     __privateAdd(this, _vertexArrays, []);
+    __privateAdd(this, _texCoords2, false);
+    // Whether the pipeline reads the geometry's texture coordinates.
     __privateAdd(this, _info2, null);
-    __privateAdd(this, _device6, null);
+    __privateAdd(this, _device7, null);
     __privateAdd(this, _frame2, 0);
     __privateAdd(this, _gpuTimer, null);
     __privateAdd(this, _onGpuTime, null);
@@ -19102,7 +19773,7 @@ class Draw extends Visitor {
       if (0 === (texture.usage & GPUTextureUsage.RENDER_ATTACHMENT)) {
         throw new Error("Draw visitor texture input does not have RENDER_ATTACHMENT usage");
       }
-      __privateSet(this, _texture, texture);
+      __privateSet(this, _texture2, texture);
       return;
     }
     if (!context) {
@@ -19171,14 +19842,14 @@ class Draw extends Visitor {
    * @returns {GPUTexture | null} The texture, or null.
    */
   get texture() {
-    return __privateGet(this, _texture);
+    return __privateGet(this, _texture2);
   }
   /**
    * Get the texture to render this frame into.
    * @returns {GPUTexture} The texture.
    */
   getColorTexture() {
-    const texture = __privateGet(this, _texture);
+    const texture = __privateGet(this, _texture2);
     if (texture) {
       const { preferredFormat } = Device.instance;
       if (texture.format !== preferredFormat) {
@@ -19224,14 +19895,16 @@ class Draw extends Visitor {
     return !!__privateGet(this, _renderPassEncoder);
   }
   /**
-   * Get the clear color.
+   * Get the clear color. It's sRGB, like a color picked in a paint program
+   * or written in CSS, so the background is drawn as it's given.
    * @returns {IVector4} The clear color.
    */
   get clearColor() {
     return [...__privateGet(this, _clearColor)];
   }
   /**
-   * Set the clear color.
+   * Set the clear color. It's sRGB, like a color picked in a paint program
+   * or written in CSS, so the background is drawn as it's given.
    * @param {IVector4} color - The clear color to use.
    */
   set clearColor(color2) {
@@ -19241,11 +19914,12 @@ class Draw extends Visitor {
     copy(__privateGet(this, _clearColor), color2);
   }
   /**
-   * Get the pre-multiplied clear color.
-   * @returns {IVector4} The pre-multiplied clear color.
+   * Get the clear color to clear with: linear, because the GPU turns it
+   * into sRGB when it writes it, and pre-multiplied by its alpha.
+   * @returns {IVector4} The linear, pre-multiplied clear color.
    */
   get preMultipliedClearColor() {
-    return Color$1.preMultiply(__privateGet(this, _clearColor));
+    return Color$1.preMultiply(Color$1.sRGBToLinear(__privateGet(this, _clearColor)));
   }
   /**
    * Get or make the depth texture.
@@ -19280,11 +19954,11 @@ class Draw extends Visitor {
       console.warn("Cannot draw because the device is not valid");
       return;
     }
-    if (null === __privateGet(this, _device6)) {
-      __privateSet(this, _device6, Device.instance.id);
+    if (null === __privateGet(this, _device7)) {
+      __privateSet(this, _device7, Device.instance.id);
     }
-    if (__privateGet(this, _device6) !== Device.instance.id) {
-      throw new Error(`Device was ${__privateGet(this, _device6)} but now it is ${Device.instance.id}`);
+    if (__privateGet(this, _device7) !== Device.instance.id) {
+      throw new Error(`Device was ${__privateGet(this, _device7)} but now it is ${Device.instance.id}`);
     }
     const device = Device.instance.device;
     const encoder = device.createCommandEncoder({
@@ -19303,7 +19977,7 @@ class Draw extends Visitor {
     root.forEachLayer((layer) => {
       layers.push(layer);
     });
-    const colorView = colorTexture.createView();
+    const colorView = colorTexture.createView({ format: Device.instance.renderFormat });
     const depthView = depthTexture.createView();
     const timestamps = gpuTimer == null ? void 0 : gpuTimer.timestampWrites();
     const numPasses = Math.max(1, layers.length);
@@ -19372,6 +20046,7 @@ class Draw extends Visitor {
     const { shader, options } = pipeline;
     pass.setPipeline(shader.getPipeline(options));
     __privateSet(this, _vertexArrays, shader.getVertexArrays(options));
+    __privateSet(this, _texCoords2, true === options.texCoords);
     pipeline.forEachProjMatrixGroup((pmg) => {
       this.drawProjMatrixGroup(pipeline, pmg);
     });
@@ -19564,7 +20239,7 @@ class Draw extends Visitor {
     const arrays = __privateGet(this, _vertexArrays);
     const buffers = [];
     for (const name of arrays) {
-      const buffer = (_a2 = geom[name]) == null ? void 0 : _a2.buffer;
+      const buffer = "texCoords" === name && false === __privateGet(this, _texCoords2) ? getZeroTexCoordsBuffer() : (_a2 = geom[name]) == null ? void 0 : _a2.buffer;
       if (!buffer) {
         return false;
       }
@@ -19608,7 +20283,7 @@ class Draw extends Visitor {
   }
 }
 _context = new WeakMap();
-_texture = new WeakMap();
+_texture2 = new WeakMap();
 _depthTexture = new WeakMap();
 _clearColor = new WeakMap();
 _renderPassEncoder = new WeakMap();
@@ -19616,8 +20291,9 @@ _commandEncoder = new WeakMap();
 _geometry = new WeakMap();
 _shader3 = new WeakMap();
 _vertexArrays = new WeakMap();
+_texCoords2 = new WeakMap();
 _info2 = new WeakMap();
-_device6 = new WeakMap();
+_device7 = new WeakMap();
 _frame2 = new WeakMap();
 _gpuTimer = new WeakMap();
 _onGpuTime = new WeakMap();
@@ -20520,6 +21196,15 @@ const GLTF_LINE_STRIP = 3;
 const GLTF_TRIANGLES = 4;
 const GLTF_TRIANGLE_STRIP = 5;
 const GLTF_TRIANGLE_FAN = 6;
+const GLTF_NEAREST = 9728;
+const GLTF_LINEAR = 9729;
+const GLTF_NEAREST_MIPMAP_NEAREST = 9984;
+const GLTF_LINEAR_MIPMAP_NEAREST = 9985;
+const GLTF_NEAREST_MIPMAP_LINEAR = 9986;
+const GLTF_LINEAR_MIPMAP_LINEAR = 9987;
+const GLTF_CLAMP_TO_EDGE = 33071;
+const GLTF_MIRRORED_REPEAT = 33648;
+const GLTF_REPEAT = 10497;
 const GLTF_NUM_COMPONENTS = {
   SCALAR: 1,
   VEC2: 2,
@@ -20643,6 +21328,74 @@ const readGlb = async (file) => {
     throw new Error("The GLB file has no JSON chunk");
   }
   return { json, buffers: getBuffers(json, bin) };
+};
+const decodeImage = async (bytes, mimeType) => {
+  const blob = new Blob([new Uint8Array(bytes)], { type: mimeType });
+  return await createImageBitmap(blob, { colorSpaceConversion: "none", premultiplyAlpha: "none" });
+};
+const getImageBytes = (data, index) => {
+  const image = getItem(data.json.images, index, "image");
+  const { uri, bufferView, mimeType } = image;
+  if (void 0 !== bufferView) {
+    if (!mimeType) {
+      throw new Error(`Image ${index} is in a buffer view but has no MIME type`);
+    }
+    const view = getItem(data.json.bufferViews, bufferView, "buffer view");
+    const buffer = data.buffers[view.buffer];
+    const start = view.byteOffset ?? 0;
+    if (!buffer || start + view.byteLength > buffer.length) {
+      throw new Error(`Image ${index} is past the end of its buffer`);
+    }
+    return { bytes: buffer.subarray(start, start + view.byteLength), mimeType };
+  }
+  if (uri == null ? void 0 : uri.startsWith("data:")) {
+    const type = uri.slice(5, uri.indexOf(";"));
+    return { bytes: decodeDataUri(uri), mimeType: mimeType ?? type };
+  }
+  if (uri) {
+    throw new Error(`Image ${index} is in another file, '${uri}', which is not supported yet`);
+  }
+  throw new Error(`Image ${index} has no data`);
+};
+const getSamplerSettings = (sampler2) => {
+  const wraps = {
+    [GLTF_CLAMP_TO_EDGE]: "clamp-to-edge",
+    [GLTF_MIRRORED_REPEAT]: "mirror-repeat",
+    [GLTF_REPEAT]: "repeat"
+  };
+  const mins = {
+    [GLTF_NEAREST]: ["nearest", null],
+    [GLTF_LINEAR]: ["linear", null],
+    [GLTF_NEAREST_MIPMAP_NEAREST]: ["nearest", "nearest"],
+    [GLTF_LINEAR_MIPMAP_NEAREST]: ["linear", "nearest"],
+    [GLTF_NEAREST_MIPMAP_LINEAR]: ["nearest", "linear"],
+    [GLTF_LINEAR_MIPMAP_LINEAR]: ["linear", "linear"]
+  };
+  const settings = {};
+  if (!sampler2) {
+    return settings;
+  }
+  const { wrapS, wrapT, magFilter, minFilter } = sampler2;
+  if (void 0 !== wrapS && wraps[wrapS]) {
+    settings.wrapU = wraps[wrapS];
+  }
+  if (void 0 !== wrapT && wraps[wrapT]) {
+    settings.wrapV = wraps[wrapT];
+  }
+  if (GLTF_NEAREST === magFilter) {
+    settings.magFilter = "nearest";
+  }
+  const min = void 0 === minFilter ? void 0 : mins[minFilter];
+  if (min) {
+    const [minFilterMode, mipmapFilter] = min;
+    settings.minFilter = minFilterMode;
+    if (mipmapFilter) {
+      settings.mipmapFilter = mipmapFilter;
+    } else {
+      settings.mipmaps = false;
+    }
+  }
+  return settings;
 };
 const ARRAY_TYPES = {
   [GLTF_BYTE]: Int8Array,
@@ -21019,8 +21772,10 @@ class Builder {
    * @param {IGltfData} data The JSON and the buffers.
    * @param {IProgressCallback} onProgress Called with the number of
    * primitives done and the total. Return false to stop.
+   * @param {IImageDecoder} [decoder] Decodes the images of the textures.
+   * The default is the browser's createImageBitmap().
    */
-  constructor(data, onProgress) {
+  constructor(data, onProgress, decoder = decodeImage) {
     __privateAdd(this, _data2);
     __privateAdd(this, _onProgress);
     // What we made, so that it can be shared. Most keys are the index, plus
@@ -21028,6 +21783,7 @@ class Builder {
     __privateAdd(this, _nodes, /* @__PURE__ */ new Map());
     __privateAdd(this, _meshes, /* @__PURE__ */ new Map());
     __privateAdd(this, _floats, /* @__PURE__ */ new Map());
+    __privateAdd(this, _texCoords3, /* @__PURE__ */ new Map());
     __privateAdd(this, _colors3, /* @__PURE__ */ new Map());
     __privateAdd(this, _indices3, /* @__PURE__ */ new Map());
     __privateAdd(this, _flipped, /* @__PURE__ */ new Map());
@@ -21043,8 +21799,15 @@ class Builder {
     __privateAdd(this, _meshesDone, /* @__PURE__ */ new Set());
     // The number of primitives skipped for each mode.
     __privateAdd(this, _skipped, /* @__PURE__ */ new Map());
+    // The textures by their index, or null if they can't be read, and the
+    // images by their index, decoded once each.
+    __privateAdd(this, _decoder);
+    __privateAdd(this, _textures, /* @__PURE__ */ new Map());
+    __privateAdd(this, _images, /* @__PURE__ */ new Map());
+    __privateAdd(this, _warnings, /* @__PURE__ */ new Set());
     __privateSet(this, _data2, data);
     __privateSet(this, _onProgress, onProgress);
+    __privateSet(this, _decoder, decoder);
     __privateSet(this, _numPrimitives, (data.json.meshes ?? []).reduce(
       (sum, mesh) => {
         var _a2;
@@ -21071,6 +21834,7 @@ class Builder {
    */
   async build() {
     checkExtensions(__privateGet(this, _data2));
+    await this.loadTextures();
     const roots = this.getRootNodes();
     __privateSet(this, _lastYield, performance.now());
     const scene = new Group();
@@ -21084,6 +21848,9 @@ class Builder {
       const counts = [...__privateGet(this, _skipped)].map(([mode, count]) => `${count} ${SKIPPED_MODE_NAMES[mode] ?? `with mode ${mode}`}`);
       console.warn(`Skipped glTF primitives that are not supported yet: ${counts.join(", ")}`);
     }
+    __privateGet(this, _warnings).forEach((warning) => {
+      console.warn(warning);
+    });
     if (scene.empty) {
       throw new Error("The glTF file has no triangles to draw");
     }
@@ -21217,13 +21984,13 @@ class Builder {
    * @returns {SceneNode | null} The geometry or scene, or null if it is not triangles.
    */
   buildPrimitive(primitive, leftover) {
-    var _a2, _b2, _c4, _d2, _e2, _f2, _g2;
+    var _a2, _b2, _c4, _d2, _e2, _f2, _g2, _h, _i;
     const mode = primitive.mode ?? GLTF_TRIANGLES;
     if (GLTF_TRIANGLES !== mode) {
       __privateGet(this, _skipped).set(mode, (__privateGet(this, _skipped).get(mode) ?? 0) + 1);
       return null;
     }
-    const { POSITION: position2, NORMAL: normal, COLOR_0: color2 } = primitive.attributes;
+    const { POSITION: position2, NORMAL: normal, COLOR_0: color2, TEXCOORD_0: texCoord } = primitive.attributes;
     if (void 0 === position2) {
       throw new Error("There are no points");
     }
@@ -21238,6 +22005,10 @@ class Builder {
     if (colors && ((_f2 = colors.values) == null ? void 0 : _f2.length) !== numVertices * 4) {
       throw new Error(`There are ${(((_g2 = colors.values) == null ? void 0 : _g2.length) ?? 0) / 4} colors but ${numVertices} points`);
     }
+    const texCoords = void 0 === texCoord ? null : this.getTexCoords(texCoord);
+    if (texCoords && ((_h = texCoords.values) == null ? void 0 : _h.length) !== numVertices * 2) {
+      throw new Error(`There are ${(((_i = texCoords.values) == null ? void 0 : _i.length) ?? 0) / 2} texture coordinates but ${numVertices} points`);
+    }
     const topology = "triangle-list";
     const flip = null !== leftover && determinant33(leftover) < 0;
     let primitives;
@@ -21249,7 +22020,7 @@ class Builder {
       primitives = new Indexed({ topology, indices: flip ? this.getFlippedIndices(primitive.indices, indices) : indices });
     }
     const hasNormals = null !== normals;
-    const geom = new Geometry({ points, normals, colors, primitives });
+    const geom = new Geometry({ points, normals, colors, texCoords, primitives });
     void geom.box;
     const sides = this.getTransparentStates(primitive.material, hasNormals);
     if (sides) {
@@ -21353,6 +22124,85 @@ class Builder {
       __privateGet(this, _flipped).set(key, array);
     }
     return array;
+  }
+  /**
+   * Get the texture coordinates of an accessor, which can be shared.
+   * @param {number} index The index of the accessor.
+   * @returns {Array1<Float32Array>} The array.
+   */
+  getTexCoords(index) {
+    let array = __privateGet(this, _texCoords3).get(index);
+    if (!array) {
+      array = new Array1(readFloats(__privateGet(this, _data2), index, "VEC2"));
+      __privateGet(this, _texCoords3).set(index, array);
+    }
+    return array;
+  }
+  /**
+   * Read the textures that the materials use, so that they're ready when
+   * the states are made.
+   * @returns {Promise<void>} Resolves when they're read.
+   */
+  async loadTextures() {
+    var _a2;
+    for (const material of __privateGet(this, _data2).json.materials ?? []) {
+      const info = (_a2 = material.pbrMetallicRoughness) == null ? void 0 : _a2.baseColorTexture;
+      if (!info) {
+        continue;
+      }
+      if (0 !== (info.texCoord ?? 0)) {
+        __privateGet(this, _warnings).add("Skipped glTF textures that use texture coordinates other than TEXCOORD_0, which are not supported yet");
+        continue;
+      }
+      if (!__privateGet(this, _textures).has(info.index)) {
+        __privateGet(this, _textures).set(info.index, await this.loadTexture(info.index));
+      }
+    }
+  }
+  /**
+   * Read a texture: decode its image, and use its sampler's settings.
+   * @param {number} index The index of the texture.
+   * @returns {Promise<Texture | null>} The texture, or null if it can't be read.
+   */
+  async loadTexture(index) {
+    const texture = getItem(__privateGet(this, _data2).json.textures, index, "texture");
+    const { source, sampler: sampler2 } = texture;
+    if (void 0 === source) {
+      __privateGet(this, _warnings).add(`Skipped glTF texture ${index}, which has no image that's supported`);
+      return null;
+    }
+    try {
+      const image = await this.getImage(source);
+      const settings = getSamplerSettings(void 0 === sampler2 ? void 0 : getItem(__privateGet(this, _data2).json.samplers, sampler2, "sampler"));
+      return new Texture({ image, ...settings });
+    } catch (error) {
+      __privateGet(this, _warnings).add(`Skipped glTF texture ${index}: ${getErrorMessage(error)}`);
+      return null;
+    }
+  }
+  /**
+   * Get an image, decoding it the first time.
+   * @param {number} index The index of the image.
+   * @returns {Promise<ITextureImage>} The image.
+   */
+  getImage(index) {
+    let image = __privateGet(this, _images).get(index);
+    if (!image) {
+      const { bytes, mimeType } = getImageBytes(__privateGet(this, _data2), index);
+      image = __privateGet(this, _decoder).call(this, bytes, mimeType);
+      __privateGet(this, _images).set(index, image);
+    }
+    return image;
+  }
+  /**
+   * Get the base color texture of a material, if it has one that was read.
+   * @param {number | undefined} index The index of the material, if any.
+   * @returns {Texture | null} The texture, if any.
+   */
+  getBaseColorTexture(index) {
+    var _a2, _b2;
+    const info = (_b2 = (_a2 = this.getMaterial(index)) == null ? void 0 : _a2.pbrMetallicRoughness) == null ? void 0 : _b2.baseColorTexture;
+    return info ? __privateGet(this, _textures).get(info.index) ?? null : null;
   }
   /**
    * Get the material, or null if there is none.
@@ -21463,6 +22313,10 @@ class Builder {
     const topology = "triangle-list";
     const state = hasNormals ? PhongShading.makeState({ topology }) : FlatShading.makeState({ topology });
     state.addAttribute(new Material({ ambient: color2, diffuse: color2, emission }));
+    const diffuse = this.getBaseColorTexture(index);
+    if (diffuse) {
+      state.addAttribute(new TextureSet({ diffuse }));
+    }
     state.addAttribute(new TwoSidedLight(doubleSided));
     if (false === doubleSided) {
       state.addAttribute(new CullFace("back"));
@@ -21479,6 +22333,7 @@ _onProgress = new WeakMap();
 _nodes = new WeakMap();
 _meshes = new WeakMap();
 _floats = new WeakMap();
+_texCoords3 = new WeakMap();
 _colors3 = new WeakMap();
 _indices3 = new WeakMap();
 _flipped = new WeakMap();
@@ -21490,6 +22345,10 @@ _numPrimitivesDone = new WeakMap();
 _lastYield = new WeakMap();
 _meshesDone = new WeakMap();
 _skipped = new WeakMap();
+_decoder = new WeakMap();
+_textures = new WeakMap();
+_images = new WeakMap();
+_warnings = new WeakMap();
 const makeSequence = (count, numVertices) => {
   const answer = numVertices <= MAX_VERTICES_FOR_16_BIT_INDICES ? new Uint16Array(count) : new Uint32Array(count);
   for (let i = 0; i < count; ++i) {
@@ -21504,6 +22363,7 @@ class GLTF extends Reader {
    */
   constructor() {
     super();
+    this.imageDecoder = decodeImage;
   }
   /**
    * Return the class name.
@@ -21522,7 +22382,7 @@ class GLTF extends Reader {
     try {
       const isJson = file.name.toLowerCase().endsWith(".gltf");
       const data = await (isJson ? readGltf(file) : readGlb(file));
-      return await new Builder(data, this.getProgressCallback()).build();
+      return await new Builder(data, this.getProgressCallback(), this.imageDecoder).build();
     } catch (error) {
       if (error instanceof Cancelled) {
         throw error;
@@ -24503,7 +25363,7 @@ class Surface extends Base$1 {
     __privateAdd(this, _frameTimes, new FrameTimes());
     __privateAdd(this, _renderContinuously, false);
     __privateAdd(this, _frustumCulling, true);
-    __privateAdd(this, _device7, 0);
+    __privateAdd(this, _device8, 0);
     // The id of the device the context and draw visitor use.
     __privateAdd(this, _onDeviceRecovered, () => {
       this.requestRender();
@@ -24590,7 +25450,7 @@ class Surface extends Base$1 {
       throw new Error("Invalid visitors object in surface class");
     }
     __privateSet(this, _context2, context);
-    __privateSet(this, _device7, Device.instance.id);
+    __privateSet(this, _device8, Device.instance.id);
     visitors.draw = draw;
   }
   /**
@@ -24665,7 +25525,8 @@ class Surface extends Base$1 {
     return [...__privateGet(this, _clearColor2)];
   }
   /**
-   * Set the clear color.
+   * Set the clear color. It's sRGB, like a color picked in a paint program
+   * or written in CSS, so the background is drawn as it's given.
    * @param {IVector4} color - The clear color to use.
    */
   set clearColor(color2) {
@@ -24973,7 +25834,7 @@ class Surface extends Base$1 {
     if (!root) {
       return;
     }
-    if (Device.valid && __privateGet(this, _device7) !== Device.instance.id) {
+    if (Device.valid && __privateGet(this, _device8) !== Device.instance.id) {
       this.handleNewDevice();
     }
     const dv = this.drawVisitor;
@@ -25208,7 +26069,7 @@ _flags2 = new WeakMap();
 _frameTimes = new WeakMap();
 _renderContinuously = new WeakMap();
 _frustumCulling = new WeakMap();
-_device7 = new WeakMap();
+_device8 = new WeakMap();
 _onDeviceRecovered = new WeakMap();
 _measurement = new WeakMap();
 _recorder = new WeakMap();
@@ -27122,7 +27983,7 @@ function App() {
   );
   const buildTimeStamp = reactExports.useMemo(
     () => {
-      const date = /* @__PURE__ */ new Date(1795836602354);
+      const date = /* @__PURE__ */ new Date(1795847157451);
       const Y = date.getFullYear();
       const M = String(date.getMonth() + 1).padStart(2, "0");
       const D = String(date.getDate()).padStart(2, "0");
@@ -37910,11 +38771,11 @@ function requireReactDomClient_production() {
           var inCapturePhase = 0 !== (eventSystemFlags & 4), accumulateTargetOnly = !inCapturePhase && ("scroll" === domEventName || "scrollend" === domEventName), reactEventName = inCapturePhase ? null !== reactName ? reactName + "Capture" : null : reactName;
           inCapturePhase = [];
           for (var instance = targetInst, lastHostComponent; null !== instance; ) {
-            var _instance7 = instance;
-            lastHostComponent = _instance7.stateNode;
-            _instance7 = _instance7.tag;
-            5 !== _instance7 && 26 !== _instance7 && 27 !== _instance7 || null === lastHostComponent || null === reactEventName || (_instance7 = getListener(instance, reactEventName), null != _instance7 && inCapturePhase.push(
-              createDispatchListener(instance, _instance7, lastHostComponent)
+            var _instance2 = instance;
+            lastHostComponent = _instance2.stateNode;
+            _instance2 = _instance2.tag;
+            5 !== _instance2 && 26 !== _instance2 && 27 !== _instance2 || null === lastHostComponent || null === reactEventName || (_instance2 = getListener(instance, reactEventName), null != _instance2 && inCapturePhase.push(
+              createDispatchListener(instance, _instance2, lastHostComponent)
             ));
             if (accumulateTargetOnly) break;
             instance = instance.return;
@@ -37942,15 +38803,15 @@ function requireReactDomClient_production() {
             } else reactName = null, SyntheticEventCtor = targetInst;
             if (reactName !== SyntheticEventCtor) {
               inCapturePhase = SyntheticMouseEvent;
-              _instance7 = "onMouseLeave";
+              _instance2 = "onMouseLeave";
               reactEventName = "onMouseEnter";
               instance = "mouse";
               if ("pointerout" === domEventName || "pointerover" === domEventName)
-                inCapturePhase = SyntheticPointerEvent, _instance7 = "onPointerLeave", reactEventName = "onPointerEnter", instance = "pointer";
+                inCapturePhase = SyntheticPointerEvent, _instance2 = "onPointerLeave", reactEventName = "onPointerEnter", instance = "pointer";
               accumulateTargetOnly = null == reactName ? reactEventType : getNodeFromInstance(reactName);
               lastHostComponent = null == SyntheticEventCtor ? reactEventType : getNodeFromInstance(SyntheticEventCtor);
               reactEventType = new inCapturePhase(
-                _instance7,
+                _instance2,
                 instance + "leave",
                 reactName,
                 nativeEvent,
@@ -37958,15 +38819,15 @@ function requireReactDomClient_production() {
               );
               reactEventType.target = accumulateTargetOnly;
               reactEventType.relatedTarget = lastHostComponent;
-              _instance7 = null;
+              _instance2 = null;
               getClosestInstanceFromNode(nativeEventTarget) === targetInst && (inCapturePhase = new inCapturePhase(
                 reactEventName,
                 instance + "enter",
                 SyntheticEventCtor,
                 nativeEvent,
                 nativeEventTarget
-              ), inCapturePhase.target = lastHostComponent, inCapturePhase.relatedTarget = accumulateTargetOnly, _instance7 = inCapturePhase);
-              accumulateTargetOnly = _instance7;
+              ), inCapturePhase.target = lastHostComponent, inCapturePhase.relatedTarget = accumulateTargetOnly, _instance2 = inCapturePhase);
+              accumulateTargetOnly = _instance2;
               inCapturePhase = reactName && SyntheticEventCtor ? getLowestCommonAncestor(
                 reactName,
                 SyntheticEventCtor,
@@ -38094,12 +38955,12 @@ function requireReactDomClient_production() {
   }
   function accumulateTwoPhaseListeners(targetFiber, reactName) {
     for (var captureName = reactName + "Capture", listeners = []; null !== targetFiber; ) {
-      var _instance22 = targetFiber, stateNode = _instance22.stateNode;
-      _instance22 = _instance22.tag;
-      5 !== _instance22 && 26 !== _instance22 && 27 !== _instance22 || null === stateNode || (_instance22 = getListener(targetFiber, captureName), null != _instance22 && listeners.unshift(
-        createDispatchListener(targetFiber, _instance22, stateNode)
-      ), _instance22 = getListener(targetFiber, reactName), null != _instance22 && listeners.push(
-        createDispatchListener(targetFiber, _instance22, stateNode)
+      var _instance2 = targetFiber, stateNode = _instance2.stateNode;
+      _instance2 = _instance2.tag;
+      5 !== _instance2 && 26 !== _instance2 && 27 !== _instance2 || null === stateNode || (_instance2 = getListener(targetFiber, captureName), null != _instance2 && listeners.unshift(
+        createDispatchListener(targetFiber, _instance2, stateNode)
+      ), _instance2 = getListener(targetFiber, reactName), null != _instance2 && listeners.push(
+        createDispatchListener(targetFiber, _instance2, stateNode)
       ));
       if (3 === targetFiber.tag) return listeners;
       targetFiber = targetFiber.return;
@@ -38115,10 +38976,10 @@ function requireReactDomClient_production() {
   }
   function accumulateEnterLeaveListenersForEvent(dispatchQueue, event, target, common2, inCapturePhase) {
     for (var registrationName = event._reactName, listeners = []; null !== target && target !== common2; ) {
-      var _instance32 = target, alternate = _instance32.alternate, stateNode = _instance32.stateNode;
-      _instance32 = _instance32.tag;
+      var _instance3 = target, alternate = _instance3.alternate, stateNode = _instance3.stateNode;
+      _instance3 = _instance3.tag;
       if (null !== alternate && alternate === common2) break;
-      5 !== _instance32 && 26 !== _instance32 && 27 !== _instance32 || null === stateNode || (alternate = stateNode, inCapturePhase ? (stateNode = getListener(target, registrationName), null != stateNode && listeners.unshift(
+      5 !== _instance3 && 26 !== _instance3 && 27 !== _instance3 || null === stateNode || (alternate = stateNode, inCapturePhase ? (stateNode = getListener(target, registrationName), null != stateNode && listeners.unshift(
         createDispatchListener(target, stateNode, alternate)
       )) : inCapturePhase || (stateNode = getListener(target, registrationName), null != stateNode && listeners.push(
         createDispatchListener(target, stateNode, alternate)
@@ -41220,4 +42081,4 @@ clientExports.createRoot(document.getElementById("root")).render(
     /* @__PURE__ */ jsxRuntimeExports.jsx(App, {})
   ] }) })
 );
-//# sourceMappingURL=index-B3rKzlU4.js.map
+//# sourceMappingURL=index-CovRu1zm.js.map
