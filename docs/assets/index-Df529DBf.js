@@ -16,7 +16,7 @@ var __privateWrapper = (obj, member, setter, getter) => ({
     return __privateGet(obj, member, getter);
   }
 });
-var _a, _id, _refCount, _b, _instance, _isInitializing, _options, _onLost, _autoRecover, _recovering, _recoveredCallbacks, _destroyedOnPurpose, _device, _preferredFormat, _adapterInfo, _totalBufferBytes, _values, _buffer, _device2, _min, _max, _c2, _planes, _p0, _p1, _c3, _r, _c, _d, _black, _blue, _gray, _green, _magenta, _orange, _red, _transparent, _white, _yellow, _device3, _querySet, _resolveBuffer, _freeBuffers, _numBuffers, _current, _destroyed, _state, _shapes, _matrices, _matrix, _stateGroupMap, _shader, _options2, _projMatrixMap, _code, _module, _pipelines, _device4, _buffer2, _bindGroup, _values2, _capacity, _count, _stride, _device5, _purgeFrames, _label, _layout, _size, _items, _index, _frame, _recent, _projMatrix, _camera, _material, _pipelineLayout, _color, _twoSidedLight, _lightDir, _camera2, _material2, _edgeColor, _edgeWidth, _verticesLayout, _pulled, _warned, _state2, _parents, _flags, _userData, _e, _children, _sphere, _outsideBounds, _matrix2, _topology, _first, _count2, _indices, _points, _normals, _colors, _texCoords, _primitives, _box, _center, _radius, _numSubdivisions, _color2, _mode, _value, _name, _layer, _bin, _shader2, _topology2, _apply, _reset, _attributes, _instance2, _instance3, _instance4, _instance5, _instance6, _color3, _camera3, _material3, _pipelines2, _bins, _layers, _matrices2, _numMatrices, _viewMatrix, _projMatrix2, _projMatrixKey, _root, _defaultState, _currentState, _info, _matrix3, _frustum, _topFrustum, _frustums, _depth, _allInside, _context, _texture, _depthTexture, _clearColor, _renderPassEncoder, _commandEncoder, _geometry, _shader3, _info2, _device6, _frame2, _gpuTimer, _onGpuTime, _objects, _offsets, _boundMatrix, _wasDirty, _indices2, _points2, _colors2, _geom, _boxes, _scene, _viewer, _dirty, _data, _progress, _data2, _onProgress, _nodes, _meshes, _floats, _indices3, _flipped, _states, _building, _numPrimitives, _numPrimitivesDone, _lastYield, _meshesDone, _skipped, _maxVerticesPerGeometry, _points3, _normals2, _numVertices, _maxVertices, _maxTriangles, _localPoints, _localNormals, _localIndices, _localToGlobal, _numLocalVertices, _numLocalIndices, _globalToLocal, _scene2, _hasNormals, _state3, _color4, _near, _far, _onUpdateNearFar, _fov, _aspect, _matrix4, _inverse, _mode2, _localUp, _state4, _fun, _name2, _startTime, _duration, _axis, _angle, _space, _resetRotation, _scaleIn, _scaleOut, _scale, _scale2, _firstStart, _lastStart, _interval, _update, _cull, _draw, _cpu, _gpu, _gpuMethod, _samples, _window, _maxInterval, _lastStart2, _gpuMethod2, _update2, _cull2, _draw2, _cpu2, _gpu2, _interval2, _canvas, _context2, _observer, _viewport, _scene3, _projection, _handles, _frame3, _visitors, _root2, _defaultState2, _clearColor2, _info3, _flags2, _frameTimes, _renderContinuously, _frustumCulling, _device7, _onDeviceRecovered, _measurement, _recorder, _eventListeners, _f, _mouse, _navBase, _eventHandlers, _keyboardListeners, _mouseListeners, _clientListeners, _branches, _keysDown, _animations, _options3, _decorators, _g, _commands, _inputToCommand;
+var _a, _id, _refCount, _b, _instance, _isInitializing, _options, _onLost, _autoRecover, _recovering, _recoveredCallbacks, _destroyedOnPurpose, _device, _preferredFormat, _adapterInfo, _totalBufferBytes, _values, _buffer, _device2, _min, _max, _c2, _planes, _p0, _p1, _c3, _r, _c, _d, _black, _blue, _gray, _green, _magenta, _orange, _red, _transparent, _white, _yellow, _device3, _querySet, _resolveBuffer, _freeBuffers, _numBuffers, _current, _destroyed, _state, _shapes, _matrices, _matrix, _stateGroupMap, _shader, _options2, _projMatrixMap, _code, _module, _pipelines, _device4, _buffer2, _bindGroup, _values2, _capacity, _count, _stride, _device5, _purgeFrames, _label, _layout, _size, _items, _index, _frame, _recent, _projMatrix, _camera, _material, _pipelineLayout, _color, _twoSidedLight, _lightDir, _camera2, _material2, _edgeColor, _edgeWidth, _verticesLayout, _pulled, _warned, _state2, _parents, _flags, _userData, _e, _children, _sphere, _outsideBounds, _matrix2, _topology, _first, _count2, _indices, _points, _normals, _colors, _texCoords, _primitives, _box, _center, _radius, _numSubdivisions, _color2, _mode, _write, _value, _name, _layer, _bin, _shader2, _topology2, _apply, _reset, _attributes, _instance2, _instance3, _instance4, _instance5, _instance6, _color3, _camera3, _material3, _pipelines2, _bins, _layers, _matrices2, _numMatrices, _viewMatrix, _projMatrix2, _projMatrixKey, _root, _defaultState, _currentState, _info, _matrix3, _frustum, _topFrustum, _frustums, _depth, _allInside, _context, _texture, _depthTexture, _clearColor, _renderPassEncoder, _commandEncoder, _geometry, _shader3, _vertexArrays, _info2, _device6, _frame2, _gpuTimer, _onGpuTime, _objects, _offsets, _boundMatrix, _wasDirty, _indices2, _points2, _colors2, _geom, _boxes, _scene, _viewer, _dirty, _data, _progress, _data2, _onProgress, _nodes, _meshes, _floats, _colors3, _indices3, _flipped, _states, _transparentStates, _building, _numPrimitives, _numPrimitivesDone, _lastYield, _meshesDone, _skipped, _maxVerticesPerGeometry, _points3, _normals2, _numVertices, _maxVertices, _maxTriangles, _localPoints, _localNormals, _localIndices, _localToGlobal, _numLocalVertices, _numLocalIndices, _globalToLocal, _scene2, _hasNormals, _state3, _color4, _near, _far, _onUpdateNearFar, _fov, _aspect, _matrix4, _inverse, _mode2, _localUp, _state4, _fun, _name2, _startTime, _duration, _axis, _angle, _space, _resetRotation, _scaleIn, _scaleOut, _scale, _scale2, _firstStart, _lastStart, _interval, _update, _cull, _draw, _cpu, _gpu, _gpuMethod, _samples, _window, _maxInterval, _lastStart2, _gpuMethod2, _update2, _cull2, _draw2, _cpu2, _gpu2, _interval2, _canvas, _context2, _observer, _viewport, _scene3, _projection, _handles, _frame3, _visitors, _root2, _defaultState2, _clearColor2, _info3, _flags2, _frameTimes, _renderContinuously, _frustumCulling, _device7, _onDeviceRecovered, _measurement, _recorder, _eventListeners, _f, _mouse, _navBase, _eventHandlers, _keyboardListeners, _mouseListeners, _clientListeners, _branches, _keysDown, _animations, _options3, _decorators, _g, _commands, _inputToCommand;
 function _mergeNamespaces(n, m) {
   for (var i = 0; i < m.length; i++) {
     const e = m[i];
@@ -13731,6 +13731,7 @@ const MAX_FAR_DISTANCE = 1e6;
 const MAX_FAR_OVER_NEAR_RATIO = 1e4;
 const DEFAULT_NEAR_DISTANCE = 0.1;
 const DEFAULT_FAR_DISTANCE = 1e4;
+const TRANSPARENT_BIN = 1e3;
 const LEFT = 0;
 const RIGHT = 1;
 const BOTTOM = 2;
@@ -14544,7 +14545,22 @@ _shader = new WeakMap();
 _options2 = new WeakMap();
 _projMatrixMap = new WeakMap();
 const makePipelineKey = (options) => {
-  return `${options.topology} ${options.cullMode} ${options.depthWrite ? "depth-write" : "no-depth-write"}`;
+  const key = `${options.topology} ${options.cullMode} ${options.depthWrite ? "depth-write" : "no-depth-write"}`;
+  return true === options.vertexColors ? `${key} vertex-colors` : key;
+};
+const VERTEX_ARRAY_FORMATS = {
+  points: { shaderLocation: 0, format: "float32x3", arrayStride: 12 },
+  // 3 floats * 4 bytes each.
+  normals: { shaderLocation: 1, format: "float32x3", arrayStride: 12 },
+  // 3 floats * 4 bytes each.
+  colors: { shaderLocation: 2, format: "float32x4", arrayStride: 16 }
+  // 4 floats * 4 bytes each.
+};
+const makeVertexBufferLayouts = (names) => {
+  return names.map((name) => {
+    const { shaderLocation, format, arrayStride } = VERTEX_ARRAY_FORMATS[name];
+    return { attributes: [{ shaderLocation, offset: 0, format }], arrayStride, stepMode: "vertex" };
+  });
 };
 class ShaderBase extends Base$1 {
   /**
@@ -15059,6 +15075,61 @@ class WithMatrices extends ShaderBase {
     return __privateGet(this, _pipelineLayout);
   }
   /**
+   * Make the render pipeline. The vertex buffers are the arrays that
+   * getVertexArrays() says. With vertex colors, the entry points are
+   * "vsColors" and "fsColors", which use them, and otherwise they are "vs"
+   * and "fs". Without vertex colors, the drawing is exactly what it was
+   * before there were any, because interpolating a constant color can be
+   * off by a little.
+   * @param {IPipelineOptions} options - The pipeline options.
+   * @returns {GPURenderPipeline} The render pipeline.
+   */
+  makePipeline(options) {
+    const { device, preferredFormat } = Device.instance;
+    const { topology, cullMode, depthWrite } = options;
+    const arrays = this.getVertexArrays(options);
+    const colors = arrays.includes("colors");
+    const pipeline = device.createRenderPipeline({
+      label: `Render pipeline for shader ${this.type}`,
+      layout: this.pipelineLayout,
+      vertex: {
+        module: this.module,
+        entryPoint: colors ? "vsColors" : "vs",
+        buffers: makeVertexBufferLayouts(arrays)
+      },
+      fragment: {
+        module: this.module,
+        entryPoint: colors ? "fsColors" : "fs",
+        targets: [{
+          format: preferredFormat,
+          blend: {
+            color: {
+              srcFactor: "one",
+              dstFactor: "one-minus-src-alpha"
+            },
+            alpha: {
+              srcFactor: "one",
+              dstFactor: "one-minus-src-alpha"
+            }
+          }
+        }]
+      },
+      primitive: {
+        topology,
+        cullMode
+      },
+      depthStencil: {
+        depthWriteEnabled: depthWrite,
+        depthCompare: "less",
+        format: "depth24plus"
+      }
+    });
+    if (!pipeline) {
+      throw new Error("Failed to create pipeline");
+    }
+    return pipeline;
+  }
+  /**
    * Get the layout of a bind group with one uniform buffer, making it if
    * we have to.
    * @param {IUniformGroup} group - The uniforms.
@@ -15247,6 +15318,7 @@ _material2 = new WeakMap();
 const PULLED_INDICES_NONE = 0;
 const PULLED_INDICES_UINT16 = 1;
 const PULLED_INDICES_UINT32 = 2;
+const PULLED_COLORS = 4;
 const PULLED_VERTICES_BIND_GROUP = 3;
 class WithEdges extends Lighting {
   /**
@@ -15357,6 +15429,7 @@ class WithEdges extends Lighting {
       if (this.usesNormals) {
         entries.push({ binding: 2, visibility, buffer });
       }
+      entries.push({ binding: 3, visibility, buffer });
       __privateSet(this, _verticesLayout, Device.instance.device.createBindGroupLayout({
         label: `Bind group layout for pulled vertices in shader ${this.type}`,
         entries
@@ -15381,7 +15454,7 @@ class WithEdges extends Lighting {
    * drawing, or null if the vertices cannot be drawn.
    */
   setPulledVertices(pass, input) {
-    var _a2, _b2, _c4;
+    var _a2, _b2, _c4, _d2;
     const { geometry, indices, key } = input;
     const points = (_a2 = geometry.points) == null ? void 0 : _a2.buffer;
     if (!points) {
@@ -15401,11 +15474,20 @@ class WithEdges extends Lighting {
       indexBuffer = buffer;
       mode = 2 === ((_c4 = indices.values) == null ? void 0 : _c4.BYTES_PER_ELEMENT) ? PULLED_INDICES_UINT16 : PULLED_INDICES_UINT32;
     }
+    let colors = points;
+    if (geometry.hasVertexColors) {
+      const buffer = (_d2 = geometry.colors) == null ? void 0 : _d2.buffer;
+      if (!buffer) {
+        return null;
+      }
+      colors = buffer;
+      mode += PULLED_COLORS;
+    }
     let data = __privateGet(this, _pulled).get(key);
-    if ((data == null ? void 0 : data.indices) !== indexBuffer || data.points !== points || data.normals !== normals) {
+    if ((data == null ? void 0 : data.indices) !== indexBuffer || data.points !== points || data.normals !== normals || data.colors !== colors) {
       const { device } = Device.instance;
       const maxSize = device.limits.maxStorageBufferBindingSize;
-      const tooBig = [indexBuffer, points, normals].find(
+      const tooBig = [indexBuffer, points, normals, colors].find(
         (buffer) => ((buffer == null ? void 0 : buffer.size) ?? 0) > maxSize
       );
       if (tooBig) {
@@ -15422,63 +15504,26 @@ class WithEdges extends Lighting {
       if (normals) {
         entries.push({ binding: 2, resource: { buffer: normals } });
       }
+      entries.push({ binding: 3, resource: { buffer: colors } });
       const bindGroup = device.createBindGroup({
         label: `Bind group for pulled vertices in shader ${this.type}`,
         layout: this.verticesLayout,
         entries
       });
-      data = { bindGroup, indices: indexBuffer, points, normals };
+      data = { bindGroup, indices: indexBuffer, points, normals, colors };
       __privateGet(this, _pulled).set(key, data);
     }
     pass.setBindGroup(PULLED_VERTICES_BIND_GROUP, data.bindGroup);
     return mode;
   }
   /**
-   * Make the render pipeline. There are no vertex buffers.
+   * Get the geometry's arrays that the pipeline reads as vertex buffers:
+   * none, because the vertex shader reads them from storage buffers.
    * @param {IPipelineOptions} options - The pipeline options.
-   * @returns {GPURenderPipeline} The render pipeline.
+   * @returns {IVertexArrayName[]} The arrays.
    */
-  makePipeline({ topology, cullMode, depthWrite }) {
-    const { device, preferredFormat } = Device.instance;
-    const pipeline = device.createRenderPipeline({
-      label: `Render pipeline for shader ${this.type}`,
-      layout: this.pipelineLayout,
-      vertex: {
-        module: this.module,
-        entryPoint: "vs",
-        buffers: []
-      },
-      fragment: {
-        module: this.module,
-        entryPoint: "fs",
-        targets: [{
-          format: preferredFormat,
-          blend: {
-            color: {
-              srcFactor: "one",
-              dstFactor: "one-minus-src-alpha"
-            },
-            alpha: {
-              srcFactor: "one",
-              dstFactor: "one-minus-src-alpha"
-            }
-          }
-        }]
-      },
-      primitive: {
-        topology,
-        cullMode
-      },
-      depthStencil: {
-        depthWriteEnabled: depthWrite,
-        depthCompare: "less",
-        format: "depth24plus"
-      }
-    });
-    if (!pipeline) {
-      throw new Error("Failed to create pipeline");
-    }
-    return pipeline;
+  getVertexArrays(options) {
+    return [];
   }
 }
 _edgeColor = new WeakMap();
@@ -16545,7 +16590,9 @@ class Geometry extends Shape {
     __privateSet(this, _normals, normals);
   }
   /**
-   * Get the colors.
+   * Get the colors. There are four for each point: red, green, blue, and
+   * alpha. When there is one for each point, they are used instead of
+   * the color of the state.
    * @returns {IColorData | null} Colors for this geometry.
    */
   get colors() {
@@ -16564,6 +16611,16 @@ class Geometry extends Shape {
     }
     replaceReference(this.refCount > 0, __privateGet(this, _colors), colors);
     __privateSet(this, _colors, colors);
+  }
+  /**
+   * See if there is a color for each point, so that they can be drawn.
+   * @returns {boolean} Whether there are vertex colors.
+   */
+  get hasVertexColors() {
+    var _a2, _b2, _c4, _d2;
+    const numPoints = (((_b2 = (_a2 = __privateGet(this, _points)) == null ? void 0 : _a2.values) == null ? void 0 : _b2.length) ?? 0) / 3;
+    const numColors = (((_d2 = (_c4 = __privateGet(this, _colors)) == null ? void 0 : _c4.values) == null ? void 0 : _d2.length) ?? 0) / 4;
+    return numPoints > 0 && numColors === numPoints;
   }
   /**
    * Get the texture coordinates.
@@ -17109,6 +17166,85 @@ const _CullFace = class _CullFace extends Attribute {
 };
 _mode = new WeakMap();
 let CullFace = _CullFace;
+const _Depth = class _Depth extends Attribute {
+  /**
+   * Construct the class.
+   * @class
+   * @param {IDepthInput} [input] - The input object.
+   * @param {boolean} [input.write] - Whether to write to the depth buffer.
+   * The default is true.
+   */
+  constructor(input) {
+    super();
+    __privateAdd(this, _write, true);
+    const write = input == null ? void 0 : input.write;
+    if (write !== void 0) {
+      __privateSet(this, _write, write);
+    }
+  }
+  /**
+   * Return the class name.
+   * @returns {string} The class name.
+   */
+  static getClassName() {
+    return "Scene.State.Attributes.Depth";
+  }
+  /**
+   * Return the class name.
+   * @returns {string} The class name.
+   */
+  getClassName() {
+    return _Depth.getClassName();
+  }
+  /**
+   * Get whether depth is written.
+   * @returns {boolean} True if depth is written.
+   */
+  get write() {
+    return __privateGet(this, _write);
+  }
+  /**
+   * Set whether depth is written.
+   * @param {boolean} write - True to write depth.
+   */
+  set write(write) {
+    __privateSet(this, _write, write);
+  }
+  /**
+   * Return the string representation of this attribute.
+   * @returns {string} The string representation of this attribute.
+   */
+  toString() {
+    return `${this.type} ${this.write ? "write" : "no-write"}`;
+  }
+  /**
+   * Apply the state attributes to the shader. Depth writing is part of the
+   * pipeline instead, so this does nothing.
+   * @param {IAttributeApplyInput} input - The input for applying the state attributes.
+   */
+  apply(input) {
+  }
+  /**
+   * Set depth writing in the pipeline options.
+   * @param {IPipelineOptions} options - The pipeline options to change.
+   */
+  configurePipeline(options) {
+    options.depthWrite = this.write;
+  }
+  /**
+   * Return an object used when converting to JSON.
+   * @returns {object} An object used when converting to JSON.
+   */
+  toJSON() {
+    const base = super.toJSON();
+    return {
+      ...base,
+      write: this.write
+    };
+  }
+};
+_write = new WeakMap();
+let Depth = _Depth;
 const _TwoSidedLight = class _TwoSidedLight extends Attribute {
   /**
    * Construct the class.
@@ -17487,17 +17623,21 @@ struct Object
 // indices, the indices binding holds a buffer that isn't read.
 @group ( 3 ) @binding ( 0 ) var<storage, read> indices : array<u32>;
 @group ( 3 ) @binding ( 1 ) var<storage, read> points : array<f32>;
+@group ( 3 ) @binding ( 3 ) var<storage, read> colors : array<f32>;
 
-// How to read the indices. These are the same as in WithEdges.ts.
+// How to read the indices, in the low bits of the mode, and the bit that
+// says there are vertex colors. These are the same as in WithEdges.ts.
 const PULLED_INDICES_NONE = 0u;
 const PULLED_INDICES_UINT16 = 1u;
 const PULLED_INDICES_UINT32 = 2u;
+const PULLED_INDICES_MASK = 3u;
+const PULLED_COLORS = 4u;
 
 // Return the index of the vertex at the given corner. The corners are
 // counted from the start of the draw, three for each triangle.
 fn getIndex ( corner: u32, mode: u32 ) -> u32
 {
-	switch ( mode )
+	switch ( mode & PULLED_INDICES_MASK )
 	{
 		case PULLED_INDICES_UINT16:
 		{
@@ -17522,6 +17662,31 @@ fn getPoint ( index: u32 ) -> vec4f
 {
 	let i = index * 3u;
 	return vec4f ( points[i], points[i + 1u], points[i + 2u], 1.0 );
+}
+
+// See if there are vertex colors.
+fn hasColors ( mode: u32 ) -> u32
+{
+	return select ( 0u, 1u, ( 0u != ( mode & PULLED_COLORS ) ) );
+}
+
+// Return the color of the vertex, or white if there are no vertex colors.
+fn getColor ( index: u32, mode: u32 ) -> vec4f
+{
+	if ( 0u == hasColors ( mode ) )
+	{
+		return vec4f ( 1.0 );
+	}
+	let i = index * 4u;
+	return vec4f ( colors[i], colors[i + 1u], colors[i + 2u], colors[i + 3u] );
+}
+
+// Return the color to light: the vertex color if there are vertex colors,
+// which replace the material's color, and otherwise the material's color.
+// The material's color is not interpolated, so it's exact.
+fn getBaseColor ( color: vec4f, hasColors: u32 ) -> vec4f
+{
+	return select ( material.color, color, ( 0u != hasColors ) );
 }
 
 // Return the barycentric coordinate of the given corner. This assumes that
@@ -17550,7 +17715,7 @@ fn addEdges ( color: vec4f, barycentric: vec3f, change: vec3f ) -> vec4f
 	return mix ( color, vec4f ( material.edgeColor.rgb * color.a, color.a ), coverage );
 }
 `;
-const code$4 = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2026, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders with flat shading and draws the triangle edges.\n//	It is appended to Edges.wgsl. The lighting is the same as FlatShading.wgsl.\n//\n///////////////////////////////////////////////////////////////////////////////\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) viewPosition : vec3f,\n	@location ( 1 ) barycentric : vec3f,\n};\n\n@vertex fn vs ( @builtin ( vertex_index ) corner: u32, @builtin ( instance_index ) mode: u32 ) -> VertexOut\n{\n	// The answer.\n	var answer : VertexOut;\n\n	// Get the point.\n	let position = getPoint ( getIndex ( corner, mode ) );\n\n	// Transform the position to view space, and pass it to the fragment\n	// shader so that it can calculate the normal vector.\n	let viewPosition = object.viewMatrix * position;\n	answer.viewPosition = viewPosition.xyz;\n\n	// Transform the position to clip space.\n	answer.position = camera.projMatrix * viewPosition;\n\n	// The fragment shader uses this to find the edges.\n	answer.barycentric = getBarycentric ( corner );\n\n	// Return the answer.\n	return answer;\n}\n\n@fragment fn fs ( fragData: VertexOut, @builtin ( front_facing ) frontFacing: bool ) -> @location ( 0 ) vec4f\n{\n	// These have to be called before any branching.\n	let dx = dpdx ( fragData.viewPosition );\n	let dy = dpdy ( fragData.viewPosition );\n	let change = fwidth ( fragData.barycentric );\n\n	// The normal of the triangle. See FlatShading.wgsl.\n	var normal = normalize ( cross ( dy, dx ) );\n	if ( !frontFacing )\n	{\n		normal = -normal;\n	}\n\n	// Calculate the diffuse lighting factor.\n	let dotProduct = dot ( normal, -camera.lightDir );\n	let diffuse = select ( max ( dotProduct, 0.0 ), abs ( dotProduct ), ( material.twoSided != 0u ) );\n\n	// Calculate the color, assuming that the canvas is configured\n	// for pre-multiplied alpha.\n	let color = vec4 ( material.color.rgb * diffuse * material.color.a, material.color.a );\n\n	// Add the edges.\n	return addEdges ( color, fragData.barycentric, change );\n}\n";
+const code$4 = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2026, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders with flat shading and draws the triangle edges.\n//	It is appended to Edges.wgsl. The lighting is the same as FlatShading.wgsl.\n//\n///////////////////////////////////////////////////////////////////////////////\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) viewPosition : vec3f,\n	@location ( 1 ) barycentric : vec3f,\n	@location ( 2 ) color : vec4f,\n	@location ( 3 ) @interpolate ( flat ) hasColors : u32,\n};\n\n@vertex fn vs ( @builtin ( vertex_index ) corner: u32, @builtin ( instance_index ) mode: u32 ) -> VertexOut\n{\n	// The answer.\n	var answer : VertexOut;\n\n	// Get the point.\n	let index = getIndex ( corner, mode );\n	let position = getPoint ( index );\n\n	// The vertex color, if there are any.\n	answer.color = getColor ( index, mode );\n	answer.hasColors = hasColors ( mode );\n\n	// Transform the position to view space, and pass it to the fragment\n	// shader so that it can calculate the normal vector.\n	let viewPosition = object.viewMatrix * position;\n	answer.viewPosition = viewPosition.xyz;\n\n	// Transform the position to clip space.\n	answer.position = camera.projMatrix * viewPosition;\n\n	// The fragment shader uses this to find the edges.\n	answer.barycentric = getBarycentric ( corner );\n\n	// Return the answer.\n	return answer;\n}\n\n@fragment fn fs ( fragData: VertexOut, @builtin ( front_facing ) frontFacing: bool ) -> @location ( 0 ) vec4f\n{\n	// These have to be called before any branching.\n	let dx = dpdx ( fragData.viewPosition );\n	let dy = dpdy ( fragData.viewPosition );\n	let change = fwidth ( fragData.barycentric );\n\n	// The normal of the triangle. See FlatShading.wgsl.\n	var normal = normalize ( cross ( dy, dx ) );\n	if ( !frontFacing )\n	{\n		normal = -normal;\n	}\n\n	// Calculate the diffuse lighting factor.\n	let dotProduct = dot ( normal, -camera.lightDir );\n	let diffuse = select ( max ( dotProduct, 0.0 ), abs ( dotProduct ), ( material.twoSided != 0u ) );\n\n	// Calculate the color, assuming that the canvas is configured\n	// for pre-multiplied alpha.\n	let base = getBaseColor ( fragData.color, fragData.hasColors );\n	let color = vec4 ( base.rgb * diffuse * base.a, base.a );\n\n	// Add the edges.\n	return addEdges ( color, fragData.barycentric, change );\n}\n";
 const _FlatEdges = class _FlatEdges extends WithEdges {
   /**
    * Construct the class.
@@ -17599,7 +17764,7 @@ _FlatEdges.makeState = ({ topology }) => {
   return new State({ shader, topology });
 };
 let FlatEdges = _FlatEdges;
-const code$3 = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2026, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders with flat shading. The geometry does not need\n//	normal vectors. The fragment shader calculates the normal of the triangle\n//	from how the position changes between neighboring pixels.\n//\n///////////////////////////////////////////////////////////////////////////////\n\n// The camera, in bind group 0. This has to match makeCameraUniforms().\nstruct Camera\n{\n	projMatrix: mat4x4f,\n	lightDir: vec3f,\n};\n\n// The material, in bind group 1. This has to match makeMaterialUniforms().\nstruct Material\n{\n	color: vec4f,\n	twoSided: u32,\n};\n\n// The object, in bind group 2, from ObjectMatrices.\nstruct Object\n{\n	viewMatrix: mat4x4f,\n};\n\n@group ( 0 ) @binding ( 0 ) var<uniform> camera : Camera;\n@group ( 1 ) @binding ( 0 ) var<uniform> material : Material;\n@group ( 2 ) @binding ( 0 ) var<uniform> object : Object;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) viewPosition : vec3f,\n};\n\n@vertex fn vs ( @location ( 0 ) position: vec4f ) -> VertexOut\n{\n	// The answer.\n	var answer : VertexOut;\n\n	// Transform the position to view space, and pass it to the fragment\n	// shader so that it can calculate the normal vector.\n	let viewPosition = object.viewMatrix * position;\n	answer.viewPosition = viewPosition.xyz;\n\n	// Transform the position to clip space.\n	answer.position = camera.projMatrix * viewPosition;\n\n	// Return the answer.\n	return answer;\n}\n\n@fragment fn fs ( fragData: VertexOut, @builtin ( front_facing ) frontFacing: bool ) -> @location ( 0 ) vec4f\n{\n	// How the view-space position changes from one pixel to the next, to the\n	// right (x) and down (y). Both vectors are in the plane of the triangle,\n	// so their cross product is the triangle's normal vector. In this order\n	// it points towards the camera, because the screen's y axis points down.\n	// These have to be called before any branching.\n	let dx = dpdx ( fragData.viewPosition );\n	let dy = dpdy ( fragData.viewPosition );\n	var normal = normalize ( cross ( dy, dx ) );\n\n	// The normal above always points towards the camera, no matter which way\n	// the triangle is wound. Flip it for the back of the triangle so that\n	// one-sided lighting works like it does with normal vectors.\n	if ( !frontFacing )\n	{\n		normal = -normal;\n	}\n\n	// Calculate the diffuse lighting factor.\n	let dotProduct = dot ( normal, -camera.lightDir );\n	let diffuse = select ( max ( dotProduct, 0.0 ), abs ( dotProduct ), ( material.twoSided != 0u ) );\n\n	// Calculate the color, assuming that the canvas is configured\n	// for pre-multiplied alpha.\n	return vec4 ( material.color.rgb * diffuse * material.color.a, material.color.a );\n}\n";
+const code$3 = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2026, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders with flat shading. The geometry does not need\n//	normal vectors. The fragment shader calculates the normal of the triangle\n//	from how the position changes between neighboring pixels.\n//\n///////////////////////////////////////////////////////////////////////////////\n\n// The camera, in bind group 0. This has to match makeCameraUniforms().\nstruct Camera\n{\n	projMatrix: mat4x4f,\n	lightDir: vec3f,\n};\n\n// The material, in bind group 1. This has to match makeMaterialUniforms().\nstruct Material\n{\n	color: vec4f,\n	twoSided: u32,\n};\n\n// The object, in bind group 2, from ObjectMatrices.\nstruct Object\n{\n	viewMatrix: mat4x4f,\n};\n\n@group ( 0 ) @binding ( 0 ) var<uniform> camera : Camera;\n@group ( 1 ) @binding ( 0 ) var<uniform> material : Material;\n@group ( 2 ) @binding ( 0 ) var<uniform> object : Object;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) viewPosition : vec3f,\n	@location ( 1 ) color : vec4f,\n};\n\n// The vertex shader for geometry without vertex colors.\n@vertex fn vs ( @location ( 0 ) position: vec4f ) -> VertexOut\n{\n	return makeVertex ( position, vec4f ( 1.0 ) );\n}\n\n// The vertex shader for geometry with vertex colors.\n@vertex fn vsColors ( @location ( 0 ) position: vec4f, @location ( 2 ) color: vec4f ) -> VertexOut\n{\n	return makeVertex ( position, color );\n}\n\nfn makeVertex ( position: vec4f, color: vec4f ) -> VertexOut\n{\n	// The answer.\n	var answer : VertexOut;\n\n	// The vertex color, for the fragment shader.\n	answer.color = color;\n\n	// Transform the position to view space, and pass it to the fragment\n	// shader so that it can calculate the normal vector.\n	let viewPosition = object.viewMatrix * position;\n	answer.viewPosition = viewPosition.xyz;\n\n	// Transform the position to clip space.\n	answer.position = camera.projMatrix * viewPosition;\n\n	// Return the answer.\n	return answer;\n}\n\n// The fragment shader for geometry without vertex colors.\n@fragment fn fs ( fragData: VertexOut, @builtin ( front_facing ) frontFacing: bool ) -> @location ( 0 ) vec4f\n{\n	return shade ( fragData, frontFacing, material.color );\n}\n\n// The fragment shader for geometry with vertex colors, which replace the\n// material's color.\n@fragment fn fsColors ( fragData: VertexOut, @builtin ( front_facing ) frontFacing: bool ) -> @location ( 0 ) vec4f\n{\n	return shade ( fragData, frontFacing, fragData.color );\n}\n\nfn shade ( fragData: VertexOut, frontFacing: bool, color: vec4f ) -> vec4f\n{\n	// How the view-space position changes from one pixel to the next, to the\n	// right (x) and down (y). Both vectors are in the plane of the triangle,\n	// so their cross product is the triangle's normal vector. In this order\n	// it points towards the camera, because the screen's y axis points down.\n	// These have to be called before any branching.\n	let dx = dpdx ( fragData.viewPosition );\n	let dy = dpdy ( fragData.viewPosition );\n	var normal = normalize ( cross ( dy, dx ) );\n\n	// The normal above always points towards the camera, no matter which way\n	// the triangle is wound. Flip it for the back of the triangle so that\n	// one-sided lighting works like it does with normal vectors.\n	if ( !frontFacing )\n	{\n		normal = -normal;\n	}\n\n	// Calculate the diffuse lighting factor.\n	let dotProduct = dot ( normal, -camera.lightDir );\n	let diffuse = select ( max ( dotProduct, 0.0 ), abs ( dotProduct ), ( material.twoSided != 0u ) );\n\n	// Calculate the color, assuming that the canvas is configured\n	// for pre-multiplied alpha.\n	return vec4 ( color.rgb * diffuse * color.a, color.a );\n}\n";
 const _FlatShading = class _FlatShading extends Lighting {
   /**
    * Construct the class.
@@ -17640,65 +17805,13 @@ const _FlatShading = class _FlatShading extends Lighting {
     return "Shaders.FlatShading";
   }
   /**
-   * Make the render pipeline.
+   * Get the geometry's arrays that the pipeline reads as vertex buffers:
+   * the points, and the colors if there are vertex colors.
    * @param {IPipelineOptions} options - The pipeline options.
-   * @returns {GPURenderPipeline} The render pipeline.
+   * @returns {IVertexArrayName[]} The arrays.
    */
-  makePipeline({ topology, cullMode, depthWrite }) {
-    const { device, preferredFormat } = Device.instance;
-    const positionStride = 12;
-    const pipeline = device.createRenderPipeline({
-      label: `Render pipeline for shader ${this.type}`,
-      layout: this.pipelineLayout,
-      vertex: {
-        module: this.module,
-        entryPoint: "vs",
-        buffers: [
-          {
-            attributes: [
-              {
-                // Position
-                shaderLocation: 0,
-                offset: 0,
-                format: "float32x3"
-              }
-            ],
-            arrayStride: positionStride,
-            stepMode: "vertex"
-          }
-        ]
-      },
-      fragment: {
-        module: this.module,
-        entryPoint: "fs",
-        targets: [{
-          format: preferredFormat,
-          blend: {
-            color: {
-              srcFactor: "one",
-              dstFactor: "one-minus-src-alpha"
-            },
-            alpha: {
-              srcFactor: "one",
-              dstFactor: "one-minus-src-alpha"
-            }
-          }
-        }]
-      },
-      primitive: {
-        topology,
-        cullMode
-      },
-      depthStencil: {
-        depthWriteEnabled: depthWrite,
-        depthCompare: "less",
-        format: "depth24plus"
-      }
-    });
-    if (!pipeline) {
-      throw new Error("Failed to create pipeline");
-    }
-    return pipeline;
+  getVertexArrays(options) {
+    return true === options.vertexColors ? ["points", "colors"] : ["points"];
   }
 };
 _instance3 = new WeakMap();
@@ -17708,7 +17821,7 @@ _FlatShading.makeState = ({ topology }) => {
   return new State({ shader, topology });
 };
 let FlatShading = _FlatShading;
-const code$2 = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2026, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders with Phong shading and draws the triangle edges.\n//	It is appended to Edges.wgsl. The lighting is the same as PhongShading.wgsl.\n//\n///////////////////////////////////////////////////////////////////////////////\n\n@group ( 3 ) @binding ( 2 ) var<storage, read> normals : array<f32>;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) normal : vec3f,\n	@location ( 1 ) barycentric : vec3f,\n};\n\n@vertex fn vs ( @builtin ( vertex_index ) corner: u32, @builtin ( instance_index ) mode: u32 ) -> VertexOut\n{\n	// The answer.\n	var answer : VertexOut;\n\n	// Get the point and normal vector.\n	let index = getIndex ( corner, mode );\n	let position = getPoint ( index );\n	let i = index * 3u;\n	let normal = vec3f ( normals[i], normals[i + 1u], normals[i + 2u] );\n\n	// Transform the position to clip space.\n	answer.position = camera.projMatrix * object.viewMatrix * position;\n\n	// Transform the normal to view space. We ignore the translation.\n	answer.normal = normalize ( ( object.viewMatrix * vec4f ( normal, 0.0 ) ).xyz );\n\n	// The fragment shader uses this to find the edges.\n	answer.barycentric = getBarycentric ( corner );\n\n	// Return the answer.\n	return answer;\n}\n\n@fragment fn fs ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	// This has to be called before any branching.\n	let change = fwidth ( fragData.barycentric );\n\n	// Make sure the normal vector is unit length.\n	let normal = normalize ( fragData.normal );\n\n	// Calculate the diffuse lighting factor.\n	let dotProduct = dot ( normal, -camera.lightDir );\n	let diffuse = select ( max ( dotProduct, 0.0 ), abs ( dotProduct ), ( material.twoSided != 0u ) );\n\n	// Calculate the color, assuming that the canvas is configured\n	// for pre-multiplied alpha.\n	let color = vec4 ( material.color.rgb * diffuse * material.color.a, material.color.a );\n\n	// Add the edges.\n	return addEdges ( color, fragData.barycentric, change );\n}\n";
+const code$2 = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2026, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders with Phong shading and draws the triangle edges.\n//	It is appended to Edges.wgsl. The lighting is the same as PhongShading.wgsl.\n//\n///////////////////////////////////////////////////////////////////////////////\n\n@group ( 3 ) @binding ( 2 ) var<storage, read> normals : array<f32>;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) normal : vec3f,\n	@location ( 1 ) barycentric : vec3f,\n	@location ( 2 ) color : vec4f,\n	@location ( 3 ) @interpolate ( flat ) hasColors : u32,\n};\n\n@vertex fn vs ( @builtin ( vertex_index ) corner: u32, @builtin ( instance_index ) mode: u32 ) -> VertexOut\n{\n	// The answer.\n	var answer : VertexOut;\n\n	// Get the point and normal vector.\n	let index = getIndex ( corner, mode );\n	let position = getPoint ( index );\n	let i = index * 3u;\n	let normal = vec3f ( normals[i], normals[i + 1u], normals[i + 2u] );\n\n	// The vertex color, if there are any.\n	answer.color = getColor ( index, mode );\n	answer.hasColors = hasColors ( mode );\n\n	// Transform the position to clip space.\n	answer.position = camera.projMatrix * object.viewMatrix * position;\n\n	// Transform the normal to view space. We ignore the translation.\n	answer.normal = normalize ( ( object.viewMatrix * vec4f ( normal, 0.0 ) ).xyz );\n\n	// The fragment shader uses this to find the edges.\n	answer.barycentric = getBarycentric ( corner );\n\n	// Return the answer.\n	return answer;\n}\n\n@fragment fn fs ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	// This has to be called before any branching.\n	let change = fwidth ( fragData.barycentric );\n\n	// Make sure the normal vector is unit length.\n	let normal = normalize ( fragData.normal );\n\n	// Calculate the diffuse lighting factor.\n	let dotProduct = dot ( normal, -camera.lightDir );\n	let diffuse = select ( max ( dotProduct, 0.0 ), abs ( dotProduct ), ( material.twoSided != 0u ) );\n\n	// Calculate the color, assuming that the canvas is configured\n	// for pre-multiplied alpha.\n	let base = getBaseColor ( fragData.color, fragData.hasColors );\n	let color = vec4 ( base.rgb * diffuse * base.a, base.a );\n\n	// Add the edges.\n	return addEdges ( color, fragData.barycentric, change );\n}\n";
 const _PhongEdges = class _PhongEdges extends WithEdges {
   /**
    * Construct the class.
@@ -17757,7 +17870,7 @@ _PhongEdges.makeState = ({ topology }) => {
   return new State({ shader, topology });
 };
 let PhongEdges = _PhongEdges;
-const code$1 = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2025, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders with Phong shading.\n//	https://gist.github.com/ccincotti3/f5bbfca9acd27c0efb9a2d22509b5aca\n//\n///////////////////////////////////////////////////////////////////////////////\n\n// The camera, in bind group 0. This has to match makeCameraUniforms().\nstruct Camera\n{\n	projMatrix: mat4x4f,\n	lightDir: vec3f,\n};\n\n// The material, in bind group 1. This has to match makeMaterialUniforms().\nstruct Material\n{\n	color: vec4f,\n	twoSided: u32,\n};\n\n// The object, in bind group 2, from ObjectMatrices.\nstruct Object\n{\n	viewMatrix: mat4x4f,\n};\n\n@group ( 0 ) @binding ( 0 ) var<uniform> camera : Camera;\n@group ( 1 ) @binding ( 0 ) var<uniform> material : Material;\n@group ( 2 ) @binding ( 0 ) var<uniform> object : Object;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) normal : vec3f,\n};\n\n@vertex fn vs ( @location ( 0 ) position: vec4f, @location ( 1 ) normal: vec3f ) -> VertexOut\n{\n	// The answer.\n	var answer : VertexOut;\n\n	// Transform the position to view space.\n	answer.position = camera.projMatrix * object.viewMatrix * position;\n\n	// Transform the normal to view space. We ignore the translation.\n	answer.normal = normalize ( ( object.viewMatrix * vec4f ( normal, 0.0 ) ).xyz );\n\n	// Return the answer.\n	return answer;\n}\n\n@fragment fn fs ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	// Make sure the normal vector is unit length.\n	let normal = normalize ( fragData.normal );\n\n	// Calculate the diffuse lighting factor.\n	let dotProduct = dot ( normal, -camera.lightDir );\n	let diffuse = select ( max ( dotProduct, 0.0 ), abs ( dotProduct ), ( material.twoSided != 0u ) );\n\n	// Calculate the color, assuming that the canvas is configured\n	// for pre-multiplied alpha.\n	return vec4 ( material.color.rgb * diffuse * material.color.a, material.color.a );\n}\n";
+const code$1 = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2025, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders with Phong shading.\n//	https://gist.github.com/ccincotti3/f5bbfca9acd27c0efb9a2d22509b5aca\n//\n///////////////////////////////////////////////////////////////////////////////\n\n// The camera, in bind group 0. This has to match makeCameraUniforms().\nstruct Camera\n{\n	projMatrix: mat4x4f,\n	lightDir: vec3f,\n};\n\n// The material, in bind group 1. This has to match makeMaterialUniforms().\nstruct Material\n{\n	color: vec4f,\n	twoSided: u32,\n};\n\n// The object, in bind group 2, from ObjectMatrices.\nstruct Object\n{\n	viewMatrix: mat4x4f,\n};\n\n@group ( 0 ) @binding ( 0 ) var<uniform> camera : Camera;\n@group ( 1 ) @binding ( 0 ) var<uniform> material : Material;\n@group ( 2 ) @binding ( 0 ) var<uniform> object : Object;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) normal : vec3f,\n	@location ( 1 ) color : vec4f,\n};\n\n// The vertex shader for geometry without vertex colors.\n@vertex fn vs ( @location ( 0 ) position: vec4f, @location ( 1 ) normal: vec3f ) -> VertexOut\n{\n	return makeVertex ( position, normal, vec4f ( 1.0 ) );\n}\n\n// The vertex shader for geometry with vertex colors.\n@vertex fn vsColors ( @location ( 0 ) position: vec4f, @location ( 1 ) normal: vec3f, @location ( 2 ) color: vec4f ) -> VertexOut\n{\n	return makeVertex ( position, normal, color );\n}\n\nfn makeVertex ( position: vec4f, normal: vec3f, color: vec4f ) -> VertexOut\n{\n	// The answer.\n	var answer : VertexOut;\n\n	// The vertex color, for the fragment shader.\n	answer.color = color;\n\n	// Transform the position to view space.\n	answer.position = camera.projMatrix * object.viewMatrix * position;\n\n	// Transform the normal to view space. We ignore the translation.\n	answer.normal = normalize ( ( object.viewMatrix * vec4f ( normal, 0.0 ) ).xyz );\n\n	// Return the answer.\n	return answer;\n}\n\n// The fragment shader for geometry without vertex colors.\n@fragment fn fs ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	return shade ( fragData, material.color );\n}\n\n// The fragment shader for geometry with vertex colors, which replace the\n// material's color.\n@fragment fn fsColors ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	return shade ( fragData, fragData.color );\n}\n\nfn shade ( fragData: VertexOut, color: vec4f ) -> vec4f\n{\n	// Make sure the normal vector is unit length.\n	let normal = normalize ( fragData.normal );\n\n	// Calculate the diffuse lighting factor.\n	let dotProduct = dot ( normal, -camera.lightDir );\n	let diffuse = select ( max ( dotProduct, 0.0 ), abs ( dotProduct ), ( material.twoSided != 0u ) );\n\n	// Calculate the color, assuming that the canvas is configured\n	// for pre-multiplied alpha.\n	return vec4 ( color.rgb * diffuse * color.a, color.a );\n}\n";
 const _PhongShading = class _PhongShading extends Lighting {
   /**
    * Construct the class.
@@ -17798,78 +17911,13 @@ const _PhongShading = class _PhongShading extends Lighting {
     return "Shaders.PhongShading";
   }
   /**
-   * Make the render pipeline.
+   * Get the geometry's arrays that the pipeline reads as vertex buffers:
+   * the points and normals, and the colors if there are vertex colors.
    * @param {IPipelineOptions} options - The pipeline options.
-   * @returns {GPURenderPipeline} The render pipeline.
+   * @returns {IVertexArrayName[]} The arrays.
    */
-  makePipeline({ topology, cullMode, depthWrite }) {
-    const { device, preferredFormat } = Device.instance;
-    const positionStride = 12;
-    const normalStride = 12;
-    const pipeline = device.createRenderPipeline({
-      label: `Render pipeline for shader ${this.type}`,
-      layout: this.pipelineLayout,
-      vertex: {
-        module: this.module,
-        entryPoint: "vs",
-        buffers: [
-          {
-            attributes: [
-              {
-                // Position
-                shaderLocation: 0,
-                offset: 0,
-                format: "float32x3"
-              }
-            ],
-            arrayStride: positionStride,
-            stepMode: "vertex"
-          },
-          {
-            attributes: [
-              {
-                // Normal vector
-                shaderLocation: 1,
-                offset: 0,
-                format: "float32x3"
-              }
-            ],
-            arrayStride: normalStride,
-            stepMode: "vertex"
-          }
-        ]
-      },
-      fragment: {
-        module: this.module,
-        entryPoint: "fs",
-        targets: [{
-          format: preferredFormat,
-          blend: {
-            color: {
-              srcFactor: "one",
-              dstFactor: "one-minus-src-alpha"
-            },
-            alpha: {
-              srcFactor: "one",
-              dstFactor: "one-minus-src-alpha"
-            }
-          }
-        }]
-      },
-      primitive: {
-        topology,
-        cullMode
-      },
-      depthStencil: {
-        depthWriteEnabled: depthWrite,
-        depthCompare: "less",
-        format: "depth24plus"
-      }
-    });
-    if (!pipeline) {
-      throw new Error("Failed to create pipeline");
-    }
-    return pipeline;
+  getVertexArrays(options) {
+    return true === options.vertexColors ? ["points", "normals", "colors"] : ["points", "normals"];
   }
 };
 _instance5 = new WeakMap();
@@ -17879,7 +17927,7 @@ _PhongShading.makeState = ({ topology }) => {
   return new State({ shader, topology });
 };
 let PhongShading = _PhongShading;
-const code = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2025, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders a solid color.\n//	https://gist.github.com/ccincotti3/f5bbfca9acd27c0efb9a2d22509b5aca\n//\n///////////////////////////////////////////////////////////////////////////////\n\n// The camera, in bind group 0. This has to match makeCameraUniforms().\nstruct Camera\n{\n	projMatrix: mat4x4f,\n};\n\n// The material, in bind group 1. This has to match makeMaterialUniforms().\nstruct Material\n{\n	color: vec4f,\n};\n\n// The object, in bind group 2, from ObjectMatrices.\nstruct Object\n{\n	viewMatrix: mat4x4f,\n};\n\n@group ( 0 ) @binding ( 0 ) var<uniform> camera : Camera;\n@group ( 1 ) @binding ( 0 ) var<uniform> material : Material;\n@group ( 2 ) @binding ( 0 ) var<uniform> object : Object;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n};\n\n@vertex fn vs ( @location ( 0 ) position: vec4f ) -> VertexOut\n{\n	var output : VertexOut;\n	output.position = camera.projMatrix * object.viewMatrix * position;\n	return output;\n}\n\n@fragment fn fs ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	// We assume that the canvas is configured for pre-multiplied alpha.\n	return vec4 ( material.color.rgb * material.color.a, material.color.a );\n}\n";
+const code = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2025, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders a solid color.\n//	https://gist.github.com/ccincotti3/f5bbfca9acd27c0efb9a2d22509b5aca\n//\n///////////////////////////////////////////////////////////////////////////////\n\n// The camera, in bind group 0. This has to match makeCameraUniforms().\nstruct Camera\n{\n	projMatrix: mat4x4f,\n};\n\n// The material, in bind group 1. This has to match makeMaterialUniforms().\nstruct Material\n{\n	color: vec4f,\n};\n\n// The object, in bind group 2, from ObjectMatrices.\nstruct Object\n{\n	viewMatrix: mat4x4f,\n};\n\n@group ( 0 ) @binding ( 0 ) var<uniform> camera : Camera;\n@group ( 1 ) @binding ( 0 ) var<uniform> material : Material;\n@group ( 2 ) @binding ( 0 ) var<uniform> object : Object;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) color : vec4f,\n};\n\n// The vertex shader for geometry without vertex colors.\n@vertex fn vs ( @location ( 0 ) position: vec4f ) -> VertexOut\n{\n	return makeVertex ( position, vec4f ( 1.0 ) );\n}\n\n// The vertex shader for geometry with vertex colors.\n@vertex fn vsColors ( @location ( 0 ) position: vec4f, @location ( 2 ) color: vec4f ) -> VertexOut\n{\n	return makeVertex ( position, color );\n}\n\nfn makeVertex ( position: vec4f, color: vec4f ) -> VertexOut\n{\n	var output : VertexOut;\n	output.position = camera.projMatrix * object.viewMatrix * position;\n\n	// The vertex color, for the fragment shader.\n	output.color = color;\n	return output;\n}\n\n// The fragment shader for geometry without vertex colors.\n@fragment fn fs ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	return shade ( material.color );\n}\n\n// The fragment shader for geometry with vertex colors, which replace the\n// material's color.\n@fragment fn fsColors ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	return shade ( fragData.color );\n}\n\nfn shade ( color: vec4f ) -> vec4f\n{\n	// We assume that the canvas is configured for pre-multiplied alpha.\n	return vec4 ( color.rgb * color.a, color.a );\n}\n";
 const _SolidColor = class _SolidColor extends WithMatrices {
   /**
    * Construct the class.
@@ -17973,65 +18021,13 @@ const _SolidColor = class _SolidColor extends WithMatrices {
     return __privateGet(this, _material3);
   }
   /**
-   * Make the render pipeline.
+   * Get the geometry's arrays that the pipeline reads as vertex buffers:
+   * the points, and the colors if there are vertex colors.
    * @param {IPipelineOptions} options - The pipeline options.
-   * @returns {GPURenderPipeline} The render pipeline.
+   * @returns {IVertexArrayName[]} The arrays.
    */
-  makePipeline({ topology, cullMode, depthWrite }) {
-    const { device, preferredFormat } = Device.instance;
-    const arrayStride = 12;
-    const pipeline = device.createRenderPipeline({
-      label: `Render pipeline for shader ${this.type}`,
-      layout: this.pipelineLayout,
-      vertex: {
-        module: this.module,
-        entryPoint: "vs",
-        buffers: [
-          {
-            attributes: [
-              {
-                // Position
-                shaderLocation: 0,
-                offset: 0,
-                format: "float32x3"
-              }
-            ],
-            arrayStride,
-            stepMode: "vertex"
-          }
-        ]
-      },
-      fragment: {
-        module: this.module,
-        entryPoint: "fs",
-        targets: [{
-          format: preferredFormat,
-          blend: {
-            color: {
-              srcFactor: "one",
-              dstFactor: "one-minus-src-alpha"
-            },
-            alpha: {
-              srcFactor: "one",
-              dstFactor: "one-minus-src-alpha"
-            }
-          }
-        }]
-      },
-      primitive: {
-        topology,
-        cullMode
-      },
-      depthStencil: {
-        depthWriteEnabled: depthWrite,
-        depthCompare: "less",
-        format: "depth24plus"
-      }
-    });
-    if (!pipeline) {
-      throw new Error("Failed to create pipeline");
-    }
-    return pipeline;
+  getVertexArrays(options) {
+    return true === options.vertexColors ? ["points", "colors"] : ["points"];
   }
 };
 _instance6 = new WeakMap();
@@ -18097,14 +18093,19 @@ class Bin extends Base$1 {
    * Get the pipeline. Make it if we have to.
    * @param {IRenderGraphInfo} info - The render graph info.
    * @param {State} state - The state.
+   * @param {boolean} [vertexColors] - Whether the shapes have vertex
+   * colors. The default is false.
    * @returns {Pipeline} The pipeline.
    */
-  getPipeline(info, state) {
+  getPipeline(info, state, vertexColors = false) {
     const { shader } = state;
     if (!shader) {
       throw new Error(`State '${state.name}' has invalid shader when getting pipeline`);
     }
     const options = state.pipelineOptions;
+    if (vertexColors) {
+      options.vertexColors = true;
+    }
     const name = `${shader.type}, ${makePipelineKey(options)}`;
     let pipeline = __privateGet(this, _pipelines2).get(name);
     if (!pipeline) {
@@ -18739,7 +18740,8 @@ class Cull extends Multiply {
     }
     const layer = root.getLayer(info, state.layer);
     const bin = layer.getBin(info, state.bin);
-    const pipeline = bin.getPipeline(info, state);
+    const vertexColors = shape2 instanceof Geometry && shape2.hasVertexColors;
+    const pipeline = bin.getPipeline(info, state, vertexColors);
     const pmg = pipeline.getProjMatrixGroup(info, this.projMatrix, this.projMatrixKey);
     const sg = pmg.getStateGroup(info, state);
     if (__privateGet(this, _matrix3) < 0) {
@@ -18819,6 +18821,7 @@ class Draw extends Visitor {
     __privateAdd(this, _commandEncoder, null);
     __privateAdd(this, _geometry, null);
     __privateAdd(this, _shader3, null);
+    __privateAdd(this, _vertexArrays, []);
     __privateAdd(this, _info2, null);
     __privateAdd(this, _device6, null);
     __privateAdd(this, _frame2, 0);
@@ -19103,6 +19106,7 @@ class Draw extends Visitor {
     const pass = this.renderPassEncoder;
     const { shader, options } = pipeline;
     pass.setPipeline(shader.getPipeline(options));
+    __privateSet(this, _vertexArrays, shader.getVertexArrays(options));
     pipeline.forEachProjMatrixGroup((pmg) => {
       this.drawProjMatrixGroup(pipeline, pmg);
     });
@@ -19281,33 +19285,30 @@ class Draw extends Visitor {
     this.addPerformanceInfo(prims.topology, count);
   }
   /**
-   * Set the vertex buffers of the geometry being drawn.
-   * @returns {boolean} False if there is no geometry or it has no points.
+   * Set the vertex buffers of the geometry being drawn: the arrays that
+   * the pipeline reads, in its order.
+   * @returns {boolean} False if there is no geometry or it does not have
+   * all the arrays.
    */
   setVertexBuffers() {
-    var _a2, _b2, _c4, _d2;
+    var _a2;
     const geom = __privateGet(this, _geometry);
     if (!geom) {
       return false;
     }
-    const points = (_a2 = geom.points) == null ? void 0 : _a2.buffer;
-    if (!points) {
-      return false;
+    const arrays = __privateGet(this, _vertexArrays);
+    const buffers = [];
+    for (const name of arrays) {
+      const buffer = (_a2 = geom[name]) == null ? void 0 : _a2.buffer;
+      if (!buffer) {
+        return false;
+      }
+      buffers.push(buffer);
     }
     const pass = this.renderPassEncoder;
-    pass.setVertexBuffer(0, points);
-    const normals = (_b2 = geom.normals) == null ? void 0 : _b2.buffer;
-    if (normals) {
-      pass.setVertexBuffer(1, normals);
-    }
-    const colors = (_c4 = geom.colors) == null ? void 0 : _c4.buffer;
-    if (colors) {
-      pass.setVertexBuffer(2, colors);
-    }
-    const texCoords = (_d2 = geom.texCoords) == null ? void 0 : _d2.buffer;
-    if (texCoords) {
-      pass.setVertexBuffer(3, texCoords);
-    }
+    buffers.forEach((buffer, slot) => {
+      pass.setVertexBuffer(slot, buffer);
+    });
     return true;
   }
   /**
@@ -19349,6 +19350,7 @@ _renderPassEncoder = new WeakMap();
 _commandEncoder = new WeakMap();
 _geometry = new WeakMap();
 _shader3 = new WeakMap();
+_vertexArrays = new WeakMap();
 _info2 = new WeakMap();
 _device6 = new WeakMap();
 _frame2 = new WeakMap();
@@ -19569,13 +19571,9 @@ class BuildBoxes extends Multiply {
       urf[1],
       urf[2]
     );
-    const c = [...Color$1.gray];
-    if (state) {
-      const { shader } = state;
-      if (shader instanceof SolidColor) {
-        copy(c, shader.color);
-      }
-    }
+    const attribute = state == null ? void 0 : state.getAttribute(Color.getClassName());
+    const color2 = attribute instanceof Color ? attribute.color : Color$1.gray;
+    const c = [color2[0], color2[1], color2[2], 1];
     colors.push(
       c[0],
       c[1],
@@ -19762,6 +19760,55 @@ const buildTriangleEdges = (geom) => {
   });
   const answer = new Geometry({ points, primitives: [lineList] });
   return answer;
+};
+const DEFAULT_ALPHA = 0.5;
+const copyState = (state) => {
+  const { shader, topology, layer, apply, reset } = state;
+  const answer = new State({ shader: shader ?? void 0, topology, layer, apply, reset });
+  for (const [, attribute] of state.attributes) {
+    answer.addAttribute(attribute);
+  }
+  return answer;
+};
+const makeState = (geometry, alpha2) => {
+  var _a2, _b2;
+  const topology = ((_b2 = (_a2 = geometry.primitives) == null ? void 0 : _a2[0]) == null ? void 0 : _b2.topology) ?? "triangle-list";
+  const shader = geometry.normals ? PhongShading : FlatShading;
+  const state = shader.makeState({ topology });
+  const gray = Color$1.gray;
+  const color2 = [gray[0], gray[1], gray[2], alpha2];
+  state.addAttribute(new Color(color2));
+  return state;
+};
+const buildTransparentScene = (input) => {
+  const { geometry } = input;
+  const alpha2 = input.alpha ?? DEFAULT_ALPHA;
+  if (!(alpha2 >= 0 && alpha2 <= 1)) {
+    throw new Error(`Alpha ${alpha2} is not from 0 to 1`);
+  }
+  if (input.back && input.back === input.front) {
+    throw new Error("The back and front faces need different states");
+  }
+  const original = geometry.state;
+  const make = () => original ? copyState(original) : makeState(geometry, alpha2);
+  const back = input.back ?? make();
+  const front = input.front ?? make();
+  geometry.state = null;
+  back.addAttribute(new CullFace("front"));
+  back.addAttribute(new TwoSidedLight(true));
+  back.addAttribute(new Depth({ write: false }));
+  back.bin = TRANSPARENT_BIN;
+  front.addAttribute(new CullFace("back"));
+  front.addAttribute(new Depth({ write: false }));
+  front.bin = TRANSPARENT_BIN + 1;
+  const scene = new Group();
+  for (const state of [back, front]) {
+    const group = new Group();
+    group.state = state;
+    group.addChild(geometry);
+    scene.addChild(group);
+  }
+  return scene;
 };
 class Decorator extends Base$1 {
   /**
@@ -20655,6 +20702,7 @@ const flipTriangles = (indices) => {
 };
 const MAX_VERTICES_FOR_16_BIT_INDICES = 65536;
 const WORK_TIME = 50;
+const MIN_TRANSMISSION_ALPHA = 0.25;
 const SKIPPED_MODE_NAMES = {
   [GLTF_POINTS]: "points",
   [GLTF_LINES]: "lines",
@@ -20668,6 +20716,17 @@ const checkExtensions = (data) => {
   if (unsupported.length > 0) {
     throw new Error(`The file requires glTF extensions that are not supported: ${unsupported.join(", ")}`);
   }
+};
+const getTransmission = (material, index) => {
+  var _a2, _b2;
+  const factor = ((_b2 = (_a2 = material == null ? void 0 : material.extensions) == null ? void 0 : _a2.KHR_materials_transmission) == null ? void 0 : _b2.transmissionFactor) ?? 0;
+  if (!(factor >= 0 && factor <= 1)) {
+    throw new Error(`Material ${index} has a transmission factor of ${factor}, which is not from 0 to 1`);
+  }
+  return factor;
+};
+const isTransparent = (material, index) => {
+  return "BLEND" === (material == null ? void 0 : material.alphaMode) || getTransmission(material, index) > 0;
 };
 const makeKey = (index, leftover) => {
   return leftover ? `${index} ${leftover.join(" ")}` : `${index}`;
@@ -20688,9 +20747,11 @@ class Builder {
     __privateAdd(this, _nodes, /* @__PURE__ */ new Map());
     __privateAdd(this, _meshes, /* @__PURE__ */ new Map());
     __privateAdd(this, _floats, /* @__PURE__ */ new Map());
+    __privateAdd(this, _colors3, /* @__PURE__ */ new Map());
     __privateAdd(this, _indices3, /* @__PURE__ */ new Map());
     __privateAdd(this, _flipped, /* @__PURE__ */ new Map());
     __privateAdd(this, _states, /* @__PURE__ */ new Map());
+    __privateAdd(this, _transparentStates, /* @__PURE__ */ new Map());
     // The nodes being built, to find cycles.
     __privateAdd(this, _building, /* @__PURE__ */ new Set());
     // For the progress.
@@ -20867,19 +20928,21 @@ class Builder {
     return answer;
   }
   /**
-   * Build the geometry of a primitive.
+   * Build the geometry of a primitive. For a double-sided, semi-transparent
+   * material, it's put in a scene that draws its back faces first and then
+   * its front faces.
    * @param {IGltfPrimitive} primitive The primitive.
    * @param {IMatrix33 | null} leftover The matrix to multiply the points by, if any.
-   * @returns {Geometry | null} The geometry, or null if it is not triangles.
+   * @returns {SceneNode | null} The geometry or scene, or null if it is not triangles.
    */
   buildPrimitive(primitive, leftover) {
-    var _a2, _b2, _c4, _d2;
+    var _a2, _b2, _c4, _d2, _e2, _f2;
     const mode = primitive.mode ?? GLTF_TRIANGLES;
     if (GLTF_TRIANGLES !== mode) {
       __privateGet(this, _skipped).set(mode, (__privateGet(this, _skipped).get(mode) ?? 0) + 1);
       return null;
     }
-    const { POSITION: position2, NORMAL: normal } = primitive.attributes;
+    const { POSITION: position2, NORMAL: normal, COLOR_0: color2 } = primitive.attributes;
     if (void 0 === position2) {
       throw new Error("There are no points");
     }
@@ -20888,6 +20951,10 @@ class Builder {
     const normals = void 0 === normal ? null : this.getFloats(normal, leftover, true);
     if (normals && ((_b2 = normals.values) == null ? void 0 : _b2.length) !== ((_c4 = points.values) == null ? void 0 : _c4.length)) {
       throw new Error(`There are ${(((_d2 = normals.values) == null ? void 0 : _d2.length) ?? 0) / 3} normals but ${numVertices} points`);
+    }
+    const colors = void 0 === color2 ? null : this.getColors(color2, primitive.material);
+    if (colors && ((_e2 = colors.values) == null ? void 0 : _e2.length) !== numVertices * 4) {
+      throw new Error(`There are ${(((_f2 = colors.values) == null ? void 0 : _f2.length) ?? 0) / 4} colors but ${numVertices} points`);
     }
     const topology = "triangle-list";
     const flip = null !== leftover && determinant33(leftover) < 0;
@@ -20899,9 +20966,14 @@ class Builder {
       const indices = this.getIndices(primitive.indices, numVertices);
       primitives = new Indexed({ topology, indices: flip ? this.getFlippedIndices(primitive.indices, indices) : indices });
     }
-    const geom = new Geometry({ points, normals, primitives });
-    geom.state = this.getState(primitive.material, null !== normals);
+    const hasNormals = null !== normals;
+    const geom = new Geometry({ points, normals, colors, primitives });
     void geom.box;
+    const sides = this.getTransparentStates(primitive.material, hasNormals);
+    if (sides) {
+      return buildTransparentScene({ geometry: geom, ...sides });
+    }
+    geom.state = this.getState(primitive.material, hasNormals);
     return geom;
   }
   /**
@@ -20924,6 +20996,43 @@ class Builder {
         array = new Array1(readFloats(__privateGet(this, _data2), index, "VEC3"));
       }
       __privateGet(this, _floats).set(key, array);
+    }
+    return array;
+  }
+  /**
+   * Get the colors of an accessor, as red, green, blue, and alpha,
+   * multiplied by the material's color, as glTF says. Their alpha is only
+   * kept when the material blends. They are shared by primitives that use
+   * the same accessor and material.
+   * @param {number} index The index of the accessor.
+   * @param {number | undefined} material The index of the material, if any.
+   * @returns {Array1<Float32Array>} The array.
+   */
+  getColors(index, material) {
+    var _a2;
+    const key = `${index} ${material ?? "none"}`;
+    let array = __privateGet(this, _colors3).get(key);
+    if (!array) {
+      const { type } = getItem(__privateGet(this, _data2).json.accessors, index, "accessor");
+      if ("VEC3" !== type && "VEC4" !== type) {
+        throw new Error(`Accessor ${index} has colors, so it should be a VEC3 or VEC4, not a ${type}`);
+      }
+      const size = "VEC3" === type ? 3 : 4;
+      const values2 = readFloats(__privateGet(this, _data2), index, type);
+      const keepAlpha = 4 === size && "BLEND" === ((_a2 = this.getMaterial(material)) == null ? void 0 : _a2.alphaMode);
+      const [r2, g, b, a] = this.getMaterialColor(material);
+      const count = values2.length / size;
+      const rgba = new Float32Array(count * 4);
+      for (let i = 0; i < count; ++i) {
+        const from2 = i * size;
+        const to = i * 4;
+        rgba[to] = values2[from2] * r2;
+        rgba[to + 1] = values2[from2 + 1] * g;
+        rgba[to + 2] = values2[from2 + 2] * b;
+        rgba[to + 3] = (keepAlpha ? values2[from2 + 3] : 1) * a;
+      }
+      array = new Array1(rgba);
+      __privateGet(this, _colors3).set(key, array);
     }
     return array;
   }
@@ -20967,43 +21076,102 @@ class Builder {
     return array;
   }
   /**
+   * Get the material, or null if there is none.
+   * @param {number | undefined} index The index of the material, if any.
+   * @returns {IGltfMaterial | null} The material.
+   */
+  getMaterial(index) {
+    return void 0 === index ? null : getItem(__privateGet(this, _data2).json.materials, index, "material");
+  }
+  /**
    * Get the state for a material. Primitives with the same material share
    * it. With normals the triangles are smooth, otherwise each one is flat.
    * A double-sided material has two-sided lighting. Otherwise the back faces
    * are culled, as glTF says, which some files need because they have
-   * triangles on top of each other, facing opposite ways.
+   * triangles on top of each other, facing opposite ways. A semi-transparent
+   * material's state, for BLEND or transmission, goes in TRANSPARENT_BIN,
+   * without depth writes.
    * @param {number | undefined} index The index of the material, if any.
    * @param {boolean} hasNormals Whether the primitive has normals.
    * @returns {State} The state.
    */
   getState(index, hasNormals) {
-    var _a2;
     const key = `${index ?? "none"} ${hasNormals}`;
     let state = __privateGet(this, _states).get(key);
-    if (state) {
-      return state;
+    if (!state) {
+      state = this.makeState(index, hasNormals);
+      __privateGet(this, _states).set(key, state);
     }
+    return state;
+  }
+  /**
+   * Get the states for the back and front faces of a double-sided,
+   * semi-transparent material, for buildTransparentScene(). Primitives
+   * with the same material share them.
+   * @param {number | undefined} index The index of the material, if any.
+   * @param {boolean} hasNormals Whether the primitive has normals.
+   * @returns {object | null} The states, or null if the material is not
+   * double-sided and semi-transparent.
+   */
+  getTransparentStates(index, hasNormals) {
+    const material = this.getMaterial(index);
+    if (true !== (material == null ? void 0 : material.doubleSided) || false === isTransparent(material, index)) {
+      return null;
+    }
+    const key = `${index} ${hasNormals}`;
+    let sides = __privateGet(this, _transparentStates).get(key);
+    if (!sides) {
+      sides = { back: this.makeState(index, hasNormals), front: this.makeState(index, hasNormals) };
+      __privateGet(this, _transparentStates).set(key, sides);
+    }
+    return sides;
+  }
+  /**
+   * Get the color of a material: its base color, with the alpha only when
+   * it blends, and made more see-through by transmission. The default
+   * material is white.
+   * @param {number | undefined} index The index of the material, if any.
+   * @returns {IVector4} The color.
+   */
+  getMaterialColor(index) {
+    var _a2;
+    const material = this.getMaterial(index);
+    const blend = "BLEND" === (material == null ? void 0 : material.alphaMode);
     let color2 = [1, 1, 1, 1];
-    let doubleSided = false;
-    if (void 0 !== index) {
-      const material = getItem(__privateGet(this, _data2).json.materials, index, "material");
-      doubleSided = true === material.doubleSided;
-      const factor = (_a2 = material.pbrMetallicRoughness) == null ? void 0 : _a2.baseColorFactor;
-      if (factor) {
-        if (4 !== factor.length) {
-          throw new Error(`Material ${index} has a base color with ${factor.length} numbers instead of 4`);
-        }
-        color2 = [factor[0], factor[1], factor[2], "BLEND" === material.alphaMode ? factor[3] : 1];
+    const factor = (_a2 = material == null ? void 0 : material.pbrMetallicRoughness) == null ? void 0 : _a2.baseColorFactor;
+    if (factor) {
+      if (4 !== factor.length) {
+        throw new Error(`Material ${index} has a base color with ${factor.length} numbers instead of 4`);
       }
+      color2 = [factor[0], factor[1], factor[2], blend ? factor[3] : 1];
     }
+    const transmission = getTransmission(material, index);
+    if (transmission > 0) {
+      color2[3] *= Math.max(MIN_TRANSMISSION_ALPHA, 1 - transmission);
+    }
+    return color2;
+  }
+  /**
+   * Make a new state for a material, as getState() describes.
+   * @param {number | undefined} index The index of the material, if any.
+   * @param {boolean} hasNormals Whether the primitive has normals.
+   * @returns {State} The state.
+   */
+  makeState(index, hasNormals) {
+    const material = this.getMaterial(index);
+    const doubleSided = true === (material == null ? void 0 : material.doubleSided);
+    const color2 = this.getMaterialColor(index);
     const topology = "triangle-list";
-    state = hasNormals ? PhongShading.makeState({ topology }) : FlatShading.makeState({ topology });
+    const state = hasNormals ? PhongShading.makeState({ topology }) : FlatShading.makeState({ topology });
     state.addAttribute(new Color(color2));
     state.addAttribute(new TwoSidedLight(doubleSided));
     if (false === doubleSided) {
       state.addAttribute(new CullFace("back"));
     }
-    __privateGet(this, _states).set(key, state);
+    if (isTransparent(material, index)) {
+      state.addAttribute(new Depth({ write: false }));
+      state.bin = TRANSPARENT_BIN;
+    }
     return state;
   }
 }
@@ -21012,9 +21180,11 @@ _onProgress = new WeakMap();
 _nodes = new WeakMap();
 _meshes = new WeakMap();
 _floats = new WeakMap();
+_colors3 = new WeakMap();
 _indices3 = new WeakMap();
 _flipped = new WeakMap();
 _states = new WeakMap();
+_transparentStates = new WeakMap();
 _building = new WeakMap();
 _numPrimitives = new WeakMap();
 _numPrimitivesDone = new WeakMap();
@@ -26628,7 +26798,7 @@ function App() {
   );
   const buildTimeStamp = reactExports.useMemo(
     () => {
-      const date = /* @__PURE__ */ new Date(1795786532244);
+      const date = /* @__PURE__ */ new Date(1795827304022);
       const Y = date.getFullYear();
       const M = String(date.getMonth() + 1).padStart(2, "0");
       const D = String(date.getDate()).padStart(2, "0");
@@ -40703,4 +40873,4 @@ clientExports.createRoot(document.getElementById("root")).render(
     /* @__PURE__ */ jsxRuntimeExports.jsx(App, {})
   ] }) })
 );
-//# sourceMappingURL=index-DIvla6vU.js.map
+//# sourceMappingURL=index-Df529DBf.js.map
