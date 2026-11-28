@@ -16,7 +16,7 @@ var __privateWrapper = (obj, member, setter, getter) => ({
     return __privateGet(obj, member, getter);
   }
 });
-var _a, _id, _refCount, _b, _instance, _isInitializing, _options, _onLost, _autoRecover, _recovering, _recoveredCallbacks, _destroyedOnPurpose, _device, _preferredFormat, _adapterInfo, _totalBufferBytes, _values, _buffer, _device2, _c, _black, _blue, _gray, _green, _magenta, _orange, _red, _transparent, _white, _yellow, _min, _max, _c2, _planes, _p0, _p1, _c3, _r, _d, _state, _shapes, _matrices, _matrix, _stateGroupMap, _shader, _options2, _projMatrixMap, _device3, _querySet, _resolveBuffer, _freeBuffers, _numBuffers, _current, _destroyed, _code, _module, _pipelines, _device4, _buffer2, _bindGroup, _values2, _capacity, _count, _stride, _device5, _totalBytes, _image, _srgb, _mipmaps, _sampler, _texture, _view, _device6, _purgeFrames, _label, _layout, _size, _numTextures, _items, _index, _frame, _recent, _projMatrix, _camera, _material, _diffuseTexture, _emissiveTexture, _pipelineLayout, _ambient, _diffuse, _specular, _emission, _shininess, _alphaCutoff, _clearcoat, _clearcoatShininess, _twoSidedLight, _lightDir, _ambientLight, _camera2, _material2, _edgeColor, _edgeWidth, _verticesLayout, _pulled, _warned, _state2, _parents, _flags, _userData, _e, _children, _sphere, _outsideBounds, _matrix2, _topology, _first, _count2, _indices, _points, _normals, _colors, _texCoords, _primitives, _box, _center, _radius, _numSubdivisions, _ambient2, _diffuse2, _specular2, _emission2, _shininess2, _alphaMask, _alphaCutoff2, _clearcoat2, _clearcoatShininess2, _color, _mode, _write, _diffuse3, _emissive, _value, _name, _layer, _bin, _shader2, _topology2, _apply, _reset, _attributes, _singleton, _singleton2, _singleton3, _singleton4, _singleton5, _diffuse4, _alphaCutoff3, _camera3, _material3, _pipelines2, _bins, _layers, _matrices2, _numMatrices, _viewMatrix, _projMatrix2, _projMatrixKey, _root, _defaultState, _currentState, _info, _matrix3, _frustum, _topFrustum, _frustums, _depth, _allInside, _context, _texture2, _depthTexture, _clearColor, _renderPassEncoder, _commandEncoder, _geometry, _shader3, _vertexArrays, _texCoords2, _info2, _device7, _frame2, _gpuTimer, _onGpuTime, _objects, _offsets, _boundMatrix, _wasDirty, _shapeColor, _groupColor, _indices2, _points2, _colors2, _geom, _boxes, _scene, _viewer, _dirty, _data, _progress, _data2, _onProgress, _nodes, _meshes, _floats, _texCoords3, _colors3, _indices3, _flipped, _triangles, _states, _transparentStates, _building, _numPrimitives, _numPrimitivesDone, _lastYield, _meshesDone, _skipped, _decoder, _textures, _images, _warnings, _maxVerticesPerGeometry, _points3, _normals2, _numVertices, _maxVertices, _maxTriangles, _localPoints, _localNormals, _localIndices, _localToGlobal, _numLocalVertices, _numLocalIndices, _globalToLocal, _scene2, _hasNormals, _state3, _color2, _near, _far, _onUpdateNearFar, _fov, _aspect, _matrix4, _inverse, _mode2, _localUp, _state4, _fun, _name2, _startTime, _duration, _axis, _angle, _space, _resetRotation, _scaleIn, _scaleOut, _scale, _scale2, _firstStart, _lastStart, _interval, _update, _cull, _draw, _cpu, _gpu, _gpuMethod, _samples, _window, _maxInterval, _lastStart2, _gpuMethod2, _update2, _cull2, _draw2, _cpu2, _gpu2, _interval2, _canvas, _context2, _observer, _viewport, _scene3, _projection, _handles, _frame3, _visitors, _root2, _defaultState2, _clearColor2, _info3, _flags2, _frameTimes, _renderContinuously, _frustumCulling, _device8, _onDeviceRecovered, _measurement, _recorder, _eventListeners, _f, _mouse, _navBase, _eventHandlers, _keyboardListeners, _mouseListeners, _clientListeners, _branches, _keysDown, _animations, _options3, _decorators, _g, _commands, _inputToCommand;
+var _a, _id, _refCount, _b, _instance, _isInitializing, _options, _onLost, _autoRecover, _recovering, _recoveredCallbacks, _destroyedOnPurpose, _device, _preferredFormat, _adapterInfo, _totalBufferBytes, _values, _buffer, _device2, _c, _black, _blue, _gray, _green, _magenta, _orange, _red, _transparent, _white, _yellow, _min, _max, _c2, _planes, _p0, _p1, _c3, _r, _d, _state, _shapes, _matrices, _matrix, _stateGroupMap, _shader, _options2, _projMatrixMap, _device3, _querySet, _resolveBuffer, _freeBuffers, _numBuffers, _current, _destroyed, _code, _module, _pipelines, _device4, _buffer2, _bindGroup, _values2, _capacity, _count, _stride, _device5, _totalBytes, _image, _srgb, _mipmaps, _sampler, _texture, _view, _device6, _purgeFrames, _label, _layout, _size, _numTextures, _items, _index, _frame, _recent, _projMatrix, _camera, _material, _diffuseTexture, _emissiveTexture, _pipelineLayout, _ambient, _diffuse, _specular, _emission, _shininess, _alphaCutoff, _clearcoat, _clearcoatShininess, _twoSidedLight, _lightDir, _ambientLight, _camera2, _material2, _edgeColor, _edgeWidth, _verticesLayout, _pulled, _warned, _state2, _parents, _flags, _userData, _e, _children, _sphere, _outsideBounds, _matrix2, _topology, _first, _count2, _indices, _points, _normals, _colors, _texCoords, _primitives, _box, _center, _radius, _numSubdivisions, _ambient2, _diffuse2, _specular2, _emission2, _shininess2, _alphaMask, _alphaCutoff2, _clearcoat2, _clearcoatShininess2, _color, _mode, _write, _diffuse3, _emissive, _value, _name, _layer, _bin, _binSort, _shader2, _topology2, _apply, _reset, _attributes, _singleton, _singleton2, _singleton3, _singleton4, _singleton5, _diffuse4, _alphaCutoff3, _camera3, _material3, _pipelines2, _sort, _sorted, _bins, _layers, _matrices2, _numMatrices, _viewMatrix, _projMatrix2, _projMatrixKey, _root, _defaultState, _currentState, _info, _matrix3, _frustum, _topFrustum, _frustums, _depth, _allInside, _context, _texture2, _depthTexture, _clearColor, _renderPassEncoder, _commandEncoder, _geometry, _shader3, _vertexArrays, _texCoords2, _info2, _device7, _frame2, _gpuTimer, _onGpuTime, _objects, _offsets, _boundMatrix, _wasDirty, _shapeColor, _groupColor, _indices2, _points2, _colors2, _geom, _boxes, _scene, _viewer, _dirty, _data, _progress, _data2, _onProgress, _nodes, _meshes, _floats, _texCoords3, _colors3, _indices3, _flipped, _triangles, _states, _transparentStates, _building, _numPrimitives, _numPrimitivesDone, _lastYield, _meshesDone, _skipped, _decoder, _textures, _images, _warnings, _maxVerticesPerGeometry, _points3, _normals2, _numVertices, _maxVertices, _maxTriangles, _localPoints, _localNormals, _localIndices, _localToGlobal, _numLocalVertices, _numLocalIndices, _globalToLocal, _scene2, _hasNormals, _state3, _color2, _near, _far, _onUpdateNearFar, _fov, _aspect, _matrix4, _inverse, _mode2, _localUp, _state4, _fun, _name2, _startTime, _duration, _axis, _angle, _space, _resetRotation, _scaleIn, _scaleOut, _scale, _scale2, _firstStart, _lastStart, _interval, _update, _cull, _draw, _cpu, _gpu, _gpuMethod, _samples, _window, _maxInterval, _lastStart2, _gpuMethod2, _update2, _cull2, _draw2, _cpu2, _gpu2, _interval2, _canvas, _context2, _observer, _viewport, _scene3, _projection, _handles, _frame3, _visitors, _root2, _defaultState2, _clearColor2, _info3, _flags2, _frameTimes, _renderContinuously, _frustumCulling, _device8, _onDeviceRecovered, _measurement, _recorder, _eventListeners, _f, _mouse, _navBase, _eventHandlers, _keyboardListeners, _mouseListeners, _clientListeners, _branches, _keysDown, _animations, _options3, _decorators, _g, _commands, _inputToCommand;
 function _mergeNamespaces(n, m) {
   for (var i = 0; i < m.length; i++) {
     const e = m[i];
@@ -18534,12 +18534,13 @@ class State extends Base$1 {
     __privateAdd(this, _name, null);
     __privateAdd(this, _layer, 0);
     __privateAdd(this, _bin, 0);
+    __privateAdd(this, _binSort, null);
     __privateAdd(this, _shader2, null);
     __privateAdd(this, _topology2, "triangle-list");
     __privateAdd(this, _apply, defaultApplyFunction);
     __privateAdd(this, _reset, defaultResetFunction);
     __privateAdd(this, _attributes, /* @__PURE__ */ new Map());
-    const { name, layer, bin, shader, topology, apply, reset } = input ?? {};
+    const { name, layer, bin, binSort, shader, topology, apply, reset } = input ?? {};
     if (name) {
       __privateSet(this, _name, name);
     }
@@ -18548,6 +18549,9 @@ class State extends Base$1 {
     }
     if (bin) {
       __privateSet(this, _bin, bin);
+    }
+    if (binSort) {
+      __privateSet(this, _binSort, binSort);
     }
     if (shader) {
       __privateSet(this, _shader2, shader);
@@ -18723,6 +18727,25 @@ class State extends Base$1 {
     __privateSet(this, _bin, bin);
   }
   /**
+   * Get how the bin sorts its shapes by depth. The first state that puts a
+   * shape in a bin decides this for the bin, in each frame, so all the
+   * states in a bin should have the same. Developer builds warn when they
+   * don't.
+   * @returns {IBinSort | null} How the bin sorts its shapes, or null if
+   * not by depth, which is the default.
+   */
+  get binSort() {
+    return __privateGet(this, _binSort);
+  }
+  /**
+   * Set how the bin orders its shapes.
+   * @param {IBinSort | null} binSort - How the bin orders its shapes, or
+   * null to not sort them by depth.
+   */
+  set binSort(binSort) {
+    __privateSet(this, _binSort, binSort);
+  }
+  /**
    * Get the topology.
    * @returns {GPUPrimitiveTopology} The topology.
    */
@@ -18779,6 +18802,7 @@ class State extends Base$1 {
       name: this.name,
       layer: this.layer,
       bin: this.bin,
+      binSort: this.binSort,
       shader: shader ? shader.type : null,
       topology: this.topology,
       attributes
@@ -18788,6 +18812,7 @@ class State extends Base$1 {
 _name = new WeakMap();
 _layer = new WeakMap();
 _bin = new WeakMap();
+_binSort = new WeakMap();
 _shader2 = new WeakMap();
 _topology2 = new WeakMap();
 _apply = new WeakMap();
@@ -19292,10 +19317,61 @@ class Bin extends Base$1 {
   /**
    * Construct the class.
    * @class
+   * @param {IBinSort | null} [sort] - How the shapes are sorted by depth.
+   * The default is null, which is not at all.
    */
-  constructor() {
+  constructor(sort = null) {
     super();
     __privateAdd(this, _pipelines2, /* @__PURE__ */ new Map());
+    __privateAdd(this, _sort);
+    __privateAdd(this, _sorted, []);
+    __privateSet(this, _sort, sort);
+  }
+  /**
+   * Get how the shapes are sorted by depth.
+   * @returns {IBinSort | null} How they're sorted, or null if not at all.
+   */
+  get sort() {
+    return __privateGet(this, _sort);
+  }
+  /**
+   * See if the shapes are sorted by depth.
+   * @returns {boolean} True if they are.
+   */
+  get sorted() {
+    return null !== __privateGet(this, _sort);
+  }
+  /**
+   * Add the shape. A bin sorted by depth keeps it in its list, and the
+   * others in its state group.
+   * @param {IRenderGraphInfo} info - The render graph info.
+   * @param {ISortedShape} input - The shape, what it's drawn with, and
+   * its depth, which is only used when sorting.
+   */
+  addShape(info, input) {
+    if (this.sorted) {
+      __privateGet(this, _sorted).push({ ...input });
+      info.numShapes++;
+    } else {
+      input.sg.addShape(info, input.shape, input.matrix);
+    }
+  }
+  /**
+   * Sort the shapes by depth and call the given function for each one.
+   * Only bins sorted by depth have them.
+   * @param {Function} func - The function to call.
+   */
+  forEachSortedShape(func) {
+    const sign = "back-to-front" === __privateGet(this, _sort) ? -1 : 1;
+    __privateGet(this, _sorted).sort((a, b) => a.depth === b.depth ? 0 : a.depth < b.depth ? -sign : sign);
+    __privateGet(this, _sorted).forEach(func);
+  }
+  /**
+   * Get the number of shapes in the sorted list.
+   * @returns {number} The number of shapes.
+   */
+  get numSortedShapes() {
+    return __privateGet(this, _sorted).length;
   }
   /**
    * Return the class name.
@@ -19351,6 +19427,8 @@ class Bin extends Base$1 {
   }
 }
 _pipelines2 = new WeakMap();
+_sort = new WeakMap();
+_sorted = new WeakMap();
 const makeRenderGraphInfo = () => {
   return {
     numLayers: 0,
@@ -19397,12 +19475,15 @@ class Layer extends Base$1 {
    * Get the bin. Make it if we have to.
    * @param {IRenderGraphInfo} info - The render graph info.
    * @param {number} id - The bin ID.
+   * @param {IBinSort | null} [sort] - How a new bin sorts its shapes by
+   * depth. An existing bin keeps its own. The default is null, which is not
+   * at all.
    * @returns {Bin} The bin.
    */
-  getBin(info, id) {
+  getBin(info, id, sort = null) {
     let bin = __privateGet(this, _bins).get(id);
     if (!bin) {
-      bin = new Bin();
+      bin = new Bin(sort);
       __privateGet(this, _bins).set(id, bin);
       info.numBins++;
     }
@@ -19959,7 +20040,7 @@ class Cull extends Multiply {
       throw new Error(`Shape ${shape2.id} has no shader`);
     }
     const layer = root.getLayer(info, state.layer);
-    const bin = layer.getBin(info, state.bin);
+    const bin = layer.getBin(info, state.bin, state.binSort);
     const vertexColors = shape2 instanceof Geometry && shape2.hasVertexColors;
     const texCoords = shape2 instanceof Geometry && shape2.hasTexCoords;
     const pipeline = bin.getPipeline(info, state, vertexColors, texCoords);
@@ -19968,9 +20049,32 @@ class Cull extends Multiply {
     if (__privateGet(this, _matrix3) < 0) {
       __privateSet(this, _matrix3, root.addMatrix(info, this.viewMatrix));
     }
-    sg.addShape(info, shape2, __privateGet(this, _matrix3));
+    const depth = bin.sorted ? this.getDepth(shape2) : 0;
+    bin.addShape(info, { pipeline, pmg, sg, shape: shape2, matrix: __privateGet(this, _matrix3), depth });
     super.visitShape(shape2);
     this.alwaysSetCurrentState(original);
+  }
+  /**
+   * Get the depth of the center of the shape's bounds, as the depth test
+   * sees it: its projected z over w, which is larger when it's farther.
+   * @param {Shape} shape - The shape.
+   * @returns {number} The depth, or zero if the shape has no bounds. A
+   * center behind the eye is the nearest of all.
+   */
+  getDepth(shape2) {
+    const sphere = shape2.bounds;
+    if (false === sphere.valid) {
+      return 0;
+    }
+    const [x, y, z] = sphere.center;
+    const m = this.viewMatrix;
+    const vx = m[0] * x + m[4] * y + m[8] * z + m[12];
+    const vy = m[1] * x + m[5] * y + m[9] * z + m[13];
+    const vz = m[2] * x + m[6] * y + m[10] * z + m[14];
+    const p = this.projMatrix;
+    const pz = p[2] * vx + p[6] * vy + p[10] * vz + p[14];
+    const pw = p[3] * vx + p[7] * vy + p[11] * vz + p[15];
+    return pw > 0 ? pz / pw : -Infinity;
   }
   /**
    * Visit the node.
@@ -20320,20 +20424,63 @@ class Draw extends Visitor {
    * @param {Bin} bin - The bin to draw.
    */
   drawBin(bin) {
+    if (bin.sorted) {
+      this.drawSortedBin(bin);
+      return;
+    }
     bin.forEachPipeline((pipeline) => {
       this.drawPipeline(pipeline);
     });
+  }
+  /**
+   * Draw the shapes of a bin sorted by depth, in order. The pipeline and
+   * state are only changed when they're not the same as the shape before.
+   * @param {Bin} bin - The bin to draw.
+   */
+  drawSortedBin(bin) {
+    let pipeline = null;
+    let pmg = null;
+    let sg = null;
+    let input = null;
+    bin.forEachSortedShape((item) => {
+      if (item.sg !== sg) {
+        if (input) {
+          this.resetState(input);
+        }
+        if (item.pipeline !== pipeline) {
+          pipeline = item.pipeline;
+          this.setPipeline(pipeline);
+        }
+        if (item.pmg !== pmg) {
+          pmg = item.pmg;
+          pipeline.projMatrix = pmg.matrix;
+        }
+        sg = item.sg;
+        input = this.applyState(pipeline, pmg, sg);
+      }
+      this.drawWithMatrix(item.shape, item.matrix);
+    });
+    if (input) {
+      this.resetState(input);
+    }
+  }
+  /**
+   * Set the render pass' pipeline, and remember which of the geometry's
+   * arrays it reads.
+   * @param {Pipeline} pipeline - The pipeline.
+   */
+  setPipeline(pipeline) {
+    const { shader, options } = pipeline;
+    this.renderPassEncoder.setPipeline(shader.getPipeline(options));
+    __privateSet(this, _vertexArrays, shader.getVertexArrays(options));
+    __privateSet(this, _texCoords2, true === options.texCoords);
   }
   /**
    * Draw the pipeline.
    * @param {Pipeline} pipeline - The pipeline to draw.
    */
   drawPipeline(pipeline) {
-    const pass = this.renderPassEncoder;
-    const { shader, options } = pipeline;
-    pass.setPipeline(shader.getPipeline(options));
-    __privateSet(this, _vertexArrays, shader.getVertexArrays(options));
-    __privateSet(this, _texCoords2, true === options.texCoords);
+    this.setPipeline(pipeline);
     pipeline.forEachProjMatrixGroup((pmg) => {
       this.drawProjMatrixGroup(pipeline, pmg);
     });
@@ -20371,8 +20518,21 @@ class Draw extends Visitor {
    * @param {StateGroup} sg - The state group to draw.
    */
   drawStateGroup(pipeline, pmg, sg) {
+    const input = this.applyState(pipeline, pmg, sg);
+    sg.forEachShape((shape2, _index2, matrix) => {
+      this.drawWithMatrix(shape2, matrix);
+    });
+    this.resetState(input);
+  }
+  /**
+   * Apply the state group's state and get the shader ready to draw.
+   * @param {Pipeline} pipeline - The pipeline in use.
+   * @param {ProjMatrixGroup} pmg - The projection matrix group.
+   * @param {StateGroup} sg - The state group.
+   * @returns {IStateApplyInput} The input, for resetting the state.
+   */
+  applyState(pipeline, pmg, sg) {
     const { state } = sg;
-    const pass = this.renderPassEncoder;
     const input = {
       state,
       shader: pipeline.shader,
@@ -20380,18 +20540,31 @@ class Draw extends Visitor {
     };
     state.doApply(input);
     const shader = requireShader(state);
-    shader.configureRenderPass(pass, __privateGet(this, _frame2));
+    shader.configureRenderPass(this.renderPassEncoder, __privateGet(this, _frame2));
     __privateSet(this, _shader3, shader);
     __privateSet(this, _boundMatrix, -1);
-    sg.forEachShape((shape2, _index2, matrix) => {
-      if (matrix !== __privateGet(this, _boundMatrix)) {
-        __privateGet(this, _objects).bind(pass, __privateGet(this, _offsets)[matrix]);
-        __privateSet(this, _boundMatrix, matrix);
-      }
-      shape2.accept(this);
-    });
-    state.doReset(input);
+    return input;
+  }
+  /**
+   * Reset the state that applyState() applied.
+   * @param {IStateApplyInput} input - What it returned.
+   */
+  resetState(input) {
+    input.state.doReset(input);
     __privateSet(this, _shader3, null);
+  }
+  /**
+   * Draw the shape, binding its matrix unless it's the same as the shape
+   * before it.
+   * @param {Shape} shape - The shape.
+   * @param {number} matrix - The index of its matrix.
+   */
+  drawWithMatrix(shape2, matrix) {
+    if (matrix !== __privateGet(this, _boundMatrix)) {
+      __privateGet(this, _objects).bind(this.renderPassEncoder, __privateGet(this, _offsets)[matrix]);
+      __privateSet(this, _boundMatrix, matrix);
+    }
+    shape2.accept(this);
   }
   /**
    * Draw the shape.
@@ -21041,10 +21214,12 @@ const buildTransparentScene = (input) => {
   back.addAttribute(new CullFace("front"));
   back.addAttribute(new TwoSidedLight(true));
   back.addAttribute(new Depth({ write: false }));
-  back.bin = TRANSPARENT_BIN;
   front.addAttribute(new CullFace("back"));
   front.addAttribute(new Depth({ write: false }));
-  front.bin = TRANSPARENT_BIN + 1;
+  for (const state of [back, front]) {
+    state.bin = TRANSPARENT_BIN;
+    state.binSort = "back-to-front";
+  }
   const scene = new Group();
   for (const state of [back, front]) {
     const group = new Group();
@@ -22734,6 +22909,7 @@ class Builder {
     if (isTransparent(material, index)) {
       state.addAttribute(new Depth({ write: false }));
       state.bin = TRANSPARENT_BIN;
+      state.binSort = "back-to-front";
     }
     return state;
   }
@@ -28402,7 +28578,7 @@ function App() {
   );
   const buildTimeStamp = reactExports.useMemo(
     () => {
-      const date = /* @__PURE__ */ new Date(1795852044319);
+      const date = /* @__PURE__ */ new Date(1795853991034);
       const Y = date.getFullYear();
       const M = String(date.getMonth() + 1).padStart(2, "0");
       const D = String(date.getDate()).padStart(2, "0");
@@ -42500,4 +42676,4 @@ clientExports.createRoot(document.getElementById("root")).render(
     /* @__PURE__ */ jsxRuntimeExports.jsx(App, {})
   ] }) })
 );
-//# sourceMappingURL=index-BHb3Czm2.js.map
+//# sourceMappingURL=index-C70fI52r.js.map
