@@ -16,7 +16,7 @@ var __privateWrapper = (obj, member, setter, getter) => ({
     return __privateGet(obj, member, getter);
   }
 });
-var _a, _id, _refCount, _b, _instance, _isInitializing, _options, _onLost, _autoRecover, _recovering, _recoveredCallbacks, _destroyedOnPurpose, _device, _preferredFormat, _adapterInfo, _totalBufferBytes, _values, _buffer, _device2, _c, _black, _blue, _gray, _green, _magenta, _orange, _red, _transparent, _white, _yellow, _min, _max, _c2, _planes, _p0, _p1, _c3, _r, _d, _state, _shapes, _matrices, _matrix, _stateGroupMap, _shader, _options2, _projMatrixMap, _device3, _querySet, _resolveBuffer, _freeBuffers, _numBuffers, _current, _destroyed, _code, _module, _pipelines, _device4, _buffer2, _bindGroup, _values2, _capacity, _count, _stride, _device5, _totalBytes, _image, _srgb, _mipmaps, _sampler, _texture, _view, _device6, _purgeFrames, _label, _layout, _size, _numTextures, _items, _index, _frame, _recent, _projMatrix, _camera, _material, _diffuseTexture, _emissiveTexture, _pipelineLayout, _ambient, _diffuse, _specular, _emission, _shininess, _alphaCutoff, _clearcoat, _clearcoatShininess, _twoSidedLight, _lightDir, _ambientLight, _camera2, _material2, _edgeColor, _edgeWidth, _verticesLayout, _pulled, _warned, _state2, _parents, _flags, _userData, _e, _children, _sphere, _outsideBounds, _matrix2, _topology, _first, _count2, _indices, _points, _normals, _colors, _texCoords, _primitives, _box, _center, _radius, _numSubdivisions, _ambient2, _diffuse2, _specular2, _emission2, _shininess2, _alphaMask, _alphaCutoff2, _clearcoat2, _clearcoatShininess2, _color, _mode, _write, _diffuse3, _emissive, _value, _name, _layer, _bin, _binSort, _shader2, _apply, _reset, _attributes, _singleton, _singleton2, _singleton3, _singleton4, _singleton5, _diffuse4, _alphaCutoff3, _camera3, _material3, _pipelines2, _sort, _sorted, _bins, _layers, _matrices2, _numMatrices, _viewMatrix, _projMatrix2, _projMatrixKey, _root, _defaultState, _currentState, _info, _matrix3, _frustum, _topFrustum, _frustums, _depth, _allInside, _context, _texture2, _depthTexture, _clearColor, _renderPassEncoder, _commandEncoder, _geometry, _shader3, _vertexArrays, _texCoords2, _topology2, _stripIndexFormat, _info2, _device7, _frame2, _gpuTimer, _onGpuTime, _objects, _offsets, _boundMatrix, _wasDirty, _shapeColor, _groupColor, _indices2, _points2, _colors2, _geom, _boxes, _scene, _viewer, _dirty, _data, _progress, _data2, _onProgress, _nodes, _meshes, _floats, _texCoords3, _colors3, _indices3, _flipped, _triangles, _lines, _states, _transparentStates, _building, _numPrimitives, _numPrimitivesDone, _lastYield, _meshesDone, _skipped, _decoder, _textures, _images, _warnings, _topology3, _name2, _points3, _normals2, _colors4, _numVertices, _maxVertices, _localPoints, _localNormals, _localColors, _localIndices, _localToGlobal, _numLocalVertices, _numLocalIndices, _globalToLocal, _onGeometry, _maxVerticesPerGeometry, _points4, _normals3, _colors5, _numVertices2, _colorConverters, _faceColorConverters, _edgeColorConverters, _partColor, _maxVertices2, _maxVerticesWithCopies, _maxPrimitives, _triangles2, _lines2, _seeThroughTriangles, _seeThroughLines, _gotFacesOrEdges, _someVertexSeeThrough, _scene2, _hasNormals, _triangleColor, _lineColor, _pointColor, _triangleState, _lineState, _pointState, _seeThroughTriangleStates, _seeThroughLineState, _seeThroughPointState, _color2, _near, _far, _onUpdateNearFar, _fov, _aspect, _matrix4, _inverse, _mode2, _localUp, _state3, _fun, _name3, _startTime, _duration, _axis, _angle, _space, _resetRotation, _scaleIn, _scaleOut, _scale, _scale2, _firstStart, _lastStart, _interval, _update, _cull, _draw, _cpu, _gpu, _gpuMethod, _samples, _window, _maxInterval, _lastStart2, _gpuMethod2, _update2, _cull2, _draw2, _cpu2, _gpu2, _interval2, _canvas, _context2, _observer, _viewport, _scene3, _projection, _handles, _frame3, _visitors, _root2, _defaultState2, _clearColor2, _info3, _flags2, _frameTimes, _renderContinuously, _frustumCulling, _device8, _onDeviceRecovered, _measurement, _recorder, _eventListeners, _f, _mouse, _navBase, _eventHandlers, _keyboardListeners, _mouseListeners, _clientListeners, _branches, _keysDown, _animations, _options3, _decorators, _g, _commands, _inputToCommand;
+var _a, _id, _refCount, _b, _instance, _isInitializing, _options, _onLost, _autoRecover, _recovering, _recoveredCallbacks, _destroyedOnPurpose, _device, _preferredFormat, _adapterInfo, _adapterLimits, _adapterFeatures, _totalBufferBytes, _values, _buffer, _device2, _c, _black, _blue, _gray, _green, _magenta, _orange, _red, _transparent, _white, _yellow, _min, _max, _c2, _planes, _p0, _p1, _c3, _r, _d, _state, _shapes, _matrices, _matrix, _stateGroupMap, _shader, _options2, _projMatrixMap, _device3, _querySet, _resolveBuffer, _freeBuffers, _numBuffers, _current, _destroyed, _code, _module, _pipelines, _device4, _buffer2, _bindGroup, _values2, _capacity, _count, _stride, _device5, _totalBytes, _image, _srgb, _mipmaps, _sampler, _texture, _view, _device6, _purgeFrames, _label, _layout, _size, _numTextures, _items, _index, _frame, _recent, _projMatrix, _camera, _material, _diffuseTexture, _emissiveTexture, _pipelineLayout, _ambient, _diffuse, _specular, _emission, _shininess, _alphaCutoff, _clearcoat, _clearcoatShininess, _twoSidedLight, _lightDir, _ambientLight, _camera2, _material2, _edgeColor, _edgeWidth, _verticesLayout, _pulled, _warned, _state2, _parents, _flags, _userData, _e, _children, _sphere, _outsideBounds, _matrix2, _topology, _first, _count2, _indices, _points, _normals, _colors, _texCoords, _primitives, _box, _center, _radius, _numSubdivisions, _ambient2, _diffuse2, _specular2, _emission2, _shininess2, _alphaMask, _alphaCutoff2, _clearcoat2, _clearcoatShininess2, _color, _mode, _write, _diffuse3, _emissive, _value, _name, _layer, _bin, _binSort, _shader2, _apply, _reset, _attributes, _singleton, _singleton2, _singleton3, _singleton4, _singleton5, _diffuse4, _alphaCutoff3, _camera3, _material3, _pipelines2, _sort, _sorted, _bins, _layers, _matrices2, _numMatrices, _viewMatrix, _projMatrix2, _projMatrixKey, _root, _defaultState, _currentState, _info, _matrix3, _frustum, _topFrustum, _frustums, _depth, _allInside, _context, _texture2, _depthTexture, _clearColor, _renderPassEncoder, _commandEncoder, _geometry, _shader3, _vertexArrays, _texCoords2, _topology2, _stripIndexFormat, _info2, _device7, _frame2, _gpuTimer, _onGpuTime, _objects, _offsets, _boundMatrix, _wasDirty, _shapeColor, _groupColor, _indices2, _points2, _colors2, _geom, _boxes, _scene, _viewer, _dirty, _data, _progress, _data2, _onProgress, _nodes, _meshes, _floats, _texCoords3, _colors3, _indices3, _flipped, _triangles, _lines, _states, _transparentStates, _building, _numPrimitives, _numPrimitivesDone, _lastYield, _meshesDone, _skipped, _decoder, _textures, _images, _warnings, _topology3, _name2, _points3, _normals2, _colors4, _numVertices, _maxVertices, _localPoints, _localNormals, _localColors, _localIndices, _localToGlobal, _numLocalVertices, _numLocalIndices, _globalToLocal, _onGeometry, _maxVerticesPerGeometry, _points4, _normals3, _colors5, _numVertices2, _colorConverters, _faceColorConverters, _edgeColorConverters, _partColor, _maxVertices2, _maxVerticesWithCopies, _maxPrimitives, _triangles2, _lines2, _seeThroughTriangles, _seeThroughLines, _gotFacesOrEdges, _someVertexSeeThrough, _scene2, _hasNormals, _triangleColor, _lineColor, _pointColor, _triangleState, _lineState, _pointState, _seeThroughTriangleStates, _seeThroughLineState, _seeThroughPointState, _color2, _near, _far, _onUpdateNearFar, _fov, _aspect, _matrix4, _inverse, _mode2, _localUp, _state3, _fun, _name3, _startTime, _duration, _axis, _angle, _space, _resetRotation, _scaleIn, _scaleOut, _scale, _scale2, _firstStart, _lastStart, _interval, _update, _cull, _draw, _cpu, _gpu, _gpuMethod, _samples, _window, _maxInterval, _lastStart2, _gpuMethod2, _update2, _cull2, _draw2, _cpu2, _gpu2, _interval2, _canvas, _context2, _observer, _viewport, _scene3, _projection, _handles, _frame3, _visitors, _root2, _defaultState2, _clearColor2, _info3, _flags2, _frameTimes, _renderContinuously, _frustumCulling, _device8, _onDeviceRecovered, _measurement, _recorder, _eventListeners, _f, _mouse, _navBase, _eventHandlers, _keyboardListeners, _mouseListeners, _clientListeners, _branches, _keysDown, _animations, _options3, _decorators, _g, _commands, _inputToCommand;
 function _mergeNamespaces(n, m) {
   for (var i = 0; i < m.length; i++) {
     const e = m[i];
@@ -10704,8 +10704,10 @@ const Radio = /* @__PURE__ */ reactExports.forwardRef(function Radio2(inProps, r
     classes
   });
 });
+const ignoreChange = () => {
+};
 function Button(props) {
-  const { style: style2, children, onClick, value, radio, disabled = false } = props;
+  const { style: style2, children, onClick, value, radio, disabled = false, outlined = false } = props;
   const { palette } = useTheme();
   const handleClick = reactExports.useCallback(() => {
     if (onClick) {
@@ -10722,14 +10724,19 @@ function Button(props) {
           height: "24px",
           ...style2
         },
-        control: radio ? /* @__PURE__ */ jsxRuntimeExports.jsx(
-          Radio,
-          {
-            disabled,
-            checked: value,
-            onChange: handleClick,
-            size: "small"
-          }
+        control: radio ? (
+          // A radio only changes when it's turned on, so use every
+          // click instead, so that one that's on can be turned off.
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            Radio,
+            {
+              disabled,
+              checked: value,
+              onClick: handleClick,
+              onChange: ignoreChange,
+              size: "small"
+            }
+          )
         ) : /* @__PURE__ */ jsxRuntimeExports.jsx(
           Checkbox,
           {
@@ -10757,6 +10764,32 @@ function Button(props) {
         )
       }
     );
+  } else if (outlined) {
+    return /* @__PURE__ */ jsxRuntimeExports.jsx(
+      Button$1,
+      {
+        variant: "outlined",
+        size: "small",
+        sx: {
+          color: palette.text.primary,
+          borderColor: palette.text.secondary,
+          textTransform: "none",
+          minWidth: 0,
+          paddingLeft: "8px",
+          paddingRight: "8px",
+          paddingTop: "0px",
+          paddingBottom: "0px",
+          ":hover": {
+            color: palette.secondary.main,
+            borderColor: palette.secondary.main
+          },
+          ...style2
+        },
+        disabled,
+        onClick: handleClick,
+        children
+      }
+    );
   } else {
     return /* @__PURE__ */ jsxRuntimeExports.jsx(
       Button$1,
@@ -10778,6 +10811,27 @@ function Button(props) {
       }
     );
   }
+}
+function Panel(props) {
+  const { style: style2, children } = props;
+  reactExports.useEffect(
+    () => {
+      return (() => {
+      });
+    },
+    []
+  );
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(
+    Paper,
+    {
+      style: {
+        padding: "4px",
+        ...style2
+      },
+      elevation: 0,
+      children
+    }
+  );
 }
 const __vite_import_meta_env__ = { "DEV": false, "VITE_KEEP_PERFORMANCE_INFO": "true", "VITE_LOG_LEVEL": "2" };
 const BUILD_ENVIRONMENT = __vite_import_meta_env__ ?? { DEV: false };
@@ -11275,16 +11329,20 @@ const _Device = class _Device extends Base$1 {
    * Construct the class.
    * @class
    * @param {GPUDevice} device The GPU device.
-   * @param {GPUAdapterInfo} adapterInfo The information about the adapter.
+   * @param {GPUAdapter} adapter The adapter the device came from.
    */
-  constructor(device, adapterInfo) {
+  constructor(device, adapter) {
     super();
     __privateAdd(this, _destroyedOnPurpose, false);
     __privateAdd(this, _device, null);
     __privateAdd(this, _preferredFormat, null);
     __privateAdd(this, _adapterInfo);
+    __privateAdd(this, _adapterLimits);
+    __privateAdd(this, _adapterFeatures);
     __privateSet(this, _device, device);
-    __privateSet(this, _adapterInfo, adapterInfo);
+    __privateSet(this, _adapterInfo, adapter.info);
+    __privateSet(this, _adapterLimits, adapter.limits);
+    __privateSet(this, _adapterFeatures, adapter.features);
   }
   /**
    * Initialize the singleton instance of this class.
@@ -11323,7 +11381,7 @@ const _Device = class _Device extends Base$1 {
       __privateSet(_Device, _isInitializing, false);
       throw new Error("Failed to get device from WebGPU adapter");
     }
-    const instance = new _Device(device, adapter.info);
+    const instance = new _Device(device, adapter);
     device.label = `Device ${instance.id}`;
     void device.lost.then((info) => {
       _Device.handleLost(instance, info);
@@ -11529,6 +11587,23 @@ const _Device = class _Device extends Base$1 {
     return __privateGet(this, _adapterInfo);
   }
   /**
+   * Get the adapter's limits: the most it can do, which can be more than
+   * the device was made with. Browsers round some of them, so they say
+   * roughly how capable the GPU is, not which one it is.
+   * @returns {GPUSupportedLimits} The adapter's limits.
+   */
+  get adapterLimits() {
+    return __privateGet(this, _adapterLimits);
+  }
+  /**
+   * Get the adapter's features, which can be more than the device was
+   * made with.
+   * @returns {GPUSupportedFeatures} The adapter's features.
+   */
+  get adapterFeatures() {
+    return __privateGet(this, _adapterFeatures);
+  }
+  /**
    * Get the GPU device.
    * @returns {GPUDevice} The GPU device.
    */
@@ -11612,6 +11687,8 @@ _destroyedOnPurpose = new WeakMap();
 _device = new WeakMap();
 _preferredFormat = new WeakMap();
 _adapterInfo = new WeakMap();
+_adapterLimits = new WeakMap();
+_adapterFeatures = new WeakMap();
 __privateAdd(_Device, _instance, null);
 __privateAdd(_Device, _isInitializing, false);
 __privateAdd(_Device, _options);
@@ -14346,15 +14423,13 @@ class StateGroup extends Base$1 {
   }
   /**
    * Add the shape to the state group.
-   * @param {IRenderGraphInfo} info - The render graph info.
    * @param {Shape} shape - The shape to add.
    * @param {number} matrix - The index of the shape's model-view matrix in
    * the render graph's root.
    */
-  addShape(info, shape2, matrix) {
+  addShape(shape2, matrix) {
     __privateGet(this, _shapes).push(shape2);
     __privateGet(this, _matrices).push(matrix);
-    info.numShapes++;
   }
   /**
    * Call the given function for each shape.
@@ -19566,16 +19641,15 @@ class Bin extends Base$1 {
   /**
    * Add the shape. A bin sorted by depth keeps it in its list, and the
    * others in its state group.
-   * @param {IRenderGraphInfo} info - The render graph info.
+   * A geometry with more than one topology is added once for each.
    * @param {ISortedShape} input - The shape, what it's drawn with, and
    * its depth, which is only used when sorting.
    */
-  addShape(info, input) {
+  addShape(input) {
     if (this.sorted) {
       __privateGet(this, _sorted).push({ ...input });
-      info.numShapes++;
     } else {
-      input.sg.addShape(info, input.shape, input.matrix);
+      input.sg.addShape(input.shape, input.matrix);
     }
   }
   /**
@@ -19665,8 +19739,10 @@ const makeRenderGraphInfo = () => {
     numStateGroups: 0,
     numShapes: 0,
     numCulled: 0,
+    numDrawCalls: 0,
     numTriangles: 0,
-    numLines: 0
+    numLines: 0,
+    numPoints: 0
   };
 };
 const resetRenderGraphInfo = (info) => {
@@ -19678,8 +19754,10 @@ const resetRenderGraphInfo = (info) => {
   info.numStateGroups = 0;
   info.numShapes = 0;
   info.numCulled = 0;
+  info.numDrawCalls = 0;
   info.numTriangles = 0;
   info.numLines = 0;
+  info.numPoints = 0;
 };
 const warned$1 = /* @__PURE__ */ new Set();
 class Layer extends Base$1 {
@@ -20293,6 +20371,7 @@ class Cull extends Multiply {
       __privateSet(this, _matrix3, root.addMatrix(info, this.viewMatrix));
     }
     const depth = bin.sorted ? this.getDepth(shape2) : 0;
+    let added = false;
     const add2 = (topology, stripIndexFormat) => {
       if (!shader.supportsTopology(topology)) {
         warnUnsupported(shader, topology);
@@ -20301,12 +20380,16 @@ class Cull extends Multiply {
       const pipeline = bin.getPipeline(info, state, { topology, stripIndexFormat, vertexColors, texCoords });
       const pmg = pipeline.getProjMatrixGroup(info, this.projMatrix, this.projMatrixKey);
       const sg = pmg.getStateGroup(info, state);
-      bin.addShape(info, { pipeline, pmg, sg, shape: shape2, matrix: __privateGet(this, _matrix3), depth });
+      bin.addShape({ pipeline, pmg, sg, shape: shape2, matrix: __privateGet(this, _matrix3), depth });
+      added = true;
     };
     if (geometry) {
       geometry.forEachTopology(add2);
     } else {
       add2("triangle-list");
+    }
+    if (added) {
+      info.numShapes++;
     }
     super.visitShape(shape2);
     this.alwaysSetCurrentState(original);
@@ -20947,12 +21030,12 @@ class Draw extends Visitor {
     if (null === mode) {
       return;
     }
+    this.addPerformanceInfo(topology, count);
     if ("triangle-strip" === topology) {
       count = 3 * Math.max(0, count - 2);
       first *= 3;
     }
     pass.draw(count, 1, first, mode);
-    this.addPerformanceInfo(prims.topology, count);
   }
   /**
    * Set the vertex buffers of the geometry being drawn: the arrays that
@@ -20982,7 +21065,10 @@ class Draw extends Visitor {
     return true;
   }
   /**
-   * Count the triangles or lines that were drawn, if we keep that info.
+   * Count the draw call, and the triangles, lines, or points it drew, if
+   * we keep that info. A list drops vertices left over at its end, and a
+   * strip makes one less line, or two fewer triangles, than it has
+   * vertices. Strips are counted as if they have no restart indices.
    * @param {GPUPrimitiveTopology} topology - The primitive topology.
    * @param {number} numVertices - The number of vertices or indices drawn.
    */
@@ -20991,17 +21077,26 @@ class Draw extends Visitor {
       return;
     }
     const info = this.renderGraphInfo;
+    info.numDrawCalls++;
     switch (topology) {
       case "triangle-list": {
-        if (0 === numVertices % 3) {
-          info.numTriangles += numVertices / 3;
-        }
+        info.numTriangles += Math.floor(numVertices / 3);
+        break;
+      }
+      case "triangle-strip": {
+        info.numTriangles += Math.max(0, numVertices - 2);
         break;
       }
       case "line-list": {
-        if (0 === numVertices % 2) {
-          info.numLines += numVertices / 2;
-        }
+        info.numLines += Math.floor(numVertices / 2);
+        break;
+      }
+      case "line-strip": {
+        info.numLines += Math.max(0, numVertices - 1);
+        break;
+      }
+      case "point-list": {
+        info.numPoints += numVertices;
         break;
       }
     }
@@ -27479,7 +27574,8 @@ class Surface extends Base$1 {
     __privateSet(this, _viewport, { x, y, width: width2, height: height2 });
   }
   /**
-   * Update the scene if its dirty. This gets called when the scene is
+   * Update the scene if its dirty, and then fit the projection's near and
+   * far distances to its bounds. This gets called when the scene is
    * rendered. It's public so that it can be called at other times, too.
    */
   update() {
@@ -27487,9 +27583,16 @@ class Surface extends Base$1 {
     if (!scene) {
       return;
     }
-    const uv = this.updateVisitor;
-    uv.update(scene);
+    this.updateScene(scene);
     this.projection.updateNearFar(scene.bounds);
+  }
+  /**
+   * Update the scene. It's called before the near and far distances are
+   * fit to the scene's bounds. Overload to update more, and call this.
+   * @param {Node} scene - The scene.
+   */
+  updateScene(scene) {
+    this.updateVisitor.update(scene);
   }
   /**
    * Cull the scene using the view frustum, generating the render-graph.
@@ -27534,6 +27637,30 @@ class Surface extends Base$1 {
       recorder == null ? void 0 : recorder.addGpu(time, method);
     };
     dv.draw(root, __privateGet(this, _frame3).count);
+  }
+  /**
+   * Get an image of the canvas, as a PNG file. The canvas only keeps
+   * its image until the browser shows it, so this renders a frame and asks
+   * for the image right away. Only what the canvas draws is in it: where
+   * the clear color is transparent, which it is by default, so is the
+   * image, and whatever is behind the canvas on the page is not. It's the
+   * size of the canvas.
+   * @returns {Promise<Blob>} The PNG image.
+   */
+  getImage() {
+    if (true === this.isDestroyed()) {
+      return Promise.reject(new Error("Cannot get an image after the surface is destroyed"));
+    }
+    this.render();
+    return new Promise((resolve, reject) => {
+      this.canvas.toBlob((blob) => {
+        if (blob) {
+          resolve(blob);
+        } else {
+          reject(new Error("The canvas gave no image"));
+        }
+      }, "image/png");
+    });
   }
   /**
    * Get the frame information.
@@ -27730,8 +27857,10 @@ class Surface extends Base$1 {
         { states: rgi.numStateGroups },
         { shapes: rgi.numShapes },
         { culled: rgi.numCulled },
+        { drawCalls: rgi.numDrawCalls },
         { triangles: rgi.numTriangles },
-        { lines: rgi.numLines }
+        { lines: rgi.numLines },
+        { points: rgi.numPoints }
       ];
       let message = `${name} rendering frame ${__privateGet(this, _frame3).count}`;
       message += ` in ${(__privateGet(this, _frame3).end - __privateGet(this, _frame3).start).toFixed(4)} ms`;
@@ -28658,11 +28787,14 @@ let Viewer$1 = (_g = class extends Surface {
     return __privateGet(this, _options3);
   }
   /**
-   * Update the scene if its dirty. This gets called when the scene is
-   * rendered. It's public so that it can be called at other times, too.
+   * Update the scene, and then the decorators, which may change their
+   * parts of the scene to fit the rest of it, like the grid does. Both
+   * happen before the near and far distances are fit to the scene's bounds,
+   * so the decorators are inside them in the same frame.
+   * @param {Node} scene - The scene.
    */
-  update() {
-    super.update();
+  updateScene(scene) {
+    super.updateScene(scene);
     this.forEachDecorator((decorator) => {
       decorator.updateScene();
     });
@@ -28678,6 +28810,140 @@ let Viewer$1 = (_g = class extends Surface {
   }
 }, _mouse = new WeakMap(), _navBase = new WeakMap(), _eventHandlers = new WeakMap(), _keyboardListeners = new WeakMap(), _mouseListeners = new WeakMap(), _clientListeners = new WeakMap(), _branches = new WeakMap(), _keysDown = new WeakMap(), _animations = new WeakMap(), _options3 = new WeakMap(), _decorators = new WeakMap(), _commands = new WeakMap(), _inputToCommand = new WeakMap(), __privateAdd(_g, _commands, makeCommands()), __privateAdd(_g, _inputToCommand, makeInputToCommandMap()), _g.Flags = (_f = class {
 }, _f.USE_KEYBOARD_INPUT = 1 << 0, _f), _g);
+let webGLInfo = void 0;
+const getWebGLInfo = () => {
+  var _a2;
+  if (void 0 !== webGLInfo) {
+    return webGLInfo;
+  }
+  webGLInfo = null;
+  const canvas = document.createElement("canvas");
+  const gl = canvas.getContext("webgl2") ?? canvas.getContext("webgl");
+  if (!gl) {
+    return webGLInfo;
+  }
+  const ext = gl.getExtension("WEBGL_debug_renderer_info");
+  const vendor = gl.getParameter(ext ? ext.UNMASKED_VENDOR_WEBGL : gl.VENDOR);
+  const renderer = gl.getParameter(ext ? ext.UNMASKED_RENDERER_WEBGL : gl.RENDERER);
+  webGLInfo = { vendor: String(vendor), renderer: String(renderer) };
+  (_a2 = gl.getExtension("WEBGL_lose_context")) == null ? void 0 : _a2.loseContext();
+  return webGLInfo;
+};
+const makeText = () => {
+  const lines = [];
+  const add2 = (name, value) => {
+    lines.push(`  ${name}: ${value}`);
+  };
+  const mb = (bytes) => `${Math.round(bytes / (1024 * 1024))} MB`;
+  lines.push("WebGPU");
+  if (Device.valid) {
+    const { adapterInfo: info, adapterLimits: limits, device, preferredFormat } = Device.instance;
+    const { vendor, architecture, description } = info;
+    if (vendor || architecture || info.device || description) {
+      add2("Vendor", vendor || "-");
+      add2("Architecture", architecture || "-");
+      add2("Device", info.device || "-");
+      add2("Description", description || "-");
+    } else {
+      lines.push("  The browser hides which GPU");
+    }
+    const fallback = info.isFallbackAdapter;
+    add2("Software", void 0 === fallback ? "unknown" : fallback ? "yes" : "no");
+    add2("GPU timestamps", device.features.has("timestamp-query") ? "yes" : "no (approximate times)");
+    add2("Canvas format", preferredFormat);
+    add2("Max texture size", limits.maxTextureDimension2D);
+    add2("Max buffer size", mb(limits.maxBufferSize));
+    add2("Max storage binding", mb(limits.maxStorageBufferBindingSize));
+    add2("Max bind groups", limits.maxBindGroups);
+  } else {
+    lines.push("  No device");
+  }
+  lines.push("WebGL (may be another GPU)");
+  const gl = getWebGLInfo();
+  if (gl) {
+    add2("Vendor", gl.vendor);
+    add2("Renderer", gl.renderer);
+  } else {
+    lines.push("  No WebGL");
+  }
+  return lines.join("\n");
+};
+function GpuInfo() {
+  const { palette } = useTheme();
+  const [copied, setCopied] = reactExports.useState(false);
+  const text = reactExports.useMemo(makeText, []);
+  const panelBackground = reactExports.useMemo(
+    () => {
+      return palette.background.paper + "5";
+    },
+    [palette]
+  );
+  const handleCopy = reactExports.useCallback(
+    () => {
+      const report = `${text}
+Browser
+  ${navigator.userAgent}
+`;
+      navigator.clipboard.writeText(report).then(() => {
+        setCopied(true);
+        setTimeout(() => {
+          setCopied(false);
+        }, 2e3);
+      }).catch((error) => {
+        console.error("Failed to copy the GPU info:", error);
+      });
+    },
+    [text]
+  );
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(
+    Panel,
+    {
+      style: {
+        background: panelBackground
+      },
+      children: /* @__PURE__ */ jsxRuntimeExports.jsxs(
+        "div",
+        {
+          style: {
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "flex-start",
+            paddingLeft: "4px",
+            minWidth: "104px"
+          },
+          children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsx(
+              "div",
+              {
+                style: {
+                  whiteSpace: "pre",
+                  fontSize: "12px"
+                },
+                children: text
+              }
+            ),
+            /* @__PURE__ */ jsxRuntimeExports.jsx(
+              "div",
+              {
+                style: {
+                  marginTop: "6px"
+                },
+                children: /* @__PURE__ */ jsxRuntimeExports.jsx(
+                  Button,
+                  {
+                    outlined: true,
+                    onClick: handleCopy,
+                    children: copied ? "Copied" : "Copy"
+                  }
+                )
+              }
+            )
+          ]
+        }
+      )
+    }
+  );
+}
 function Initialize({ children }) {
   const [initialized, setInitialized] = reactExports.useState(false);
   const [supported, setSupported] = reactExports.useState(null);
@@ -28806,27 +29072,6 @@ function Initialize({ children }) {
     supported
   ]);
   return /* @__PURE__ */ jsxRuntimeExports.jsx(jsxRuntimeExports.Fragment, { children: renderComponent() });
-}
-function Panel(props) {
-  const { style: style2, children } = props;
-  reactExports.useEffect(
-    () => {
-      return (() => {
-      });
-    },
-    []
-  );
-  return /* @__PURE__ */ jsxRuntimeExports.jsx(
-    Paper,
-    {
-      style: {
-        padding: "4px",
-        ...style2
-      },
-      elevation: 0,
-      children
-    }
-  );
 }
 const createStoreImpl = (createState) => {
   let state;
@@ -28957,8 +29202,10 @@ const defaultRenderGraphInfo = {
   numStateGroups: 0,
   numShapes: 0,
   numCulled: 0,
+  numDrawCalls: 0,
   numTriangles: 0,
-  numLines: 0
+  numLines: 0,
+  numPoints: 0
 };
 const makeReport = ({ measurement, renderGraph, model, when }) => {
   const { vendor, architecture, device, description } = Device.instance.adapterInfo;
@@ -29114,8 +29361,10 @@ Matrices: ${intF.format(rgi.numMatrices)}
 States: ${intF.format(rgi.numStateGroups)}
 Shapes: ${intF.format(rgi.numShapes)}
 Culled: ${intF.format(rgi.numCulled)}
+Draw calls: ${intF.format(rgi.numDrawCalls)}
 Triangles: ${intF.format(rgi.numTriangles)}
-Lines: ${intF.format(rgi.numLines)}`;
+Lines: ${intF.format(rgi.numLines)}
+Points: ${intF.format(rgi.numPoints)}`;
     if (measuring) {
       return label2 + "\n\nMeasuring...";
     }
@@ -29173,20 +29422,35 @@ ${"submitted" === m.gpuMethod ? "GPU (approx)" : "GPU"} median: ${middle(m.gpu)}
                 children: label
               }
             ),
-            /* @__PURE__ */ jsxRuntimeExports.jsx(
-              Button,
+            /* @__PURE__ */ jsxRuntimeExports.jsxs(
+              "div",
               {
-                disabled: measuring,
-                onClick: handleMeasure,
-                children: "Measure"
-              }
-            ),
-            /* @__PURE__ */ jsxRuntimeExports.jsx(
-              Button,
-              {
-                disabled: !measured || measuring,
-                onClick: handleCopy,
-                children: copied ? "Copied" : "Copy"
+                style: {
+                  display: "flex",
+                  flexDirection: "row",
+                  gap: "6px",
+                  marginTop: "6px"
+                },
+                children: [
+                  /* @__PURE__ */ jsxRuntimeExports.jsx(
+                    Button,
+                    {
+                      outlined: true,
+                      disabled: measuring,
+                      onClick: handleMeasure,
+                      children: "Measure"
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntimeExports.jsx(
+                    Button,
+                    {
+                      outlined: true,
+                      disabled: !measured || measuring,
+                      onClick: handleCopy,
+                      children: copied ? "Copied" : "Copy"
+                    }
+                  )
+                ]
               }
             )
           ]
@@ -29195,6 +29459,47 @@ ${"submitted" === m.gpuMethod ? "GPU (approx)" : "GPU"} median: ${middle(m.gpu)}
     }
   );
 }
+const FILE_NAME = "screenshot.png";
+const copyScreenshot = async (viewer) => {
+  const item = new ClipboardItem({ "image/png": viewer.getImage() });
+  await navigator.clipboard.write([item]);
+};
+const saveScreenshot = async (viewer) => {
+  const picker = globalThis.showSaveFilePicker;
+  if (picker) {
+    let handle;
+    try {
+      handle = await picker({
+        id: "wgsg-screenshot",
+        suggestedName: FILE_NAME,
+        types: [{ description: "PNG image", accept: { "image/png": [".png"] } }]
+      });
+    } catch (error) {
+      if (error instanceof DOMException && "AbortError" === error.name) {
+        return false;
+      }
+      throw error;
+    }
+    const image2 = await viewer.getImage();
+    const file = await handle.createWritable();
+    await file.write(image2);
+    await file.close();
+    return true;
+  }
+  const image = await viewer.getImage();
+  const url = URL.createObjectURL(image);
+  try {
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = FILE_NAME;
+    link.click();
+  } finally {
+    setTimeout(() => {
+      URL.revokeObjectURL(url);
+    }, 1e3);
+  }
+  return true;
+};
 const buildSceneSphere = (sphere = new Sphere$1([0, 0, 0], 1), edges = false) => {
   const node2 = new Sphere({
     center: sphere.center,
@@ -29653,7 +29958,7 @@ const NUM_VIEWERS = DEVELOPER_BUILD ? 2 : 1;
 function App() {
   const [count, setCount] = reactExports.useState(0);
   const [showPanel, setShowPanel] = reactExports.useState(true);
-  const [showStats, setShowStats] = reactExports.useState(false);
+  const [infoPanel, setInfoPanel] = reactExports.useState(null);
   const [use16BitIndices, setUse16BitIndices] = reactExports.useState(() => PLY.maxVerticesPerGeometry <= PLY_MAX_VERTICES_FOR_16_BIT_INDICES);
   const { palette } = useTheme();
   const createViewerState = useViewerStore((store) => store.createViewerState);
@@ -29689,7 +29994,7 @@ function App() {
   );
   const buildTimeStamp = reactExports.useMemo(
     () => {
-      const date = /* @__PURE__ */ new Date(1795939223011);
+      const date = /* @__PURE__ */ new Date(1795987376133);
       const Y = date.getFullYear();
       const M = String(date.getMonth() + 1).padStart(2, "0");
       const D = String(date.getDate()).padStart(2, "0");
@@ -29774,16 +30079,40 @@ function App() {
     },
     []
   );
+  const handleCopyScreenshot = reactExports.useCallback(
+    () => {
+      if (viewer) {
+        copyScreenshot(viewer).catch((error) => {
+          console.error("Failed to copy the screenshot:", error);
+        });
+      }
+    },
+    [viewer]
+  );
+  const handleSaveScreenshot = reactExports.useCallback(
+    () => {
+      if (viewer) {
+        saveScreenshot(viewer).catch((error) => {
+          console.error("Failed to save the screenshot:", error);
+        });
+      }
+    },
+    [viewer]
+  );
   const handleUse16BitIndices = reactExports.useCallback(() => {
     const use16 = PLY.maxVerticesPerGeometry > PLY_MAX_VERTICES_FOR_16_BIT_INDICES;
     PLY.maxVerticesPerGeometry = use16 ? PLY_MAX_VERTICES_FOR_16_BIT_INDICES : PLY_DEFAULT_MAX_VERTICES_PER_GEOMETRY;
     setUse16BitIndices(use16);
   }, []);
+  const handleShowGpuInfo = reactExports.useCallback(
+    () => {
+      setInfoPanel((current) => "gpu" === current ? null : "gpu");
+    },
+    []
+  );
   const handleShowStats = reactExports.useCallback(
     () => {
-      setShowStats((current) => {
-        return !current;
-      });
+      setInfoPanel((current) => "stats" === current ? null : "stats");
     },
     []
   );
@@ -29971,11 +30300,40 @@ function App() {
                 Button,
                 {
                   disabled,
+                  onClick: handleCopyScreenshot,
+                  children: "Copy screenshot"
+                }
+              ),
+              /* @__PURE__ */ jsxRuntimeExports.jsx(
+                Button,
+                {
+                  disabled,
+                  onClick: handleSaveScreenshot,
+                  children: "Save screenshot"
+                }
+              ),
+              verticalSpace(),
+              /* @__PURE__ */ jsxRuntimeExports.jsx(
+                Button,
+                {
+                  disabled,
+                  onClick: handleShowGpuInfo,
+                  value: "gpu" === infoPanel,
+                  radio: true,
+                  children: "GPU info"
+                }
+              ),
+              /* @__PURE__ */ jsxRuntimeExports.jsx(
+                Button,
+                {
+                  disabled,
                   onClick: handleShowStats,
-                  value: showStats,
+                  value: "stats" === infoPanel,
+                  radio: true,
                   children: "Render stats"
                 }
               ),
+              verticalSpace(),
               /* @__PURE__ */ jsxRuntimeExports.jsx(
                 Button,
                 {
@@ -30063,9 +30421,12 @@ function App() {
     cullBackFaces,
     edgesVisible,
     handleAllowAnimations,
+    handleCopyScreenshot,
     handleCullBackFaces,
     handleFrustumCulling,
+    handleSaveScreenshot,
     handleShowBoundingBoxes,
+    handleShowGpuInfo,
     handleShowGrid,
     handleShowStats,
     handleShowTriangleEdges,
@@ -30076,9 +30437,9 @@ function App() {
     handleUseTwoSidedLighting,
     handleViewerRender,
     handleViewerReset,
+    infoPanel,
     panelBackground,
     showPanel,
-    showStats,
     twoSidedLighting,
     use16BitIndices,
     verticalSpace,
@@ -30161,7 +30522,8 @@ function App() {
                 }
               ),
               panel1,
-              showStats ? /* @__PURE__ */ jsxRuntimeExports.jsx(RenderStats, {}) : null
+              "gpu" === infoPanel ? /* @__PURE__ */ jsxRuntimeExports.jsx(GpuInfo, {}) : null,
+              "stats" === infoPanel ? /* @__PURE__ */ jsxRuntimeExports.jsx(RenderStats, {}) : null
             ]
           }
         ),
@@ -43787,4 +44149,4 @@ clientExports.createRoot(document.getElementById("root")).render(
     /* @__PURE__ */ jsxRuntimeExports.jsx(App, {})
   ] }) })
 );
-//# sourceMappingURL=index-CAQiOfXJ.js.map
+//# sourceMappingURL=index-BvfzDgdI.js.map
