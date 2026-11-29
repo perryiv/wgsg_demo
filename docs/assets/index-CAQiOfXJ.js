@@ -16,7 +16,7 @@ var __privateWrapper = (obj, member, setter, getter) => ({
     return __privateGet(obj, member, getter);
   }
 });
-var _a, _id, _refCount, _b, _instance, _isInitializing, _options, _onLost, _autoRecover, _recovering, _recoveredCallbacks, _destroyedOnPurpose, _device, _preferredFormat, _adapterInfo, _totalBufferBytes, _values, _buffer, _device2, _c, _black, _blue, _gray, _green, _magenta, _orange, _red, _transparent, _white, _yellow, _min, _max, _c2, _planes, _p0, _p1, _c3, _r, _d, _state, _shapes, _matrices, _matrix, _stateGroupMap, _shader, _options2, _projMatrixMap, _device3, _querySet, _resolveBuffer, _freeBuffers, _numBuffers, _current, _destroyed, _code, _module, _pipelines, _device4, _buffer2, _bindGroup, _values2, _capacity, _count, _stride, _device5, _totalBytes, _image, _srgb, _mipmaps, _sampler, _texture, _view, _device6, _purgeFrames, _label, _layout, _size, _numTextures, _items, _index, _frame, _recent, _projMatrix, _camera, _material, _diffuseTexture, _emissiveTexture, _pipelineLayout, _ambient, _diffuse, _specular, _emission, _shininess, _alphaCutoff, _clearcoat, _clearcoatShininess, _twoSidedLight, _lightDir, _ambientLight, _camera2, _material2, _edgeColor, _edgeWidth, _verticesLayout, _pulled, _warned, _state2, _parents, _flags, _userData, _e, _children, _sphere, _outsideBounds, _matrix2, _topology, _first, _count2, _indices, _points, _normals, _colors, _texCoords, _primitives, _box, _center, _radius, _numSubdivisions, _ambient2, _diffuse2, _specular2, _emission2, _shininess2, _alphaMask, _alphaCutoff2, _clearcoat2, _clearcoatShininess2, _color, _mode, _write, _diffuse3, _emissive, _value, _name, _layer, _bin, _binSort, _shader2, _apply, _reset, _attributes, _singleton, _singleton2, _singleton3, _singleton4, _singleton5, _diffuse4, _alphaCutoff3, _camera3, _material3, _pipelines2, _sort, _sorted, _bins, _layers, _matrices2, _numMatrices, _viewMatrix, _projMatrix2, _projMatrixKey, _root, _defaultState, _currentState, _info, _matrix3, _frustum, _topFrustum, _frustums, _depth, _allInside, _context, _texture2, _depthTexture, _clearColor, _renderPassEncoder, _commandEncoder, _geometry, _shader3, _vertexArrays, _texCoords2, _topology2, _stripIndexFormat, _info2, _device7, _frame2, _gpuTimer, _onGpuTime, _objects, _offsets, _boundMatrix, _wasDirty, _shapeColor, _groupColor, _indices2, _points2, _colors2, _geom, _boxes, _scene, _viewer, _dirty, _data, _progress, _data2, _onProgress, _nodes, _meshes, _floats, _texCoords3, _colors3, _indices3, _flipped, _triangles, _lines, _states, _transparentStates, _building, _numPrimitives, _numPrimitivesDone, _lastYield, _meshesDone, _skipped, _decoder, _textures, _images, _warnings, _topology3, _name2, _points3, _normals2, _colors4, _numVertices, _maxVertices, _localPoints, _localNormals, _localColors, _localIndices, _localToGlobal, _numLocalVertices, _numLocalIndices, _globalToLocal, _onGeometry, _maxVerticesPerGeometry, _points4, _normals3, _colors5, _numVertices2, _colorConverters, _maxVertices2, _maxPrimitives, _triangles2, _lines2, _gotFacesOrEdges, _scene2, _hasNormals, _state3, _unlitState, _color2, _near, _far, _onUpdateNearFar, _fov, _aspect, _matrix4, _inverse, _mode2, _localUp, _state4, _fun, _name3, _startTime, _duration, _axis, _angle, _space, _resetRotation, _scaleIn, _scaleOut, _scale, _scale2, _firstStart, _lastStart, _interval, _update, _cull, _draw, _cpu, _gpu, _gpuMethod, _samples, _window, _maxInterval, _lastStart2, _gpuMethod2, _update2, _cull2, _draw2, _cpu2, _gpu2, _interval2, _canvas, _context2, _observer, _viewport, _scene3, _projection, _handles, _frame3, _visitors, _root2, _defaultState2, _clearColor2, _info3, _flags2, _frameTimes, _renderContinuously, _frustumCulling, _device8, _onDeviceRecovered, _measurement, _recorder, _eventListeners, _f, _mouse, _navBase, _eventHandlers, _keyboardListeners, _mouseListeners, _clientListeners, _branches, _keysDown, _animations, _options3, _decorators, _g, _commands, _inputToCommand;
+var _a, _id, _refCount, _b, _instance, _isInitializing, _options, _onLost, _autoRecover, _recovering, _recoveredCallbacks, _destroyedOnPurpose, _device, _preferredFormat, _adapterInfo, _totalBufferBytes, _values, _buffer, _device2, _c, _black, _blue, _gray, _green, _magenta, _orange, _red, _transparent, _white, _yellow, _min, _max, _c2, _planes, _p0, _p1, _c3, _r, _d, _state, _shapes, _matrices, _matrix, _stateGroupMap, _shader, _options2, _projMatrixMap, _device3, _querySet, _resolveBuffer, _freeBuffers, _numBuffers, _current, _destroyed, _code, _module, _pipelines, _device4, _buffer2, _bindGroup, _values2, _capacity, _count, _stride, _device5, _totalBytes, _image, _srgb, _mipmaps, _sampler, _texture, _view, _device6, _purgeFrames, _label, _layout, _size, _numTextures, _items, _index, _frame, _recent, _projMatrix, _camera, _material, _diffuseTexture, _emissiveTexture, _pipelineLayout, _ambient, _diffuse, _specular, _emission, _shininess, _alphaCutoff, _clearcoat, _clearcoatShininess, _twoSidedLight, _lightDir, _ambientLight, _camera2, _material2, _edgeColor, _edgeWidth, _verticesLayout, _pulled, _warned, _state2, _parents, _flags, _userData, _e, _children, _sphere, _outsideBounds, _matrix2, _topology, _first, _count2, _indices, _points, _normals, _colors, _texCoords, _primitives, _box, _center, _radius, _numSubdivisions, _ambient2, _diffuse2, _specular2, _emission2, _shininess2, _alphaMask, _alphaCutoff2, _clearcoat2, _clearcoatShininess2, _color, _mode, _write, _diffuse3, _emissive, _value, _name, _layer, _bin, _binSort, _shader2, _apply, _reset, _attributes, _singleton, _singleton2, _singleton3, _singleton4, _singleton5, _diffuse4, _alphaCutoff3, _camera3, _material3, _pipelines2, _sort, _sorted, _bins, _layers, _matrices2, _numMatrices, _viewMatrix, _projMatrix2, _projMatrixKey, _root, _defaultState, _currentState, _info, _matrix3, _frustum, _topFrustum, _frustums, _depth, _allInside, _context, _texture2, _depthTexture, _clearColor, _renderPassEncoder, _commandEncoder, _geometry, _shader3, _vertexArrays, _texCoords2, _topology2, _stripIndexFormat, _info2, _device7, _frame2, _gpuTimer, _onGpuTime, _objects, _offsets, _boundMatrix, _wasDirty, _shapeColor, _groupColor, _indices2, _points2, _colors2, _geom, _boxes, _scene, _viewer, _dirty, _data, _progress, _data2, _onProgress, _nodes, _meshes, _floats, _texCoords3, _colors3, _indices3, _flipped, _triangles, _lines, _states, _transparentStates, _building, _numPrimitives, _numPrimitivesDone, _lastYield, _meshesDone, _skipped, _decoder, _textures, _images, _warnings, _topology3, _name2, _points3, _normals2, _colors4, _numVertices, _maxVertices, _localPoints, _localNormals, _localColors, _localIndices, _localToGlobal, _numLocalVertices, _numLocalIndices, _globalToLocal, _onGeometry, _maxVerticesPerGeometry, _points4, _normals3, _colors5, _numVertices2, _colorConverters, _faceColorConverters, _edgeColorConverters, _partColor, _maxVertices2, _maxVerticesWithCopies, _maxPrimitives, _triangles2, _lines2, _seeThroughTriangles, _seeThroughLines, _gotFacesOrEdges, _someVertexSeeThrough, _scene2, _hasNormals, _triangleColor, _lineColor, _pointColor, _triangleState, _lineState, _pointState, _seeThroughTriangleStates, _seeThroughLineState, _seeThroughPointState, _color2, _near, _far, _onUpdateNearFar, _fov, _aspect, _matrix4, _inverse, _mode2, _localUp, _state3, _fun, _name3, _startTime, _duration, _axis, _angle, _space, _resetRotation, _scaleIn, _scaleOut, _scale, _scale2, _firstStart, _lastStart, _interval, _update, _cull, _draw, _cpu, _gpu, _gpuMethod, _samples, _window, _maxInterval, _lastStart2, _gpuMethod2, _update2, _cull2, _draw2, _cpu2, _gpu2, _interval2, _canvas, _context2, _observer, _viewport, _scene3, _projection, _handles, _frame3, _visitors, _root2, _defaultState2, _clearColor2, _info3, _flags2, _frameTimes, _renderContinuously, _frustumCulling, _device8, _onDeviceRecovered, _measurement, _recorder, _eventListeners, _f, _mouse, _navBase, _eventHandlers, _keyboardListeners, _mouseListeners, _clientListeners, _branches, _keysDown, _animations, _options3, _decorators, _g, _commands, _inputToCommand;
 function _mergeNamespaces(n, m) {
   for (var i = 0; i < m.length; i++) {
     const e = m[i];
@@ -10779,6 +10779,57 @@ function Button(props) {
     );
   }
 }
+const __vite_import_meta_env__ = { "DEV": false, "VITE_KEEP_PERFORMANCE_INFO": "true", "VITE_LOG_LEVEL": "2" };
+const BUILD_ENVIRONMENT = __vite_import_meta_env__ ?? { DEV: false };
+const DEVELOPER_BUILD = !!BUILD_ENVIRONMENT.DEV;
+const KEEP_PERFORMANCE_INFO = "true" === ((_a = BUILD_ENVIRONMENT.VITE_KEEP_PERFORMANCE_INFO) == null ? void 0 : _a.toLowerCase());
+const MAX_16_BIT_INDEX = 65535;
+const getLargestIndex = (indices) => {
+  let largest = 0;
+  const { length: length2 } = indices;
+  for (let i = 0; i < length2; ++i) {
+    const index = indices[i];
+    if (false === Number.isInteger(index) || index < 0) {
+      throw new RangeError(`Invalid index ${index} at ${i}`);
+    }
+    largest = Math.max(largest, index);
+  }
+  return largest;
+};
+const checkLargest = (indices, largest) => {
+  if (false === Number.isSafeInteger(largest) || largest < 0) {
+    throw new RangeError(`Invalid largest index ${largest}`);
+  }
+  if (DEVELOPER_BUILD) {
+    const actual = getLargestIndex(indices);
+    if (actual > largest) {
+      throw new RangeError(`The largest index is ${actual}, not ${largest} or less`);
+    }
+  }
+};
+const makeIndices = (count, largest) => {
+  if (false === Number.isSafeInteger(count) || count < 0) {
+    throw new RangeError(`Invalid number of indices ${count}`);
+  }
+  if (false === Number.isSafeInteger(largest) || largest < 0) {
+    throw new RangeError(`Invalid largest index ${largest}`);
+  }
+  return largest <= MAX_16_BIT_INDEX ? new Uint16Array(count) : new Uint32Array(count);
+};
+const shrinkIndices = (indices, largest) => {
+  if (indices instanceof Uint16Array) {
+    return indices;
+  }
+  if (void 0 === largest) {
+    largest = getLargestIndex(indices);
+  } else {
+    checkLargest(indices, largest);
+  }
+  if (largest <= MAX_16_BIT_INDEX) {
+    return new Uint16Array(indices);
+  }
+  return indices instanceof Uint32Array ? indices : new Uint32Array(indices);
+};
 const makeKey$1 = (p0, p1) => {
   const answer = [
     p0.toString(),
@@ -10893,7 +10944,7 @@ const makeTriangleEdges = (points, vertices, topology = "triangle-list") => {
     }
   }
   repeats.clear();
-  const answer = new Uint32Array(lines);
+  const answer = shrinkIndices(lines, largest);
   lines.length = 0;
   return answer;
 };
@@ -10908,7 +10959,7 @@ const toArray$1 = (lines) => {
       largest = Math.max(largest, a, b);
     }
   }
-  return largest <= 65535 ? new Uint16Array(kept) : new Uint32Array(kept);
+  return shrinkIndices(kept, largest);
 };
 const stripToLines = (vertices) => {
   const lines = [];
@@ -11028,7 +11079,7 @@ const estimateSphereSizes = (n) => {
   return { numPoints, numIndices };
 };
 const makeVertexSequence = (first, count) => {
-  const answer = first + count <= 65536 ? new Uint16Array(count) : new Uint32Array(count);
+  const answer = makeIndices(count, Math.max(0, first + count - 1));
   for (let i = 0; i < count; ++i) {
     answer[i] = first + i;
   }
@@ -11046,7 +11097,7 @@ const toArray = (triangles) => {
       largest = Math.max(largest, a, b, c);
     }
   }
-  return largest <= 65535 ? new Uint16Array(kept) : new Uint32Array(kept);
+  return shrinkIndices(kept, largest);
 };
 const stripToTriangles = (vertices) => {
   const triangles = [];
@@ -11076,14 +11127,26 @@ const toTriangles = (topology, vertices) => {
     }
   }
 };
-const __vite_import_meta_env__ = { "VITE_KEEP_PERFORMANCE_INFO": "true", "VITE_LOG_LEVEL": "2" };
-const BUILD_ENVIRONMENT = __vite_import_meta_env__;
-const KEEP_PERFORMANCE_INFO = "true" === ((_a = BUILD_ENVIRONMENT.VITE_KEEP_PERFORMANCE_INFO) == null ? void 0 : _a.toLowerCase());
+const devNextIds = /* @__PURE__ */ new Map();
 let prodNextId = 0;
+function devGetNextId(key) {
+  if (!key || key.length < 1) {
+    throw new Error(`Invalid key '${key}' when getting the next ID`);
+  }
+  if (false === devNextIds.has(key)) {
+    devNextIds.set(key, 1);
+  }
+  const id = devNextIds.get(key);
+  if (void 0 === id) {
+    throw new Error(`Unexpected undefined ID for key: ${key}`);
+  }
+  devNextIds.set(key, id + 1);
+  return id;
+}
 function prodGetNextId() {
   return ++prodNextId;
 }
-const getNextId = prodGetNextId;
+const getNextId = DEVELOPER_BUILD ? devGetNextId : prodGetNextId;
 function getNumElements(array, dimension) {
   if (!array) {
     return 0;
@@ -11124,7 +11187,7 @@ let Base$1 = (_b = class {
   constructor() {
     // We check the build type to avoid the (possibly) expensive call to
     // "this.type" in a production environment every time we need a new id.
-    __privateAdd(this, _id, getNextId());
+    __privateAdd(this, _id, DEVELOPER_BUILD ? getNextId(this.type) : getNextId());
     // The number of things using this object, see ref() and unref().
     __privateAdd(this, _refCount, 0);
   }
@@ -17229,12 +17292,14 @@ class Indexed extends Base {
   /**
    * Set the indices.
    * These primitives do not know which geometries use them, so call their
-   * dirtyBounds() afterwards.
+   * dirtyBounds() afterwards. A plain array is copied into one that is 16
+   * bits each if every index fits, and 32 if not. Typed arrays are used
+   * as they are, because they can be shared.
    * @param {IIndexArray | Uint32Array | Uint16Array | number[] | null} indices The indices.
    */
   set indices(indices) {
     if (Array.isArray(indices)) {
-      indices = new Uint32Array(indices);
+      indices = shrinkIndices(indices);
     }
     if (indices instanceof Uint32Array || indices instanceof Uint16Array) {
       indices = new Array1(indices);
@@ -17853,7 +17918,7 @@ class Sphere extends Geometry {
     }
     const ns = this.numSubdivisions;
     const { numPoints, numIndices } = estimateSphereSizes(ns);
-    const indices = new Uint32Array(numIndices);
+    const indices = makeIndices(numIndices, Math.max(0, numPoints - 1));
     const points = new Float32Array(numPoints * 3);
     const normals = new Float32Array(numPoints * 3);
     const [cx, cy, cz] = this.center;
@@ -18763,6 +18828,15 @@ class State extends Base$1 {
     const old = __privateGet(this, _attributes).get(attribute.type);
     replaceReference(this.refCount > 0, old, attribute);
     __privateGet(this, _attributes).set(attribute.type, attribute);
+    if (DEVELOPER_BUILD) {
+      const color2 = Color.getClassName();
+      const material = Material.getClassName();
+      const added = attribute.type;
+      const both = __privateGet(this, _attributes).has(color2) && __privateGet(this, _attributes).has(material);
+      if (both && (color2 === added || material === added)) {
+        console.warn(`State '${this.name}' has both a color and a material, so the color is not used`);
+      }
+    }
   }
   /**
    * Get the attribute of the given type.
@@ -19607,6 +19681,7 @@ const resetRenderGraphInfo = (info) => {
   info.numTriangles = 0;
   info.numLines = 0;
 };
+const warned$1 = /* @__PURE__ */ new Set();
 class Layer extends Base$1 {
   /**
    * Construct the class.
@@ -19638,6 +19713,13 @@ class Layer extends Base$1 {
       bin = new Bin(sort);
       __privateGet(this, _bins).set(id, bin);
       info.numBins++;
+    } else if (DEVELOPER_BUILD && sort !== bin.sort) {
+      const describe = (mode) => mode ? `sorted ${mode}` : "not sorted by depth";
+      const key = `${id} ${bin.sort} ${sort}`;
+      if (!warned$1.has(key)) {
+        warned$1.add(key);
+        console.warn(`Bin ${id} is ${describe(bin.sort)}, so a state that wants it ${describe(sort)} is not used`);
+      }
     }
     return bin;
   }
@@ -19901,6 +19983,17 @@ const makeDefaultState = () => {
     name: "Cull visitor default state",
     shader: SolidColor.instance
   });
+};
+const warned = /* @__PURE__ */ new Set();
+const warnUnsupported = (shader, topology) => {
+  if (!DEVELOPER_BUILD) {
+    return;
+  }
+  const key = `${shader.type} ${topology}`;
+  if (!warned.has(key)) {
+    warned.add(key);
+    console.warn(`Shader ${shader.type} can't draw a ${topology}, so those primitives are not drawn`);
+  }
 };
 class Cull extends Multiply {
   // True when the current node is all inside the frustum.
@@ -20202,6 +20295,7 @@ class Cull extends Multiply {
     const depth = bin.sorted ? this.getDepth(shape2) : 0;
     const add2 = (topology, stripIndexFormat) => {
       if (!shader.supportsTopology(topology)) {
+        warnUnsupported(shader, topology);
         return;
       }
       const pipeline = bin.getPipeline(info, state, { topology, stripIndexFormat, vertexColors, texCoords });
@@ -21088,7 +21182,7 @@ class BuildBoxes extends Multiply {
    */
   get geometry() {
     if (!__privateGet(this, _geom)) {
-      const indices = new Uint32Array(__privateGet(this, _indices2));
+      const indices = shrinkIndices(__privateGet(this, _indices2), Math.max(0, __privateGet(this, _points2).length / 3 - 1));
       const points = new Float32Array(__privateGet(this, _points2));
       const colors = new Float32Array(__privateGet(this, _colors2));
       const primitives = new Indexed({ topology: "line-list", indices });
@@ -22755,24 +22849,23 @@ class Builder {
     return array;
   }
   /**
-   * Get the indices of an accessor, which can be shared. They are checked
-   * the first time.
+   * Get the indices of an accessor, which can be shared. They're read the
+   * first time, 16 bits each if they fit, and checked each time against the
+   * number of vertices.
    * @param {number} index The index of the accessor.
    * @param {number} numVertices The number of vertices they can use.
    * @returns {IIndexArray} The array.
    */
   getIndices(index, numVertices) {
-    let array = __privateGet(this, _indices3).get(index);
-    if (!array) {
-      array = new Array1(readIndices(__privateGet(this, _data2), index));
-      __privateGet(this, _indices3).set(index, array);
+    let entry = __privateGet(this, _indices3).get(index);
+    if (!entry) {
+      const values2 = readIndices(__privateGet(this, _data2), index);
+      const largest2 = getLargestIndex(values2);
+      entry = { array: new Array1(shrinkIndices(values2, largest2)), largest: largest2 };
+      __privateGet(this, _indices3).set(index, entry);
     }
-    const values2 = array.values;
-    let largest = 0;
-    for (const value of values2) {
-      largest = Math.max(largest, value);
-    }
-    if (values2.length > 0 && largest >= numVertices) {
+    const { array, largest } = entry;
+    if (array.values.length > 0 && largest >= numVertices) {
       throw new Error(`Index accessor ${index} has vertex index ${largest}, but there are ${numVertices} vertices`);
     }
     return array;
@@ -23480,6 +23573,19 @@ const findNumberProperty = (element, name) => {
   }
   return index;
 };
+const findColor = (element) => {
+  for (const prefix2 of ["", "diffuse_"]) {
+    const [r2, g, b] = ["red", "green", "blue"].map((name) => findNumberProperty(element, prefix2 + name));
+    if (r2 >= 0 && g >= 0 && b >= 0) {
+      let a = findNumberProperty(element, prefix2 + "alpha");
+      if (a < 0 && "" !== prefix2) {
+        a = findNumberProperty(element, "alpha");
+      }
+      return a >= 0 ? [r2, g, b, a] : [r2, g, b];
+    }
+  }
+  return null;
+};
 const getLayout = (header) => {
   const vertex = findElement(header, "vertex");
   if (!vertex) {
@@ -23494,16 +23600,10 @@ const getLayout = (header) => {
   });
   const [nx, ny, nz] = ["nx", "ny", "nz"].map((name) => findNumberProperty(vertex, name));
   const normal = nx >= 0 && ny >= 0 && nz >= 0 ? [nx, ny, nz] : null;
-  let color2 = null;
-  for (const prefix2 of ["", "diffuse_"]) {
-    const [r2, g, b] = ["red", "green", "blue"].map((name) => findNumberProperty(vertex, prefix2 + name));
-    if (r2 >= 0 && g >= 0 && b >= 0) {
-      color2 = [r2, g, b];
-      break;
-    }
-  }
+  const color2 = findColor(vertex);
   const face = findElement(header, "face");
   let faceIndices = -1;
+  let faceColor = null;
   if (face) {
     if (header.elements.indexOf(face) < header.elements.indexOf(vertex)) {
       throw new Error("The PLY faces come before the vertices, which is not supported");
@@ -23519,9 +23619,11 @@ const getLayout = (header) => {
     if ("float32" === list.itemType || "float64" === list.itemType) {
       throw new Error(`PLY property '${list.name}' of element 'face' should be a list of integers`);
     }
+    faceColor = findColor(face);
   }
   const edge = findElement(header, "edge");
   let edgeVertices = null;
+  let edgeColor = null;
   if (edge) {
     if (header.elements.indexOf(edge) < header.elements.indexOf(vertex)) {
       throw new Error("The PLY edges come before the vertices, which is not supported");
@@ -23538,8 +23640,9 @@ const getLayout = (header) => {
       return index;
     });
     edgeVertices = [vertex1, vertex2];
+    edgeColor = findColor(edge);
   }
-  return { vertex, face, edge, x, y, z, normal, color: color2, faceIndices, edgeVertices };
+  return { vertex, face, edge, x, y, z, normal, color: color2, faceIndices, faceColor, edgeVertices, edgeColor };
 };
 const FULL_COLOR = {
   int8: 127,
@@ -23552,19 +23655,19 @@ const FULL_COLOR = {
   float64: 1
 };
 let linearBytes = null;
-const getColorTypes = (layout) => {
-  const { color: color2, vertex } = layout;
-  if (!color2) {
+const getColorTypes = (layout, which = "vertex") => {
+  const [element, color2] = "face" === which ? [layout.face, layout.faceColor] : "edge" === which ? [layout.edge, layout.edgeColor] : [layout.vertex, layout.color];
+  if (!element || !color2) {
     return null;
   }
-  const [r2, g, b] = color2.map((i) => {
-    const property = vertex.properties[i];
+  const types = color2.map((i) => {
+    const property = element.properties[i];
     if ("number" !== property.kind) {
       throw new Error("Internal error, a color property is a list");
     }
     return property.type;
   });
-  return [r2, g, b];
+  return types;
 };
 const makeColorConverter = (type) => {
   if ("uint8" === type) {
@@ -23574,6 +23677,21 @@ const makeColorConverter = (type) => {
   }
   const full = FULL_COLOR[type];
   return (value) => Color$1.sRGBToLinear(Math.min(Math.max(value / full, 0), 1));
+};
+const makeAlphaConverter = (type) => {
+  const full = FULL_COLOR[type];
+  return (value) => Math.min(Math.max(value / full, 0), 1);
+};
+const makeColorConverters = (types) => {
+  if (!types) {
+    return null;
+  }
+  const rgb = [
+    makeColorConverter(types[0]),
+    makeColorConverter(types[1]),
+    makeColorConverter(types[2])
+  ];
+  return 4 === types.length ? [...rgb, makeAlphaConverter(types[3])] : rgb;
 };
 const makeRandomColor = () => {
   return Color$1.makeRandomColor(0.2, 0.8);
@@ -23588,18 +23706,22 @@ class Parts {
    * @param {Float32Array | null} input.normals All the normals in the file,
    * or null to not use them.
    * @param {Float32Array | null} input.colors All the colors in the file,
-   * four for each vertex, or null if there are none.
+   * four for each vertex, or null if there are none, or if each triangle
+   * or line has its own.
+   * @param {boolean} input.ownColors Whether each triangle or line has its
+   * own color.
    * @param {number} input.maxVertices The most vertices in one geometry.
    * @param {number} input.maxPrimitives The most triangles or lines in one
    * geometry.
    * @param {Function} input.onGeometry Called with each geometry made.
    */
-  constructor({ topology, points, normals, colors, maxVertices, maxPrimitives, onGeometry }) {
+  constructor({ topology, points, normals, colors, ownColors, maxVertices, maxPrimitives, onGeometry }) {
     // What it makes, and the name of its element, for the error message.
     __privateAdd(this, _topology3);
     __privateAdd(this, _name2);
     // All the vertices in the file. The normals and colors are null when
-    // they're not there, or not needed.
+    // they're not there, or not needed. The colors are null when each
+    // triangle or line has its own.
     __privateAdd(this, _points3);
     __privateAdd(this, _normals2);
     __privateAdd(this, _colors4);
@@ -23613,11 +23735,14 @@ class Parts {
     __privateAdd(this, _localToGlobal);
     __privateAdd(this, _numLocalVertices, 0);
     __privateAdd(this, _numLocalIndices, 0);
-    // For each vertex in the file, its index in the geometry being made, or
-    // -1 if that geometry does not use it yet.
+    // For each vertex in the file, the index of its last copy in the
+    // geometry being made, or -1 if that geometry does not use it yet.
     __privateAdd(this, _globalToLocal);
     // Called with each geometry made.
     __privateAdd(this, _onGeometry);
+    if (colors && ownColors) {
+      throw new Error("Internal error, the colors come from the vertices or from each part, not both");
+    }
     const numVertices = points.length / 3;
     const perPrimitive = "triangle-list" === topology ? 3 : 2;
     __privateSet(this, _topology3, topology);
@@ -23629,8 +23754,8 @@ class Parts {
     __privateSet(this, _maxVertices, maxVertices);
     __privateSet(this, _localPoints, new Float32Array(maxVertices * 3));
     __privateSet(this, _localNormals, normals ? new Float32Array(maxVertices * 3) : null);
-    __privateSet(this, _localColors, colors ? new Float32Array(maxVertices * 4) : null);
-    __privateSet(this, _localIndices, maxVertices <= PLY_MAX_VERTICES_FOR_16_BIT_INDICES ? new Uint16Array(maxPrimitives * perPrimitive) : new Uint32Array(maxPrimitives * perPrimitive));
+    __privateSet(this, _localColors, colors || ownColors ? new Float32Array(maxVertices * 4) : null);
+    __privateSet(this, _localIndices, makeIndices(maxPrimitives * perPrimitive, maxVertices - 1));
     __privateSet(this, _localToGlobal, new Uint32Array(maxVertices));
     __privateSet(this, _globalToLocal, new Int32Array(numVertices).fill(-1));
     __privateSet(this, _onGeometry, onGeometry);
@@ -23650,33 +23775,66 @@ class Parts {
    * @param {number} a The index of the first vertex.
    * @param {number} b The index of the second vertex.
    * @param {number} c The index of the third vertex.
+   * @param {Float32Array | null} color The triangle's linear color, or null
+   * to use the vertices' colors. It's copied.
    */
-  addTriangle(a, b, c) {
+  addTriangle(a, b, c, color2) {
     this.check(a);
     this.check(b);
     this.check(c);
-    const g2l = __privateGet(this, _globalToLocal);
-    const needed = (g2l[a] < 0 ? 1 : 0) + (g2l[b] < 0 && b !== a ? 1 : 0) + (g2l[c] < 0 && c !== a && c !== b ? 1 : 0);
+    const needed = (this.needsVertex(a, color2) ? 1 : 0) + (b !== a && this.needsVertex(b, color2) ? 1 : 0) + (c !== a && c !== b && this.needsVertex(c, color2) ? 1 : 0);
     this.makeRoom(needed, 3);
     const indices = __privateGet(this, _localIndices);
-    indices[__privateWrapper(this, _numLocalIndices)._++] = this.getLocalIndex(a);
-    indices[__privateWrapper(this, _numLocalIndices)._++] = this.getLocalIndex(b);
-    indices[__privateWrapper(this, _numLocalIndices)._++] = this.getLocalIndex(c);
+    indices[__privateWrapper(this, _numLocalIndices)._++] = this.getLocalIndex(a, color2);
+    indices[__privateWrapper(this, _numLocalIndices)._++] = this.getLocalIndex(b, color2);
+    indices[__privateWrapper(this, _numLocalIndices)._++] = this.getLocalIndex(c, color2);
   }
   /**
    * Add a line.
    * @param {number} a The index of the first vertex.
    * @param {number} b The index of the second vertex.
+   * @param {Float32Array | null} color The line's linear color, or null to
+   * use the vertices' colors. It's copied.
    */
-  addLine(a, b) {
+  addLine(a, b, color2) {
     this.check(a);
     this.check(b);
-    const g2l = __privateGet(this, _globalToLocal);
-    const needed = (g2l[a] < 0 ? 1 : 0) + (g2l[b] < 0 && b !== a ? 1 : 0);
+    const needed = (this.needsVertex(a, color2) ? 1 : 0) + (b !== a && this.needsVertex(b, color2) ? 1 : 0);
     this.makeRoom(needed, 2);
     const indices = __privateGet(this, _localIndices);
-    indices[__privateWrapper(this, _numLocalIndices)._++] = this.getLocalIndex(a);
-    indices[__privateWrapper(this, _numLocalIndices)._++] = this.getLocalIndex(b);
+    indices[__privateWrapper(this, _numLocalIndices)._++] = this.getLocalIndex(a, color2);
+    indices[__privateWrapper(this, _numLocalIndices)._++] = this.getLocalIndex(b, color2);
+  }
+  /**
+   * Does the geometry being made need a new vertex for this one? It does
+   * if it has no copy of the vertex yet, or if the last copy has another
+   * color.
+   * @param {number} global The index of the vertex in the file.
+   * @param {Float32Array | null} color The color it's used with, or null
+   * for its own color.
+   * @returns {boolean} Whether a new vertex is needed.
+   */
+  needsVertex(global, color2) {
+    const local = __privateGet(this, _globalToLocal)[global];
+    if (local < 0) {
+      return true;
+    }
+    return null !== color2 && false === this.hasColor(local, color2);
+  }
+  /**
+   * Does the vertex in the geometry being made have the color?
+   * @param {number} local The index of the vertex in the geometry.
+   * @param {Float32Array} color The color.
+   * @returns {boolean} Whether it has the color. Always true when the
+   * geometry has no colors.
+   */
+  hasColor(local, color2) {
+    const localColors = __privateGet(this, _localColors);
+    if (!localColors) {
+      return true;
+    }
+    const i = local * 4;
+    return localColors[i] === color2[0] && localColors[i + 1] === color2[1] && localColors[i + 2] === color2[2] && localColors[i + 3] === color2[3];
   }
   /**
    * Start a new geometry if this one does not have room for more.
@@ -23689,14 +23847,17 @@ class Parts {
     }
   }
   /**
-   * Get the index of the vertex in the geometry being made. Add the vertex
-   * to the geometry if it is not there yet.
+   * Get the index of the vertex in the geometry being made. Add a copy of
+   * the vertex to the geometry if it is not there yet, or if its last copy
+   * has another color.
    * @param {number} global The index of the vertex in the file.
+   * @param {Float32Array | null} color The color it's used with, or null
+   * for its own color.
    * @returns {number} The index of the vertex in the geometry.
    */
-  getLocalIndex(global) {
+  getLocalIndex(global, color2) {
     let local = __privateGet(this, _globalToLocal)[global];
-    if (local >= 0) {
+    if (local >= 0 && (null === color2 || this.hasColor(local, color2))) {
       return local;
     }
     local = __privateWrapper(this, _numLocalVertices)._++;
@@ -23716,15 +23877,19 @@ class Parts {
       localNormals[to + 1] = normals[from2 + 1];
       localNormals[to + 2] = normals[from2 + 2];
     }
-    const colors = __privateGet(this, _colors4);
     const localColors = __privateGet(this, _localColors);
-    if (colors && localColors) {
-      const from4 = global * 4;
+    if (localColors) {
       const to4 = local * 4;
-      localColors[to4] = colors[from4];
-      localColors[to4 + 1] = colors[from4 + 1];
-      localColors[to4 + 2] = colors[from4 + 2];
-      localColors[to4 + 3] = colors[from4 + 3];
+      const from22 = color2 ?? __privateGet(this, _colors4);
+      const from4 = color2 ? 0 : global * 4;
+      if (from22) {
+        localColors[to4] = from22[from4];
+        localColors[to4 + 1] = from22[from4 + 1];
+        localColors[to4 + 2] = from22[from4 + 2];
+        localColors[to4 + 3] = from22[from4 + 3];
+      } else {
+        localColors.fill(1, to4, to4 + 4);
+      }
     }
     return local;
   }
@@ -23742,7 +23907,9 @@ class Parts {
     const points = __privateGet(this, _localPoints).slice(0, numVertices * 3);
     const normals = (_a2 = __privateGet(this, _localNormals)) == null ? void 0 : _a2.slice(0, numVertices * 3);
     const colors = (_b2 = __privateGet(this, _localColors)) == null ? void 0 : _b2.slice(0, numVertices * 4);
-    const indices = __privateGet(this, _localIndices).slice(0, numIndices);
+    const used = __privateGet(this, _localIndices).subarray(0, numIndices);
+    const shrunk = shrinkIndices(used, numVertices - 1);
+    const indices = shrunk === used ? used.slice() : shrunk;
     const primitives = new Indexed({ topology: __privateGet(this, _topology3), indices });
     __privateGet(this, _onGeometry).call(this, new Geometry({ points, normals, colors, primitives }));
     const g2l = __privateGet(this, _globalToLocal);
@@ -23771,7 +23938,6 @@ _numLocalIndices = new WeakMap();
 _globalToLocal = new WeakMap();
 _onGeometry = new WeakMap();
 const _MeshBuilder = class _MeshBuilder {
-  // The same for lines and points.
   /**
    * Construct the class.
    * @class
@@ -23780,34 +23946,67 @@ const _MeshBuilder = class _MeshBuilder {
    * @param {boolean} input.hasNormals Whether the file has normals.
    * @param {IPlyColorTypes | null} [input.colorTypes] The types of the
    * vertices' red, green, and blue, or null if there are no colors.
-   * @param {IVector4} [input.color] The color. The default is white with
-   * vertex colors, so that they're drawn as they are. Without them, it's
+   * @param {IPlyColorTypes | null} [input.faceColorTypes] The same for the
+   * faces. Their colors win over the vertices'.
+   * @param {IPlyColorTypes | null} [input.edgeColorTypes] The same for the
+   * edges. Their colors win over the vertices'.
+   * @param {IVector4} [input.color] The color. The default is white for
+   * what has colors, so that they're drawn as they are. Without them, it's
    * gray, or a random color for each geometry in a developer build.
    * @param {number} [input.maxVertices] The most vertices in one geometry.
    * The default is the maxVerticesPerGeometry setting.
    */
-  constructor({ numVertices, hasNormals, colorTypes = null, color: color2, maxVertices = __privateGet(_MeshBuilder, _maxVerticesPerGeometry) }) {
+  constructor({
+    numVertices,
+    hasNormals,
+    colorTypes = null,
+    faceColorTypes = null,
+    edgeColorTypes = null,
+    color: color2,
+    maxVertices = __privateGet(_MeshBuilder, _maxVerticesPerGeometry)
+  }) {
     // All the vertices in the file, filled in by the reader.
     __privateAdd(this, _points4);
     __privateAdd(this, _normals3);
     __privateAdd(this, _colors5);
     __privateAdd(this, _numVertices2);
-    // Turn the file's red, green, and blue into linear values.
+    // Turn the file's red, green, and blue of the vertices, faces, and edges
+    // into linear values.
     __privateAdd(this, _colorConverters);
-    // The most vertices in one geometry, and triangles or lines.
+    __privateAdd(this, _faceColorConverters);
+    __privateAdd(this, _edgeColorConverters);
+    // The linear color of the face or edge being added. Reused for each one.
+    __privateAdd(this, _partColor, new Float32Array([1, 1, 1, 1]));
+    // The most vertices in one geometry, and triangles or lines. The first
+    // is for when the vertices are not copied, and the second for when the
+    // faces or edges have their own colors.
     __privateAdd(this, _maxVertices2);
+    __privateAdd(this, _maxVerticesWithCopies);
     __privateAdd(this, _maxPrimitives);
-    // The triangles and lines, made when the first one comes, and whether
-    // the reader gave any faces or edges, even ones that can't be drawn.
+    // The triangles and lines, opaque and see-through, each made when the
+    // first one comes, and whether the reader gave any faces or edges, even
+    // ones that can't be drawn.
     __privateAdd(this, _triangles2, null);
     __privateAdd(this, _lines2, null);
+    __privateAdd(this, _seeThroughTriangles, null);
+    __privateAdd(this, _seeThroughLines, null);
     __privateAdd(this, _gotFacesOrEdges, false);
-    // What we make.
+    // Whether any vertex's alpha is less than full. Until one is, there's no
+    // need to look at the vertices' alpha.
+    __privateAdd(this, _someVertexSeeThrough, false);
+    // What we make. The colors and states are null when each geometry gets
+    // its own. The see-through states are made when they're first needed.
     __privateAdd(this, _scene2, new Group());
     __privateAdd(this, _hasNormals);
-    __privateAdd(this, _state3);
-    // Null when each geometry gets its own.
-    __privateAdd(this, _unlitState);
+    __privateAdd(this, _triangleColor);
+    __privateAdd(this, _lineColor);
+    __privateAdd(this, _pointColor);
+    __privateAdd(this, _triangleState);
+    __privateAdd(this, _lineState);
+    __privateAdd(this, _pointState);
+    __privateAdd(this, _seeThroughTriangleStates, null);
+    __privateAdd(this, _seeThroughLineState, null);
+    __privateAdd(this, _seeThroughPointState, null);
     if (false === Number.isSafeInteger(numVertices) || numVertices < 0) {
       throw new Error(`Invalid number of vertices: ${numVertices}`);
     }
@@ -23816,17 +24015,25 @@ const _MeshBuilder = class _MeshBuilder {
     __privateSet(this, _points4, new Float32Array(numVertices * 3));
     __privateSet(this, _normals3, hasNormals ? new Float32Array(numVertices * 3) : null);
     __privateSet(this, _colors5, colorTypes ? new Float32Array(numVertices * 4).fill(1) : null);
-    __privateSet(this, _colorConverters, colorTypes ? [
-      makeColorConverter(colorTypes[0]),
-      makeColorConverter(colorTypes[1]),
-      makeColorConverter(colorTypes[2])
-    ] : null);
+    __privateSet(this, _colorConverters, makeColorConverters(colorTypes));
+    __privateSet(this, _faceColorConverters, makeColorConverters(faceColorTypes));
+    __privateSet(this, _edgeColorConverters, makeColorConverters(edgeColorTypes));
     __privateSet(this, _maxVertices2, Math.min(maxVertices, Math.max(numVertices, 3)));
     __privateSet(this, _maxPrimitives, __privateGet(this, _maxVertices2) * 4);
+    __privateSet(this, _maxVerticesWithCopies, Math.min(maxVertices, Math.max(numVertices * 6, 3)));
     __privateSet(this, _hasNormals, hasNormals);
-    const shared = color2 ?? (colorTypes ? [1, 1, 1, 1] : [0.5, 0.5, 0.5, 1]);
-    __privateSet(this, _state3, shared ? this.makeState(shared) : null);
-    __privateSet(this, _unlitState, shared ? this.makeUnlitState(shared) : null);
+    const getShared = (hasColors) => color2 ?? (hasColors ? [1, 1, 1, 1] : DEVELOPER_BUILD ? null : [0.5, 0.5, 0.5, 1]);
+    const linesHaveColors = null !== colorTypes || null !== edgeColorTypes;
+    const pointsHaveColors = null !== colorTypes;
+    const triangleColor = getShared(null !== colorTypes || null !== faceColorTypes);
+    const lineColor = getShared(linesHaveColors);
+    const pointColor = getShared(pointsHaveColors);
+    __privateSet(this, _triangleColor, triangleColor);
+    __privateSet(this, _lineColor, lineColor);
+    __privateSet(this, _pointColor, pointColor);
+    __privateSet(this, _triangleState, triangleColor ? this.makeState(triangleColor) : null);
+    __privateSet(this, _lineState, lineColor ? this.makeUnlitState(lineColor) : null);
+    __privateSet(this, _pointState, linesHaveColors === pointsHaveColors ? __privateGet(this, _lineState) : pointColor ? this.makeUnlitState(pointColor) : null);
   }
   /**
    * Make the state for the triangles. With normals in the file the
@@ -23852,6 +24059,57 @@ const _MeshBuilder = class _MeshBuilder {
     return state;
   }
   /**
+   * Make the state for see-through lines and points: drawn without
+   * lighting, after the opaque ones, back to front, without writing depth.
+   * @param {IVector4} color The color.
+   * @returns {State} The state.
+   */
+  makeSeeThroughUnlitState(color2) {
+    const state = this.makeUnlitState(color2);
+    state.addAttribute(new Depth({ write: false }));
+    state.bin = TRANSPARENT_BIN;
+    state.binSort = "back-to-front";
+    return state;
+  }
+  /**
+   * Get the states for the back and front faces of see-through triangles.
+   * The geometries share them, unless each gets its own random color.
+   * @returns {{back: State, front: State}} The states.
+   */
+  getSeeThroughTriangleStates() {
+    const shared = __privateGet(this, _triangleColor);
+    if (!shared) {
+      const color2 = makeRandomColor();
+      return { back: this.makeState(color2), front: this.makeState(color2) };
+    }
+    __privateGet(this, _seeThroughTriangleStates) ?? __privateSet(this, _seeThroughTriangleStates, { back: this.makeState(shared), front: this.makeState(shared) });
+    return __privateGet(this, _seeThroughTriangleStates);
+  }
+  /**
+   * Get the state for see-through lines.
+   * @returns {State} The state.
+   */
+  getSeeThroughLineState() {
+    const shared = __privateGet(this, _lineColor);
+    if (!shared) {
+      return this.makeSeeThroughUnlitState(makeRandomColor());
+    }
+    __privateGet(this, _seeThroughLineState) ?? __privateSet(this, _seeThroughLineState, this.makeSeeThroughUnlitState(shared));
+    return __privateGet(this, _seeThroughLineState);
+  }
+  /**
+   * Get the state for see-through points.
+   * @returns {State} The state.
+   */
+  getSeeThroughPointState() {
+    const shared = __privateGet(this, _pointColor);
+    if (!shared) {
+      return this.makeSeeThroughUnlitState(makeRandomColor());
+    }
+    __privateGet(this, _seeThroughPointState) ?? __privateSet(this, _seeThroughPointState, this.makeSeeThroughUnlitState(shared));
+    return __privateGet(this, _seeThroughPointState);
+  }
+  /**
    * Get the most vertices in one geometry, for the builders made after this.
    * @returns {number} The most vertices.
    */
@@ -23860,9 +24118,11 @@ const _MeshBuilder = class _MeshBuilder {
   }
   /**
    * Set the most vertices in one geometry, for the builders made after
-   * this. Up to PLY_MAX_VERTICES_FOR_16_BIT_INDICES uses 16-bit indices, which take half the memory.
-   * More than that uses 32-bit indices, but makes fewer geometries, which
-   * means fewer draw calls.
+   * this. Up to PLY_MAX_VERTICES_FOR_16_BIT_INDICES means every geometry
+   * has 16-bit indices, which take half the memory. More than that makes
+   * fewer geometries, which means fewer draw calls, and the ones that use
+   * more than PLY_MAX_VERTICES_FOR_16_BIT_INDICES vertices have 32-bit
+   * indices.
    * @param {number} maxVertices The most vertices, an integer of at least 3.
    */
   static set maxVerticesPerGeometry(maxVertices) {
@@ -23908,8 +24168,10 @@ const _MeshBuilder = class _MeshBuilder {
    * @param {number} red The red value in the file.
    * @param {number} green The green value in the file.
    * @param {number} blue The blue value in the file.
+   * @param {number} [alpha] The alpha value in the file. It's used when the
+   * builder was given its type, and is full if not given.
    */
-  setColor(index, red2, green2, blue2) {
+  setColor(index, red2, green2, blue2, alpha2) {
     const colors = __privateGet(this, _colors5);
     const converters = __privateGet(this, _colorConverters);
     if (colors && converters) {
@@ -23917,22 +24179,69 @@ const _MeshBuilder = class _MeshBuilder {
       colors[i] = converters[0](red2);
       colors[i + 1] = converters[1](green2);
       colors[i + 2] = converters[2](blue2);
+      if (4 === converters.length && void 0 !== alpha2) {
+        const a = converters[3](alpha2);
+        colors[i + 3] = a;
+        if (a < 1) {
+          __privateSet(this, _someVertexSeeThrough, true);
+        }
+      }
     }
+  }
+  /**
+   * Is a vertex see-through?
+   * @param {number} index The index of the vertex. The parts check that
+   * it's one of the vertices, so one that isn't is not see-through here.
+   * @returns {boolean} Whether its alpha is less than full.
+   */
+  isVertexSeeThrough(index) {
+    const colors = __privateGet(this, _colors5);
+    return null !== colors && colors[index * 4 + 3] < 1;
+  }
+  /**
+   * Convert the color of a face or edge from the values in the file.
+   * @param {IColorConverters | null} converters The converters, or null if
+   * these faces or edges have no colors.
+   * @param {ArrayLike<number> | null} values The red, green, and blue in the
+   * file, then the alpha, or null if not given. The alpha is used when the
+   * converters have one, and is full if not given.
+   * @returns {Float32Array | null} The linear color, which is reused for the
+   * next one, or null to use the vertices' colors. It's white when the
+   * faces or edges have colors but this one was not given.
+   */
+  convertPartColor(converters, values2) {
+    if (!converters) {
+      return null;
+    }
+    const color2 = __privateGet(this, _partColor);
+    if (values2) {
+      color2[0] = converters[0](values2[0]);
+      color2[1] = converters[1](values2[1]);
+      color2[2] = converters[2](values2[2]);
+      color2[3] = 4 === converters.length && values2.length > 3 ? converters[3](values2[3]) : 1;
+    } else {
+      color2.fill(1);
+    }
+    return color2;
   }
   /**
    * Add a face. Faces with more than three vertices are split into
    * triangles that share the first vertex. Faces with fewer are ignored.
    * @param {ArrayLike<number>} indices The indices of the face's vertices.
    * @param {number} [count] How many of the indices to use.
+   * @param {ArrayLike<number> | null} [color] The face's red, green, and
+   * blue in the file, then its alpha if it has one. It's used when the
+   * builder was given the types of the faces' colors, and is white then if
+   * not given.
    */
-  addFace(indices, count = indices.length) {
+  addFace(indices, count = indices.length, color2 = null) {
     __privateSet(this, _gotFacesOrEdges, true);
     if (count < 3) {
       return;
     }
-    const triangles = this.getTriangles();
+    const linear = this.convertPartColor(__privateGet(this, _faceColorConverters), color2);
     for (let i = 2; i < count; ++i) {
-      triangles.addTriangle(indices[0], indices[i - 1], indices[i]);
+      this.addConvertedTriangle(indices[0], indices[i - 1], indices[i], linear);
     }
   }
   /**
@@ -23940,49 +24249,108 @@ const _MeshBuilder = class _MeshBuilder {
    * @param {number} a The index of the first vertex.
    * @param {number} b The index of the second vertex.
    * @param {number} c The index of the third vertex.
+   * @param {ArrayLike<number> | null} [color] The red, green, and blue in
+   * the file, then the alpha, like a face's.
    */
-  addTriangle(a, b, c) {
+  addTriangle(a, b, c, color2 = null) {
     __privateSet(this, _gotFacesOrEdges, true);
-    this.getTriangles().addTriangle(a, b, c);
+    this.addConvertedTriangle(a, b, c, this.convertPartColor(__privateGet(this, _faceColorConverters), color2));
   }
   /**
-   * Get the triangles, making them when the first one comes.
+   * Add a triangle to the opaque or see-through triangles. It's see-through
+   * when its own alpha, or else any of its vertices', is less than full.
+   * @param {number} a The index of the first vertex.
+   * @param {number} b The index of the second vertex.
+   * @param {number} c The index of the third vertex.
+   * @param {Float32Array | null} color Its linear color, or null to use the
+   * vertices' colors.
+   */
+  addConvertedTriangle(a, b, c, color2) {
+    const seeThrough = color2 ? color2[3] < 1 : __privateGet(this, _someVertexSeeThrough) && (this.isVertexSeeThrough(a) || this.isVertexSeeThrough(b) || this.isVertexSeeThrough(c));
+    this.getTriangles(seeThrough).addTriangle(a, b, c, color2);
+  }
+  /**
+   * Get the opaque or see-through triangles, making them when the first one
+   * comes.
+   * @param {boolean} seeThrough Whether to get the see-through triangles.
    * @returns {Parts} The triangles.
    */
-  getTriangles() {
-    __privateGet(this, _triangles2) ?? __privateSet(this, _triangles2, new Parts({
-      topology: "triangle-list",
-      points: __privateGet(this, _points4),
-      normals: __privateGet(this, _normals3),
-      colors: __privateGet(this, _colors5),
-      maxVertices: __privateGet(this, _maxVertices2),
-      maxPrimitives: __privateGet(this, _maxPrimitives),
-      onGeometry: (geom) => {
-        this.addGeometry(geom, __privateGet(this, _state3) ?? this.makeState(makeRandomColor()));
-      }
+  getTriangles(seeThrough) {
+    if (seeThrough) {
+      __privateGet(this, _seeThroughTriangles) ?? __privateSet(this, _seeThroughTriangles, this.makeParts("triangle-list", (geom) => {
+        this.addSeeThroughTriangles(geom);
+      }));
+      return __privateGet(this, _seeThroughTriangles);
+    }
+    __privateGet(this, _triangles2) ?? __privateSet(this, _triangles2, this.makeParts("triangle-list", (geom) => {
+      this.addGeometry(geom, __privateGet(this, _triangleState) ?? this.makeState(makeRandomColor()));
     }));
     return __privateGet(this, _triangles2);
   }
   /**
-   * Add an edge, a line between two vertices.
+   * Add an edge, a line between two vertices. It's see-through when its own
+   * alpha, or else either of its vertices', is less than full.
    * @param {number} a The index of the first vertex.
    * @param {number} b The index of the second vertex.
+   * @param {ArrayLike<number> | null} [color] The edge's red, green, and
+   * blue in the file, then its alpha if it has one. It's used when the
+   * builder was given the types of the edges' colors, and is white then if
+   * not given.
    */
-  addEdge(a, b) {
+  addEdge(a, b, color2 = null) {
     __privateSet(this, _gotFacesOrEdges, true);
-    __privateGet(this, _lines2) ?? __privateSet(this, _lines2, new Parts({
-      topology: "line-list",
-      points: __privateGet(this, _points4),
-      normals: null,
-      // Lines are drawn without lighting.
-      colors: __privateGet(this, _colors5),
-      maxVertices: __privateGet(this, _maxVertices2),
-      maxPrimitives: __privateGet(this, _maxPrimitives),
-      onGeometry: (geom) => {
-        this.addGeometry(geom, __privateGet(this, _unlitState) ?? this.makeUnlitState(makeRandomColor()));
-      }
+    const linear = this.convertPartColor(__privateGet(this, _edgeColorConverters), color2);
+    const seeThrough = linear ? linear[3] < 1 : __privateGet(this, _someVertexSeeThrough) && (this.isVertexSeeThrough(a) || this.isVertexSeeThrough(b));
+    this.getLines(seeThrough).addLine(a, b, linear);
+  }
+  /**
+   * Get the opaque or see-through lines, making them when the first one
+   * comes.
+   * @param {boolean} seeThrough Whether to get the see-through lines.
+   * @returns {Parts} The lines.
+   */
+  getLines(seeThrough) {
+    if (seeThrough) {
+      __privateGet(this, _seeThroughLines) ?? __privateSet(this, _seeThroughLines, this.makeParts("line-list", (geom) => {
+        this.addGeometry(geom, this.getSeeThroughLineState());
+      }));
+      return __privateGet(this, _seeThroughLines);
+    }
+    __privateGet(this, _lines2) ?? __privateSet(this, _lines2, this.makeParts("line-list", (geom) => {
+      this.addGeometry(geom, __privateGet(this, _lineState) ?? this.makeUnlitState(makeRandomColor()));
     }));
-    __privateGet(this, _lines2).addLine(a, b);
+    return __privateGet(this, _lines2);
+  }
+  /**
+   * Make the parts for triangles or lines.
+   * @param {string} topology A triangle list or line list.
+   * @param {Function} onGeometry Called with each geometry made.
+   * @returns {Parts} The parts.
+   */
+  makeParts(topology, onGeometry) {
+    const triangles = "triangle-list" === topology;
+    const ownColors = null !== (triangles ? __privateGet(this, _faceColorConverters) : __privateGet(this, _edgeColorConverters));
+    return new Parts({
+      topology,
+      points: __privateGet(this, _points4),
+      normals: triangles ? __privateGet(this, _normals3) : null,
+      // Lines are drawn without lighting.
+      colors: ownColors ? null : __privateGet(this, _colors5),
+      ownColors,
+      maxVertices: ownColors ? __privateGet(this, _maxVerticesWithCopies) : __privateGet(this, _maxVertices2),
+      maxPrimitives: __privateGet(this, _maxPrimitives),
+      onGeometry
+    });
+  }
+  /**
+   * Add a geometry of see-through triangles to the scene, drawn back faces
+   * first and then front faces, after the opaque ones.
+   * @param {Geometry} geom The geometry.
+   */
+  addSeeThroughTriangles(geom) {
+    void geom.box;
+    const { back, front } = this.getSeeThroughTriangleStates();
+    __privateGet(this, _scene2).addChild(buildTransparentScene({ geometry: geom, back, front }));
   }
   /**
    * Add a geometry to the scene.
@@ -23995,11 +24363,43 @@ const _MeshBuilder = class _MeshBuilder {
     __privateGet(this, _scene2).addChild(geom);
   }
   /**
+   * Get the state for a geometry of points.
+   * @param {boolean} seeThrough Whether the points are see-through.
+   * @returns {State} The state.
+   */
+  getPointState(seeThrough) {
+    return seeThrough ? this.getSeeThroughPointState() : __privateGet(this, _pointState) ?? this.makeUnlitState(makeRandomColor());
+  }
+  /**
+   * Add all the vertices as points. The opaque and see-through ones go in
+   * geometries of their own.
+   */
+  addPoints() {
+    const numVertices = __privateGet(this, _numVertices2);
+    if (!__privateGet(this, _someVertexSeeThrough)) {
+      this.addAllPoints(false);
+      return;
+    }
+    let numSeeThrough = 0;
+    for (let i = 0; i < numVertices; ++i) {
+      if (this.isVertexSeeThrough(i)) {
+        ++numSeeThrough;
+      }
+    }
+    if (numSeeThrough === numVertices) {
+      this.addAllPoints(true);
+      return;
+    }
+    this.addSomePoints(false, numVertices - numSeeThrough);
+    this.addSomePoints(true, numSeeThrough);
+  }
+  /**
    * Add all the vertices as points, in geometries of at most the most
    * vertices. When they fit in one, it uses the arrays of all the points
    * and colors, without a copy.
+   * @param {boolean} seeThrough Whether the points are see-through.
    */
-  addPoints() {
+  addAllPoints(seeThrough) {
     var _a2;
     const numVertices = __privateGet(this, _numVertices2);
     const maxVertices = __privateGet(this, _maxVertices2);
@@ -24009,7 +24409,47 @@ const _MeshBuilder = class _MeshBuilder {
       const points = all ? __privateGet(this, _points4) : __privateGet(this, _points4).slice(first * 3, (first + count) * 3);
       const colors = all ? __privateGet(this, _colors5) : ((_a2 = __privateGet(this, _colors5)) == null ? void 0 : _a2.slice(first * 4, (first + count) * 4)) ?? null;
       const primitives = new Arrays({ topology: "point-list", first: 0, count });
-      this.addGeometry(new Geometry({ points, colors, primitives }), __privateGet(this, _unlitState) ?? this.makeUnlitState(makeRandomColor()));
+      this.addGeometry(new Geometry({ points, colors, primitives }), this.getPointState(seeThrough));
+    }
+  }
+  /**
+   * Add the opaque or see-through vertices as points, in geometries of at
+   * most the most vertices, each with a copy of its points and colors.
+   * @param {boolean} seeThrough Whether to add the see-through vertices.
+   * @param {number} count How many of them there are.
+   */
+  addSomePoints(seeThrough, count) {
+    const numVertices = __privateGet(this, _numVertices2);
+    const maxVertices = __privateGet(this, _maxVertices2);
+    const allPoints = __privateGet(this, _points4);
+    const allColors = __privateGet(this, _colors5);
+    let points = null;
+    let colors = null;
+    let size = 0;
+    let used = 0;
+    let left = count;
+    for (let i = 0; i < numVertices && left > 0; ++i) {
+      if (this.isVertexSeeThrough(i) !== seeThrough) {
+        continue;
+      }
+      if (!points) {
+        size = Math.min(maxVertices, left);
+        points = new Float32Array(size * 3);
+        colors = allColors ? new Float32Array(size * 4) : null;
+        used = 0;
+      }
+      points.set(allPoints.subarray(i * 3, (i + 1) * 3), used * 3);
+      if (colors && allColors) {
+        colors.set(allColors.subarray(i * 4, (i + 1) * 4), used * 4);
+      }
+      ++used;
+      --left;
+      if (used === size) {
+        const primitives = new Arrays({ topology: "point-list", first: 0, count: size });
+        this.addGeometry(new Geometry({ points, colors, primitives }), this.getPointState(seeThrough));
+        points = null;
+        colors = null;
+      }
     }
   }
   /**
@@ -24018,9 +24458,11 @@ const _MeshBuilder = class _MeshBuilder {
    * @returns {Group} The scene, with one geometry for each part.
    */
   finish() {
-    var _a2, _b2;
+    var _a2, _b2, _c4, _d2;
     (_a2 = __privateGet(this, _triangles2)) == null ? void 0 : _a2.flush();
     (_b2 = __privateGet(this, _lines2)) == null ? void 0 : _b2.flush();
+    (_c4 = __privateGet(this, _seeThroughTriangles)) == null ? void 0 : _c4.flush();
+    (_d2 = __privateGet(this, _seeThroughLines)) == null ? void 0 : _d2.flush();
     if (!__privateGet(this, _gotFacesOrEdges)) {
       this.addPoints();
     }
@@ -24034,15 +24476,29 @@ _normals3 = new WeakMap();
 _colors5 = new WeakMap();
 _numVertices2 = new WeakMap();
 _colorConverters = new WeakMap();
+_faceColorConverters = new WeakMap();
+_edgeColorConverters = new WeakMap();
+_partColor = new WeakMap();
 _maxVertices2 = new WeakMap();
+_maxVerticesWithCopies = new WeakMap();
 _maxPrimitives = new WeakMap();
 _triangles2 = new WeakMap();
 _lines2 = new WeakMap();
+_seeThroughTriangles = new WeakMap();
+_seeThroughLines = new WeakMap();
 _gotFacesOrEdges = new WeakMap();
+_someVertexSeeThrough = new WeakMap();
 _scene2 = new WeakMap();
 _hasNormals = new WeakMap();
-_state3 = new WeakMap();
-_unlitState = new WeakMap();
+_triangleColor = new WeakMap();
+_lineColor = new WeakMap();
+_pointColor = new WeakMap();
+_triangleState = new WeakMap();
+_lineState = new WeakMap();
+_pointState = new WeakMap();
+_seeThroughTriangleStates = new WeakMap();
+_seeThroughLineState = new WeakMap();
+_seeThroughPointState = new WeakMap();
 // The setting for the most vertices in one geometry.
 __privateAdd(_MeshBuilder, _maxVerticesPerGeometry, PLY_DEFAULT_MAX_VERTICES_PER_GEOMETRY);
 let MeshBuilder = _MeshBuilder;
@@ -24072,18 +24528,28 @@ const readBinary = async (file, header, onProgress, chunkSize = PLY_BINARY_CHUNK
   }
   const little = "binary_little_endian" === header.format;
   const layout = getLayout(header);
-  const { vertex, face, edge, normal, color: color2, edgeVertices } = layout;
+  const { vertex, face, edge, normal, color: color2, faceColor, edgeVertices, edgeColor } = layout;
   const builder = new MeshBuilder({
     numVertices: vertex.count,
     hasNormals: null !== normal,
-    colorTypes: getColorTypes(layout)
+    colorTypes: getColorTypes(layout),
+    faceColorTypes: getColorTypes(layout, "face"),
+    edgeColorTypes: getColorTypes(layout, "edge")
   });
   const { points, normals } = builder;
   const { elements } = header;
   let elementIndex = 0;
   let recordIndex = 0;
   const faceIndices = [];
-  const values2 = new Float64Array(9);
+  const values2 = new Float64Array(10);
+  const partColors = [new Float64Array(3), new Float64Array(4)];
+  const getPartColor = (element, positions, first) => {
+    const partColor = partColors[positions.length - 3];
+    for (let i = 0; i < positions.length; ++i) {
+      partColor[i] = checkFinite(values2[first + i], element.properties[positions[i]].name);
+    }
+    return partColor;
+  };
   const makeWalkingReader = (element, keep, listToKeep, done) => {
     const properties2 = element.properties.map((property, i) => {
       const keepIndex = keep.indexOf(i);
@@ -24158,7 +24624,8 @@ const readBinary = async (file, header, onProgress, chunkSize = PLY_BINARY_CHUNK
           recordIndex,
           checkFinite(values2[c], names[c]),
           checkFinite(values2[c + 1], names[c + 1]),
-          checkFinite(values2[c + 2], names[c + 2])
+          checkFinite(values2[c + 2], names[c + 2]),
+          4 === color2.length ? checkFinite(values2[c + 3], names[c + 3]) : void 0
         );
       }
     };
@@ -24195,13 +24662,13 @@ const readBinary = async (file, header, onProgress, chunkSize = PLY_BINARY_CHUNK
       return makeVertexReader();
     }
     if (face && element === face) {
-      return makeWalkingReader(face, [], layout.faceIndices, () => {
-        builder.addFace(faceIndices);
+      return makeWalkingReader(face, faceColor ?? [], layout.faceIndices, () => {
+        builder.addFace(faceIndices, faceIndices.length, faceColor ? getPartColor(face, faceColor, 0) : null);
       });
     }
     if (edge && edgeVertices && element === edge) {
-      return makeWalkingReader(edge, edgeVertices, -1, () => {
-        builder.addEdge(values2[0], values2[1]);
+      return makeWalkingReader(edge, [...edgeVertices, ...edgeColor ?? []], -1, () => {
+        builder.addEdge(values2[0], values2[1], edgeColor ? getPartColor(edge, edgeColor, 2) : null);
       });
     }
     const size = getRecordSize(element);
@@ -24300,11 +24767,13 @@ const readText = async (file, header, onProgress) => {
     throw new Error(`Reading a '${header.format}' PLY file as text`);
   }
   const layout = getLayout(header);
-  const { vertex, face, edge, normal, color: color2, edgeVertices } = layout;
+  const { vertex, face, edge, normal, color: color2, faceColor, edgeVertices, edgeColor } = layout;
   const builder = new MeshBuilder({
     numVertices: vertex.count,
     hasNormals: null !== normal,
-    colorTypes: getColorTypes(layout)
+    colorTypes: getColorTypes(layout),
+    faceColorTypes: getColorTypes(layout, "face"),
+    edgeColorTypes: getColorTypes(layout, "edge")
   });
   const { points, normals } = builder;
   const headerBytes = new Uint8Array(await readBytes(file, 0, header.dataOffset));
@@ -24324,6 +24793,15 @@ const readText = async (file, header, onProgress) => {
   skipEmptyElements();
   const starts = [];
   const faceIndices = [];
+  const partColor = [];
+  const readPartColor = (words, element, positions) => {
+    partColor.length = positions.length;
+    for (let i = 0; i < positions.length; ++i) {
+      const p = positions[i];
+      partColor[i] = parseNumber(words[starts[p]], element.properties[p].name);
+    }
+    return partColor;
+  };
   const readVertex = (words) => {
     findStarts(words, vertex, starts);
     const i = recordIndex * 3;
@@ -24336,8 +24814,8 @@ const readText = async (file, header, onProgress) => {
       normals[i + 2] = parseNumber(words[starts[normal[2]]], "nz");
     }
     if (color2) {
-      const [r2, g, b] = color2.map((c) => parseNumber(words[starts[c]], vertex.properties[c].name));
-      builder.setColor(recordIndex, r2, g, b);
+      const [r2, g, b, a] = color2.map((c) => parseNumber(words[starts[c]], vertex.properties[c].name));
+      builder.setColor(recordIndex, r2, g, b, a);
     }
   };
   const readFace = (words, face2) => {
@@ -24348,13 +24826,13 @@ const readText = async (file, header, onProgress) => {
     for (let i = 0; i < count; ++i) {
       faceIndices[i] = parseNumber(words[start + 1 + i], name);
     }
-    builder.addFace(faceIndices, count);
+    builder.addFace(faceIndices, count, faceColor ? readPartColor(words, face2, faceColor) : null);
   };
   const readEdge = (words, edge2, [vertex1, vertex2]) => {
     findStarts(words, edge2, starts);
     const a = parseNumber(words[starts[vertex1]], "vertex1");
     const b = parseNumber(words[starts[vertex2]], "vertex2");
-    builder.addEdge(a, b);
+    builder.addEdge(a, b, edgeColor ? readPartColor(words, edge2, edgeColor) : null);
   };
   const onLine = (line2, lineNumber) => {
     const text = line2.trim();
@@ -24417,8 +24895,10 @@ class PLY extends Reader {
   }
   /**
    * Set the most vertices in one geometry, for the files read after this.
-   * Up to PLY_MAX_VERTICES_FOR_16_BIT_INDICES (65536) uses 16-bit indices, which take half the memory. More than
-   * that uses 32-bit indices, but makes fewer geometries to draw.
+   * Up to PLY_MAX_VERTICES_FOR_16_BIT_INDICES (65536) means every geometry
+   * has 16-bit indices, which take half the memory. More than that makes
+   * fewer geometries to draw, and the ones that use more than 65536
+   * vertices have 32-bit indices.
    * @param {number} maxVertices The most vertices, an integer of at least 3.
    */
   static set maxVerticesPerGeometry(maxVertices) {
@@ -24464,7 +24944,7 @@ class Common extends Reader {
     // The default color is random in a developer build and gray in production.
     // If the file has color as described in the "Materialise Magics software"
     // then it will be reset. See: https://en.wikipedia.org/wiki/STL_(file_format)
-    __privateAdd(this, _color2, [0.5, 0.5, 0.5, 1]);
+    __privateAdd(this, _color2, DEVELOPER_BUILD ? Color$1.makeRandomColor(0.2, 0.8) : [0.5, 0.5, 0.5, 1]);
   }
   /**
    * Get the color.
@@ -24675,6 +25155,9 @@ class BinaryReader extends Common {
           scene.addChild(this.buildScene(points, pointCount));
           points = Common.allocatePoints(numTriangles - triangleCount);
           pointCount = 0;
+          if (DEVELOPER_BUILD) {
+            this.color = Color$1.makeRandomColor(0.2, 0.8);
+          }
         }
         points[pointCount++] = p1x;
         points[pointCount++] = p1y;
@@ -25196,7 +25679,7 @@ const _Trackball = class _Trackball extends NavBase {
     __privateAdd(this, _inverse, null);
     __privateAdd(this, _mode2, "track_ball");
     __privateAdd(this, _localUp, null);
-    __privateAdd(this, _state4, makeDefaultTrackballState());
+    __privateAdd(this, _state3, makeDefaultTrackballState());
   }
   /**
    * Get the class name.
@@ -25210,9 +25693,9 @@ const _Trackball = class _Trackball extends NavBase {
    * @returns {IMatrix44} The view matrix.
    */
   calculateMatrix() {
-    const c = __privateGet(this, _state4).center;
-    const d = __privateGet(this, _state4).distance;
-    const r2 = __privateGet(this, _state4).rotation;
+    const c = __privateGet(this, _state3).center;
+    const d = __privateGet(this, _state3).distance;
+    const r2 = __privateGet(this, _state3).rotation;
     const tm = [...IDENTITY_MATRIX];
     translate(tm, IDENTITY_MATRIX, [-c[0], -c[1], -c[2]]);
     const rm = [...IDENTITY_MATRIX];
@@ -25329,14 +25812,14 @@ const _Trackball = class _Trackball extends NavBase {
    * @returns {IVector3} The center point.
    */
   get center() {
-    return __privateGet(this, _state4).center;
+    return __privateGet(this, _state3).center;
   }
   /**
    * Set the center point.
    * @param {IVector3} c - The center point.
    */
   set center(c) {
-    copy$1(__privateGet(this, _state4).center, c);
+    copy$1(__privateGet(this, _state3).center, c);
     __privateSet(this, _matrix4, null);
   }
   /**
@@ -25344,14 +25827,14 @@ const _Trackball = class _Trackball extends NavBase {
    * @returns {number} The distance.
    */
   get distance() {
-    return __privateGet(this, _state4).distance;
+    return __privateGet(this, _state3).distance;
   }
   /**
    * Set the distance.
    * @param {number} d - The distance.
    */
   set distance(d) {
-    __privateGet(this, _state4).distance = d;
+    __privateGet(this, _state3).distance = d;
     __privateSet(this, _matrix4, null);
   }
   /**
@@ -25359,14 +25842,14 @@ const _Trackball = class _Trackball extends NavBase {
    * @returns {IVector4} The rotation.
    */
   get rotation() {
-    return __privateGet(this, _state4).rotation;
+    return __privateGet(this, _state3).rotation;
   }
   /**
    * Set the rotation.
    * @param {IVector4} r - The rotation.
    */
   set rotation(r2) {
-    copy(__privateGet(this, _state4).rotation, r2);
+    copy(__privateGet(this, _state3).rotation, r2);
     __privateSet(this, _matrix4, null);
     __privateSet(this, _localUp, null);
   }
@@ -25443,7 +25926,7 @@ const _Trackball = class _Trackball extends NavBase {
    * Reset the navigator to its default state.
    */
   reset() {
-    __privateSet(this, _state4, makeDefaultTrackballState());
+    __privateSet(this, _state3, makeDefaultTrackballState());
     __privateSet(this, _matrix4, null);
   }
   /**
@@ -25457,7 +25940,7 @@ const _Trackball = class _Trackball extends NavBase {
    * @returns {INavigationState} The internal state.
    */
   getInternalState() {
-    const state = __privateGet(this, _state4);
+    const state = __privateGet(this, _state3);
     const result = {
       center: [...state.center],
       distance: state.distance,
@@ -25739,7 +26222,7 @@ _matrix4 = new WeakMap();
 _inverse = new WeakMap();
 _mode2 = new WeakMap();
 _localUp = new WeakMap();
-_state4 = new WeakMap();
+_state3 = new WeakMap();
 _Trackball.rotateVector = (rm, v) => {
   const answer = [0, 0, 0];
   transformMat4$1(answer, v, rm);
@@ -27942,6 +28425,12 @@ let Viewer$1 = (_g = class extends Surface {
    * @returns {(ICommand | null)} The command or null if there is none.
    */
   getCommand(event) {
+    if (DEVELOPER_BUILD) {
+      const { type, keysDown, buttonsDown } = event;
+      if ("mouse_wheel" !== type && keysDown.size <= 0 && buttonsDown.size <= 0) {
+        return null;
+      }
+    }
     const input = this.makeCommandMapKey(event);
     const name = __privateGet(_g, _inputToCommand).get(input);
     if (!name) {
@@ -28808,7 +29297,7 @@ const setCullBackFaces = (scene, on) => {
 };
 function Viewer({ viewerId, ...rest }) {
   const [boxesScene, setBoxesScene] = reactExports.useState(null);
-  const [id] = reactExports.useState(getNextId());
+  const [id] = reactExports.useState(getNextId("Viewer Component"));
   const [progress, setProgress] = reactExports.useState(0);
   const canvas = reactExports.useRef(null);
   const loader = reactExports.useRef(null);
@@ -29160,6 +29649,7 @@ function Viewer({ viewerId, ...rest }) {
 let renderCount = 0;
 const LEFT_VIEWER = "left_viewer";
 const RIGHT_VIEWER = "right_viewer";
+const NUM_VIEWERS = DEVELOPER_BUILD ? 2 : 1;
 function App() {
   const [count, setCount] = reactExports.useState(0);
   const [showPanel, setShowPanel] = reactExports.useState(true);
@@ -29199,7 +29689,7 @@ function App() {
   );
   const buildTimeStamp = reactExports.useMemo(
     () => {
-      const date = /* @__PURE__ */ new Date(1795931345157);
+      const date = /* @__PURE__ */ new Date(1795939223011);
       const Y = date.getFullYear();
       const M = String(date.getMonth() + 1).padStart(2, "0");
       const D = String(date.getDate()).padStart(2, "0");
@@ -29595,7 +30085,7 @@ function App() {
     viewer
   ]);
   const renderViewer = reactExports.useCallback((viewerId) => {
-    const border2 = "none";
+    const border2 = NUM_VIEWERS > 1 ? `1px ${viewerId === currentViewerId ? "solid red" : "solid transparent"}` : "none";
     return /* @__PURE__ */ jsxRuntimeExports.jsx(
       "div",
       {
@@ -29627,7 +30117,7 @@ function App() {
   }, [
     renderViewer
   ]);
-  reactExports.useMemo(() => {
+  const rightViewer = reactExports.useMemo(() => {
     return renderViewer(RIGHT_VIEWER);
   }, [
     renderViewer
@@ -29686,7 +30176,7 @@ function App() {
             },
             children: [
               leftViewer,
-              null
+              NUM_VIEWERS > 1 ? rightViewer : null
             ]
           }
         ) })
@@ -43297,4 +43787,4 @@ clientExports.createRoot(document.getElementById("root")).render(
     /* @__PURE__ */ jsxRuntimeExports.jsx(App, {})
   ] }) })
 );
-//# sourceMappingURL=index-vXfLE1Nk.js.map
+//# sourceMappingURL=index-CAQiOfXJ.js.map
