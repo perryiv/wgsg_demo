@@ -16,7 +16,7 @@ var __privateWrapper = (obj, member, setter, getter) => ({
     return __privateGet(obj, member, getter);
   }
 });
-var _a, _id, _refCount, _b, _instance, _isInitializing, _options, _onLost, _autoRecover, _recovering, _recoveredCallbacks, _destroyedOnPurpose, _device, _preferredFormat, _adapterInfo, _totalBufferBytes, _values, _buffer, _device2, _c, _black, _blue, _gray, _green, _magenta, _orange, _red, _transparent, _white, _yellow, _min, _max, _c2, _planes, _p0, _p1, _c3, _r, _d, _state, _shapes, _matrices, _matrix, _stateGroupMap, _shader, _options2, _projMatrixMap, _device3, _querySet, _resolveBuffer, _freeBuffers, _numBuffers, _current, _destroyed, _code, _module, _pipelines, _device4, _buffer2, _bindGroup, _values2, _capacity, _count, _stride, _device5, _totalBytes, _image, _srgb, _mipmaps, _sampler, _texture, _view, _device6, _purgeFrames, _label, _layout, _size, _numTextures, _items, _index, _frame, _recent, _projMatrix, _camera, _material, _diffuseTexture, _emissiveTexture, _pipelineLayout, _ambient, _diffuse, _specular, _emission, _shininess, _alphaCutoff, _clearcoat, _clearcoatShininess, _twoSidedLight, _lightDir, _ambientLight, _camera2, _material2, _edgeColor, _edgeWidth, _verticesLayout, _pulled, _warned, _state2, _parents, _flags, _userData, _e, _children, _sphere, _outsideBounds, _matrix2, _topology, _first, _count2, _indices, _points, _normals, _colors, _texCoords, _primitives, _box, _center, _radius, _numSubdivisions, _ambient2, _diffuse2, _specular2, _emission2, _shininess2, _alphaMask, _alphaCutoff2, _clearcoat2, _clearcoatShininess2, _color, _mode, _write, _diffuse3, _emissive, _value, _name, _layer, _bin, _binSort, _shader2, _topology2, _apply, _reset, _attributes, _singleton, _singleton2, _singleton3, _singleton4, _singleton5, _diffuse4, _alphaCutoff3, _camera3, _material3, _pipelines2, _sort, _sorted, _bins, _layers, _matrices2, _numMatrices, _viewMatrix, _projMatrix2, _projMatrixKey, _root, _defaultState, _currentState, _info, _matrix3, _frustum, _topFrustum, _frustums, _depth, _allInside, _context, _texture2, _depthTexture, _clearColor, _renderPassEncoder, _commandEncoder, _geometry, _shader3, _vertexArrays, _texCoords2, _info2, _device7, _frame2, _gpuTimer, _onGpuTime, _objects, _offsets, _boundMatrix, _wasDirty, _shapeColor, _groupColor, _indices2, _points2, _colors2, _geom, _boxes, _scene, _viewer, _dirty, _data, _progress, _data2, _onProgress, _nodes, _meshes, _floats, _texCoords3, _colors3, _indices3, _flipped, _triangles, _states, _transparentStates, _building, _numPrimitives, _numPrimitivesDone, _lastYield, _meshesDone, _skipped, _decoder, _textures, _images, _warnings, _maxVerticesPerGeometry, _points3, _normals2, _numVertices, _maxVertices, _maxTriangles, _localPoints, _localNormals, _localIndices, _localToGlobal, _numLocalVertices, _numLocalIndices, _globalToLocal, _scene2, _hasNormals, _state3, _color2, _near, _far, _onUpdateNearFar, _fov, _aspect, _matrix4, _inverse, _mode2, _localUp, _state4, _fun, _name2, _startTime, _duration, _axis, _angle, _space, _resetRotation, _scaleIn, _scaleOut, _scale, _scale2, _firstStart, _lastStart, _interval, _update, _cull, _draw, _cpu, _gpu, _gpuMethod, _samples, _window, _maxInterval, _lastStart2, _gpuMethod2, _update2, _cull2, _draw2, _cpu2, _gpu2, _interval2, _canvas, _context2, _observer, _viewport, _scene3, _projection, _handles, _frame3, _visitors, _root2, _defaultState2, _clearColor2, _info3, _flags2, _frameTimes, _renderContinuously, _frustumCulling, _device8, _onDeviceRecovered, _measurement, _recorder, _eventListeners, _f, _mouse, _navBase, _eventHandlers, _keyboardListeners, _mouseListeners, _clientListeners, _branches, _keysDown, _animations, _options3, _decorators, _g, _commands, _inputToCommand;
+var _a, _id, _refCount, _b, _instance, _isInitializing, _options, _onLost, _autoRecover, _recovering, _recoveredCallbacks, _destroyedOnPurpose, _device, _preferredFormat, _adapterInfo, _totalBufferBytes, _values, _buffer, _device2, _c, _black, _blue, _gray, _green, _magenta, _orange, _red, _transparent, _white, _yellow, _min, _max, _c2, _planes, _p0, _p1, _c3, _r, _d, _state, _shapes, _matrices, _matrix, _stateGroupMap, _shader, _options2, _projMatrixMap, _device3, _querySet, _resolveBuffer, _freeBuffers, _numBuffers, _current, _destroyed, _code, _module, _pipelines, _device4, _buffer2, _bindGroup, _values2, _capacity, _count, _stride, _device5, _totalBytes, _image, _srgb, _mipmaps, _sampler, _texture, _view, _device6, _purgeFrames, _label, _layout, _size, _numTextures, _items, _index, _frame, _recent, _projMatrix, _camera, _material, _diffuseTexture, _emissiveTexture, _pipelineLayout, _ambient, _diffuse, _specular, _emission, _shininess, _alphaCutoff, _clearcoat, _clearcoatShininess, _twoSidedLight, _lightDir, _ambientLight, _camera2, _material2, _edgeColor, _edgeWidth, _verticesLayout, _pulled, _warned, _state2, _parents, _flags, _userData, _e, _children, _sphere, _outsideBounds, _matrix2, _topology, _first, _count2, _indices, _points, _normals, _colors, _texCoords, _primitives, _box, _center, _radius, _numSubdivisions, _ambient2, _diffuse2, _specular2, _emission2, _shininess2, _alphaMask, _alphaCutoff2, _clearcoat2, _clearcoatShininess2, _color, _mode, _write, _diffuse3, _emissive, _value, _name, _layer, _bin, _binSort, _shader2, _apply, _reset, _attributes, _singleton, _singleton2, _singleton3, _singleton4, _singleton5, _diffuse4, _alphaCutoff3, _camera3, _material3, _pipelines2, _sort, _sorted, _bins, _layers, _matrices2, _numMatrices, _viewMatrix, _projMatrix2, _projMatrixKey, _root, _defaultState, _currentState, _info, _matrix3, _frustum, _topFrustum, _frustums, _depth, _allInside, _context, _texture2, _depthTexture, _clearColor, _renderPassEncoder, _commandEncoder, _geometry, _shader3, _vertexArrays, _texCoords2, _topology2, _stripIndexFormat, _info2, _device7, _frame2, _gpuTimer, _onGpuTime, _objects, _offsets, _boundMatrix, _wasDirty, _shapeColor, _groupColor, _indices2, _points2, _colors2, _geom, _boxes, _scene, _viewer, _dirty, _data, _progress, _data2, _onProgress, _nodes, _meshes, _floats, _texCoords3, _colors3, _indices3, _flipped, _triangles, _lines, _states, _transparentStates, _building, _numPrimitives, _numPrimitivesDone, _lastYield, _meshesDone, _skipped, _decoder, _textures, _images, _warnings, _maxVerticesPerGeometry, _points3, _normals2, _numVertices, _maxVertices, _maxTriangles, _localPoints, _localNormals, _localIndices, _localToGlobal, _numLocalVertices, _numLocalIndices, _globalToLocal, _scene2, _hasNormals, _state3, _color2, _near, _far, _onUpdateNearFar, _fov, _aspect, _matrix4, _inverse, _mode2, _localUp, _state4, _fun, _name2, _startTime, _duration, _axis, _angle, _space, _resetRotation, _scaleIn, _scaleOut, _scale, _scale2, _firstStart, _lastStart, _interval, _update, _cull, _draw, _cpu, _gpu, _gpuMethod, _samples, _window, _maxInterval, _lastStart2, _gpuMethod2, _update2, _cull2, _draw2, _cpu2, _gpu2, _interval2, _canvas, _context2, _observer, _viewport, _scene3, _projection, _handles, _frame3, _visitors, _root2, _defaultState2, _clearColor2, _info3, _flags2, _frameTimes, _renderContinuously, _frustumCulling, _device8, _onDeviceRecovered, _measurement, _recorder, _eventListeners, _f, _mouse, _navBase, _eventHandlers, _keyboardListeners, _mouseListeners, _clientListeners, _branches, _keysDown, _animations, _options3, _decorators, _g, _commands, _inputToCommand;
 function _mergeNamespaces(n, m) {
   for (var i = 0; i < m.length; i++) {
     const e = m[i];
@@ -10870,6 +10870,50 @@ const makeTriangleEdges = (points, indices) => {
   lines.length = 0;
   return answer;
 };
+const toArray$1 = (lines) => {
+  const kept = [];
+  let largest = 0;
+  for (let i = 0; i + 1 < lines.length; i += 2) {
+    const a = lines[i];
+    const b = lines[i + 1];
+    if (a !== b) {
+      kept.push(a, b);
+      largest = Math.max(largest, a, b);
+    }
+  }
+  return largest <= 65535 ? new Uint16Array(kept) : new Uint32Array(kept);
+};
+const stripToLines = (vertices) => {
+  const lines = [];
+  for (let i = 0; i + 1 < vertices.length; ++i) {
+    lines.push(vertices[i], vertices[i + 1]);
+  }
+  return toArray$1(lines);
+};
+const loopToLines = (vertices) => {
+  const lines = [];
+  const count = vertices.length;
+  for (let i = 0; i + 1 < count; ++i) {
+    lines.push(vertices[i], vertices[i + 1]);
+  }
+  if (count > 1) {
+    lines.push(vertices[count - 1], vertices[0]);
+  }
+  return toArray$1(lines);
+};
+const toLines = (topology, vertices) => {
+  switch (topology) {
+    case "line-strip":
+      return stripToLines(vertices);
+    case "line-loop":
+      return loopToLines(vertices);
+    case "line-list":
+      return toArray$1(Array.from(vertices));
+    default: {
+      throw new Error(`Unknown line topology '${topology}'`);
+    }
+  }
+};
 function subdivide(x1, y1, z1, x2, y2, z2, x3, y3, z3, numPoints, depth, fun) {
   if (0 === depth) {
     const i1 = numPoints.value++;
@@ -14656,7 +14700,8 @@ function makeLine(input) {
   return new Line(near, far);
 }
 const makePipelineKey = (options) => {
-  const key = `${options.topology} ${options.cullMode} ${options.depthWrite ? "depth-write" : "no-depth-write"}`;
+  const strip = options.stripIndexFormat ? ` strip-${options.stripIndexFormat}` : "";
+  const key = `${options.topology}${strip} ${options.cullMode} ${options.depthWrite ? "depth-write" : "no-depth-write"}`;
   const colors = true === options.vertexColors ? " vertex-colors" : "";
   const texCoords = true === options.texCoords ? " tex-coords" : "";
   return `${key}${colors}${texCoords}`;
@@ -14774,11 +14819,21 @@ class ShaderBase extends Base$1 {
     return pipeline;
   }
   /**
+   * Can this shader draw primitives with the given topology? Most shaders
+   * can draw them all. Overload if needed.
+   * @param {GPUPrimitiveTopology} topology - The topology.
+   * @returns {boolean} True if it can.
+   */
+  supportsTopology(topology) {
+    return true;
+  }
+  /**
    * Set the bind group with the buffers that the vertex shader pulls the
    * vertices from. Only called when pullsVertices is true. Overload if needed.
    * @param {GPURenderPassEncoder} pass - The render pass encoder.
    * @param {IPulledVerticesInput} input - The geometry, its indices if any,
-   * and an object that identifies the primitives, for caching.
+   * the topology of its primitives, the first vertex when there are no
+   * indices, and an object that identifies the primitives, for caching.
    * @returns {number | null} The value to pass as the first instance when
    * drawing, which tells the vertex shader how to read the indices, or null
    * if the vertices cannot be drawn, which is always the case here.
@@ -15630,7 +15685,7 @@ class WithMatrices extends ShaderBase {
    */
   makePipeline(options) {
     const { device, renderFormat } = Device.instance;
-    const { topology, cullMode, depthWrite } = options;
+    const { topology, stripIndexFormat, cullMode, depthWrite } = options;
     const arrays = this.getVertexArrays(options);
     const colors = arrays.includes("colors");
     const pipeline = device.createRenderPipeline({
@@ -15660,7 +15715,8 @@ class WithMatrices extends ShaderBase {
       },
       primitive: {
         topology,
-        cullMode
+        cullMode,
+        ...stripIndexFormat ? { stripIndexFormat } : {}
       },
       depthStencil: {
         depthWriteEnabled: depthWrite,
@@ -16081,6 +16137,8 @@ const PULLED_INDICES_UINT16 = 1;
 const PULLED_INDICES_UINT32 = 2;
 const PULLED_COLORS = 4;
 const PULLED_TEX_COORDS = 8;
+const PULLED_STRIP = 16;
+const PULLED_STRIP_ODD = 32;
 const PULLED_VERTICES_BIND_GROUP = 3;
 class WithEdges extends Lighting {
   /**
@@ -16152,6 +16210,26 @@ class WithEdges extends Lighting {
     this.materialChanged();
   }
   /**
+   * This shader reads the corners of each triangle, so it only draws
+   * triangle lists and strips.
+   * @param {GPUPrimitiveTopology} topology - The topology.
+   * @returns {boolean} True if it's a triangle list or strip.
+   */
+  supportsTopology(topology) {
+    return "triangle-list" === topology || "triangle-strip" === topology;
+  }
+  /**
+   * Make the pipeline. It always draws a triangle list, even for a strip,
+   * because the vertex shader draws three corners for each triangle, and
+   * reads the strip itself. So there is no strip index format either.
+   * @param {IPipelineOptions} options - The pipeline options.
+   * @returns {GPURenderPipeline} The render pipeline.
+   */
+  makePipeline(options) {
+    const { stripIndexFormat, ...rest } = options;
+    return super.makePipeline({ ...rest, topology: "triangle-list" });
+  }
+  /**
    * Get the number of 4-byte values in the material's uniforms. The edge
    * color, the edge width, and three unused values so that the size is a
    * multiple of 16 bytes, like the struct in the shader code.
@@ -16218,7 +16296,7 @@ class WithEdges extends Lighting {
    */
   setPulledVertices(pass, input) {
     var _a2, _b2, _c4, _d2, _e2;
-    const { geometry, indices, key } = input;
+    const { geometry, indices, topology, first, key } = input;
     const points = (_a2 = geometry.points) == null ? void 0 : _a2.buffer;
     if (!points) {
       return null;
@@ -16236,6 +16314,12 @@ class WithEdges extends Lighting {
       }
       indexBuffer = buffer;
       mode = 2 === ((_c4 = indices.values) == null ? void 0 : _c4.BYTES_PER_ELEMENT) ? PULLED_INDICES_UINT16 : PULLED_INDICES_UINT32;
+    }
+    if ("triangle-strip" === topology) {
+      mode += PULLED_STRIP;
+      if (1 === first % 2) {
+        mode += PULLED_STRIP_ODD;
+      }
     }
     let colors = points;
     if (geometry.hasVertexColors) {
@@ -16948,6 +17032,15 @@ class Base extends Base$1 {
     __privateSet(this, _topology, topology);
   }
   /**
+   * Get the index format that a pipeline needs to draw these primitives,
+   * which only strips drawn with indices need. These have no indices, so
+   * they don't need one. Overload if needed.
+   * @returns {GPUIndexFormat | undefined} The index format, or undefined.
+   */
+  get stripIndexFormat() {
+    return void 0;
+  }
+  /**
    * Return an object used when converting to JSON.
    * @returns {object} An object used when converting to JSON.
    */
@@ -17144,6 +17237,17 @@ class Indexed extends Base {
   get numIndices() {
     const indices = __privateGet(this, _indices);
     return indices ? indices.length : 0;
+  }
+  /**
+   * Get the index format that a pipeline needs to draw these primitives:
+   * the index type if they're strips, and otherwise undefined.
+   * @returns {GPUIndexFormat | undefined} The index format, or undefined.
+   */
+  get stripIndexFormat() {
+    var _a2;
+    const { topology } = this;
+    const strip = "line-strip" === topology || "triangle-strip" === topology;
+    return strip && ((_a2 = __privateGet(this, _indices)) == null ? void 0 : _a2.values) ? this.indexType : void 0;
   }
   /**
    * Get the index type.
@@ -17475,6 +17579,35 @@ class Geometry extends Shape {
     }
     __privateSet(this, _primitives, primitives);
     this.dirtyBounds();
+  }
+  /**
+   * Call the given function once for each topology that the primitives
+   * have, in the order they first appear. Most geometries have one. Strips
+   * drawn with indices also need their index format, so each topology and
+   * index format is a separate one.
+   * @param {Function} func - The function to call with the topology and
+   * the index format, which is undefined unless they're strips with indices.
+   */
+  forEachTopology(func) {
+    const primitives = __privateGet(this, _primitives);
+    if (!primitives) {
+      return;
+    }
+    const count = primitives.length;
+    for (let i = 0; i < count; ++i) {
+      const { topology, stripIndexFormat } = primitives[i];
+      let seen = false;
+      for (let j = 0; j < i; ++j) {
+        const other = primitives[j];
+        if (topology === other.topology && stripIndexFormat === other.stripIndexFormat) {
+          seen = true;
+          break;
+        }
+      }
+      if (!seen) {
+        func(topology, stripIndexFormat);
+      }
+    }
   }
   /**
    * Called when this geometry starts being used. So do its state, arrays,
@@ -17811,7 +17944,7 @@ class Attribute extends Base$1 {
    * Change the options that the GPU pipeline is made with, for attributes
    * that are part of the pipeline, like face culling. Most attributes are
    * not, so this does nothing. Overload if needed.
-   * @param {IPipelineOptions} options - The pipeline options to change.
+   * @param {IStatePipelineOptions} options - The pipeline options to change.
    */
   configurePipeline(options) {
   }
@@ -18231,7 +18364,7 @@ const _CullFace = class _CullFace extends Attribute {
   }
   /**
    * Set the cull mode in the pipeline options.
-   * @param {IPipelineOptions} options - The pipeline options to change.
+   * @param {IStatePipelineOptions} options - The pipeline options to change.
    */
   configurePipeline(options) {
     options.cullMode = this.mode;
@@ -18310,7 +18443,7 @@ const _Depth = class _Depth extends Attribute {
   }
   /**
    * Set depth writing in the pipeline options.
-   * @param {IPipelineOptions} options - The pipeline options to change.
+   * @param {IStatePipelineOptions} options - The pipeline options to change.
    */
   configurePipeline(options) {
     options.depthWrite = this.write;
@@ -18536,11 +18669,10 @@ class State extends Base$1 {
     __privateAdd(this, _bin, 0);
     __privateAdd(this, _binSort, null);
     __privateAdd(this, _shader2, null);
-    __privateAdd(this, _topology2, "triangle-list");
     __privateAdd(this, _apply, defaultApplyFunction);
     __privateAdd(this, _reset, defaultResetFunction);
     __privateAdd(this, _attributes, /* @__PURE__ */ new Map());
-    const { name, layer, bin, binSort, shader, topology, apply, reset } = input ?? {};
+    const { name, layer, bin, binSort, shader, apply, reset } = input ?? {};
     if (name) {
       __privateSet(this, _name, name);
     }
@@ -18555,9 +18687,6 @@ class State extends Base$1 {
     }
     if (shader) {
       __privateSet(this, _shader2, shader);
-    }
-    if (topology) {
-      __privateSet(this, _topology2, topology);
     }
     if (apply) {
       __privateSet(this, _apply, apply);
@@ -18746,28 +18875,14 @@ class State extends Base$1 {
     __privateSet(this, _binSort, binSort);
   }
   /**
-   * Get the topology.
-   * @returns {GPUPrimitiveTopology} The topology.
-   */
-  get topology() {
-    return __privateGet(this, _topology2);
-  }
-  /**
-   * Set the topology.
-   * @param {GPUPrimitiveTopology} topology - The new topology.
-   */
-  set topology(topology) {
-    __privateSet(this, _topology2, topology);
-  }
-  /**
    * Get the options that the GPU pipeline is made with. They start with
-   * the topology and no face culling, and then each attribute can change
-   * them. States with the same shader and options share a pipeline.
-   * @returns {IPipelineOptions} The pipeline options.
+   * no face culling, and then each attribute can change them. The
+   * topology isn't one of them, because it comes from the geometry.
+   * States with the same shader and options share a pipeline.
+   * @returns {IStatePipelineOptions} The pipeline options.
    */
   get pipelineOptions() {
     const options = {
-      topology: this.topology,
       cullMode: "none",
       depthWrite: true
     };
@@ -18804,7 +18919,6 @@ class State extends Base$1 {
       bin: this.bin,
       binSort: this.binSort,
       shader: shader ? shader.type : null,
-      topology: this.topology,
       attributes
     };
   }
@@ -18814,7 +18928,6 @@ _layer = new WeakMap();
 _bin = new WeakMap();
 _binSort = new WeakMap();
 _shader2 = new WeakMap();
-_topology2 = new WeakMap();
 _apply = new WeakMap();
 _reset = new WeakMap();
 _attributes = new WeakMap();
@@ -18862,27 +18975,50 @@ const PULLED_INDICES_UINT32 = 2u;
 const PULLED_INDICES_MASK = 3u;
 const PULLED_COLORS = 4u;
 const PULLED_TEX_COORDS = 8u;
+const PULLED_STRIP = 16u;
+const PULLED_STRIP_ODD = 32u;
+
+// Return the place in a triangle strip of the given corner. Triangle i is
+// ( i, i + 1, i + 2 ) when i is even, and ( i, i + 2, i + 1 ) when it's odd,
+// as glTF says, which turns every other one around, so they all face the
+// same way. Even and odd count from the strip's start, so when it starts on
+// an odd vertex, they're switched.
+fn getStripPlace ( corner: u32, mode: u32 ) -> u32
+{
+	let triangle = corner / 3u;
+	let start = select ( 0u, 1u, ( 0u != ( mode & PULLED_STRIP_ODD ) ) );
+	let odd = ( ( triangle + start ) & 1u );
+	switch ( corner % 3u )
+	{
+		case 1u: { return triangle + 1u + odd; }
+		case 2u: { return triangle + 2u - odd; }
+		default: { return triangle; }
+	}
+}
 
 // Return the index of the vertex at the given corner. The corners are
-// counted from the start of the draw, three for each triangle.
+// counted from the start of the draw, three for each triangle. In a list,
+// that's the vertex's place in the list. In a strip, its place is found
+// from the corner.
 fn getIndex ( corner: u32, mode: u32 ) -> u32
 {
+	let place = select ( corner, getStripPlace ( corner, mode ), ( 0u != ( mode & PULLED_STRIP ) ) );
 	switch ( mode & PULLED_INDICES_MASK )
 	{
 		case PULLED_INDICES_UINT16:
 		{
 			// Two 16-bit indices are packed in each 32-bit value, the first
 			// one in the low half.
-			let both = indices[corner / 2u];
-			return select ( both & 0xFFFFu, both >> 16u, ( 1u == ( corner & 1u ) ) );
+			let both = indices[place / 2u];
+			return select ( both & 0xFFFFu, both >> 16u, ( 1u == ( place & 1u ) ) );
 		}
 		case PULLED_INDICES_UINT32:
 		{
-			return indices[corner];
+			return indices[place];
 		}
 		default:
 		{
-			return corner;
+			return place;
 		}
 	}
 }
@@ -18963,13 +19099,10 @@ const _FlatEdges = class _FlatEdges extends WithEdges {
   /**
    * Construct the class.
    * @class
-   * @param {IFlatEdgesShaderInput} [input] - The input.
    */
-  constructor(input) {
-    const topology = input == null ? void 0 : input.topology;
+  constructor() {
     super({
-      code: lighting + common + code$4,
-      topology: topology ?? "triangle-list"
+      code: lighting + common + code$4
     });
     this.usesNormals = false;
   }
@@ -18996,9 +19129,9 @@ const _FlatEdges = class _FlatEdges extends WithEdges {
 };
 _singleton = new WeakMap();
 __privateAdd(_FlatEdges, _singleton, makeSingleton(() => new _FlatEdges()));
-_FlatEdges.makeState = ({ topology }) => {
+_FlatEdges.makeState = () => {
   const shader = _FlatEdges.instance;
-  return new State({ shader, topology });
+  return new State({ shader });
 };
 let FlatEdges = _FlatEdges;
 const code$3 = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2026, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders with flat shading. The geometry does not need\n//	normal vectors. The fragment shader calculates the normal of the triangle\n//	from how the position changes between neighboring pixels. It is appended\n//	to Lighting.wgsl.\n//\n///////////////////////////////////////////////////////////////////////////////\n\n// The material, in bind group 1. This has to match makeMaterialUniforms().\n// The camera, the object, and the lighting are in Lighting.wgsl, which comes\n// first.\nstruct Material\n{\n	surface: Surface,\n};\n\n@group ( 1 ) @binding ( 0 ) var<uniform> material : Material;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) viewPosition : vec3f,\n	@location ( 1 ) color : vec4f,\n	@location ( 2 ) texCoord : vec2f,\n};\n\n// The vertex shader for geometry without vertex colors.\n@vertex fn vs ( @location ( 0 ) position: vec4f, @location ( 3 ) texCoord: vec2f ) -> VertexOut\n{\n	return makeVertex ( position, vec4f ( 1.0 ), texCoord );\n}\n\n// The vertex shader for geometry with vertex colors.\n@vertex fn vsColors ( @location ( 0 ) position: vec4f, @location ( 2 ) color: vec4f, @location ( 3 ) texCoord: vec2f ) -> VertexOut\n{\n	return makeVertex ( position, color, texCoord );\n}\n\nfn makeVertex ( position: vec4f, color: vec4f, texCoord: vec2f ) -> VertexOut\n{\n	// The answer.\n	var answer : VertexOut;\n\n	// The vertex color, for the fragment shader.\n	answer.color = color;\n	answer.texCoord = texCoord;\n\n	// Transform the position to view space, and pass it to the fragment\n	// shader so that it can calculate the normal vector.\n	let viewPosition = object.viewMatrix * position;\n	answer.viewPosition = viewPosition.xyz;\n\n	// Transform the position to clip space.\n	answer.position = camera.projMatrix * viewPosition;\n\n	// Return the answer.\n	return answer;\n}\n\n// The fragment shader for geometry without vertex colors. It doesn't use the\n// interpolated white, which can be off by a little.\n@fragment fn fs ( fragData: VertexOut, @builtin ( front_facing ) frontFacing: bool ) -> @location ( 0 ) vec4f\n{\n	let normal = getNormal ( fragData, frontFacing );\n	let texel = textureSample ( diffuseTexture, diffuseSampler, fragData.texCoord );\n	let glow = textureSample ( emissiveTexture, emissiveSampler, fragData.texCoord );\n	return light ( normal, material.surface, texel, glow );\n}\n\n// The fragment shader for geometry with vertex colors, which multiply the\n// material's ambient and diffuse colors.\n@fragment fn fsColors ( fragData: VertexOut, @builtin ( front_facing ) frontFacing: bool ) -> @location ( 0 ) vec4f\n{\n	let normal = getNormal ( fragData, frontFacing );\n	let texel = textureSample ( diffuseTexture, diffuseSampler, fragData.texCoord );\n	let glow = textureSample ( emissiveTexture, emissiveSampler, fragData.texCoord );\n	return light ( normal, material.surface, ( fragData.color * texel ), glow );\n}\n\n// Return the normal of the triangle, in view space.\nfn getNormal ( fragData: VertexOut, frontFacing: bool ) -> vec3f\n{\n	// How the view-space position changes from one pixel to the next, to the\n	// right (x) and down (y). Both vectors are in the plane of the triangle,\n	// so their cross product is the triangle's normal vector. In this order\n	// it points towards the camera, because the screen's y axis points down.\n	// These have to be called before any branching.\n	let dx = dpdx ( fragData.viewPosition );\n	let dy = dpdy ( fragData.viewPosition );\n	var normal = normalize ( cross ( dy, dx ) );\n\n	// The normal above always points towards the camera, no matter which way\n	// the triangle is wound. Flip it for the back of the triangle so that\n	// one-sided lighting works like it does with normal vectors.\n	if ( !frontFacing )\n	{\n		normal = -normal;\n	}\n	return normal;\n}\n";
@@ -19006,13 +19139,10 @@ const _FlatShading = class _FlatShading extends Lighting {
   /**
    * Construct the class.
    * @class
-   * @param {IFlatShadingShaderInput} [input] - The input.
    */
-  constructor(input) {
-    const topology = input == null ? void 0 : input.topology;
+  constructor() {
     super({
-      code: lighting + code$3,
-      topology: topology ?? "triangle-list"
+      code: lighting + code$3
     });
   }
   /**
@@ -19048,9 +19178,9 @@ const _FlatShading = class _FlatShading extends Lighting {
 };
 _singleton2 = new WeakMap();
 __privateAdd(_FlatShading, _singleton2, makeSingleton(() => new _FlatShading()));
-_FlatShading.makeState = ({ topology }) => {
+_FlatShading.makeState = () => {
   const shader = _FlatShading.instance;
-  return new State({ shader, topology });
+  return new State({ shader });
 };
 let FlatShading = _FlatShading;
 const code$2 = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2026, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders with Phong shading and draws the triangle edges.\n//	It is appended to Lighting.wgsl and Edges.wgsl. The lighting is the same\n//	as PhongShading.wgsl.\n//\n///////////////////////////////////////////////////////////////////////////////\n\n@group ( 3 ) @binding ( 2 ) var<storage, read> normals : array<f32>;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) normal : vec3f,\n	@location ( 1 ) barycentric : vec3f,\n	@location ( 2 ) color : vec4f,\n	@location ( 3 ) @interpolate ( flat ) hasColors : u32,\n	@location ( 4 ) texCoord : vec2f,\n};\n\n@vertex fn vs ( @builtin ( vertex_index ) corner: u32, @builtin ( instance_index ) mode: u32 ) -> VertexOut\n{\n	// The answer.\n	var answer : VertexOut;\n\n	// Get the point and normal vector.\n	let index = getIndex ( corner, mode );\n	let position = getPoint ( index );\n	let i = index * 3u;\n	let normal = vec3f ( normals[i], normals[i + 1u], normals[i + 2u] );\n\n	// The vertex color, if there are any.\n	answer.color = getColor ( index, mode );\n	answer.hasColors = hasColors ( mode );\n	answer.texCoord = getTexCoord ( index, mode );\n\n	// Transform the position to clip space.\n	answer.position = camera.projMatrix * object.viewMatrix * position;\n\n	// Transform the normal to view space. We ignore the translation.\n	answer.normal = normalize ( ( object.viewMatrix * vec4f ( normal, 0.0 ) ).xyz );\n\n	// The fragment shader uses this to find the edges.\n	answer.barycentric = getBarycentric ( corner );\n\n	// Return the answer.\n	return answer;\n}\n\n@fragment fn fs ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	// These have to be called before any branching.\n	let change = fwidth ( fragData.barycentric );\n	let texel = textureSample ( diffuseTexture, diffuseSampler, fragData.texCoord );\n	let glow = textureSample ( emissiveTexture, emissiveSampler, fragData.texCoord );\n\n	// Light it. The diffuse texture multiplies the vertex color.\n	let vertexColor = getVertexColor ( fragData.color, fragData.hasColors ) * texel;\n	let color = light ( normalize ( fragData.normal ), material.surface, vertexColor, glow );\n\n	// Add the edges.\n	return addEdges ( color, fragData.barycentric, change );\n}\n";
@@ -19058,13 +19188,10 @@ const _PhongEdges = class _PhongEdges extends WithEdges {
   /**
    * Construct the class.
    * @class
-   * @param {IPhongEdgesShaderInput} [input] - The input.
    */
-  constructor(input) {
-    const topology = input == null ? void 0 : input.topology;
+  constructor() {
     super({
-      code: lighting + common + code$2,
-      topology: topology ?? "triangle-list"
+      code: lighting + common + code$2
     });
     this.usesNormals = true;
   }
@@ -19091,9 +19218,9 @@ const _PhongEdges = class _PhongEdges extends WithEdges {
 };
 _singleton3 = new WeakMap();
 __privateAdd(_PhongEdges, _singleton3, makeSingleton(() => new _PhongEdges()));
-_PhongEdges.makeState = ({ topology }) => {
+_PhongEdges.makeState = () => {
   const shader = _PhongEdges.instance;
-  return new State({ shader, topology });
+  return new State({ shader });
 };
 let PhongEdges = _PhongEdges;
 const code$1 = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2025, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders with Phong shading. It is appended to\n//	Lighting.wgsl.\n//	https://gist.github.com/ccincotti3/f5bbfca9acd27c0efb9a2d22509b5aca\n//\n///////////////////////////////////////////////////////////////////////////////\n\n// The material, in bind group 1. This has to match makeMaterialUniforms().\n// The camera, the object, and the lighting are in Lighting.wgsl, which comes\n// first.\nstruct Material\n{\n	surface: Surface,\n};\n\n@group ( 1 ) @binding ( 0 ) var<uniform> material : Material;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) normal : vec3f,\n	@location ( 1 ) color : vec4f,\n	@location ( 2 ) texCoord : vec2f,\n};\n\n// The vertex shader for geometry without vertex colors.\n@vertex fn vs ( @location ( 0 ) position: vec4f, @location ( 1 ) normal: vec3f, @location ( 3 ) texCoord: vec2f ) -> VertexOut\n{\n	return makeVertex ( position, normal, vec4f ( 1.0 ), texCoord );\n}\n\n// The vertex shader for geometry with vertex colors.\n@vertex fn vsColors ( @location ( 0 ) position: vec4f, @location ( 1 ) normal: vec3f, @location ( 2 ) color: vec4f, @location ( 3 ) texCoord: vec2f ) -> VertexOut\n{\n	return makeVertex ( position, normal, color, texCoord );\n}\n\nfn makeVertex ( position: vec4f, normal: vec3f, color: vec4f, texCoord: vec2f ) -> VertexOut\n{\n	// The answer.\n	var answer : VertexOut;\n\n	// The vertex color, for the fragment shader.\n	answer.color = color;\n	answer.texCoord = texCoord;\n\n	// Transform the position to view space.\n	answer.position = camera.projMatrix * object.viewMatrix * position;\n\n	// Transform the normal to view space. We ignore the translation.\n	answer.normal = normalize ( ( object.viewMatrix * vec4f ( normal, 0.0 ) ).xyz );\n\n	// Return the answer.\n	return answer;\n}\n\n// The fragment shader for geometry without vertex colors. It doesn't use the\n// interpolated white, which can be off by a little.\n@fragment fn fs ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	let texel = textureSample ( diffuseTexture, diffuseSampler, fragData.texCoord );\n	let glow = textureSample ( emissiveTexture, emissiveSampler, fragData.texCoord );\n	return light ( normalize ( fragData.normal ), material.surface, texel, glow );\n}\n\n// The fragment shader for geometry with vertex colors, which multiply the\n// material's ambient and diffuse colors.\n@fragment fn fsColors ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	let texel = textureSample ( diffuseTexture, diffuseSampler, fragData.texCoord );\n	let glow = textureSample ( emissiveTexture, emissiveSampler, fragData.texCoord );\n	return light ( normalize ( fragData.normal ), material.surface, ( fragData.color * texel ), glow );\n}\n";
@@ -19101,13 +19228,10 @@ const _PhongShading = class _PhongShading extends Lighting {
   /**
    * Construct the class.
    * @class
-   * @param {IPhongShadingShaderInput} [input] - The input.
    */
-  constructor(input) {
-    const topology = input == null ? void 0 : input.topology;
+  constructor() {
     super({
-      code: lighting + code$1,
-      topology: topology ?? "triangle-list"
+      code: lighting + code$1
     });
   }
   /**
@@ -19143,9 +19267,9 @@ const _PhongShading = class _PhongShading extends Lighting {
 };
 _singleton4 = new WeakMap();
 __privateAdd(_PhongShading, _singleton4, makeSingleton(() => new _PhongShading()));
-_PhongShading.makeState = ({ topology }) => {
+_PhongShading.makeState = () => {
   const shader = _PhongShading.instance;
-  return new State({ shader, topology });
+  return new State({ shader });
 };
 let PhongShading = _PhongShading;
 const code = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2025, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders a solid color, without lighting: the material's\n//	diffuse color, times the vertex colors if there are any.\n//	https://gist.github.com/ccincotti3/f5bbfca9acd27c0efb9a2d22509b5aca\n//\n///////////////////////////////////////////////////////////////////////////////\n\n// The camera, in bind group 0. This has to match makeCameraUniforms().\nstruct Camera\n{\n	projMatrix: mat4x4f,\n};\n\n// The material, in bind group 1. This has to match makeMaterialUniforms().\nstruct Material\n{\n	diffuse: vec4f,\n	alphaCutoff: f32, // Negative means no alpha mask.\n};\n\n// The object, in bind group 2, from ObjectMatrices.\nstruct Object\n{\n	viewMatrix: mat4x4f,\n};\n\n@group ( 0 ) @binding ( 0 ) var<uniform> camera : Camera;\n@group ( 1 ) @binding ( 0 ) var<uniform> material : Material;\n@group ( 2 ) @binding ( 0 ) var<uniform> object : Object;\n\n// The diffuse texture and its sampler, after the material in bind group 1.\n// Without a texture, it's a white one that gives exactly 1.\n@group ( 1 ) @binding ( 1 ) var diffuseTexture : texture_2d<f32>;\n@group ( 1 ) @binding ( 2 ) var diffuseSampler : sampler;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) color : vec4f,\n	@location ( 1 ) texCoord : vec2f,\n};\n\n// The vertex shader for geometry without vertex colors.\n@vertex fn vs ( @location ( 0 ) position: vec4f, @location ( 3 ) texCoord: vec2f ) -> VertexOut\n{\n	return makeVertex ( position, vec4f ( 1.0 ), texCoord );\n}\n\n// The vertex shader for geometry with vertex colors.\n@vertex fn vsColors ( @location ( 0 ) position: vec4f, @location ( 2 ) color: vec4f, @location ( 3 ) texCoord: vec2f ) -> VertexOut\n{\n	return makeVertex ( position, color, texCoord );\n}\n\nfn makeVertex ( position: vec4f, color: vec4f, texCoord: vec2f ) -> VertexOut\n{\n	var output : VertexOut;\n	output.position = camera.projMatrix * object.viewMatrix * position;\n\n	// The vertex color and texture coordinate, for the fragment shader.\n	output.color = color;\n	output.texCoord = texCoord;\n	return output;\n}\n\n// The fragment shader for geometry without vertex colors. The diffuse\n// texture multiplies the material's diffuse color.\n@fragment fn fs ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	let texel = textureSample ( diffuseTexture, diffuseSampler, fragData.texCoord );\n	return shade ( material.diffuse * texel );\n}\n\n// The fragment shader for geometry with vertex colors. They and the diffuse\n// texture multiply the material's diffuse color.\n@fragment fn fsColors ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	let texel = textureSample ( diffuseTexture, diffuseSampler, fragData.texCoord );\n	return shade ( material.diffuse * fragData.color * texel );\n}\n\nfn shade ( color: vec4f ) -> vec4f\n{\n	// With an alpha mask, a pixel whose alpha is below the cutoff isn't\n	// drawn, and the others are opaque.\n	var alpha = color.a;\n	if ( material.alphaCutoff >= 0.0 )\n	{\n		if ( alpha < material.alphaCutoff )\n		{\n			discard;\n		}\n		alpha = 1.0;\n	}\n\n	// We assume that the canvas is configured for pre-multiplied alpha.\n	return vec4 ( color.rgb * alpha, alpha );\n}\n";
@@ -19153,13 +19277,10 @@ const _SolidColor = class _SolidColor extends WithMatrices {
   /**
    * Construct the class.
    * @class
-   * @param {ISolidColorShaderInput} [input] - The input.
    */
-  constructor(input) {
-    const topology = input == null ? void 0 : input.topology;
+  constructor() {
     super({
-      code,
-      topology: topology ?? "triangle-list"
+      code
     });
     __privateAdd(this, _diffuse4, [...DEFAULT_DIFFUSE]);
     __privateAdd(this, _alphaCutoff3, null);
@@ -19275,9 +19396,9 @@ _alphaCutoff3 = new WeakMap();
 _camera3 = new WeakMap();
 _material3 = new WeakMap();
 __privateAdd(_SolidColor, _singleton5, makeSingleton(() => new _SolidColor()));
-_SolidColor.makeState = ({ topology }) => {
+_SolidColor.makeState = () => {
   const shader = _SolidColor.instance;
-  return new State({ shader, topology });
+  return new State({ shader });
 };
 let SolidColor = _SolidColor;
 const getTriangleEdgesShader = (shader, show) => {
@@ -19384,18 +19505,22 @@ class Bin extends Base$1 {
    * Get the pipeline. Make it if we have to.
    * @param {IRenderGraphInfo} info - The render graph info.
    * @param {State} state - The state.
-   * @param {boolean} [vertexColors] - Whether the shapes have vertex
-   * colors. The default is false.
-   * @param {boolean} [texCoords] - Whether the shapes have texture
-   * coordinates. The default is false.
+   * @param {IGeometryPipelineOptions} geometry - The options that the
+   * geometry decides: the topology of the primitives, the index format if
+   * they're strips with indices, and whether there are vertex colors and
+   * texture coordinates.
    * @returns {Pipeline} The pipeline.
    */
-  getPipeline(info, state, vertexColors = false, texCoords = false) {
+  getPipeline(info, state, geometry) {
     const { shader } = state;
     if (!shader) {
       throw new Error(`State '${state.name}' has invalid shader when getting pipeline`);
     }
-    const options = state.pipelineOptions;
+    const { topology, stripIndexFormat, vertexColors, texCoords } = geometry;
+    const options = { ...state.pipelineOptions, topology };
+    if (stripIndexFormat) {
+      options.stripIndexFormat = stripIndexFormat;
+    }
     if (vertexColors) {
       options.vertexColors = true;
     }
@@ -20041,16 +20166,27 @@ class Cull extends Multiply {
     }
     const layer = root.getLayer(info, state.layer);
     const bin = layer.getBin(info, state.bin, state.binSort);
-    const vertexColors = shape2 instanceof Geometry && shape2.hasVertexColors;
-    const texCoords = shape2 instanceof Geometry && shape2.hasTexCoords;
-    const pipeline = bin.getPipeline(info, state, vertexColors, texCoords);
-    const pmg = pipeline.getProjMatrixGroup(info, this.projMatrix, this.projMatrixKey);
-    const sg = pmg.getStateGroup(info, state);
+    const geometry = shape2 instanceof Geometry ? shape2 : null;
+    const vertexColors = true === (geometry == null ? void 0 : geometry.hasVertexColors);
+    const texCoords = true === (geometry == null ? void 0 : geometry.hasTexCoords);
     if (__privateGet(this, _matrix3) < 0) {
       __privateSet(this, _matrix3, root.addMatrix(info, this.viewMatrix));
     }
     const depth = bin.sorted ? this.getDepth(shape2) : 0;
-    bin.addShape(info, { pipeline, pmg, sg, shape: shape2, matrix: __privateGet(this, _matrix3), depth });
+    const add2 = (topology, stripIndexFormat) => {
+      if (!shader.supportsTopology(topology)) {
+        return;
+      }
+      const pipeline = bin.getPipeline(info, state, { topology, stripIndexFormat, vertexColors, texCoords });
+      const pmg = pipeline.getProjMatrixGroup(info, this.projMatrix, this.projMatrixKey);
+      const sg = pmg.getStateGroup(info, state);
+      bin.addShape(info, { pipeline, pmg, sg, shape: shape2, matrix: __privateGet(this, _matrix3), depth });
+    };
+    if (geometry) {
+      geometry.forEachTopology(add2);
+    } else {
+      add2("triangle-list");
+    }
     super.visitShape(shape2);
     this.alwaysSetCurrentState(original);
   }
@@ -20149,6 +20285,10 @@ class Draw extends Visitor {
     __privateAdd(this, _vertexArrays, []);
     __privateAdd(this, _texCoords2, false);
     // Whether the pipeline reads the geometry's texture coordinates.
+    __privateAdd(this, _topology2, null);
+    // The pipeline's, or null to draw all.
+    __privateAdd(this, _stripIndexFormat);
+    // The pipeline's.
     __privateAdd(this, _info2, null);
     __privateAdd(this, _device7, null);
     __privateAdd(this, _frame2, 0);
@@ -20409,6 +20549,8 @@ class Draw extends Visitor {
     __privateSet(this, _commandEncoder, null);
     __privateSet(this, _geometry, null);
     __privateSet(this, _shader3, null);
+    __privateSet(this, _topology2, null);
+    __privateSet(this, _stripIndexFormat, void 0);
   }
   /**
    * Draw the layer.
@@ -20466,7 +20608,7 @@ class Draw extends Visitor {
   }
   /**
    * Set the render pass' pipeline, and remember which of the geometry's
-   * arrays it reads.
+   * arrays it reads, and which of its primitives it draws.
    * @param {Pipeline} pipeline - The pipeline.
    */
   setPipeline(pipeline) {
@@ -20474,6 +20616,8 @@ class Draw extends Visitor {
     this.renderPassEncoder.setPipeline(shader.getPipeline(options));
     __privateSet(this, _vertexArrays, shader.getVertexArrays(options));
     __privateSet(this, _texCoords2, true === options.texCoords);
+    __privateSet(this, _topology2, options.topology);
+    __privateSet(this, _stripIndexFormat, options.stripIndexFormat);
   }
   /**
    * Draw the pipeline.
@@ -20584,10 +20728,10 @@ class Draw extends Visitor {
       console.warn(`Geometry '${geom.type}' ${geom.id} has no primitives to draw`);
       return;
     }
-    if (1 === primitives.length) {
-      primitives[0].accept(this);
-    } else {
-      for (const primitive of primitives) {
+    const topology = __privateGet(this, _topology2);
+    const stripIndexFormat = __privateGet(this, _stripIndexFormat);
+    for (const primitive of primitives) {
+      if (null === topology || topology === primitive.topology && stripIndexFormat === primitive.stripIndexFormat) {
         primitive.accept(this);
       }
     }
@@ -20677,9 +20821,14 @@ class Draw extends Visitor {
       return;
     }
     const pass = this.renderPassEncoder;
-    const mode = shader.setPulledVertices(pass, { geometry, indices, key: prims });
+    const { topology } = prims;
+    const mode = shader.setPulledVertices(pass, { geometry, indices, topology, first, key: prims });
     if (null === mode) {
       return;
+    }
+    if ("triangle-strip" === topology) {
+      count = 3 * Math.max(0, count - 2);
+      first *= 3;
     }
     pass.draw(count, 1, first, mode);
     this.addPerformanceInfo(prims.topology, count);
@@ -20752,6 +20901,8 @@ _geometry = new WeakMap();
 _shader3 = new WeakMap();
 _vertexArrays = new WeakMap();
 _texCoords2 = new WeakMap();
+_topology2 = new WeakMap();
+_stripIndexFormat = new WeakMap();
 _info2 = new WeakMap();
 _device7 = new WeakMap();
 _frame2 = new WeakMap();
@@ -20915,7 +21066,7 @@ class BuildBoxes extends Multiply {
       const colors = new Float32Array(__privateGet(this, _colors2));
       const primitives = new Indexed({ topology: "line-list", indices });
       const geom = new Geometry({ points, colors, primitives });
-      const state = SolidColor.makeState({ topology: "line-list" });
+      const state = SolidColor.makeState();
       state.addAttribute(new Color([...Color$1.white]));
       geom.state = state;
       __privateSet(this, _geom, geom);
@@ -21117,7 +21268,7 @@ const buildGrid = (input) => {
   const geom = new Geometry({ points, primitives });
   geom.points = new Float32Array(points);
   if (input == null ? void 0 : input.color) {
-    const state = SolidColor.makeState({ topology });
+    const state = SolidColor.makeState();
     state.addAttribute(new Color(input.color));
     geom.state = state;
   }
@@ -21180,18 +21331,16 @@ const buildTriangleEdges = (geom) => {
 };
 const DEFAULT_ALPHA = 0.5;
 const copyState = (state) => {
-  const { shader, topology, layer, apply, reset } = state;
-  const answer = new State({ shader: shader ?? void 0, topology, layer, apply, reset });
+  const { shader, layer, apply, reset } = state;
+  const answer = new State({ shader: shader ?? void 0, layer, apply, reset });
   for (const [, attribute] of state.attributes) {
     answer.addAttribute(attribute);
   }
   return answer;
 };
 const makeState = (geometry, alpha2) => {
-  var _a2, _b2;
-  const topology = ((_b2 = (_a2 = geometry.primitives) == null ? void 0 : _a2[0]) == null ? void 0 : _b2.topology) ?? "triangle-list";
   const shader = geometry.normals ? PhongShading : FlatShading;
-  const state = shader.makeState({ topology });
+  const state = shader.makeState();
   const gray = Color$1.gray;
   const color2 = [gray[0], gray[1], gray[2], alpha2];
   state.addAttribute(new Color(color2));
@@ -22215,11 +22364,10 @@ const flipTriangles = (indices) => {
 };
 const WORK_TIME = 50;
 const MIN_TRANSMISSION_ALPHA = 0.25;
-const SKIPPED_MODE_NAMES = {
-  [GLTF_POINTS]: "points",
-  [GLTF_LINES]: "lines",
-  [GLTF_LINE_LOOP]: "line loops",
-  [GLTF_LINE_STRIP]: "line strips"
+const LINE_TOPOLOGIES = {
+  [GLTF_LINES]: "line-list",
+  [GLTF_LINE_LOOP]: "line-loop",
+  [GLTF_LINE_STRIP]: "line-strip"
 };
 const TRIANGLE_TOPOLOGIES = {
   [GLTF_TRIANGLES]: "triangle-list",
@@ -22272,6 +22420,7 @@ class Builder {
     __privateAdd(this, _indices3, /* @__PURE__ */ new Map());
     __privateAdd(this, _flipped, /* @__PURE__ */ new Map());
     __privateAdd(this, _triangles, /* @__PURE__ */ new Map());
+    __privateAdd(this, _lines, /* @__PURE__ */ new Map());
     __privateAdd(this, _states, /* @__PURE__ */ new Map());
     __privateAdd(this, _transparentStates, /* @__PURE__ */ new Map());
     // The nodes being built, to find cycles.
@@ -22302,8 +22451,8 @@ class Builder {
     ));
   }
   /**
-   * Get the number of primitives that were skipped because they are not
-   * triangles.
+   * Get the number of primitives that were skipped because their mode is
+   * unknown.
    * @returns {number} The number of primitives.
    */
   get numSkipped() {
@@ -22330,14 +22479,14 @@ class Builder {
       }
     }
     if (__privateGet(this, _skipped).size > 0) {
-      const counts = [...__privateGet(this, _skipped)].map(([mode, count]) => `${count} ${SKIPPED_MODE_NAMES[mode] ?? `with mode ${mode}`}`);
-      console.warn(`Skipped glTF primitives that are not supported yet: ${counts.join(", ")}`);
+      const counts = [...__privateGet(this, _skipped)].map(([mode, count]) => `${count} with mode ${mode}`);
+      console.warn(`Skipped glTF primitives with unknown modes: ${counts.join(", ")}`);
     }
     __privateGet(this, _warnings).forEach((warning) => {
       console.warn(warning);
     });
     if (scene.empty) {
-      throw new Error("The glTF file has no triangles to draw");
+      throw new Error("The glTF file has nothing to draw");
     }
     this.reportProgress(__privateGet(this, _numPrimitives));
     void scene.bounds;
@@ -22466,12 +22615,13 @@ class Builder {
    * its front faces.
    * @param {IGltfPrimitive} primitive The primitive.
    * @param {IMatrix33 | null} leftover The matrix to multiply the points by, if any.
-   * @returns {SceneNode | null} The geometry or scene, or null if it is not triangles.
+   * @returns {SceneNode | null} The geometry or scene, or null if its mode
+   * is unknown.
    */
   buildPrimitive(primitive, leftover) {
     var _a2, _b2, _c4, _d2, _e2, _f2, _g2, _h;
     const mode = primitive.mode ?? GLTF_TRIANGLES;
-    if (!isTriangleMode(mode)) {
+    if (!isTriangleMode(mode) && !isLineMode(mode) && GLTF_POINTS !== mode) {
       __privateGet(this, _skipped).set(mode, (__privateGet(this, _skipped).get(mode) ?? 0) + 1);
       return null;
     }
@@ -22494,10 +22644,20 @@ class Builder {
     if (texCoords && ((_g2 = texCoords.values) == null ? void 0 : _g2.length) !== numVertices * 2) {
       throw new Error(`There are ${(((_h = texCoords.values) == null ? void 0 : _h.length) ?? 0) / 2} texture coordinates but ${numVertices} points`);
     }
+    if (!isTriangleMode(mode)) {
+      const primitives2 = GLTF_POINTS === mode ? this.makePoints(primitive.indices, numVertices) : this.makeLines(primitive.indices, mode, numVertices);
+      const geom2 = new Geometry({ points, normals, colors, texCoords, primitives: primitives2 });
+      void geom2.box;
+      geom2.state = this.getUnlitState(primitive.material);
+      return geom2;
+    }
     const topology = "triangle-list";
     const flip = null !== leftover && determinant33(leftover) < 0;
     let primitives;
-    if (GLTF_TRIANGLES !== mode) {
+    if (GLTF_TRIANGLE_STRIP === mode && !flip) {
+      const strip = "triangle-strip";
+      primitives = void 0 === primitive.indices ? new Arrays({ topology: strip, first: 0, count: numVertices }) : new Indexed({ topology: strip, indices: this.getIndices(primitive.indices, numVertices) });
+    } else if (GLTF_TRIANGLES !== mode) {
       primitives = new Indexed({ topology, indices: this.getTriangles(primitive.indices, mode, numVertices, flip) });
     } else if (void 0 === primitive.indices) {
       const count = numVertices - numVertices % 3;
@@ -22633,6 +22793,52 @@ class Builder {
     return array;
   }
   /**
+   * Make the primitives of points. Without indices, each vertex is a point.
+   * @param {number | undefined} index The index of the accessor of the
+   * indices, if any.
+   * @param {number} numVertices The number of vertices.
+   * @returns {Arrays | Indexed} The primitives.
+   */
+  makePoints(index, numVertices) {
+    const topology = "point-list";
+    return void 0 === index ? new Arrays({ topology, first: 0, count: numVertices }) : new Indexed({ topology, indices: this.getIndices(index, numVertices) });
+  }
+  /**
+   * Make the primitives of lines. A list without indices uses every two
+   * vertices as a line, and a list with indices uses them as they are.
+   * Strips and loops are turned into lists.
+   * @param {number | undefined} index The index of the accessor of the
+   * indices, if any.
+   * @param {ILineMode} mode The line mode.
+   * @param {number} numVertices The number of vertices.
+   * @returns {Arrays | Indexed} The primitives.
+   */
+  makeLines(index, mode, numVertices) {
+    const topology = "line-list";
+    if (GLTF_LINES !== mode) {
+      return new Indexed({ topology, indices: this.getLines(index, mode, numVertices) });
+    }
+    return void 0 === index ? new Arrays({ topology, first: 0, count: numVertices - numVertices % 2 }) : new Indexed({ topology, indices: this.getIndices(index, numVertices) });
+  }
+  /**
+   * Get the list of lines of a strip or loop. Those with indices are
+   * shared like the other indices.
+   * @param {number | undefined} index The index of the accessor, if any.
+   * @param {number} mode The strip or loop mode.
+   * @param {number} numVertices The number of vertices.
+   * @returns {IIndexArray} The array.
+   */
+  getLines(index, mode, numVertices) {
+    const key = `${mode} ${index ?? "none"} ${numVertices}`;
+    let array = __privateGet(this, _lines).get(key);
+    if (!array) {
+      const vertices = void 0 === index ? makeVertexSequence(0, numVertices) : this.getIndices(index, numVertices).values;
+      array = new Array1(toLines(LINE_TOPOLOGIES[mode], vertices));
+      __privateGet(this, _lines).set(key, array);
+    }
+    return array;
+  }
+  /**
    * Get the texture coordinates of an accessor, which can be shared.
    * @param {number} index The index of the accessor.
    * @returns {Array1<Float32Array>} The array.
@@ -22738,6 +22944,23 @@ class Builder {
     let state = __privateGet(this, _states).get(key);
     if (!state) {
       state = this.makeState(index, hasNormals);
+      __privateGet(this, _states).set(key, state);
+    }
+    return state;
+  }
+  /**
+   * Get the state for points and lines with a material. They're drawn
+   * without lighting, so they don't need normals, and they have no faces
+   * to cull or light on two sides. Primitives with the same material share
+   * it.
+   * @param {number | undefined} index The index of the material, if any.
+   * @returns {State} The state.
+   */
+  getUnlitState(index) {
+    const key = `${index ?? "none"} unlit`;
+    let state = __privateGet(this, _states).get(key);
+    if (!state) {
+      state = this.makeUnlitState(index);
       __privateGet(this, _states).set(key, state);
     }
     return state;
@@ -22885,8 +23108,7 @@ class Builder {
     const doubleSided = true === (material == null ? void 0 : material.doubleSided);
     const color2 = this.getMaterialColor(index);
     const emission = this.getEmission(index);
-    const topology = "triangle-list";
-    const state = hasNormals ? PhongShading.makeState({ topology }) : FlatShading.makeState({ topology });
+    const state = hasNormals ? PhongShading.makeState() : FlatShading.makeState();
     const { specular, shininess } = this.getSpecularOf(material, index, color2);
     state.addAttribute(new Material({
       ambient: color2,
@@ -22913,6 +23135,37 @@ class Builder {
     }
     return state;
   }
+  /**
+   * Make a new state for points and lines, as getUnlitState() describes.
+   * The color is the sum of the base color and the emissive color, as
+   * glTF suggests for points and lines without lighting, up to one.
+   * @param {number | undefined} index The index of the material, if any.
+   * @returns {State} The state.
+   */
+  makeUnlitState(index) {
+    var _a2;
+    const material = this.getMaterial(index);
+    const color2 = this.getMaterialColor(index);
+    const emission = this.getEmission(index);
+    const diffuse = [
+      Math.min(1, color2[0] + emission[0]),
+      Math.min(1, color2[1] + emission[1]),
+      Math.min(1, color2[2] + emission[2]),
+      color2[3]
+    ];
+    const state = SolidColor.makeState();
+    state.addAttribute(new Material({ diffuse, ...this.getAlphaMask(material, index) }));
+    const texture = this.getTexture((_a2 = material == null ? void 0 : material.pbrMetallicRoughness) == null ? void 0 : _a2.baseColorTexture);
+    if (texture) {
+      state.addAttribute(new TextureSet({ diffuse: texture }));
+    }
+    if (isTransparent(material, index)) {
+      state.addAttribute(new Depth({ write: false }));
+      state.bin = TRANSPARENT_BIN;
+      state.binSort = "back-to-front";
+    }
+    return state;
+  }
 }
 _data2 = new WeakMap();
 _onProgress = new WeakMap();
@@ -22924,6 +23177,7 @@ _colors3 = new WeakMap();
 _indices3 = new WeakMap();
 _flipped = new WeakMap();
 _triangles = new WeakMap();
+_lines = new WeakMap();
 _states = new WeakMap();
 _transparentStates = new WeakMap();
 _building = new WeakMap();
@@ -22938,6 +23192,9 @@ _images = new WeakMap();
 _warnings = new WeakMap();
 const isTriangleMode = (mode) => {
   return mode in TRIANGLE_TOPOLOGIES;
+};
+const isLineMode = (mode) => {
+  return mode in LINE_TOPOLOGIES;
 };
 class GLTF extends Reader {
   /**
@@ -23291,8 +23548,7 @@ const _MeshBuilder = class _MeshBuilder {
    * @returns {State} The state.
    */
   makeState(color2) {
-    const topology = "triangle-list";
-    const state = __privateGet(this, _hasNormals) ? PhongShading.makeState({ topology }) : FlatShading.makeState({ topology });
+    const state = __privateGet(this, _hasNormals) ? PhongShading.makeState() : FlatShading.makeState();
     state.addAttribute(new Color(color2));
     state.addAttribute(new TwoSidedLight(true));
     return state;
@@ -23898,7 +24154,7 @@ class Common extends Reader {
       const count = points.length / 3;
       tris.primitives = new Arrays({ topology, count });
       const color2 = this.color;
-      const state = FlatShading.makeState({ topology });
+      const state = FlatShading.makeState();
       state.addAttribute(new Color(color2));
       state.addAttribute(new TwoSidedLight(true));
       tris.state = state;
@@ -28092,7 +28348,7 @@ const buildSceneSphere = (sphere = new Sphere$1([0, 0, 0], 1), edges = false) =>
     numSubdivisions: 4
   });
   {
-    const state = PhongShading.makeState({ topology: "triangle-list" });
+    const state = PhongShading.makeState();
     state.addAttribute(new Color([0.8, 0.2, 0.2, 1]));
     state.addAttribute(new TwoSidedLight(false));
     node2.state = state;
@@ -28104,7 +28360,7 @@ const buildSceneSphere = (sphere = new Sphere$1([0, 0, 0], 1), edges = false) =>
   root.addChild(node2);
   const lines = buildTriangleEdges(node2);
   if (lines) {
-    const state = SolidColor.makeState({ topology: "line-list" });
+    const state = SolidColor.makeState();
     state.addAttribute(new Color([...Color$1.black]));
     lines.state = state;
   }
@@ -28149,7 +28405,7 @@ const buildSceneFlatSphere = (sphere = new Sphere$1([0, 0, 0], 1), withNormals =
     points: sphereNode.points,
     primitives: sphereNode.primitives
   });
-  const state = FlatShading.makeState({ topology: "triangle-list" });
+  const state = FlatShading.makeState();
   state.addAttribute(new Color([0.2, 0.4, 0.8, 1]));
   state.addAttribute(new TwoSidedLight(false));
   node2.state = state;
@@ -28578,7 +28834,7 @@ function App() {
   );
   const buildTimeStamp = reactExports.useMemo(
     () => {
-      const date = /* @__PURE__ */ new Date(1795909891664);
+      const date = /* @__PURE__ */ new Date(1795919416216);
       const Y = date.getFullYear();
       const M = String(date.getMonth() + 1).padStart(2, "0");
       const D = String(date.getDate()).padStart(2, "0");
@@ -42676,4 +42932,4 @@ clientExports.createRoot(document.getElementById("root")).render(
     /* @__PURE__ */ jsxRuntimeExports.jsx(App, {})
   ] }) })
 );
-//# sourceMappingURL=index-SFf1Or09.js.map
+//# sourceMappingURL=index-5VV-Q4I3.js.map
