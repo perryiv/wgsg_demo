@@ -22804,9 +22804,10 @@ class Builder {
     return void 0 === index ? new Arrays({ topology, first: 0, count: numVertices }) : new Indexed({ topology, indices: this.getIndices(index, numVertices) });
   }
   /**
-   * Make the primitives of lines. A list without indices uses every two
-   * vertices as a line, and a list with indices uses them as they are.
-   * Strips and loops are turned into lists.
+   * Make the primitives of lines. Lists and strips use the indices as they
+   * are. Without indices, a list uses every two vertices as a line, and a
+   * strip uses them all in order. Loops are turned into lists, because
+   * WebGPU has no loops.
    * @param {number | undefined} index The index of the accessor of the
    * indices, if any.
    * @param {ILineMode} mode The line mode.
@@ -22814,11 +22815,13 @@ class Builder {
    * @returns {Arrays | Indexed} The primitives.
    */
   makeLines(index, mode, numVertices) {
-    const topology = "line-list";
-    if (GLTF_LINES !== mode) {
-      return new Indexed({ topology, indices: this.getLines(index, mode, numVertices) });
+    if (GLTF_LINE_LOOP === mode) {
+      return new Indexed({ topology: "line-list", indices: this.getLines(index, mode, numVertices) });
     }
-    return void 0 === index ? new Arrays({ topology, first: 0, count: numVertices - numVertices % 2 }) : new Indexed({ topology, indices: this.getIndices(index, numVertices) });
+    const strip = GLTF_LINE_STRIP === mode;
+    const topology = strip ? "line-strip" : "line-list";
+    const count = strip ? numVertices : numVertices - numVertices % 2;
+    return void 0 === index ? new Arrays({ topology, first: 0, count }) : new Indexed({ topology, indices: this.getIndices(index, numVertices) });
   }
   /**
    * Get the list of lines of a strip or loop. Those with indices are
@@ -28834,7 +28837,7 @@ function App() {
   );
   const buildTimeStamp = reactExports.useMemo(
     () => {
-      const date = /* @__PURE__ */ new Date(1795919416216);
+      const date = /* @__PURE__ */ new Date(1795919917667);
       const Y = date.getFullYear();
       const M = String(date.getMonth() + 1).padStart(2, "0");
       const D = String(date.getDate()).padStart(2, "0");
@@ -42932,4 +42935,4 @@ clientExports.createRoot(document.getElementById("root")).render(
     /* @__PURE__ */ jsxRuntimeExports.jsx(App, {})
   ] }) })
 );
-//# sourceMappingURL=index-5VV-Q4I3.js.map
+//# sourceMappingURL=index-Dsf29i5s.js.map
