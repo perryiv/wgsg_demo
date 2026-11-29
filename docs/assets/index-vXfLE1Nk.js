@@ -16,7 +16,7 @@ var __privateWrapper = (obj, member, setter, getter) => ({
     return __privateGet(obj, member, getter);
   }
 });
-var _a, _id, _refCount, _b, _instance, _isInitializing, _options, _onLost, _autoRecover, _recovering, _recoveredCallbacks, _destroyedOnPurpose, _device, _preferredFormat, _adapterInfo, _totalBufferBytes, _values, _buffer, _device2, _c, _black, _blue, _gray, _green, _magenta, _orange, _red, _transparent, _white, _yellow, _min, _max, _c2, _planes, _p0, _p1, _c3, _r, _d, _state, _shapes, _matrices, _matrix, _stateGroupMap, _shader, _options2, _projMatrixMap, _device3, _querySet, _resolveBuffer, _freeBuffers, _numBuffers, _current, _destroyed, _code, _module, _pipelines, _device4, _buffer2, _bindGroup, _values2, _capacity, _count, _stride, _device5, _totalBytes, _image, _srgb, _mipmaps, _sampler, _texture, _view, _device6, _purgeFrames, _label, _layout, _size, _numTextures, _items, _index, _frame, _recent, _projMatrix, _camera, _material, _diffuseTexture, _emissiveTexture, _pipelineLayout, _ambient, _diffuse, _specular, _emission, _shininess, _alphaCutoff, _clearcoat, _clearcoatShininess, _twoSidedLight, _lightDir, _ambientLight, _camera2, _material2, _edgeColor, _edgeWidth, _verticesLayout, _pulled, _warned, _state2, _parents, _flags, _userData, _e, _children, _sphere, _outsideBounds, _matrix2, _topology, _first, _count2, _indices, _points, _normals, _colors, _texCoords, _primitives, _box, _center, _radius, _numSubdivisions, _ambient2, _diffuse2, _specular2, _emission2, _shininess2, _alphaMask, _alphaCutoff2, _clearcoat2, _clearcoatShininess2, _color, _mode, _write, _diffuse3, _emissive, _value, _name, _layer, _bin, _binSort, _shader2, _apply, _reset, _attributes, _singleton, _singleton2, _singleton3, _singleton4, _singleton5, _diffuse4, _alphaCutoff3, _camera3, _material3, _pipelines2, _sort, _sorted, _bins, _layers, _matrices2, _numMatrices, _viewMatrix, _projMatrix2, _projMatrixKey, _root, _defaultState, _currentState, _info, _matrix3, _frustum, _topFrustum, _frustums, _depth, _allInside, _context, _texture2, _depthTexture, _clearColor, _renderPassEncoder, _commandEncoder, _geometry, _shader3, _vertexArrays, _texCoords2, _topology2, _stripIndexFormat, _info2, _device7, _frame2, _gpuTimer, _onGpuTime, _objects, _offsets, _boundMatrix, _wasDirty, _shapeColor, _groupColor, _indices2, _points2, _colors2, _geom, _boxes, _scene, _viewer, _dirty, _data, _progress, _data2, _onProgress, _nodes, _meshes, _floats, _texCoords3, _colors3, _indices3, _flipped, _triangles, _lines, _states, _transparentStates, _building, _numPrimitives, _numPrimitivesDone, _lastYield, _meshesDone, _skipped, _decoder, _textures, _images, _warnings, _maxVerticesPerGeometry, _points3, _normals2, _numVertices, _maxVertices, _maxTriangles, _localPoints, _localNormals, _localIndices, _localToGlobal, _numLocalVertices, _numLocalIndices, _globalToLocal, _scene2, _hasNormals, _state3, _color2, _near, _far, _onUpdateNearFar, _fov, _aspect, _matrix4, _inverse, _mode2, _localUp, _state4, _fun, _name2, _startTime, _duration, _axis, _angle, _space, _resetRotation, _scaleIn, _scaleOut, _scale, _scale2, _firstStart, _lastStart, _interval, _update, _cull, _draw, _cpu, _gpu, _gpuMethod, _samples, _window, _maxInterval, _lastStart2, _gpuMethod2, _update2, _cull2, _draw2, _cpu2, _gpu2, _interval2, _canvas, _context2, _observer, _viewport, _scene3, _projection, _handles, _frame3, _visitors, _root2, _defaultState2, _clearColor2, _info3, _flags2, _frameTimes, _renderContinuously, _frustumCulling, _device8, _onDeviceRecovered, _measurement, _recorder, _eventListeners, _f, _mouse, _navBase, _eventHandlers, _keyboardListeners, _mouseListeners, _clientListeners, _branches, _keysDown, _animations, _options3, _decorators, _g, _commands, _inputToCommand;
+var _a, _id, _refCount, _b, _instance, _isInitializing, _options, _onLost, _autoRecover, _recovering, _recoveredCallbacks, _destroyedOnPurpose, _device, _preferredFormat, _adapterInfo, _totalBufferBytes, _values, _buffer, _device2, _c, _black, _blue, _gray, _green, _magenta, _orange, _red, _transparent, _white, _yellow, _min, _max, _c2, _planes, _p0, _p1, _c3, _r, _d, _state, _shapes, _matrices, _matrix, _stateGroupMap, _shader, _options2, _projMatrixMap, _device3, _querySet, _resolveBuffer, _freeBuffers, _numBuffers, _current, _destroyed, _code, _module, _pipelines, _device4, _buffer2, _bindGroup, _values2, _capacity, _count, _stride, _device5, _totalBytes, _image, _srgb, _mipmaps, _sampler, _texture, _view, _device6, _purgeFrames, _label, _layout, _size, _numTextures, _items, _index, _frame, _recent, _projMatrix, _camera, _material, _diffuseTexture, _emissiveTexture, _pipelineLayout, _ambient, _diffuse, _specular, _emission, _shininess, _alphaCutoff, _clearcoat, _clearcoatShininess, _twoSidedLight, _lightDir, _ambientLight, _camera2, _material2, _edgeColor, _edgeWidth, _verticesLayout, _pulled, _warned, _state2, _parents, _flags, _userData, _e, _children, _sphere, _outsideBounds, _matrix2, _topology, _first, _count2, _indices, _points, _normals, _colors, _texCoords, _primitives, _box, _center, _radius, _numSubdivisions, _ambient2, _diffuse2, _specular2, _emission2, _shininess2, _alphaMask, _alphaCutoff2, _clearcoat2, _clearcoatShininess2, _color, _mode, _write, _diffuse3, _emissive, _value, _name, _layer, _bin, _binSort, _shader2, _apply, _reset, _attributes, _singleton, _singleton2, _singleton3, _singleton4, _singleton5, _diffuse4, _alphaCutoff3, _camera3, _material3, _pipelines2, _sort, _sorted, _bins, _layers, _matrices2, _numMatrices, _viewMatrix, _projMatrix2, _projMatrixKey, _root, _defaultState, _currentState, _info, _matrix3, _frustum, _topFrustum, _frustums, _depth, _allInside, _context, _texture2, _depthTexture, _clearColor, _renderPassEncoder, _commandEncoder, _geometry, _shader3, _vertexArrays, _texCoords2, _topology2, _stripIndexFormat, _info2, _device7, _frame2, _gpuTimer, _onGpuTime, _objects, _offsets, _boundMatrix, _wasDirty, _shapeColor, _groupColor, _indices2, _points2, _colors2, _geom, _boxes, _scene, _viewer, _dirty, _data, _progress, _data2, _onProgress, _nodes, _meshes, _floats, _texCoords3, _colors3, _indices3, _flipped, _triangles, _lines, _states, _transparentStates, _building, _numPrimitives, _numPrimitivesDone, _lastYield, _meshesDone, _skipped, _decoder, _textures, _images, _warnings, _topology3, _name2, _points3, _normals2, _colors4, _numVertices, _maxVertices, _localPoints, _localNormals, _localColors, _localIndices, _localToGlobal, _numLocalVertices, _numLocalIndices, _globalToLocal, _onGeometry, _maxVerticesPerGeometry, _points4, _normals3, _colors5, _numVertices2, _colorConverters, _maxVertices2, _maxPrimitives, _triangles2, _lines2, _gotFacesOrEdges, _scene2, _hasNormals, _state3, _unlitState, _color2, _near, _far, _onUpdateNearFar, _fov, _aspect, _matrix4, _inverse, _mode2, _localUp, _state4, _fun, _name3, _startTime, _duration, _axis, _angle, _space, _resetRotation, _scaleIn, _scaleOut, _scale, _scale2, _firstStart, _lastStart, _interval, _update, _cull, _draw, _cpu, _gpu, _gpuMethod, _samples, _window, _maxInterval, _lastStart2, _gpuMethod2, _update2, _cull2, _draw2, _cpu2, _gpu2, _interval2, _canvas, _context2, _observer, _viewport, _scene3, _projection, _handles, _frame3, _visitors, _root2, _defaultState2, _clearColor2, _info3, _flags2, _frameTimes, _renderContinuously, _frustumCulling, _device8, _onDeviceRecovered, _measurement, _recorder, _eventListeners, _f, _mouse, _navBase, _eventHandlers, _keyboardListeners, _mouseListeners, _clientListeners, _branches, _keysDown, _animations, _options3, _decorators, _g, _commands, _inputToCommand;
 function _mergeNamespaces(n, m) {
   for (var i = 0; i < m.length; i++) {
     const e = m[i];
@@ -10787,19 +10787,43 @@ const makeKey$1 = (p0, p1) => {
   answer.sort();
   return answer.join(",");
 };
-const makeTriangleEdges = (points, indices) => {
+const makeTriangleEdges = (points, vertices, topology = "triangle-list") => {
   if (points.length <= 0) {
     throw new Error("Invalid points array when making triangle edges");
   }
   if (0 !== points.length % 3) {
     throw new Error(`Number of points ${points.length} not evenly divisible by 3 when making triangle edges`);
   }
-  if (indices.length <= 0) {
+  const indices = "first" in vertices ? null : vertices;
+  const first = "first" in vertices ? vertices.first : 0;
+  const numIndices = "first" in vertices ? vertices.count : vertices.length;
+  if (!Number.isInteger(first) || first < 0) {
+    throw new RangeError(`Invalid first vertex ${first} when making triangle edges`);
+  }
+  if (!Number.isInteger(numIndices) || numIndices < 0) {
+    throw new RangeError(`Invalid number of vertices ${numIndices} when making triangle edges`);
+  }
+  if (numIndices <= 0) {
     throw new Error("No indices when making triangle edges");
   }
-  const numIndices = indices.length;
-  if (0 !== numIndices % 3) {
+  const strip = "triangle-strip" === topology;
+  if (!strip && 0 !== numIndices % 3) {
     throw new Error(`Number of indices ${numIndices} not evenly divisible by 3 when making triangle edges`);
+  }
+  if (strip && numIndices < 3) {
+    throw new Error(`Number of indices ${numIndices} is too few for a triangle strip when making triangle edges`);
+  }
+  const step = strip ? 1 : 3;
+  const numPoints = points.length / 3;
+  let largest = first + numIndices - 1;
+  if (indices) {
+    largest = 0;
+    for (let i = 0; i < numIndices; ++i) {
+      largest = Math.max(largest, indices[i]);
+    }
+  }
+  if (largest >= numPoints) {
+    throw new RangeError(`Vertex ${largest} is past the last of the ${numPoints} points when making triangle edges`);
   }
   const repeats = /* @__PURE__ */ new Set();
   const lines = new Array();
@@ -10824,10 +10848,13 @@ const makeTriangleEdges = (points, indices) => {
   const p0 = [0, 0, 0];
   const p1 = [0, 0, 0];
   const p2 = [0, 0, 0];
-  for (let i = 0; i < numIndices; i += 3) {
-    i0 = indices[i + 0];
-    i1 = indices[i + 1];
-    i2 = indices[i + 2];
+  for (let i = 0; i + 2 < numIndices; i += step) {
+    i0 = indices ? indices[i + 0] : first + i + 0;
+    i1 = indices ? indices[i + 1] : first + i + 1;
+    i2 = indices ? indices[i + 2] : first + i + 2;
+    if (strip && (i0 === i1 || i1 === i2 || i0 === i2)) {
+      continue;
+    }
     o0 = i0 * 3;
     o1 = i1 * 3;
     o2 = i2 * 3;
@@ -21295,35 +21322,29 @@ const buildTriangleEdges = (geom) => {
     return null;
   }
   const prim = prims[0];
-  if ("triangle-list" !== prim.topology) {
+  const { topology } = prim;
+  if ("triangle-list" !== topology && "triangle-strip" !== topology) {
     return null;
   }
-  let triIndices = null;
+  let vertices = null;
+  let numVertices = 0;
   if (prim instanceof Indexed) {
-    triIndices = (_b2 = prim.indices) == null ? void 0 : _b2.values;
+    vertices = (_b2 = prim.indices) == null ? void 0 : _b2.values;
+    numVertices = (vertices == null ? void 0 : vertices.length) ?? 0;
   } else {
-    const made = new Uint32Array(prim.count);
-    prim.forEachIndex((index, i) => {
-      made[i] = index;
-    });
-    triIndices = made;
+    vertices = { first: prim.first, count: prim.count };
+    numVertices = prim.count;
   }
-  if (!triIndices) {
+  if (!vertices || numVertices <= 0) {
     return null;
   }
-  if (triIndices.length <= 0) {
+  const strip = "triangle-strip" === topology;
+  if (strip ? numVertices < 3 : 0 !== numVertices % 3) {
     return null;
   }
-  if (0 !== triIndices.length % 3) {
-    return null;
-  }
-  const numTriangles = triIndices.length / 3;
-  if (numTriangles < 1) {
-    throw new Error("Internal logic error when making triangle edges");
-  }
-  const lineIndices = makeTriangleEdges(points, triIndices);
+  const lineIndices = makeTriangleEdges(points, vertices, topology);
   const lineList = new Indexed({
-    indices: new Uint32Array(lineIndices),
+    indices: lineIndices,
     topology: "line-list"
   });
   const answer = new Geometry({ points, primitives: [lineList] });
@@ -23473,49 +23494,121 @@ const getLayout = (header) => {
   });
   const [nx, ny, nz] = ["nx", "ny", "nz"].map((name) => findNumberProperty(vertex, name));
   const normal = nx >= 0 && ny >= 0 && nz >= 0 ? [nx, ny, nz] : null;
+  let color2 = null;
+  for (const prefix2 of ["", "diffuse_"]) {
+    const [r2, g, b] = ["red", "green", "blue"].map((name) => findNumberProperty(vertex, prefix2 + name));
+    if (r2 >= 0 && g >= 0 && b >= 0) {
+      color2 = [r2, g, b];
+      break;
+    }
+  }
   const face = findElement(header, "face");
-  if (!face) {
-    throw new Error("The PLY file has no 'face' element, and files with only points are not supported yet");
+  let faceIndices = -1;
+  if (face) {
+    if (header.elements.indexOf(face) < header.elements.indexOf(vertex)) {
+      throw new Error("The PLY faces come before the vertices, which is not supported");
+    }
+    faceIndices = face.properties.findIndex((p) => "vertex_indices" === p.name || "vertex_index" === p.name);
+    if (faceIndices < 0) {
+      throw new Error("The PLY faces have no 'vertex_indices' property");
+    }
+    const list = face.properties[faceIndices];
+    if ("list" !== list.kind) {
+      throw new Error(`PLY property '${list.name}' of element 'face' should be a list`);
+    }
+    if ("float32" === list.itemType || "float64" === list.itemType) {
+      throw new Error(`PLY property '${list.name}' of element 'face' should be a list of integers`);
+    }
   }
-  if (header.elements.indexOf(face) < header.elements.indexOf(vertex)) {
-    throw new Error("The PLY faces come before the vertices, which is not supported");
+  const edge = findElement(header, "edge");
+  let edgeVertices = null;
+  if (edge) {
+    if (header.elements.indexOf(edge) < header.elements.indexOf(vertex)) {
+      throw new Error("The PLY edges come before the vertices, which is not supported");
+    }
+    const [vertex1, vertex2] = ["vertex1", "vertex2"].map((name) => {
+      const index = findNumberProperty(edge, name);
+      if (index < 0) {
+        throw new Error(`The PLY edges have no '${name}' property`);
+      }
+      const property = edge.properties[index];
+      if ("number" === property.kind && ("float32" === property.type || "float64" === property.type)) {
+        throw new Error(`PLY property '${name}' of element 'edge' should be an integer`);
+      }
+      return index;
+    });
+    edgeVertices = [vertex1, vertex2];
   }
-  const faceIndices = face.properties.findIndex((p) => "vertex_indices" === p.name || "vertex_index" === p.name);
-  if (faceIndices < 0) {
-    throw new Error("The PLY faces have no 'vertex_indices' property");
-  }
-  const list = face.properties[faceIndices];
-  if ("list" !== list.kind) {
-    throw new Error(`PLY property '${list.name}' of element 'face' should be a list`);
-  }
-  if ("float32" === list.itemType || "float64" === list.itemType) {
-    throw new Error(`PLY property '${list.name}' of element 'face' should be a list of integers`);
-  }
-  return { vertex, face, x, y, z, normal, faceIndices };
+  return { vertex, face, edge, x, y, z, normal, color: color2, faceIndices, edgeVertices };
 };
-const _MeshBuilder = class _MeshBuilder {
-  // Null when each geometry gets its own.
+const FULL_COLOR = {
+  int8: 127,
+  uint8: 255,
+  int16: 32767,
+  uint16: 65535,
+  int32: 2147483647,
+  uint32: 4294967295,
+  float32: 1,
+  float64: 1
+};
+let linearBytes = null;
+const getColorTypes = (layout) => {
+  const { color: color2, vertex } = layout;
+  if (!color2) {
+    return null;
+  }
+  const [r2, g, b] = color2.map((i) => {
+    const property = vertex.properties[i];
+    if ("number" !== property.kind) {
+      throw new Error("Internal error, a color property is a list");
+    }
+    return property.type;
+  });
+  return [r2, g, b];
+};
+const makeColorConverter = (type) => {
+  if ("uint8" === type) {
+    linearBytes ?? (linearBytes = Float32Array.from({ length: 256 }, (_, i) => Color$1.sRGBToLinear(i / 255)));
+    const table = linearBytes;
+    return (value) => table[Math.min(Math.max(Math.round(value), 0), 255)];
+  }
+  const full = FULL_COLOR[type];
+  return (value) => Color$1.sRGBToLinear(Math.min(Math.max(value / full, 0), 1));
+};
+const makeRandomColor = () => {
+  return Color$1.makeRandomColor(0.2, 0.8);
+};
+class Parts {
   /**
    * Construct the class.
    * @class
    * @param {object} input The input.
-   * @param {number} input.numVertices The number of vertices in the file.
-   * @param {boolean} input.hasNormals Whether the file has normals.
-   * @param {IVector4} [input.color] The color. The default is gray, or a
-   * random color for each geometry in a developer build.
-   * @param {number} [input.maxVertices] The most vertices in one geometry.
-   * The default is the maxVerticesPerGeometry setting.
+   * @param {string} input.topology A triangle list or line list.
+   * @param {Float32Array} input.points All the points in the file.
+   * @param {Float32Array | null} input.normals All the normals in the file,
+   * or null to not use them.
+   * @param {Float32Array | null} input.colors All the colors in the file,
+   * four for each vertex, or null if there are none.
+   * @param {number} input.maxVertices The most vertices in one geometry.
+   * @param {number} input.maxPrimitives The most triangles or lines in one
+   * geometry.
+   * @param {Function} input.onGeometry Called with each geometry made.
    */
-  constructor({ numVertices, hasNormals, color: color2, maxVertices = __privateGet(_MeshBuilder, _maxVerticesPerGeometry) }) {
-    // All the vertices in the file, filled in by the reader.
+  constructor({ topology, points, normals, colors, maxVertices, maxPrimitives, onGeometry }) {
+    // What it makes, and the name of its element, for the error message.
+    __privateAdd(this, _topology3);
+    __privateAdd(this, _name2);
+    // All the vertices in the file. The normals and colors are null when
+    // they're not there, or not needed.
     __privateAdd(this, _points3);
     __privateAdd(this, _normals2);
+    __privateAdd(this, _colors4);
     __privateAdd(this, _numVertices);
     // The geometry being made. These arrays are reused for each one.
     __privateAdd(this, _maxVertices);
-    __privateAdd(this, _maxTriangles);
     __privateAdd(this, _localPoints);
     __privateAdd(this, _localNormals);
+    __privateAdd(this, _localColors);
     __privateAdd(this, _localIndices);
     __privateAdd(this, _localToGlobal);
     __privateAdd(this, _numLocalVertices, 0);
@@ -23523,29 +23616,220 @@ const _MeshBuilder = class _MeshBuilder {
     // For each vertex in the file, its index in the geometry being made, or
     // -1 if that geometry does not use it yet.
     __privateAdd(this, _globalToLocal);
+    // Called with each geometry made.
+    __privateAdd(this, _onGeometry);
+    const numVertices = points.length / 3;
+    const perPrimitive = "triangle-list" === topology ? 3 : 2;
+    __privateSet(this, _topology3, topology);
+    __privateSet(this, _name2, "triangle-list" === topology ? "face" : "edge");
+    __privateSet(this, _points3, points);
+    __privateSet(this, _normals2, normals);
+    __privateSet(this, _colors4, colors);
+    __privateSet(this, _numVertices, numVertices);
+    __privateSet(this, _maxVertices, maxVertices);
+    __privateSet(this, _localPoints, new Float32Array(maxVertices * 3));
+    __privateSet(this, _localNormals, normals ? new Float32Array(maxVertices * 3) : null);
+    __privateSet(this, _localColors, colors ? new Float32Array(maxVertices * 4) : null);
+    __privateSet(this, _localIndices, maxVertices <= PLY_MAX_VERTICES_FOR_16_BIT_INDICES ? new Uint16Array(maxPrimitives * perPrimitive) : new Uint32Array(maxPrimitives * perPrimitive));
+    __privateSet(this, _localToGlobal, new Uint32Array(maxVertices));
+    __privateSet(this, _globalToLocal, new Int32Array(numVertices).fill(-1));
+    __privateSet(this, _onGeometry, onGeometry);
+  }
+  /**
+   * Throw if the index is not one of the vertices.
+   * @param {number} index The index.
+   */
+  check(index) {
+    const numVertices = __privateGet(this, _numVertices);
+    if (false === Number.isInteger(index) || index < 0 || index >= numVertices) {
+      throw new Error(`PLY ${__privateGet(this, _name2)} has vertex index ${index}, but there are ${numVertices} vertices`);
+    }
+  }
+  /**
+   * Add a triangle.
+   * @param {number} a The index of the first vertex.
+   * @param {number} b The index of the second vertex.
+   * @param {number} c The index of the third vertex.
+   */
+  addTriangle(a, b, c) {
+    this.check(a);
+    this.check(b);
+    this.check(c);
+    const g2l = __privateGet(this, _globalToLocal);
+    const needed = (g2l[a] < 0 ? 1 : 0) + (g2l[b] < 0 && b !== a ? 1 : 0) + (g2l[c] < 0 && c !== a && c !== b ? 1 : 0);
+    this.makeRoom(needed, 3);
+    const indices = __privateGet(this, _localIndices);
+    indices[__privateWrapper(this, _numLocalIndices)._++] = this.getLocalIndex(a);
+    indices[__privateWrapper(this, _numLocalIndices)._++] = this.getLocalIndex(b);
+    indices[__privateWrapper(this, _numLocalIndices)._++] = this.getLocalIndex(c);
+  }
+  /**
+   * Add a line.
+   * @param {number} a The index of the first vertex.
+   * @param {number} b The index of the second vertex.
+   */
+  addLine(a, b) {
+    this.check(a);
+    this.check(b);
+    const g2l = __privateGet(this, _globalToLocal);
+    const needed = (g2l[a] < 0 ? 1 : 0) + (g2l[b] < 0 && b !== a ? 1 : 0);
+    this.makeRoom(needed, 2);
+    const indices = __privateGet(this, _localIndices);
+    indices[__privateWrapper(this, _numLocalIndices)._++] = this.getLocalIndex(a);
+    indices[__privateWrapper(this, _numLocalIndices)._++] = this.getLocalIndex(b);
+  }
+  /**
+   * Start a new geometry if this one does not have room for more.
+   * @param {number} vertices How many more vertices are needed.
+   * @param {number} indices How many more indices are needed.
+   */
+  makeRoom(vertices, indices) {
+    if (__privateGet(this, _numLocalVertices) + vertices > __privateGet(this, _maxVertices) || __privateGet(this, _numLocalIndices) + indices > __privateGet(this, _localIndices).length) {
+      this.flush();
+    }
+  }
+  /**
+   * Get the index of the vertex in the geometry being made. Add the vertex
+   * to the geometry if it is not there yet.
+   * @param {number} global The index of the vertex in the file.
+   * @returns {number} The index of the vertex in the geometry.
+   */
+  getLocalIndex(global) {
+    let local = __privateGet(this, _globalToLocal)[global];
+    if (local >= 0) {
+      return local;
+    }
+    local = __privateWrapper(this, _numLocalVertices)._++;
+    __privateGet(this, _globalToLocal)[global] = local;
+    __privateGet(this, _localToGlobal)[local] = global;
+    const from2 = global * 3;
+    const to = local * 3;
+    const points = __privateGet(this, _points3);
+    const localPoints = __privateGet(this, _localPoints);
+    localPoints[to] = points[from2];
+    localPoints[to + 1] = points[from2 + 1];
+    localPoints[to + 2] = points[from2 + 2];
+    const normals = __privateGet(this, _normals2);
+    const localNormals = __privateGet(this, _localNormals);
+    if (normals && localNormals) {
+      localNormals[to] = normals[from2];
+      localNormals[to + 1] = normals[from2 + 1];
+      localNormals[to + 2] = normals[from2 + 2];
+    }
+    const colors = __privateGet(this, _colors4);
+    const localColors = __privateGet(this, _localColors);
+    if (colors && localColors) {
+      const from4 = global * 4;
+      const to4 = local * 4;
+      localColors[to4] = colors[from4];
+      localColors[to4 + 1] = colors[from4 + 1];
+      localColors[to4 + 2] = colors[from4 + 2];
+      localColors[to4 + 3] = colors[from4 + 3];
+    }
+    return local;
+  }
+  /**
+   * Make a geometry from the triangles or lines added since the last one,
+   * and get ready for the next one.
+   */
+  flush() {
+    var _a2, _b2;
+    const numVertices = __privateGet(this, _numLocalVertices);
+    const numIndices = __privateGet(this, _numLocalIndices);
+    if (numIndices <= 0) {
+      return;
+    }
+    const points = __privateGet(this, _localPoints).slice(0, numVertices * 3);
+    const normals = (_a2 = __privateGet(this, _localNormals)) == null ? void 0 : _a2.slice(0, numVertices * 3);
+    const colors = (_b2 = __privateGet(this, _localColors)) == null ? void 0 : _b2.slice(0, numVertices * 4);
+    const indices = __privateGet(this, _localIndices).slice(0, numIndices);
+    const primitives = new Indexed({ topology: __privateGet(this, _topology3), indices });
+    __privateGet(this, _onGeometry).call(this, new Geometry({ points, normals, colors, primitives }));
+    const g2l = __privateGet(this, _globalToLocal);
+    const l2g = __privateGet(this, _localToGlobal);
+    for (let i = 0; i < numVertices; ++i) {
+      g2l[l2g[i]] = -1;
+    }
+    __privateSet(this, _numLocalVertices, 0);
+    __privateSet(this, _numLocalIndices, 0);
+  }
+}
+_topology3 = new WeakMap();
+_name2 = new WeakMap();
+_points3 = new WeakMap();
+_normals2 = new WeakMap();
+_colors4 = new WeakMap();
+_numVertices = new WeakMap();
+_maxVertices = new WeakMap();
+_localPoints = new WeakMap();
+_localNormals = new WeakMap();
+_localColors = new WeakMap();
+_localIndices = new WeakMap();
+_localToGlobal = new WeakMap();
+_numLocalVertices = new WeakMap();
+_numLocalIndices = new WeakMap();
+_globalToLocal = new WeakMap();
+_onGeometry = new WeakMap();
+const _MeshBuilder = class _MeshBuilder {
+  // The same for lines and points.
+  /**
+   * Construct the class.
+   * @class
+   * @param {object} input The input.
+   * @param {number} input.numVertices The number of vertices in the file.
+   * @param {boolean} input.hasNormals Whether the file has normals.
+   * @param {IPlyColorTypes | null} [input.colorTypes] The types of the
+   * vertices' red, green, and blue, or null if there are no colors.
+   * @param {IVector4} [input.color] The color. The default is white with
+   * vertex colors, so that they're drawn as they are. Without them, it's
+   * gray, or a random color for each geometry in a developer build.
+   * @param {number} [input.maxVertices] The most vertices in one geometry.
+   * The default is the maxVerticesPerGeometry setting.
+   */
+  constructor({ numVertices, hasNormals, colorTypes = null, color: color2, maxVertices = __privateGet(_MeshBuilder, _maxVerticesPerGeometry) }) {
+    // All the vertices in the file, filled in by the reader.
+    __privateAdd(this, _points4);
+    __privateAdd(this, _normals3);
+    __privateAdd(this, _colors5);
+    __privateAdd(this, _numVertices2);
+    // Turn the file's red, green, and blue into linear values.
+    __privateAdd(this, _colorConverters);
+    // The most vertices in one geometry, and triangles or lines.
+    __privateAdd(this, _maxVertices2);
+    __privateAdd(this, _maxPrimitives);
+    // The triangles and lines, made when the first one comes, and whether
+    // the reader gave any faces or edges, even ones that can't be drawn.
+    __privateAdd(this, _triangles2, null);
+    __privateAdd(this, _lines2, null);
+    __privateAdd(this, _gotFacesOrEdges, false);
     // What we make.
     __privateAdd(this, _scene2, new Group());
     __privateAdd(this, _hasNormals);
     __privateAdd(this, _state3);
+    // Null when each geometry gets its own.
+    __privateAdd(this, _unlitState);
     if (false === Number.isSafeInteger(numVertices) || numVertices < 0) {
       throw new Error(`Invalid number of vertices: ${numVertices}`);
     }
     _MeshBuilder.checkMaxVertices(maxVertices);
-    __privateSet(this, _numVertices, numVertices);
-    __privateSet(this, _points3, new Float32Array(numVertices * 3));
-    __privateSet(this, _normals2, hasNormals ? new Float32Array(numVertices * 3) : null);
-    __privateSet(this, _maxVertices, Math.min(maxVertices, Math.max(numVertices, 3)));
-    __privateSet(this, _maxTriangles, __privateGet(this, _maxVertices) * 4);
-    __privateSet(this, _localPoints, new Float32Array(__privateGet(this, _maxVertices) * 3));
-    __privateSet(this, _localNormals, hasNormals ? new Float32Array(__privateGet(this, _maxVertices) * 3) : null);
-    __privateSet(this, _localIndices, __privateGet(this, _maxVertices) <= PLY_MAX_VERTICES_FOR_16_BIT_INDICES ? new Uint16Array(__privateGet(this, _maxTriangles) * 3) : new Uint32Array(__privateGet(this, _maxTriangles) * 3));
-    __privateSet(this, _localToGlobal, new Uint32Array(__privateGet(this, _maxVertices)));
-    __privateSet(this, _globalToLocal, new Int32Array(numVertices).fill(-1));
+    __privateSet(this, _numVertices2, numVertices);
+    __privateSet(this, _points4, new Float32Array(numVertices * 3));
+    __privateSet(this, _normals3, hasNormals ? new Float32Array(numVertices * 3) : null);
+    __privateSet(this, _colors5, colorTypes ? new Float32Array(numVertices * 4).fill(1) : null);
+    __privateSet(this, _colorConverters, colorTypes ? [
+      makeColorConverter(colorTypes[0]),
+      makeColorConverter(colorTypes[1]),
+      makeColorConverter(colorTypes[2])
+    ] : null);
+    __privateSet(this, _maxVertices2, Math.min(maxVertices, Math.max(numVertices, 3)));
+    __privateSet(this, _maxPrimitives, __privateGet(this, _maxVertices2) * 4);
     __privateSet(this, _hasNormals, hasNormals);
-    __privateSet(this, _state3, this.makeState(color2 ?? [0.5, 0.5, 0.5, 1]));
+    const shared = color2 ?? (colorTypes ? [1, 1, 1, 1] : [0.5, 0.5, 0.5, 1]);
+    __privateSet(this, _state3, shared ? this.makeState(shared) : null);
+    __privateSet(this, _unlitState, shared ? this.makeUnlitState(shared) : null);
   }
   /**
-   * Make the state for the geometries. With normals in the file the
+   * Make the state for the triangles. With normals in the file the
    * triangles are smooth, otherwise each one is flat.
    * @param {IVector4} color The color.
    * @returns {State} The state.
@@ -23554,6 +23838,17 @@ const _MeshBuilder = class _MeshBuilder {
     const state = __privateGet(this, _hasNormals) ? PhongShading.makeState() : FlatShading.makeState();
     state.addAttribute(new Color(color2));
     state.addAttribute(new TwoSidedLight(true));
+    return state;
+  }
+  /**
+   * Make the state for the lines and points, which are drawn without
+   * lighting.
+   * @param {IVector4} color The color.
+   * @returns {State} The state.
+   */
+  makeUnlitState(color2) {
+    const state = SolidColor.makeState();
+    state.addAttribute(new Color(color2));
     return state;
   }
   /**
@@ -23589,14 +23884,40 @@ const _MeshBuilder = class _MeshBuilder {
    * @returns {Float32Array} The points as [ x0, y0, z0, x1, y1, z1, ... ].
    */
   get points() {
-    return __privateGet(this, _points3);
+    return __privateGet(this, _points4);
   }
   /**
    * Get the array of all the normals, for the reader to fill in.
    * @returns {Float32Array | null} The normals, or null if there are none.
    */
   get normals() {
-    return __privateGet(this, _normals2);
+    return __privateGet(this, _normals3);
+  }
+  /**
+   * Get the array of all the colors.
+   * @returns {Float32Array | null} The linear colors as [ r0, g0, b0, a0,
+   * r1, ... ], or null if there are none.
+   */
+  get colors() {
+    return __privateGet(this, _colors5);
+  }
+  /**
+   * Set the color of a vertex, from the values in the file. Does nothing
+   * when there are no colors.
+   * @param {number} index The index of the vertex.
+   * @param {number} red The red value in the file.
+   * @param {number} green The green value in the file.
+   * @param {number} blue The blue value in the file.
+   */
+  setColor(index, red2, green2, blue2) {
+    const colors = __privateGet(this, _colors5);
+    const converters = __privateGet(this, _colorConverters);
+    if (colors && converters) {
+      const i = index * 4;
+      colors[i] = converters[0](red2);
+      colors[i + 1] = converters[1](green2);
+      colors[i + 2] = converters[2](blue2);
+    }
   }
   /**
    * Add a face. Faces with more than three vertices are split into
@@ -23605,8 +23926,13 @@ const _MeshBuilder = class _MeshBuilder {
    * @param {number} [count] How many of the indices to use.
    */
   addFace(indices, count = indices.length) {
+    __privateSet(this, _gotFacesOrEdges, true);
+    if (count < 3) {
+      return;
+    }
+    const triangles = this.getTriangles();
     for (let i = 2; i < count; ++i) {
-      this.addTriangle(indices[0], indices[i - 1], indices[i]);
+      triangles.addTriangle(indices[0], indices[i - 1], indices[i]);
     }
   }
   /**
@@ -23616,105 +23942,107 @@ const _MeshBuilder = class _MeshBuilder {
    * @param {number} c The index of the third vertex.
    */
   addTriangle(a, b, c) {
-    const numVertices = __privateGet(this, _numVertices);
-    for (const index of [a, b, c]) {
-      if (false === Number.isInteger(index) || index < 0 || index >= numVertices) {
-        throw new Error(`PLY face has vertex index ${index}, but there are ${numVertices} vertices`);
+    __privateSet(this, _gotFacesOrEdges, true);
+    this.getTriangles().addTriangle(a, b, c);
+  }
+  /**
+   * Get the triangles, making them when the first one comes.
+   * @returns {Parts} The triangles.
+   */
+  getTriangles() {
+    __privateGet(this, _triangles2) ?? __privateSet(this, _triangles2, new Parts({
+      topology: "triangle-list",
+      points: __privateGet(this, _points4),
+      normals: __privateGet(this, _normals3),
+      colors: __privateGet(this, _colors5),
+      maxVertices: __privateGet(this, _maxVertices2),
+      maxPrimitives: __privateGet(this, _maxPrimitives),
+      onGeometry: (geom) => {
+        this.addGeometry(geom, __privateGet(this, _state3) ?? this.makeState(makeRandomColor()));
       }
-    }
-    const g2l = __privateGet(this, _globalToLocal);
-    const needed = (g2l[a] < 0 ? 1 : 0) + (g2l[b] < 0 && b !== a ? 1 : 0) + (g2l[c] < 0 && c !== a && c !== b ? 1 : 0);
-    if (__privateGet(this, _numLocalVertices) + needed > __privateGet(this, _maxVertices) || __privateGet(this, _numLocalIndices) + 3 > __privateGet(this, _localIndices).length) {
-      this.flush();
-    }
-    const indices = __privateGet(this, _localIndices);
-    indices[__privateWrapper(this, _numLocalIndices)._++] = this.getLocalIndex(a);
-    indices[__privateWrapper(this, _numLocalIndices)._++] = this.getLocalIndex(b);
-    indices[__privateWrapper(this, _numLocalIndices)._++] = this.getLocalIndex(c);
+    }));
+    return __privateGet(this, _triangles2);
   }
   /**
-   * Get the index of the vertex in the geometry being made. Add the vertex
-   * to the geometry if it is not there yet.
-   * @param {number} global The index of the vertex in the file.
-   * @returns {number} The index of the vertex in the geometry.
+   * Add an edge, a line between two vertices.
+   * @param {number} a The index of the first vertex.
+   * @param {number} b The index of the second vertex.
    */
-  getLocalIndex(global) {
-    let local = __privateGet(this, _globalToLocal)[global];
-    if (local >= 0) {
-      return local;
-    }
-    local = __privateWrapper(this, _numLocalVertices)._++;
-    __privateGet(this, _globalToLocal)[global] = local;
-    __privateGet(this, _localToGlobal)[local] = global;
-    const from2 = global * 3;
-    const to = local * 3;
-    const points = __privateGet(this, _points3);
-    const localPoints = __privateGet(this, _localPoints);
-    localPoints[to] = points[from2];
-    localPoints[to + 1] = points[from2 + 1];
-    localPoints[to + 2] = points[from2 + 2];
-    const normals = __privateGet(this, _normals2);
-    const localNormals = __privateGet(this, _localNormals);
-    if (normals && localNormals) {
-      localNormals[to] = normals[from2];
-      localNormals[to + 1] = normals[from2 + 1];
-      localNormals[to + 2] = normals[from2 + 2];
-    }
-    return local;
+  addEdge(a, b) {
+    __privateSet(this, _gotFacesOrEdges, true);
+    __privateGet(this, _lines2) ?? __privateSet(this, _lines2, new Parts({
+      topology: "line-list",
+      points: __privateGet(this, _points4),
+      normals: null,
+      // Lines are drawn without lighting.
+      colors: __privateGet(this, _colors5),
+      maxVertices: __privateGet(this, _maxVertices2),
+      maxPrimitives: __privateGet(this, _maxPrimitives),
+      onGeometry: (geom) => {
+        this.addGeometry(geom, __privateGet(this, _unlitState) ?? this.makeUnlitState(makeRandomColor()));
+      }
+    }));
+    __privateGet(this, _lines2).addLine(a, b);
   }
   /**
-   * Make a geometry from the triangles added since the last one, and get
-   * ready for the next one.
+   * Add a geometry to the scene.
+   * @param {Geometry} geom The geometry.
+   * @param {State} state Its state.
    */
-  flush() {
-    var _a2;
-    const numVertices = __privateGet(this, _numLocalVertices);
-    const numIndices = __privateGet(this, _numLocalIndices);
-    if (numIndices <= 0) {
-      return;
-    }
-    const points = __privateGet(this, _localPoints).slice(0, numVertices * 3);
-    const normals = (_a2 = __privateGet(this, _localNormals)) == null ? void 0 : _a2.slice(0, numVertices * 3);
-    const indices = __privateGet(this, _localIndices).slice(0, numIndices);
-    const primitives = new Indexed({ topology: "triangle-list", indices });
-    const geom = new Geometry({ points, normals, primitives });
-    geom.state = __privateGet(this, _state3) ?? this.makeState(Color$1.makeRandomColor(0.2, 0.8));
+  addGeometry(geom, state) {
+    geom.state = state;
     void geom.box;
     __privateGet(this, _scene2).addChild(geom);
-    const g2l = __privateGet(this, _globalToLocal);
-    const l2g = __privateGet(this, _localToGlobal);
-    for (let i = 0; i < numVertices; ++i) {
-      g2l[l2g[i]] = -1;
-    }
-    __privateSet(this, _numLocalVertices, 0);
-    __privateSet(this, _numLocalIndices, 0);
   }
   /**
-   * Make the last geometry and return the scene.
+   * Add all the vertices as points, in geometries of at most the most
+   * vertices. When they fit in one, it uses the arrays of all the points
+   * and colors, without a copy.
+   */
+  addPoints() {
+    var _a2;
+    const numVertices = __privateGet(this, _numVertices2);
+    const maxVertices = __privateGet(this, _maxVertices2);
+    for (let first = 0; first < numVertices; first += maxVertices) {
+      const count = Math.min(maxVertices, numVertices - first);
+      const all = count === numVertices;
+      const points = all ? __privateGet(this, _points4) : __privateGet(this, _points4).slice(first * 3, (first + count) * 3);
+      const colors = all ? __privateGet(this, _colors5) : ((_a2 = __privateGet(this, _colors5)) == null ? void 0 : _a2.slice(first * 4, (first + count) * 4)) ?? null;
+      const primitives = new Arrays({ topology: "point-list", first: 0, count });
+      this.addGeometry(new Geometry({ points, colors, primitives }), __privateGet(this, _unlitState) ?? this.makeUnlitState(makeRandomColor()));
+    }
+  }
+  /**
+   * Make the last geometries and return the scene. When there were no
+   * faces or edges, all the vertices are drawn as points.
    * @returns {Group} The scene, with one geometry for each part.
    */
   finish() {
-    this.flush();
+    var _a2, _b2;
+    (_a2 = __privateGet(this, _triangles2)) == null ? void 0 : _a2.flush();
+    (_b2 = __privateGet(this, _lines2)) == null ? void 0 : _b2.flush();
+    if (!__privateGet(this, _gotFacesOrEdges)) {
+      this.addPoints();
+    }
     void __privateGet(this, _scene2).bounds;
     return __privateGet(this, _scene2);
   }
 };
 _maxVerticesPerGeometry = new WeakMap();
-_points3 = new WeakMap();
-_normals2 = new WeakMap();
-_numVertices = new WeakMap();
-_maxVertices = new WeakMap();
-_maxTriangles = new WeakMap();
-_localPoints = new WeakMap();
-_localNormals = new WeakMap();
-_localIndices = new WeakMap();
-_localToGlobal = new WeakMap();
-_numLocalVertices = new WeakMap();
-_numLocalIndices = new WeakMap();
-_globalToLocal = new WeakMap();
+_points4 = new WeakMap();
+_normals3 = new WeakMap();
+_colors5 = new WeakMap();
+_numVertices2 = new WeakMap();
+_colorConverters = new WeakMap();
+_maxVertices2 = new WeakMap();
+_maxPrimitives = new WeakMap();
+_triangles2 = new WeakMap();
+_lines2 = new WeakMap();
+_gotFacesOrEdges = new WeakMap();
 _scene2 = new WeakMap();
 _hasNormals = new WeakMap();
 _state3 = new WeakMap();
+_unlitState = new WeakMap();
 // The setting for the most vertices in one geometry.
 __privateAdd(_MeshBuilder, _maxVerticesPerGeometry, PLY_DEFAULT_MAX_VERTICES_PER_GEOMETRY);
 let MeshBuilder = _MeshBuilder;
@@ -23744,14 +24072,18 @@ const readBinary = async (file, header, onProgress, chunkSize = PLY_BINARY_CHUNK
   }
   const little = "binary_little_endian" === header.format;
   const layout = getLayout(header);
-  const { vertex, face, normal } = layout;
-  const builder = new MeshBuilder({ numVertices: vertex.count, hasNormals: null !== normal });
+  const { vertex, face, edge, normal, color: color2, edgeVertices } = layout;
+  const builder = new MeshBuilder({
+    numVertices: vertex.count,
+    hasNormals: null !== normal,
+    colorTypes: getColorTypes(layout)
+  });
   const { points, normals } = builder;
   const { elements } = header;
   let elementIndex = 0;
   let recordIndex = 0;
   const faceIndices = [];
-  const values2 = new Float64Array(6);
+  const values2 = new Float64Array(9);
   const makeWalkingReader = (element, keep, listToKeep, done) => {
     const properties2 = element.properties.map((property, i) => {
       const keepIndex = keep.indexOf(i);
@@ -23808,8 +24140,9 @@ const readBinary = async (file, header, onProgress, chunkSize = PLY_BINARY_CHUNK
     };
   };
   const makeVertexReader = () => {
-    const keep = [layout.x, layout.y, layout.z, ...normal ?? []];
+    const keep = [layout.x, layout.y, layout.z, ...normal ?? [], ...color2 ?? []];
     const names = keep.map((i) => vertex.properties[i].name);
+    const c = normal ? 6 : 3;
     const store = () => {
       const i = recordIndex * 3;
       points[i] = checkFinite(values2[0], names[0]);
@@ -23819,6 +24152,14 @@ const readBinary = async (file, header, onProgress, chunkSize = PLY_BINARY_CHUNK
         normals[i] = checkFinite(values2[3], names[3]);
         normals[i + 1] = checkFinite(values2[4], names[4]);
         normals[i + 2] = checkFinite(values2[5], names[5]);
+      }
+      if (color2) {
+        builder.setColor(
+          recordIndex,
+          checkFinite(values2[c], names[c]),
+          checkFinite(values2[c + 1], names[c + 1]),
+          checkFinite(values2[c + 2], names[c + 2])
+        );
       }
     };
     const size = getRecordSize(vertex);
@@ -23853,9 +24194,14 @@ const readBinary = async (file, header, onProgress, chunkSize = PLY_BINARY_CHUNK
     if (element === vertex) {
       return makeVertexReader();
     }
-    if (element === face) {
+    if (face && element === face) {
       return makeWalkingReader(face, [], layout.faceIndices, () => {
         builder.addFace(faceIndices);
+      });
+    }
+    if (edge && edgeVertices && element === edge) {
+      return makeWalkingReader(edge, edgeVertices, -1, () => {
+        builder.addEdge(values2[0], values2[1]);
       });
     }
     const size = getRecordSize(element);
@@ -23954,8 +24300,12 @@ const readText = async (file, header, onProgress) => {
     throw new Error(`Reading a '${header.format}' PLY file as text`);
   }
   const layout = getLayout(header);
-  const { vertex, face, normal } = layout;
-  const builder = new MeshBuilder({ numVertices: vertex.count, hasNormals: null !== normal });
+  const { vertex, face, edge, normal, color: color2, edgeVertices } = layout;
+  const builder = new MeshBuilder({
+    numVertices: vertex.count,
+    hasNormals: null !== normal,
+    colorTypes: getColorTypes(layout)
+  });
   const { points, normals } = builder;
   const headerBytes = new Uint8Array(await readBytes(file, 0, header.dataOffset));
   let numHeaderLines = headerBytes.reduce((count, byte) => 10 === byte ? count + 1 : count, 0);
@@ -23985,16 +24335,26 @@ const readText = async (file, header, onProgress) => {
       normals[i + 1] = parseNumber(words[starts[normal[1]]], "ny");
       normals[i + 2] = parseNumber(words[starts[normal[2]]], "nz");
     }
+    if (color2) {
+      const [r2, g, b] = color2.map((c) => parseNumber(words[starts[c]], vertex.properties[c].name));
+      builder.setColor(recordIndex, r2, g, b);
+    }
   };
-  const readFace = (words) => {
-    findStarts(words, face, starts);
+  const readFace = (words, face2) => {
+    findStarts(words, face2, starts);
     const start = starts[layout.faceIndices];
     const count = Number(words[start]);
-    const name = face.properties[layout.faceIndices].name;
+    const name = face2.properties[layout.faceIndices].name;
     for (let i = 0; i < count; ++i) {
       faceIndices[i] = parseNumber(words[start + 1 + i], name);
     }
     builder.addFace(faceIndices, count);
+  };
+  const readEdge = (words, edge2, [vertex1, vertex2]) => {
+    findStarts(words, edge2, starts);
+    const a = parseNumber(words[starts[vertex1]], "vertex1");
+    const b = parseNumber(words[starts[vertex2]], "vertex2");
+    builder.addEdge(a, b);
   };
   const onLine = (line2, lineNumber) => {
     const text = line2.trim();
@@ -24009,8 +24369,10 @@ const readText = async (file, header, onProgress) => {
       const words = text.split(/\s+/);
       if (element === vertex) {
         readVertex(words);
-      } else if (element === face) {
-        readFace(words);
+      } else if (face && element === face) {
+        readFace(words, face);
+      } else if (edge && edgeVertices && element === edge) {
+        readEdge(words, edge, edgeVertices);
       }
       ++recordIndex;
       skipEmptyElements();
@@ -25392,7 +25754,7 @@ const _Animation = class _Animation extends Base$1 {
   constructor() {
     super();
     __privateAdd(this, _fun, null);
-    __privateAdd(this, _name2, null);
+    __privateAdd(this, _name3, null);
     __privateAdd(this, _startTime, 0);
     __privateAdd(this, _duration, 0);
   }
@@ -25456,7 +25818,7 @@ const _Animation = class _Animation extends Base$1 {
    * @param {IAnimationFunction} fun - The function that does the animation step.
    */
   set(name, fun) {
-    __privateSet(this, _name2, name);
+    __privateSet(this, _name3, name);
     __privateSet(this, _fun, fun);
   }
   /**
@@ -25475,7 +25837,7 @@ const _Animation = class _Animation extends Base$1 {
    */
   stop() {
     __privateSet(this, _fun, null);
-    __privateSet(this, _name2, null);
+    __privateSet(this, _name3, null);
     __privateSet(this, _startTime, 0);
     __privateSet(this, _duration, 0);
   }
@@ -25484,11 +25846,11 @@ const _Animation = class _Animation extends Base$1 {
    * @returns {string | null} The name of the current animation or null.
    */
   get name() {
-    return __privateGet(this, _name2);
+    return __privateGet(this, _name3);
   }
 };
 _fun = new WeakMap();
-_name2 = new WeakMap();
+_name3 = new WeakMap();
 _startTime = new WeakMap();
 _duration = new WeakMap();
 let Animation = _Animation;
@@ -28837,7 +29199,7 @@ function App() {
   );
   const buildTimeStamp = reactExports.useMemo(
     () => {
-      const date = /* @__PURE__ */ new Date(1795919917667);
+      const date = /* @__PURE__ */ new Date(1795931345157);
       const Y = date.getFullYear();
       const M = String(date.getMonth() + 1).padStart(2, "0");
       const D = String(date.getDate()).padStart(2, "0");
@@ -42935,4 +43297,4 @@ clientExports.createRoot(document.getElementById("root")).render(
     /* @__PURE__ */ jsxRuntimeExports.jsx(App, {})
   ] }) })
 );
-//# sourceMappingURL=index-Dsf29i5s.js.map
+//# sourceMappingURL=index-vXfLE1Nk.js.map
