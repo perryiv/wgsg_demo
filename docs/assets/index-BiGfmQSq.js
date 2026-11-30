@@ -16,7 +16,7 @@ var __privateWrapper = (obj, member, setter, getter) => ({
     return __privateGet(obj, member, getter);
   }
 });
-var _a, _id, _refCount, _b, _instance, _isInitializing, _options, _onLost, _autoRecover, _recovering, _recoveredCallbacks, _destroyedOnPurpose, _device, _preferredFormat, _adapterInfo, _adapterLimits, _adapterFeatures, _totalBufferBytes, _values, _buffer, _device2, _c, _black, _blue, _gray, _green, _magenta, _orange, _red, _transparent, _white, _yellow, _min, _max, _c2, _planes, _p0, _p1, _c3, _r, _d, _state, _shapes, _matrices, _matrix, _stateGroupMap, _shader, _options2, _projMatrixMap, _device3, _querySet, _resolveBuffer, _freeBuffers, _numBuffers, _current, _destroyed, _code, _module, _pipelines, _device4, _buffer2, _bindGroup, _values2, _capacity, _count, _stride, _device5, _totalBytes, _image, _srgb, _mipmaps, _sampler, _texture, _view, _device6, _purgeFrames, _label, _layout, _size, _numTextures, _items, _index, _frame, _recent, _projMatrix, _camera, _material, _diffuseTexture, _emissiveTexture, _pipelineLayout, _ambient, _diffuse, _specular, _emission, _shininess, _alphaCutoff, _clearcoat, _clearcoatShininess, _twoSidedLight, _lightDir, _ambientLight, _camera2, _material2, _edgeColor, _edgeWidth, _verticesLayout, _pulled, _warned, _state2, _parents, _flags, _userData, _e, _children, _sphere, _outsideBounds, _matrix2, _topology, _first, _count2, _indices, _points, _normals, _colors, _texCoords, _primitives, _box, _center, _radius, _numSubdivisions, _ambient2, _diffuse2, _specular2, _emission2, _shininess2, _alphaMask, _alphaCutoff2, _clearcoat2, _clearcoatShininess2, _color, _mode, _write, _diffuse3, _emissive, _value, _name, _layer, _bin, _binSort, _shader2, _apply, _reset, _attributes, _singleton, _singleton2, _singleton3, _singleton4, _singleton5, _diffuse4, _alphaCutoff3, _camera3, _material3, _pipelines2, _sort, _sorted, _bins, _layers, _matrices2, _numMatrices, _viewMatrix, _projMatrix2, _projMatrixKey, _root, _defaultState, _currentState, _info, _matrix3, _frustum, _topFrustum, _frustums, _depth, _allInside, _context, _texture2, _depthTexture, _clearColor, _renderPassEncoder, _commandEncoder, _geometry, _shader3, _vertexArrays, _texCoords2, _topology2, _stripIndexFormat, _info2, _device7, _frame2, _gpuTimer, _onGpuTime, _objects, _offsets, _boundMatrix, _wasDirty, _shapeColor, _groupColor, _indices2, _points2, _colors2, _geom, _boxes, _scene, _viewer, _dirty, _data, _progress, _data2, _onProgress, _nodes, _meshes, _floats, _texCoords3, _colors3, _indices3, _flipped, _triangles, _lines, _states, _transparentStates, _building, _numPrimitives, _numPrimitivesDone, _lastYield, _meshesDone, _skipped, _decoder, _textures, _images, _warnings, _topology3, _name2, _points3, _normals2, _colors4, _numVertices, _maxVertices, _localPoints, _localNormals, _localColors, _localIndices, _localToGlobal, _numLocalVertices, _numLocalIndices, _globalToLocal, _onGeometry, _maxVerticesPerGeometry, _points4, _normals3, _colors5, _numVertices2, _colorConverters, _faceColorConverters, _edgeColorConverters, _partColor, _maxVertices2, _maxVerticesWithCopies, _maxPrimitives, _triangles2, _lines2, _seeThroughTriangles, _seeThroughLines, _gotFacesOrEdges, _someVertexSeeThrough, _scene2, _hasNormals, _triangleColor, _lineColor, _pointColor, _triangleState, _lineState, _pointState, _seeThroughTriangleStates, _seeThroughLineState, _seeThroughPointState, _color2, _near, _far, _onUpdateNearFar, _fov, _aspect, _matrix4, _inverse, _mode2, _localUp, _state3, _fun, _name3, _startTime, _duration, _axis, _angle, _space, _resetRotation, _scaleIn, _scaleOut, _scale, _scale2, _firstStart, _lastStart, _interval, _update, _cull, _draw, _cpu, _gpu, _gpuMethod, _samples, _window, _maxInterval, _lastStart2, _gpuMethod2, _update2, _cull2, _draw2, _cpu2, _gpu2, _interval2, _canvas, _texture3, _context2, _observer, _viewport, _scene3, _projection, _handles, _frame3, _visitors, _root2, _defaultState2, _clearColor2, _info3, _flags2, _frameTimes, _renderContinuously, _frustumCulling, _device8, _onDeviceRecovered, _measurement, _recorder, _eventListeners, _f, _mouse, _navBase, _eventHandlers, _keyboardListeners, _mouseListeners, _clientListeners, _branches, _keysDown, _animations, _options3, _decorators, _g, _commands, _inputToCommand;
+var _id, _refCount, _a, _instance, _isInitializing, _options, _onLost, _autoRecover, _recovering, _recoveredCallbacks, _destroyedOnPurpose, _device, _preferredFormat, _adapterInfo, _adapterLimits, _adapterFeatures, _totalBufferBytes, _values, _buffer, _device2, _b, _black, _blue, _gray, _green, _magenta, _orange, _red, _transparent, _white, _yellow, _min, _max, _c2, _planes, _p0, _p1, _c3, _r, _c, _state, _shapes, _matrices, _matrix, _stateGroupMap, _shader, _options2, _projMatrixMap, _device3, _querySet, _resolveBuffer, _freeBuffers, _numBuffers, _current, _destroyed, _code, _module, _pipelines, _device4, _buffer2, _bindGroup, _values2, _capacity, _count, _stride, _device5, _totalBytes, _image, _srgb, _mipmaps, _sampler, _texture, _view, _device6, _purgeFrames, _label, _layout, _size, _numTextures, _items, _index, _frame, _recent, _projMatrix, _camera, _material, _diffuseTexture, _emissiveTexture, _pipelineLayout, _ambient, _diffuse, _specular, _emission, _shininess, _alphaCutoff, _clearcoat, _clearcoatShininess, _twoSidedLight, _lightDir, _ambientLight, _camera2, _material2, _edgeColor, _edgeWidth, _verticesLayout, _pulled, _warned, _state2, _parents, _flags, _userData, _d, _children, _sphere, _outsideBounds, _matrix2, _topology, _first, _count2, _indices, _points, _normals, _colors, _texCoords, _primitives, _box, _center, _radius, _numSubdivisions, _ambient2, _diffuse2, _specular2, _emission2, _shininess2, _alphaMask, _alphaCutoff2, _clearcoat2, _clearcoatShininess2, _color, _mode, _write, _diffuse3, _emissive, _value, _name, _layer, _bin, _binSort, _shader2, _apply, _reset, _attributes, _singleton, _singleton2, _singleton3, _singleton4, _singleton5, _diffuse4, _alphaCutoff3, _camera3, _material3, _pipelines2, _sort, _sorted, _bins, _layers, _matrices2, _numMatrices, _viewMatrix, _projMatrix2, _projMatrixKey, _root, _defaultState, _currentState, _info, _matrix3, _frustum, _topFrustum, _frustums, _depth, _allInside, _context, _texture2, _depthTexture, _clearColor, _renderPassEncoder, _commandEncoder, _geometry, _shader3, _vertexArrays, _texCoords2, _topology2, _stripIndexFormat, _info2, _keepPerformanceInfo, _device7, _frame2, _gpuTimer, _onGpuTime, _objects, _offsets, _boundMatrix, _wasDirty, _shapeColor, _groupColor, _indices2, _points2, _colors2, _geom, _boxes, _scene, _viewer, _dirty, _data, _progress, _data2, _onProgress, _nodes, _meshes, _floats, _texCoords3, _colors3, _indices3, _flipped, _triangles, _lines, _states, _transparentStates, _building, _numPrimitives, _numPrimitivesDone, _lastYield, _meshesDone, _skipped, _decoder, _textures, _images, _warnings, _topology3, _name2, _points3, _normals2, _colors4, _numVertices, _maxVertices, _localPoints, _localNormals, _localColors, _localIndices, _localToGlobal, _numLocalVertices, _numLocalIndices, _globalToLocal, _onGeometry, _maxVerticesPerGeometry, _points4, _normals3, _colors5, _numVertices2, _colorConverters, _faceColorConverters, _edgeColorConverters, _partColor, _maxVertices2, _maxVerticesWithCopies, _maxPrimitives, _triangles2, _lines2, _seeThroughTriangles, _seeThroughLines, _gotFacesOrEdges, _someVertexSeeThrough, _scene2, _hasNormals, _triangleColor, _lineColor, _pointColor, _triangleState, _lineState, _pointState, _seeThroughTriangleStates, _seeThroughLineState, _seeThroughPointState, _color2, _near, _far, _onUpdateNearFar, _fov, _aspect, _matrix4, _inverse, _mode2, _localUp, _state3, _fun, _name3, _startTime, _duration, _axis, _angle, _space, _resetRotation, _scaleIn, _scaleOut, _scale, _scale2, _firstStart, _lastStart, _interval, _update, _cull, _draw, _cpu, _gpu, _gpuMethod, _samples, _window, _maxInterval, _lastStart2, _gpuMethod2, _update2, _cull2, _draw2, _cpu2, _gpu2, _interval2, _canvas, _texture3, _context2, _observer, _viewport, _scene3, _projection, _handles, _frame3, _visitors, _root2, _defaultState2, _clearColor2, _info3, _flags2, _frameTimes, _renderContinuously, _frustumCulling, _keepPerformanceInfo2, _device8, _onDeviceRecovered, _measurement, _recorder, _eventListeners, _e, _mouse, _navBase, _eventHandlers, _keyboardListeners, _mouseListeners, _clientListeners, _branches, _keysDown, _animations, _options3, _decorators, _f, _commands, _inputToCommand;
 function _mergeNamespaces(n, m) {
   for (var i = 0; i < m.length; i++) {
     const e = m[i];
@@ -6782,7 +6782,7 @@ const SvgIconRoot = styled("svg", {
 })(memoTheme(({
   theme: theme2
 }) => {
-  var _a2, _b2, _c4, _d2, _e2, _f2, _g2, _h, _i, _j, _k, _l, _m, _n;
+  var _a2, _b2, _c4, _d2, _e2, _f2, _g, _h, _i, _j, _k, _l, _m, _n;
   return {
     userSelect: "none",
     width: "1em",
@@ -6822,7 +6822,7 @@ const SvgIconRoot = styled("svg", {
           fontSize: "medium"
         },
         style: {
-          fontSize: ((_h = (_g2 = theme2.typography) == null ? void 0 : _g2.pxToRem) == null ? void 0 : _h.call(_g2, 24)) || "1.5rem"
+          fontSize: ((_h = (_g = theme2.typography) == null ? void 0 : _g.pxToRem) == null ? void 0 : _h.call(_g, 24)) || "1.5rem"
         }
       },
       {
@@ -10833,10 +10833,9 @@ function Panel(props) {
     }
   );
 }
-const __vite_import_meta_env__ = { "DEV": false, "VITE_KEEP_PERFORMANCE_INFO": "true", "VITE_LOG_LEVEL": "2" };
+const __vite_import_meta_env__ = { "DEV": false, "VITE_LOG_LEVEL": "2" };
 const BUILD_ENVIRONMENT = __vite_import_meta_env__ ?? { DEV: false };
 const DEVELOPER_BUILD = !!BUILD_ENVIRONMENT.DEV;
-const KEEP_PERFORMANCE_INFO = "true" === ((_a = BUILD_ENVIRONMENT.VITE_KEEP_PERFORMANCE_INFO) == null ? void 0 : _a.toLowerCase());
 const MAX_16_BIT_INDEX = 65535;
 const getLargestIndex = (indices) => {
   let largest = 0;
@@ -11233,7 +11232,7 @@ function throttle(func, delay, fallbackResult) {
     return lastResult;
   });
 }
-let Base$1 = (_b = class {
+let Base$1 = (_a = class {
   /**
    * Construct the class.
    * @class
@@ -11316,7 +11315,7 @@ let Base$1 = (_b = class {
       type: this.type
     };
   }
-}, _id = new WeakMap(), _refCount = new WeakMap(), _b);
+}, _id = new WeakMap(), _refCount = new WeakMap(), _a);
 function replaceReference(inUse, oldValue, newValue) {
   if (false === inUse) {
     return;
@@ -12641,7 +12640,7 @@ const midPoint = (out, a, b) => {
   scale$2(out, out, 0.5);
   return out;
 };
-let Color$1 = (_c = class {
+let Color$1 = (_b = class {
   /**
    * Make a random color.
    * @param {number} low - The lower bound for the color components.
@@ -12668,14 +12667,14 @@ let Color$1 = (_c = class {
     if ("number" === typeof color2) {
       return color2 <= 0.04045 ? color2 / 12.92 : Math.pow((color2 + 0.055) / 1.055, 2.4);
     }
-    const rgb = [_c.sRGBToLinear(color2[0]), _c.sRGBToLinear(color2[1]), _c.sRGBToLinear(color2[2])];
+    const rgb = [_b.sRGBToLinear(color2[0]), _b.sRGBToLinear(color2[1]), _b.sRGBToLinear(color2[2])];
     return 4 === color2.length ? [...rgb, color2[3]] : rgb;
   }
   static linearToSRGB(color2) {
     if ("number" === typeof color2) {
       return color2 <= 31308e-7 ? color2 * 12.92 : 1.055 * Math.pow(color2, 1 / 2.4) - 0.055;
     }
-    const rgb = [_c.linearToSRGB(color2[0]), _c.linearToSRGB(color2[1]), _c.linearToSRGB(color2[2])];
+    const rgb = [_b.linearToSRGB(color2[0]), _b.linearToSRGB(color2[1]), _b.linearToSRGB(color2[2])];
     return 4 === color2.length ? [...rgb, color2[3]] : rgb;
   }
   /**
@@ -12911,7 +12910,7 @@ let Color$1 = (_c = class {
   static get yellow() {
     return __privateGet(this, _yellow);
   }
-}, _black = new WeakMap(), _blue = new WeakMap(), _gray = new WeakMap(), _green = new WeakMap(), _magenta = new WeakMap(), _orange = new WeakMap(), _red = new WeakMap(), _transparent = new WeakMap(), _white = new WeakMap(), _yellow = new WeakMap(), __privateAdd(_c, _black, [0, 0, 0, 1]), __privateAdd(_c, _blue, [0, 0, 1, 1]), __privateAdd(_c, _gray, [0.5, 0.5, 0.5, 1]), __privateAdd(_c, _green, [0, 1, 0, 1]), __privateAdd(_c, _magenta, [1, 0, 1, 1]), __privateAdd(_c, _orange, [1, 0.5, 0, 1]), __privateAdd(_c, _red, [1, 0, 0, 1]), __privateAdd(_c, _transparent, [0, 0, 0, 0]), __privateAdd(_c, _white, [1, 1, 1, 1]), __privateAdd(_c, _yellow, [1, 1, 0, 1]), _c);
+}, _black = new WeakMap(), _blue = new WeakMap(), _gray = new WeakMap(), _green = new WeakMap(), _magenta = new WeakMap(), _orange = new WeakMap(), _red = new WeakMap(), _transparent = new WeakMap(), _white = new WeakMap(), _yellow = new WeakMap(), __privateAdd(_b, _black, [0, 0, 0, 1]), __privateAdd(_b, _blue, [0, 0, 1, 1]), __privateAdd(_b, _gray, [0.5, 0.5, 0.5, 1]), __privateAdd(_b, _green, [0, 1, 0, 1]), __privateAdd(_b, _magenta, [1, 0, 1, 1]), __privateAdd(_b, _orange, [1, 0.5, 0, 1]), __privateAdd(_b, _red, [1, 0, 0, 1]), __privateAdd(_b, _transparent, [0, 0, 0, 0]), __privateAdd(_b, _white, [1, 1, 1, 1]), __privateAdd(_b, _yellow, [1, 1, 0, 1]), _b);
 function hasBits(n, bits) {
   return (n & bits) === bits;
 }
@@ -14016,7 +14015,7 @@ const isPositiveFiniteNumber = (value) => {
   }
   return true;
 };
-let Sphere$1 = (_d = class {
+let Sphere$1 = (_c = class {
   // Invalid by default.
   /**
    * Construct the class.
@@ -14039,7 +14038,7 @@ let Sphere$1 = (_d = class {
    * @returns {Sphere} The cloned sphere.
    */
   clone() {
-    return new _d(this.center, this.radius);
+    return new _c(this.center, this.radius);
   }
   /**
    * Get the center.
@@ -14176,14 +14175,14 @@ let Sphere$1 = (_d = class {
   static transform(sphere, m) {
     const center = [0, 0, 0];
     transformMat4$1(center, sphere.center, m);
-    return new _d(center, sphere.radius);
+    return new _c(center, sphere.radius);
   }
   /**
    * Transform the sphere by a matrix in place.
    * @param {IMatrix44} m - The transformation matrix.
    */
   transform(m) {
-    const sphere = _d.transform(this, m);
+    const sphere = _c.transform(this, m);
     this.center = sphere.center;
     this.radius = sphere.radius;
   }
@@ -14244,7 +14243,7 @@ let Sphere$1 = (_d = class {
         r2 = d2;
       }
     }
-    const sphere = new _d([x, y, z], Math.sqrt(r2));
+    const sphere = new _c([x, y, z], Math.sqrt(r2));
     this.growBySphere(sphere);
   }
   /**
@@ -14295,7 +14294,7 @@ let Sphere$1 = (_d = class {
       radius: this.radius
     };
   }
-}, _c3 = new WeakMap(), _r = new WeakMap(), _d);
+}, _c3 = new WeakMap(), _r = new WeakMap(), _c);
 const LEFT = 0;
 const RIGHT = 1;
 const BOTTOM = 2;
@@ -16561,7 +16560,7 @@ var Flags = /* @__PURE__ */ ((Flags2) => {
   Flags2[Flags2["VISIBLE"] = 16] = "VISIBLE";
   return Flags2;
 })(Flags || {});
-let Node$1 = (_e = class extends Base$1 {
+let Node$1 = (_d = class extends Base$1 {
   /**
    * Construct the class.
    * @class
@@ -16813,7 +16812,7 @@ let Node$1 = (_e = class extends Base$1 {
       bounds: this.bounds.toJSON()
     };
   }
-}, _state2 = new WeakMap(), _parents = new WeakMap(), _flags = new WeakMap(), _userData = new WeakMap(), _e);
+}, _state2 = new WeakMap(), _parents = new WeakMap(), _flags = new WeakMap(), _userData = new WeakMap(), _d);
 class Group extends Node$1 {
   // Unknown when null.
   /**
@@ -20494,6 +20493,7 @@ class Draw extends Visitor {
     __privateAdd(this, _stripIndexFormat);
     // The pipeline's.
     __privateAdd(this, _info2, null);
+    __privateAdd(this, _keepPerformanceInfo, true);
     __privateAdd(this, _device7, null);
     __privateAdd(this, _frame2, 0);
     __privateAdd(this, _gpuTimer, null);
@@ -20543,6 +20543,22 @@ class Draw extends Visitor {
    */
   set renderGraphInfo(info) {
     __privateSet(this, _info2, info);
+  }
+  /**
+   * See if we count the draw calls, and the triangles, lines, and points
+   * they draw.
+   * @returns {boolean} True if we count them.
+   */
+  get keepPerformanceInfo() {
+    return __privateGet(this, _keepPerformanceInfo);
+  }
+  /**
+   * Set whether we count the draw calls, and the triangles, lines, and
+   * points they draw. It's on by default.
+   * @param {boolean} state - True to count them.
+   */
+  set keepPerformanceInfo(state) {
+    __privateSet(this, _keepPerformanceInfo, state);
   }
   /**
    * Get the function called with the GPU time of each frame.
@@ -21073,7 +21089,7 @@ class Draw extends Visitor {
    * @param {number} numVertices - The number of vertices or indices drawn.
    */
   addPerformanceInfo(topology, numVertices) {
-    if (!KEEP_PERFORMANCE_INFO) {
+    if (!__privateGet(this, _keepPerformanceInfo)) {
       return;
     }
     const info = this.renderGraphInfo;
@@ -21120,6 +21136,7 @@ _texCoords2 = new WeakMap();
 _topology2 = new WeakMap();
 _stripIndexFormat = new WeakMap();
 _info2 = new WeakMap();
+_keepPerformanceInfo = new WeakMap();
 _device7 = new WeakMap();
 _frame2 = new WeakMap();
 _gpuTimer = new WeakMap();
@@ -22829,7 +22846,7 @@ class Builder {
    * is unknown.
    */
   buildPrimitive(primitive, leftover) {
-    var _a2, _b2, _c4, _d2, _e2, _f2, _g2, _h;
+    var _a2, _b2, _c4, _d2, _e2, _f2, _g, _h;
     const mode = primitive.mode ?? GLTF_TRIANGLES;
     if (!isTriangleMode(mode) && !isLineMode(mode) && GLTF_POINTS !== mode) {
       __privateGet(this, _skipped).set(mode, (__privateGet(this, _skipped).get(mode) ?? 0) + 1);
@@ -22851,7 +22868,7 @@ class Builder {
       throw new Error(`There are ${(((_f2 = colors.values) == null ? void 0 : _f2.length) ?? 0) / 4} colors but ${numVertices} points`);
     }
     const texCoords = void 0 === texCoord ? null : this.getTexCoords(texCoord);
-    if (texCoords && ((_g2 = texCoords.values) == null ? void 0 : _g2.length) !== numVertices * 2) {
+    if (texCoords && ((_g = texCoords.values) == null ? void 0 : _g.length) !== numVertices * 2) {
       throw new Error(`There are ${(((_h = texCoords.values) == null ? void 0 : _h.length) ?? 0) / 2} texture coordinates but ${numVertices} points`);
     }
     if (!isTriangleMode(mode)) {
@@ -27146,6 +27163,7 @@ class Surface extends Base$1 {
     __privateAdd(this, _frameTimes, new FrameTimes());
     __privateAdd(this, _renderContinuously, false);
     __privateAdd(this, _frustumCulling, true);
+    __privateAdd(this, _keepPerformanceInfo2, true);
     __privateAdd(this, _device8, 0);
     // The id of the device the context and draw visitor use.
     __privateAdd(this, _onDeviceRecovered, () => {
@@ -27242,6 +27260,7 @@ class Surface extends Base$1 {
       draw = new Draw({ context });
     }
     draw.renderGraphInfo = this.renderGraphInfo;
+    draw.keepPerformanceInfo = __privateGet(this, _keepPerformanceInfo2);
     const visitors = __privateGet(this, _visitors);
     if (!visitors) {
       throw new Error("Invalid visitors object in surface class");
@@ -27709,6 +27728,28 @@ class Surface extends Base$1 {
     __privateSet(this, _frustumCulling, state);
   }
   /**
+   * See if the draw calls, and the triangles, lines, and points they draw,
+   * are counted in the render graph info.
+   * @returns {boolean} True if they are counted.
+   */
+  get keepPerformanceInfo() {
+    return __privateGet(this, _keepPerformanceInfo2);
+  }
+  /**
+   * Set whether the draw calls, and the triangles, lines, and points they
+   * draw, are counted in the render graph info. It's on by default. When
+   * it's off, those counts are zero.
+   * @param {boolean} state - True to count them.
+   */
+  set keepPerformanceInfo(state) {
+    var _a2;
+    __privateSet(this, _keepPerformanceInfo2, state);
+    const draw = (_a2 = __privateGet(this, _visitors)) == null ? void 0 : _a2.draw;
+    if (draw) {
+      draw.keepPerformanceInfo = state;
+    }
+  }
+  /**
    * See if we render again as soon as each frame is done.
    * @returns {boolean} True if we render continuously.
    */
@@ -27822,9 +27863,7 @@ class Surface extends Base$1 {
       start: performance.now(),
       count: __privateGet(this, _frame3).count + 1
     });
-    if (KEEP_PERFORMANCE_INFO) {
-      resetRenderGraphInfo(__privateGet(this, _info3));
-    }
+    resetRenderGraphInfo(__privateGet(this, _info3));
     const measurement = __privateGet(this, _measurement);
     if (measurement) {
       ++measurement.rendered;
@@ -27902,6 +27941,7 @@ _flags2 = new WeakMap();
 _frameTimes = new WeakMap();
 _renderContinuously = new WeakMap();
 _frustumCulling = new WeakMap();
+_keepPerformanceInfo2 = new WeakMap();
 _device8 = new WeakMap();
 _onDeviceRecovered = new WeakMap();
 _measurement = new WeakMap();
@@ -28026,7 +28066,7 @@ class Listeners extends Base$1 {
   }
 }
 _eventListeners = new WeakMap();
-let Viewer$1 = (_g = class extends Surface {
+let Viewer$1 = (_f = class extends Surface {
   /**
    * Construct the class.
    * @class
@@ -28035,16 +28075,16 @@ let Viewer$1 = (_g = class extends Surface {
   constructor(input) {
     const { noMouseEvents, noKeyboardEvents, noDecorators } = input;
     super(input);
-    __privateAdd(this, _mouse, _g.makeMouseData());
+    __privateAdd(this, _mouse, _f.makeMouseData());
     __privateAdd(this, _navBase, null);
     __privateAdd(this, _eventHandlers, []);
     __privateAdd(this, _keyboardListeners, /* @__PURE__ */ new Map());
     __privateAdd(this, _mouseListeners, /* @__PURE__ */ new Map());
     __privateAdd(this, _clientListeners, new Listeners());
-    __privateAdd(this, _branches, _g.makeBranches(true));
+    __privateAdd(this, _branches, _f.makeBranches(true));
     __privateAdd(this, _keysDown, /* @__PURE__ */ new Set());
     __privateAdd(this, _animations, { nav: new Animation() });
-    __privateAdd(this, _options3, _g.makeOptions());
+    __privateAdd(this, _options3, _f.makeOptions());
     __privateAdd(this, _decorators, /* @__PURE__ */ new Map());
     super.scene = __privateGet(this, _branches).root;
     if (!noMouseEvents) {
@@ -28072,16 +28112,16 @@ let Viewer$1 = (_g = class extends Surface {
     this.clearDecorators();
     this.removeKeyboardEventListeners();
     this.removeMouseEventListeners();
-    __privateSet(this, _mouse, _g.makeMouseData());
+    __privateSet(this, _mouse, _f.makeMouseData());
     __privateSet(this, _navBase, null);
     __privateSet(this, _eventHandlers, []);
     __privateGet(this, _keyboardListeners).clear();
     __privateGet(this, _mouseListeners).clear();
     __privateGet(this, _clientListeners).destroy();
-    __privateSet(this, _branches, _g.makeBranches(false));
+    __privateSet(this, _branches, _f.makeBranches(false));
     __privateGet(this, _keysDown).clear();
     __privateGet(this, _animations).nav.stop();
-    __privateSet(this, _options3, _g.makeOptions());
+    __privateSet(this, _options3, _f.makeOptions());
     __privateGet(this, _decorators).clear();
     super.destroy();
   }
@@ -28240,14 +28280,14 @@ let Viewer$1 = (_g = class extends Surface {
    * @returns {boolean} True if we are using keyboard input, false if not.
    */
   get useKeyboardInput() {
-    return hasBits(this.flags, _g.Flags.USE_KEYBOARD_INPUT);
+    return hasBits(this.flags, _f.Flags.USE_KEYBOARD_INPUT);
   }
   /**
    * Set whether or not to use keyboard input.
    * @param {boolean} use - True to use keyboard input, false to disable it.
    */
   set useKeyboardInput(use) {
-    this.flags = setBits(this.flags, _g.Flags.USE_KEYBOARD_INPUT, use);
+    this.flags = setBits(this.flags, _f.Flags.USE_KEYBOARD_INPUT, use);
   }
   /**
    * Add or replace a decorator.
@@ -28578,11 +28618,11 @@ let Viewer$1 = (_g = class extends Surface {
       }
     }
     const input = this.makeCommandMapKey(event);
-    const name = __privateGet(_g, _inputToCommand).get(input);
+    const name = __privateGet(_f, _inputToCommand).get(input);
     if (!name) {
       return null;
     }
-    const command = __privateGet(_g, _commands).get(name);
+    const command = __privateGet(_f, _commands).get(name);
     return command ?? null;
   }
   /**
@@ -28647,13 +28687,13 @@ let Viewer$1 = (_g = class extends Surface {
       }
     }
     const handler = this.eventHandlerOrNavigator;
-    const event = this.makeEvent("mouse_move", input);
-    handler.handleEvent(event);
-    this.clientListeners.notify(event);
+    const move = this.makeEvent("mouse_move", input);
+    handler.handleEvent(move);
+    this.clientListeners.notify(move);
     if (buttons) {
-      event.type = "mouse_drag";
-      handler.handleEvent(event);
-      this.clientListeners.notify(event);
+      const drag = this.makeEvent("mouse_drag", input);
+      handler.handleEvent(drag);
+      this.clientListeners.notify(drag);
     }
   }
   /**
@@ -28690,6 +28730,7 @@ let Viewer$1 = (_g = class extends Surface {
         button: input.button,
         distance: distance$12
       };
+      handler.handleEvent(mouseEvent);
       this.clientListeners.notify(mouseEvent);
     }
     this.mousePressed = null;
@@ -28718,7 +28759,7 @@ let Viewer$1 = (_g = class extends Surface {
     input.preventDefault();
     this.mouseButtonsDown.clear();
     this.keysDown.clear();
-    this.mouseCurrent = [input.clientX, input.clientY];
+    this.mouseCurrent = [input.offsetX, input.offsetY];
     this.mousePrevious = null;
     const handler = this.eventHandlerOrNavigator;
     const event = this.makeEvent("mouse_in", input);
@@ -28825,8 +28866,8 @@ let Viewer$1 = (_g = class extends Surface {
     super.render();
     this.clientListeners.notify(this.makeEvent("post_render"));
   }
-}, _mouse = new WeakMap(), _navBase = new WeakMap(), _eventHandlers = new WeakMap(), _keyboardListeners = new WeakMap(), _mouseListeners = new WeakMap(), _clientListeners = new WeakMap(), _branches = new WeakMap(), _keysDown = new WeakMap(), _animations = new WeakMap(), _options3 = new WeakMap(), _decorators = new WeakMap(), _commands = new WeakMap(), _inputToCommand = new WeakMap(), __privateAdd(_g, _commands, makeCommands()), __privateAdd(_g, _inputToCommand, makeInputToCommandMap()), _g.Flags = (_f = class {
-}, _f.USE_KEYBOARD_INPUT = 1 << 0, _f), _g);
+}, _mouse = new WeakMap(), _navBase = new WeakMap(), _eventHandlers = new WeakMap(), _keyboardListeners = new WeakMap(), _mouseListeners = new WeakMap(), _clientListeners = new WeakMap(), _branches = new WeakMap(), _keysDown = new WeakMap(), _animations = new WeakMap(), _options3 = new WeakMap(), _decorators = new WeakMap(), _commands = new WeakMap(), _inputToCommand = new WeakMap(), __privateAdd(_f, _commands, makeCommands()), __privateAdd(_f, _inputToCommand, makeInputToCommandMap()), _f.Flags = (_e = class {
+}, _e.USE_KEYBOARD_INPUT = 1 << 0, _e), _f);
 let webGLInfo = void 0;
 const getWebGLInfo = () => {
   var _a2;
@@ -30011,7 +30052,7 @@ function App() {
   );
   const buildTimeStamp = reactExports.useMemo(
     () => {
-      const date = /* @__PURE__ */ new Date(1796005454764);
+      const date = /* @__PURE__ */ new Date(1796009108801);
       const Y = date.getFullYear();
       const M = String(date.getMonth() + 1).padStart(2, "0");
       const D = String(date.getDate()).padStart(2, "0");
@@ -44166,4 +44207,4 @@ clientExports.createRoot(document.getElementById("root")).render(
     /* @__PURE__ */ jsxRuntimeExports.jsx(App, {})
   ] }) })
 );
-//# sourceMappingURL=index-BJauRszx.js.map
+//# sourceMappingURL=index-BiGfmQSq.js.map
