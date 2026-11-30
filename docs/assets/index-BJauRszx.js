@@ -16,7 +16,7 @@ var __privateWrapper = (obj, member, setter, getter) => ({
     return __privateGet(obj, member, getter);
   }
 });
-var _a, _id, _refCount, _b, _instance, _isInitializing, _options, _onLost, _autoRecover, _recovering, _recoveredCallbacks, _destroyedOnPurpose, _device, _preferredFormat, _adapterInfo, _adapterLimits, _adapterFeatures, _totalBufferBytes, _values, _buffer, _device2, _c, _black, _blue, _gray, _green, _magenta, _orange, _red, _transparent, _white, _yellow, _min, _max, _c2, _planes, _p0, _p1, _c3, _r, _d, _state, _shapes, _matrices, _matrix, _stateGroupMap, _shader, _options2, _projMatrixMap, _device3, _querySet, _resolveBuffer, _freeBuffers, _numBuffers, _current, _destroyed, _code, _module, _pipelines, _device4, _buffer2, _bindGroup, _values2, _capacity, _count, _stride, _device5, _totalBytes, _image, _srgb, _mipmaps, _sampler, _texture, _view, _device6, _purgeFrames, _label, _layout, _size, _numTextures, _items, _index, _frame, _recent, _projMatrix, _camera, _material, _diffuseTexture, _emissiveTexture, _pipelineLayout, _ambient, _diffuse, _specular, _emission, _shininess, _alphaCutoff, _clearcoat, _clearcoatShininess, _twoSidedLight, _lightDir, _ambientLight, _camera2, _material2, _edgeColor, _edgeWidth, _verticesLayout, _pulled, _warned, _state2, _parents, _flags, _userData, _e, _children, _sphere, _outsideBounds, _matrix2, _topology, _first, _count2, _indices, _points, _normals, _colors, _texCoords, _primitives, _box, _center, _radius, _numSubdivisions, _ambient2, _diffuse2, _specular2, _emission2, _shininess2, _alphaMask, _alphaCutoff2, _clearcoat2, _clearcoatShininess2, _color, _mode, _write, _diffuse3, _emissive, _value, _name, _layer, _bin, _binSort, _shader2, _apply, _reset, _attributes, _singleton, _singleton2, _singleton3, _singleton4, _singleton5, _diffuse4, _alphaCutoff3, _camera3, _material3, _pipelines2, _sort, _sorted, _bins, _layers, _matrices2, _numMatrices, _viewMatrix, _projMatrix2, _projMatrixKey, _root, _defaultState, _currentState, _info, _matrix3, _frustum, _topFrustum, _frustums, _depth, _allInside, _context, _texture2, _depthTexture, _clearColor, _renderPassEncoder, _commandEncoder, _geometry, _shader3, _vertexArrays, _texCoords2, _topology2, _stripIndexFormat, _info2, _device7, _frame2, _gpuTimer, _onGpuTime, _objects, _offsets, _boundMatrix, _wasDirty, _shapeColor, _groupColor, _indices2, _points2, _colors2, _geom, _boxes, _scene, _viewer, _dirty, _data, _progress, _data2, _onProgress, _nodes, _meshes, _floats, _texCoords3, _colors3, _indices3, _flipped, _triangles, _lines, _states, _transparentStates, _building, _numPrimitives, _numPrimitivesDone, _lastYield, _meshesDone, _skipped, _decoder, _textures, _images, _warnings, _topology3, _name2, _points3, _normals2, _colors4, _numVertices, _maxVertices, _localPoints, _localNormals, _localColors, _localIndices, _localToGlobal, _numLocalVertices, _numLocalIndices, _globalToLocal, _onGeometry, _maxVerticesPerGeometry, _points4, _normals3, _colors5, _numVertices2, _colorConverters, _faceColorConverters, _edgeColorConverters, _partColor, _maxVertices2, _maxVerticesWithCopies, _maxPrimitives, _triangles2, _lines2, _seeThroughTriangles, _seeThroughLines, _gotFacesOrEdges, _someVertexSeeThrough, _scene2, _hasNormals, _triangleColor, _lineColor, _pointColor, _triangleState, _lineState, _pointState, _seeThroughTriangleStates, _seeThroughLineState, _seeThroughPointState, _color2, _near, _far, _onUpdateNearFar, _fov, _aspect, _matrix4, _inverse, _mode2, _localUp, _state3, _fun, _name3, _startTime, _duration, _axis, _angle, _space, _resetRotation, _scaleIn, _scaleOut, _scale, _scale2, _firstStart, _lastStart, _interval, _update, _cull, _draw, _cpu, _gpu, _gpuMethod, _samples, _window, _maxInterval, _lastStart2, _gpuMethod2, _update2, _cull2, _draw2, _cpu2, _gpu2, _interval2, _canvas, _context2, _observer, _viewport, _scene3, _projection, _handles, _frame3, _visitors, _root2, _defaultState2, _clearColor2, _info3, _flags2, _frameTimes, _renderContinuously, _frustumCulling, _device8, _onDeviceRecovered, _measurement, _recorder, _eventListeners, _f, _mouse, _navBase, _eventHandlers, _keyboardListeners, _mouseListeners, _clientListeners, _branches, _keysDown, _animations, _options3, _decorators, _g, _commands, _inputToCommand;
+var _a, _id, _refCount, _b, _instance, _isInitializing, _options, _onLost, _autoRecover, _recovering, _recoveredCallbacks, _destroyedOnPurpose, _device, _preferredFormat, _adapterInfo, _adapterLimits, _adapterFeatures, _totalBufferBytes, _values, _buffer, _device2, _c, _black, _blue, _gray, _green, _magenta, _orange, _red, _transparent, _white, _yellow, _min, _max, _c2, _planes, _p0, _p1, _c3, _r, _d, _state, _shapes, _matrices, _matrix, _stateGroupMap, _shader, _options2, _projMatrixMap, _device3, _querySet, _resolveBuffer, _freeBuffers, _numBuffers, _current, _destroyed, _code, _module, _pipelines, _device4, _buffer2, _bindGroup, _values2, _capacity, _count, _stride, _device5, _totalBytes, _image, _srgb, _mipmaps, _sampler, _texture, _view, _device6, _purgeFrames, _label, _layout, _size, _numTextures, _items, _index, _frame, _recent, _projMatrix, _camera, _material, _diffuseTexture, _emissiveTexture, _pipelineLayout, _ambient, _diffuse, _specular, _emission, _shininess, _alphaCutoff, _clearcoat, _clearcoatShininess, _twoSidedLight, _lightDir, _ambientLight, _camera2, _material2, _edgeColor, _edgeWidth, _verticesLayout, _pulled, _warned, _state2, _parents, _flags, _userData, _e, _children, _sphere, _outsideBounds, _matrix2, _topology, _first, _count2, _indices, _points, _normals, _colors, _texCoords, _primitives, _box, _center, _radius, _numSubdivisions, _ambient2, _diffuse2, _specular2, _emission2, _shininess2, _alphaMask, _alphaCutoff2, _clearcoat2, _clearcoatShininess2, _color, _mode, _write, _diffuse3, _emissive, _value, _name, _layer, _bin, _binSort, _shader2, _apply, _reset, _attributes, _singleton, _singleton2, _singleton3, _singleton4, _singleton5, _diffuse4, _alphaCutoff3, _camera3, _material3, _pipelines2, _sort, _sorted, _bins, _layers, _matrices2, _numMatrices, _viewMatrix, _projMatrix2, _projMatrixKey, _root, _defaultState, _currentState, _info, _matrix3, _frustum, _topFrustum, _frustums, _depth, _allInside, _context, _texture2, _depthTexture, _clearColor, _renderPassEncoder, _commandEncoder, _geometry, _shader3, _vertexArrays, _texCoords2, _topology2, _stripIndexFormat, _info2, _device7, _frame2, _gpuTimer, _onGpuTime, _objects, _offsets, _boundMatrix, _wasDirty, _shapeColor, _groupColor, _indices2, _points2, _colors2, _geom, _boxes, _scene, _viewer, _dirty, _data, _progress, _data2, _onProgress, _nodes, _meshes, _floats, _texCoords3, _colors3, _indices3, _flipped, _triangles, _lines, _states, _transparentStates, _building, _numPrimitives, _numPrimitivesDone, _lastYield, _meshesDone, _skipped, _decoder, _textures, _images, _warnings, _topology3, _name2, _points3, _normals2, _colors4, _numVertices, _maxVertices, _localPoints, _localNormals, _localColors, _localIndices, _localToGlobal, _numLocalVertices, _numLocalIndices, _globalToLocal, _onGeometry, _maxVerticesPerGeometry, _points4, _normals3, _colors5, _numVertices2, _colorConverters, _faceColorConverters, _edgeColorConverters, _partColor, _maxVertices2, _maxVerticesWithCopies, _maxPrimitives, _triangles2, _lines2, _seeThroughTriangles, _seeThroughLines, _gotFacesOrEdges, _someVertexSeeThrough, _scene2, _hasNormals, _triangleColor, _lineColor, _pointColor, _triangleState, _lineState, _pointState, _seeThroughTriangleStates, _seeThroughLineState, _seeThroughPointState, _color2, _near, _far, _onUpdateNearFar, _fov, _aspect, _matrix4, _inverse, _mode2, _localUp, _state3, _fun, _name3, _startTime, _duration, _axis, _angle, _space, _resetRotation, _scaleIn, _scaleOut, _scale, _scale2, _firstStart, _lastStart, _interval, _update, _cull, _draw, _cpu, _gpu, _gpuMethod, _samples, _window, _maxInterval, _lastStart2, _gpuMethod2, _update2, _cull2, _draw2, _cpu2, _gpu2, _interval2, _canvas, _texture3, _context2, _observer, _viewport, _scene3, _projection, _handles, _frame3, _visitors, _root2, _defaultState2, _clearColor2, _info3, _flags2, _frameTimes, _renderContinuously, _frustumCulling, _device8, _onDeviceRecovered, _measurement, _recorder, _eventListeners, _f, _mouse, _navBase, _eventHandlers, _keyboardListeners, _mouseListeners, _clientListeners, _branches, _keysDown, _animations, _options3, _decorators, _g, _commands, _inputToCommand;
 function _mergeNamespaces(n, m) {
   for (var i = 0; i < m.length; i++) {
     const e = m[i];
@@ -27126,9 +27126,10 @@ class Surface extends Base$1 {
    * @class
    * @param {ISurfaceConstructor} input - The constructor input object.
    */
-  constructor({ canvas }) {
+  constructor({ canvas, texture, resizeObserver }) {
     super();
     __privateAdd(this, _canvas, null);
+    __privateAdd(this, _texture3, null);
     __privateAdd(this, _context2, null);
     __privateAdd(this, _observer, null);
     __privateAdd(this, _viewport, { x: 0, y: 0, width: 0, height: 0 });
@@ -27165,9 +27166,11 @@ class Surface extends Base$1 {
     const update = new Update();
     const cull = new Cull({ root, defaultState: state });
     cull.renderGraphInfo = this.renderGraphInfo;
-    const observer = new ResizeObserver(this.resizeHandler.bind(this));
+    const Observer = resizeObserver ?? ResizeObserver;
+    const observer = new Observer(this.resizeHandler.bind(this));
     observer.observe(canvas);
     __privateSet(this, _canvas, canvas);
+    __privateSet(this, _texture3, texture ?? null);
     __privateSet(this, _observer, observer);
     __privateSet(this, _viewport, { x: 0, y: 0, width: width2, height: height2 });
     __privateSet(this, _defaultState2, state);
@@ -27196,6 +27199,7 @@ class Surface extends Base$1 {
       observer.disconnect();
     }
     __privateSet(this, _canvas, null);
+    __privateSet(this, _texture3, null);
     __privateSet(this, _context2, null);
     __privateSet(this, _observer, null);
     __privateSet(this, _viewport, { x: 0, y: 0, width: 0, height: 0 });
@@ -27221,11 +27225,22 @@ class Surface extends Base$1 {
     if (false === Device.valid) {
       throw new Error("There is no new device");
     }
-    const context = Device.instance.getConfiguredContext(this.canvas);
-    if (!context) {
-      throw new Error("Failed to get rendering context for canvas when constructing a surface");
+    const texture = __privateGet(this, _texture3);
+    let context = null;
+    let draw;
+    if (texture) {
+      draw = new Draw({ texture });
+    } else {
+      const canvas = this.canvas;
+      if (!("getContext" in canvas)) {
+        throw new Error("A surface's canvas needs a WebGPU context, or the surface needs a texture to draw into");
+      }
+      context = Device.instance.getConfiguredContext(canvas);
+      if (!context) {
+        throw new Error("Failed to get rendering context for canvas when constructing a surface");
+      }
+      draw = new Draw({ context });
     }
-    const draw = new Draw({ context });
     draw.renderGraphInfo = this.renderGraphInfo;
     const visitors = __privateGet(this, _visitors);
     if (!visitors) {
@@ -27479,7 +27494,7 @@ class Surface extends Base$1 {
   }
   /**
    * Get the canvas.
-   * @returns {HTMLCanvasElement} The HTML canvas element.
+   * @returns {ISurfaceCanvas} The canvas, usually an HTML canvas.
    */
   get canvas() {
     const canvas = __privateGet(this, _canvas);
@@ -27489,7 +27504,8 @@ class Surface extends Base$1 {
     return canvas;
   }
   /**
-   * Get the rendering context.
+   * Get the rendering context. There is none when the surface draws into a
+   * texture.
    * @returns {GPUCanvasContext} The rendering context.
    */
   get context() {
@@ -27869,6 +27885,7 @@ class Surface extends Base$1 {
   }
 }
 _canvas = new WeakMap();
+_texture3 = new WeakMap();
 _context2 = new WeakMap();
 _observer = new WeakMap();
 _viewport = new WeakMap();
@@ -29994,7 +30011,7 @@ function App() {
   );
   const buildTimeStamp = reactExports.useMemo(
     () => {
-      const date = /* @__PURE__ */ new Date(1796000168822);
+      const date = /* @__PURE__ */ new Date(1796005454764);
       const Y = date.getFullYear();
       const M = String(date.getMonth() + 1).padStart(2, "0");
       const D = String(date.getDate()).padStart(2, "0");
@@ -44149,4 +44166,4 @@ clientExports.createRoot(document.getElementById("root")).render(
     /* @__PURE__ */ jsxRuntimeExports.jsx(App, {})
   ] }) })
 );
-//# sourceMappingURL=index-MIrN7FJr.js.map
+//# sourceMappingURL=index-BJauRszx.js.map
