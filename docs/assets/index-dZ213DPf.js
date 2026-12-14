@@ -16,7 +16,7 @@ var __privateWrapper = (obj, member, setter, getter) => ({
     return __privateGet(obj, member, getter);
   }
 });
-var _id, _refCount, _a, _instance, _isInitializing, _options, _onLost, _autoRecover, _recovering, _recoveredCallbacks, _destroyedOnPurpose, _device, _preferredFormat, _adapterInfo, _adapterLimits, _adapterFeatures, _totalBufferBytes, _values, _buffer, _device2, _b, _black, _blue, _gray, _green, _magenta, _orange, _red, _transparent, _white, _yellow, _min, _max, _c2, _planes, _p0, _p1, _c3, _r, _c, _state, _shapes, _matrices, _matrix, _stateGroupMap, _shader, _options2, _projMatrixMap, _device3, _querySet, _resolveBuffer, _freeBuffers, _numBuffers, _current, _destroyed, _code, _module, _pipelines, _device4, _buffer2, _bindGroup, _values2, _capacity, _count, _stride, _device5, _totalBytes, _image, _srgb, _mipmaps, _sampler, _texture, _view, _device6, _purgeFrames, _label, _layout, _size, _numTextures, _items, _index, _frame, _recent, _projMatrix, _camera, _material, _diffuseTexture, _emissiveTexture, _pipelineLayout, _ambient, _diffuse, _specular, _emission, _shininess, _alphaCutoff, _clearcoat, _clearcoatShininess, _twoSidedLight, _lightDir, _ambientLight, _camera2, _material2, _edgeColor, _edgeWidth, _verticesLayout, _pulled, _warned, _state2, _parents, _flags, _userData, _d, _children, _sphere, _outsideBounds, _matrix2, _topology, _first, _count2, _indices, _points, _normals, _colors, _texCoords, _primitives, _box, _center, _radius, _numSubdivisions, _ambient2, _diffuse2, _specular2, _emission2, _shininess2, _alphaMask, _alphaCutoff2, _clearcoat2, _clearcoatShininess2, _color, _mode, _write, _diffuse3, _emissive, _value, _name, _layer, _bin, _binSort, _shader2, _apply, _reset, _attributes, _singleton, _singleton2, _singleton3, _singleton4, _singleton5, _diffuse4, _alphaCutoff3, _camera3, _material3, _pipelines2, _sort, _sorted, _bins, _layers, _matrices2, _numMatrices, _viewMatrix, _projMatrix2, _projMatrixKey, _root, _defaultState, _currentState, _info, _theme, _matrix3, _frustum, _topFrustum, _frustums, _depth, _allInside, _context, _texture2, _depthTexture, _clearColor, _renderPassEncoder, _commandEncoder, _geometry, _shader3, _vertexArrays, _texCoords2, _topology2, _stripIndexFormat, _info2, _keepPerformanceInfo, _device7, _frame2, _gpuTimer, _onGpuTime, _objects, _offsets, _boundMatrix, _wasDirty, _shapeColor, _groupColor, _indices2, _points2, _colors2, _geom, _boxes, _scene, _viewer, _dirty, _data, _progress, _data2, _onProgress, _nodes, _meshes, _floats, _texCoords3, _colors3, _indices3, _flipped, _triangles, _lines, _states, _transparentStates, _building, _numPrimitives, _numPrimitivesDone, _lastYield, _meshesDone, _skipped, _decoder, _textures, _images, _warnings, _topology3, _name2, _points3, _normals2, _colors4, _numVertices, _maxVertices, _localPoints, _localNormals, _localColors, _localIndices, _localToGlobal, _numLocalVertices, _numLocalIndices, _globalToLocal, _onGeometry, _maxVerticesPerGeometry, _points4, _normals3, _colors5, _numVertices2, _colorConverters, _faceColorConverters, _edgeColorConverters, _partColor, _maxVertices2, _maxVerticesWithCopies, _maxPrimitives, _triangles2, _lines2, _seeThroughTriangles, _seeThroughLines, _gotFacesOrEdges, _someVertexSeeThrough, _scene2, _hasNormals, _triangleColor, _lineColor, _pointColor, _triangleState, _lineState, _pointState, _seeThroughTriangleStates, _seeThroughLineState, _seeThroughPointState, _color2, _near, _far, _onUpdateNearFar, _fov, _aspect, _matrix4, _inverse, _mode2, _localUp, _state3, _fun, _name3, _startTime, _duration, _axis, _angle, _space, _resetRotation, _scaleIn, _scaleOut, _scale, _scale2, _firstStart, _lastStart, _interval, _update, _cull, _draw, _cpu, _gpu, _gpuMethod, _samples, _window, _maxInterval, _lastStart2, _gpuMethod2, _update2, _cull2, _draw2, _cpu2, _gpu2, _interval2, _canvas, _texture3, _context2, _observer, _viewport, _scene3, _projection, _handles, _frame3, _visitors, _root2, _defaultState2, _clearColor2, _info3, _flags2, _frameTimes, _renderContinuously, _frustumCulling, _theme2, _keepPerformanceInfo2, _device8, _onDeviceRecovered, _measurement, _recorder, _eventListeners, _e, _mouse, _navBase, _eventHandlers, _keyboardListeners, _mouseListeners, _clientListeners, _branches, _keysDown, _animations, _options3, _decorators, _f, _commands, _inputToCommand;
+var _id, _refCount, _a, _instance, _isInitializing, _options, _onLost, _autoRecover, _recovering, _recoveredCallbacks, _destroyedOnPurpose, _device, _preferredFormat, _adapterInfo, _adapterLimits, _adapterFeatures, _totalBufferBytes, _values, _buffer, _device2, _b, _black, _blue, _gray, _green, _magenta, _orange, _red, _transparent, _white, _yellow, _min, _max, _c2, _planes, _p0, _p1, _c3, _r, _c, _state, _shapes, _matrices, _matrix, _stateGroupMap, _shader, _options2, _projMatrixMap, _device3, _querySet, _resolveBuffer, _freeBuffers, _numBuffers, _current, _destroyed, _code, _module, _pipelines, _device4, _buffer2, _bindGroup, _values2, _capacity, _count, _stride, _device5, _totalBytes, _image, _srgb, _mipmaps, _sampler, _texture, _view, _device6, _purgeFrames, _label, _layout, _size, _numTextures, _items, _index, _frame, _recent, _projMatrix, _camera, _material, _diffuseTexture, _emissiveTexture, _pipelineLayout, _ambient, _diffuse, _specular, _emission, _shininess, _alphaCutoff, _clearcoat, _clearcoatShininess, _twoSidedLight, _lightDir, _ambientLight, _camera2, _material2, _edgeColor, _edgeWidth, _verticesLayout, _pulled, _warned, _state2, _parents, _flags, _userData, _d, _children, _sphere, _outsideBounds, _matrix2, _topology, _first, _count2, _indices, _points, _normals, _colors, _texCoords, _primitives, _box, _center, _radius, _numSubdivisions, _ambient2, _diffuse2, _specular2, _emission2, _linearAmbient, _linearDiffuse, _linearSpecular, _linearEmission, _shininess2, _alphaMask, _alphaCutoff2, _clearcoat2, _clearcoatShininess2, _color, _linear, _mode, _write, _diffuse3, _emissive, _value, _name, _layer, _bin, _binSort, _shader2, _apply, _reset, _attributes, _singleton, _singleton2, _singleton3, _singleton4, _singleton5, _diffuse4, _alphaCutoff3, _camera3, _material3, _pipelines2, _sort, _sorted, _bins, _layers, _matrices2, _numMatrices, _viewMatrix, _projMatrix2, _projMatrixKey, _root, _defaultState, _currentState, _info, _theme, _matrix3, _frustum, _topFrustum, _frustums, _depth, _allInside, _context, _texture2, _depthTexture, _clearColor, _renderPassEncoder, _commandEncoder, _geometry, _shader3, _vertexArrays, _texCoords2, _topology2, _stripIndexFormat, _info2, _keepPerformanceInfo, _device7, _frame2, _gpuTimer, _onGpuTime, _objects, _offsets, _boundMatrix, _wasDirty, _shapeColor, _groupColor, _indices2, _points2, _colors2, _geom, _boxes, _scene, _viewer, _dirty, _data, _progress, _data2, _onProgress, _nodes, _meshes, _floats, _texCoords3, _colors3, _indices3, _flipped, _triangles, _lines, _states, _transparentStates, _building, _numPrimitives, _numPrimitivesDone, _lastYield, _meshesDone, _skipped, _decoder, _textures, _images, _warnings, _topology3, _name2, _points3, _normals2, _colors4, _numVertices, _maxVertices, _localPoints, _localNormals, _localColors, _localIndices, _localToGlobal, _numLocalVertices, _numLocalIndices, _globalToLocal, _onGeometry, _maxVerticesPerGeometry, _points4, _normals3, _colors5, _numVertices2, _colorConverters, _faceColorConverters, _edgeColorConverters, _partColor, _maxVertices2, _maxVerticesWithCopies, _maxPrimitives, _triangles2, _lines2, _seeThroughTriangles, _seeThroughLines, _gotFacesOrEdges, _someVertexSeeThrough, _scene2, _hasNormals, _triangleColor, _lineColor, _pointColor, _triangleState, _lineState, _pointState, _seeThroughTriangleStates, _seeThroughLineState, _seeThroughPointState, _color2, _near, _far, _onUpdateNearFar, _fov, _aspect, _matrix4, _inverse, _mode2, _localUp, _state3, _fun, _name3, _startTime, _duration, _axis, _angle, _space, _resetRotation, _scaleIn, _scaleOut, _scale, _scale2, _firstStart, _lastStart, _interval, _update, _cull, _draw, _cpu, _gpu, _gpuMethod, _samples, _window, _maxInterval, _lastStart2, _gpuMethod2, _update2, _cull2, _draw2, _cpu2, _gpu2, _interval2, _canvas, _texture3, _context2, _observer, _viewport, _scene3, _projection, _handles, _frame3, _visitors, _root2, _defaultState2, _clearColor2, _info3, _flags2, _frameTimes, _renderContinuously, _frustumCulling, _theme2, _keepPerformanceInfo2, _device8, _onDeviceRecovered, _measurement, _recorder, _eventListeners, _e, _mouse, _navBase, _eventHandlers, _keyboardListeners, _mouseListeners, _clientListeners, _branches, _keysDown, _animations, _options3, _decorators, _f, _commands, _inputToCommand;
 function _mergeNamespaces(n, m) {
   for (var i = 0; i < m.length; i++) {
     const e = m[i];
@@ -15691,6 +15691,20 @@ function Button(props) {
     );
   }
 }
+const theme = createTheme({
+  colorSchemes: {
+    // Uses system's default color mode.
+    dark: true
+    // This makes dark mode available.
+  }
+});
+const panelBackground = (theme2) => ({
+  backgroundColor: alpha(theme2.palette.background.paper, 0.33),
+  transition: "background-color 0.3s",
+  "&:hover": {
+    backgroundColor: alpha(theme2.palette.background.paper, 0.85)
+  }
+});
 function Panel(props) {
   const { style: style2, children } = props;
   reactExports.useEffect(
@@ -15703,6 +15717,7 @@ function Panel(props) {
   return /* @__PURE__ */ jsxRuntimeExports.jsx(
     Paper,
     {
+      sx: panelBackground,
       style: {
         padding: "4px",
         ...style2
@@ -17551,7 +17566,8 @@ let Color$1 = (_b = class {
   }
   static linearToSRGB(color2) {
     if ("number" === typeof color2) {
-      return color2 <= 31308e-7 ? color2 * 12.92 : 1.055 * Math.pow(color2, 1 / 2.4) - 0.055;
+      const p = Math.pow(color2, 1 / 2.4);
+      return color2 <= 31308e-7 ? color2 * 12.92 : p + 0.055 * (p - 1);
     }
     const rgb = [_b.linearToSRGB(color2[0]), _b.linearToSRGB(color2[1]), _b.linearToSRGB(color2[2])];
     return 4 === color2.length ? [...rgb, color2[3]] : rgb;
@@ -20888,6 +20904,10 @@ _material = new WeakMap();
 _diffuseTexture = new WeakMap();
 _emissiveTexture = new WeakMap();
 _pipelineLayout = new WeakMap();
+const LINEAR_AMBIENT = Color$1.sRGBToLinear(DEFAULT_AMBIENT);
+const LINEAR_DIFFUSE$1 = Color$1.sRGBToLinear(DEFAULT_DIFFUSE);
+const LINEAR_SPECULAR = Color$1.sRGBToLinear(DEFAULT_SPECULAR);
+const LINEAR_EMISSION = Color$1.sRGBToLinear(DEFAULT_EMISSION);
 class Lighting extends WithMatrices {
   /**
    * Construct the class.
@@ -20896,10 +20916,10 @@ class Lighting extends WithMatrices {
    */
   constructor(input) {
     super(input);
-    __privateAdd(this, _ambient, [...DEFAULT_AMBIENT]);
-    __privateAdd(this, _diffuse, [...DEFAULT_DIFFUSE]);
-    __privateAdd(this, _specular, [...DEFAULT_SPECULAR]);
-    __privateAdd(this, _emission, [...DEFAULT_EMISSION]);
+    __privateAdd(this, _ambient, [...LINEAR_AMBIENT]);
+    __privateAdd(this, _diffuse, [...LINEAR_DIFFUSE$1]);
+    __privateAdd(this, _specular, [...LINEAR_SPECULAR]);
+    __privateAdd(this, _emission, [...LINEAR_EMISSION]);
     __privateAdd(this, _shininess, DEFAULT_SHININESS);
     __privateAdd(this, _alphaCutoff, null);
     __privateAdd(this, _clearcoat, 0);
@@ -20935,7 +20955,7 @@ class Lighting extends WithMatrices {
     return [...__privateGet(this, _ambient)];
   }
   /**
-   * Set the ambient color.
+   * Set the ambient color, which is linear.
    * @param {IVector4} color - The color.
    */
   set ambient(color2) {
@@ -20950,7 +20970,7 @@ class Lighting extends WithMatrices {
     return [...__privateGet(this, _diffuse)];
   }
   /**
-   * Set the diffuse color.
+   * Set the diffuse color, which is linear.
    * @param {IVector4} color - The color.
    */
   set diffuse(color2) {
@@ -20965,7 +20985,7 @@ class Lighting extends WithMatrices {
     return [...__privateGet(this, _specular)];
   }
   /**
-   * Set the specular color.
+   * Set the specular color, which is linear.
    * @param {IVector4} color - The color.
    */
   set specular(color2) {
@@ -20980,7 +21000,7 @@ class Lighting extends WithMatrices {
     return [...__privateGet(this, _emission)];
   }
   /**
-   * Set the emission color.
+   * Set the emission color, which is linear.
    * @param {IVector4} color - The color.
    */
   set emission(color2) {
@@ -21073,10 +21093,10 @@ class Lighting extends WithMatrices {
    */
   reset() {
     super.reset();
-    this.ambient = DEFAULT_AMBIENT;
-    this.diffuse = DEFAULT_DIFFUSE;
-    this.specular = DEFAULT_SPECULAR;
-    this.emission = DEFAULT_EMISSION;
+    this.ambient = LINEAR_AMBIENT;
+    this.diffuse = LINEAR_DIFFUSE$1;
+    this.specular = LINEAR_SPECULAR;
+    this.emission = LINEAR_EMISSION;
     this.shininess = DEFAULT_SHININESS;
     this.alphaCutoff = null;
     this.clearcoat = 0;
@@ -23016,6 +23036,10 @@ const _Material = class _Material extends Attribute {
     __privateAdd(this, _diffuse2, [...DEFAULT_DIFFUSE]);
     __privateAdd(this, _specular2, [...DEFAULT_SPECULAR]);
     __privateAdd(this, _emission2, [...DEFAULT_EMISSION]);
+    __privateAdd(this, _linearAmbient, Color$1.sRGBToLinear(DEFAULT_AMBIENT));
+    __privateAdd(this, _linearDiffuse, Color$1.sRGBToLinear(DEFAULT_DIFFUSE));
+    __privateAdd(this, _linearSpecular, Color$1.sRGBToLinear(DEFAULT_SPECULAR));
+    __privateAdd(this, _linearEmission, Color$1.sRGBToLinear(DEFAULT_EMISSION));
     __privateAdd(this, _shininess2, DEFAULT_SHININESS);
     __privateAdd(this, _alphaMask, false);
     __privateAdd(this, _alphaCutoff2, DEFAULT_ALPHA_CUTOFF);
@@ -23076,6 +23100,7 @@ const _Material = class _Material extends Attribute {
    */
   set ambient(color2) {
     copy(__privateGet(this, _ambient2), color2);
+    __privateSet(this, _linearAmbient, Color$1.sRGBToLinear(color2));
   }
   /**
    * Get the diffuse color.
@@ -23090,6 +23115,7 @@ const _Material = class _Material extends Attribute {
    */
   set diffuse(color2) {
     copy(__privateGet(this, _diffuse2), color2);
+    __privateSet(this, _linearDiffuse, Color$1.sRGBToLinear(color2));
   }
   /**
    * Get the specular color.
@@ -23104,6 +23130,7 @@ const _Material = class _Material extends Attribute {
    */
   set specular(color2) {
     copy(__privateGet(this, _specular2), color2);
+    __privateSet(this, _linearSpecular, Color$1.sRGBToLinear(color2));
   }
   /**
    * Get the emission color.
@@ -23118,6 +23145,7 @@ const _Material = class _Material extends Attribute {
    */
   set emission(color2) {
     copy(__privateGet(this, _emission2), color2);
+    __privateSet(this, _linearEmission, Color$1.sRGBToLinear(color2));
   }
   /**
    * Get the shininess.
@@ -23216,22 +23244,22 @@ const _Material = class _Material extends Attribute {
     return `${this.type} ambient [${a}] diffuse [${d}] specular [${s}] emission [${e}] shininess ${__privateGet(this, _shininess2)}${mask}${coat}`;
   }
   /**
-   * Give the shader the values it can use.
+   * Give the shader the values it can use. Its colors are linear.
    * @param {IAttributeApplyInput} input - The input for applying the state attributes.
    */
   apply(input) {
     const { shader } = input;
     if ("ambient" in shader) {
-      shader.ambient = __privateGet(this, _ambient2);
+      shader.ambient = __privateGet(this, _linearAmbient);
     }
     if ("diffuse" in shader) {
-      shader.diffuse = __privateGet(this, _diffuse2);
+      shader.diffuse = __privateGet(this, _linearDiffuse);
     }
     if ("specular" in shader) {
-      shader.specular = __privateGet(this, _specular2);
+      shader.specular = __privateGet(this, _linearSpecular);
     }
     if ("emission" in shader) {
-      shader.emission = __privateGet(this, _emission2);
+      shader.emission = __privateGet(this, _linearEmission);
     }
     if ("shininess" in shader) {
       shader.shininess = __privateGet(this, _shininess2);
@@ -23269,6 +23297,10 @@ _ambient2 = new WeakMap();
 _diffuse2 = new WeakMap();
 _specular2 = new WeakMap();
 _emission2 = new WeakMap();
+_linearAmbient = new WeakMap();
+_linearDiffuse = new WeakMap();
+_linearSpecular = new WeakMap();
+_linearEmission = new WeakMap();
 _shininess2 = new WeakMap();
 _alphaMask = new WeakMap();
 _alphaCutoff2 = new WeakMap();
@@ -23284,8 +23316,9 @@ const _Color = class _Color extends Attribute {
   constructor(color2) {
     super();
     __privateAdd(this, _color, [...Color$1.gray]);
+    __privateAdd(this, _linear, Color$1.sRGBToLinear(Color$1.gray));
     if (color2) {
-      copy(__privateGet(this, _color), color2);
+      this.color = color2;
     }
   }
   /**
@@ -23315,6 +23348,7 @@ const _Color = class _Color extends Attribute {
    */
   set color(color2) {
     copy(__privateGet(this, _color), color2);
+    __privateSet(this, _linear, Color$1.sRGBToLinear(color2));
   }
   /**
    * Return the string representation of this attribute.
@@ -23334,7 +23368,7 @@ const _Color = class _Color extends Attribute {
       return;
     }
     if ("diffuse" in shader) {
-      shader.diffuse = this.color;
+      shader.diffuse = __privateGet(this, _linear);
     }
   }
   /**
@@ -23350,6 +23384,7 @@ const _Color = class _Color extends Attribute {
   }
 };
 _color = new WeakMap();
+_linear = new WeakMap();
 let Color = _Color;
 const _CullFace = class _CullFace extends Attribute {
   /**
@@ -24327,6 +24362,7 @@ _PhongShading.makeState = () => {
 };
 let PhongShading = _PhongShading;
 const code = "///////////////////////////////////////////////////////////////////////////////\n//\n//	Copyright (c) 2025, Perry L Miller IV\n//	All rights reserved.\n//	MIT License: https://opensource.org/licenses/mit-license.html\n//\n///////////////////////////////////////////////////////////////////////////////\n\n///////////////////////////////////////////////////////////////////////////////\n//\n//	Shader code that renders a solid color, without lighting: the material's\n//	diffuse color, times the vertex colors if there are any.\n//	https://gist.github.com/ccincotti3/f5bbfca9acd27c0efb9a2d22509b5aca\n//\n///////////////////////////////////////////////////////////////////////////////\n\n// The camera, in bind group 0. This has to match makeCameraUniforms().\nstruct Camera\n{\n	projMatrix: mat4x4f,\n};\n\n// The material, in bind group 1. This has to match makeMaterialUniforms().\nstruct Material\n{\n	diffuse: vec4f,\n	alphaCutoff: f32, // Negative means no alpha mask.\n};\n\n// The object, in bind group 2, from ObjectMatrices.\nstruct Object\n{\n	viewMatrix: mat4x4f,\n};\n\n@group ( 0 ) @binding ( 0 ) var<uniform> camera : Camera;\n@group ( 1 ) @binding ( 0 ) var<uniform> material : Material;\n@group ( 2 ) @binding ( 0 ) var<uniform> object : Object;\n\n// The diffuse texture and its sampler, after the material in bind group 1.\n// Without a texture, it's a white one that gives exactly 1.\n@group ( 1 ) @binding ( 1 ) var diffuseTexture : texture_2d<f32>;\n@group ( 1 ) @binding ( 2 ) var diffuseSampler : sampler;\n\nstruct VertexOut\n{\n	@builtin ( position ) position : vec4f,\n	@location ( 0 ) color : vec4f,\n	@location ( 1 ) texCoord : vec2f,\n};\n\n// The vertex shader for geometry without vertex colors.\n@vertex fn vs ( @location ( 0 ) position: vec4f, @location ( 3 ) texCoord: vec2f ) -> VertexOut\n{\n	return makeVertex ( position, vec4f ( 1.0 ), texCoord );\n}\n\n// The vertex shader for geometry with vertex colors.\n@vertex fn vsColors ( @location ( 0 ) position: vec4f, @location ( 2 ) color: vec4f, @location ( 3 ) texCoord: vec2f ) -> VertexOut\n{\n	return makeVertex ( position, color, texCoord );\n}\n\nfn makeVertex ( position: vec4f, color: vec4f, texCoord: vec2f ) -> VertexOut\n{\n	var output : VertexOut;\n	output.position = camera.projMatrix * object.viewMatrix * position;\n\n	// The vertex color and texture coordinate, for the fragment shader.\n	output.color = color;\n	output.texCoord = texCoord;\n	return output;\n}\n\n// The fragment shader for geometry without vertex colors. The diffuse\n// texture multiplies the material's diffuse color.\n@fragment fn fs ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	let texel = textureSample ( diffuseTexture, diffuseSampler, fragData.texCoord );\n	return shade ( material.diffuse * texel );\n}\n\n// The fragment shader for geometry with vertex colors. They and the diffuse\n// texture multiply the material's diffuse color.\n@fragment fn fsColors ( fragData: VertexOut ) -> @location ( 0 ) vec4f\n{\n	let texel = textureSample ( diffuseTexture, diffuseSampler, fragData.texCoord );\n	return shade ( material.diffuse * fragData.color * texel );\n}\n\nfn shade ( color: vec4f ) -> vec4f\n{\n	// With an alpha mask, a pixel whose alpha is below the cutoff isn't\n	// drawn, and the others are opaque.\n	var alpha = color.a;\n	if ( material.alphaCutoff >= 0.0 )\n	{\n		if ( alpha < material.alphaCutoff )\n		{\n			discard;\n		}\n		alpha = 1.0;\n	}\n\n	// We assume that the canvas is configured for pre-multiplied alpha.\n	return vec4 ( color.rgb * alpha, alpha );\n}\n";
+const LINEAR_DIFFUSE = Color$1.sRGBToLinear(DEFAULT_DIFFUSE);
 const _SolidColor = class _SolidColor extends WithMatrices {
   /**
    * Construct the class.
@@ -24336,7 +24372,7 @@ const _SolidColor = class _SolidColor extends WithMatrices {
     super({
       code
     });
-    __privateAdd(this, _diffuse4, [...DEFAULT_DIFFUSE]);
+    __privateAdd(this, _diffuse4, [...LINEAR_DIFFUSE]);
     __privateAdd(this, _alphaCutoff3, null);
     // The uniform values. The camera's is the projection matrix, and the
     // material's is the diffuse color, the alpha cutoff, and three unused
@@ -24381,7 +24417,7 @@ const _SolidColor = class _SolidColor extends WithMatrices {
     return [...__privateGet(this, _diffuse4)];
   }
   /**
-   * Set the diffuse color, which is the color drawn.
+   * Set the diffuse color, which is the color drawn. It is linear.
    * @param {IVector4} color - The color.
    */
   set diffuse(color2) {
@@ -24409,7 +24445,7 @@ const _SolidColor = class _SolidColor extends WithMatrices {
    */
   reset() {
     super.reset();
-    this.diffuse = DEFAULT_DIFFUSE;
+    this.diffuse = LINEAR_DIFFUSE;
     this.alphaCutoff = null;
   }
   /**
@@ -26292,7 +26328,7 @@ class BuildBoxes extends Multiply {
   /**
    * Add the box.
    * @param {Box} box - The box to add.
-   * @param {IVector4} color - The color of the box.
+   * @param {IVector4} color - The color of the box, which is sRGB.
    */
   addBox(box, color2) {
     if (false === box.valid) {
@@ -26355,7 +26391,8 @@ class BuildBoxes extends Multiply {
       urf[1],
       urf[2]
     );
-    const c = [color2[0], color2[1], color2[2], 1];
+    const linear = Color$1.sRGBToLinear(color2);
+    const c = [linear[0], linear[1], linear[2], 1];
     colors.push(
       c[0],
       c[1],
@@ -28323,10 +28360,10 @@ class Builder {
     const state = hasNormals ? PhongShading.makeState() : FlatShading.makeState();
     const { specular, shininess } = this.getSpecularOf(material, index, color2);
     state.addAttribute(new Material({
-      ambient: color2,
-      diffuse: color2,
-      emission,
-      specular,
+      ambient: Color$1.linearToSRGB(color2),
+      diffuse: Color$1.linearToSRGB(color2),
+      emission: Color$1.linearToSRGB(emission),
+      specular: Color$1.linearToSRGB(specular),
       shininess,
       ...this.getClearcoat(material, index),
       ...this.getAlphaMask(material, index)
@@ -28366,7 +28403,7 @@ class Builder {
       color2[3]
     ];
     const state = SolidColor.makeState();
-    state.addAttribute(new Material({ diffuse, ...this.getAlphaMask(material, index) }));
+    state.addAttribute(new Material({ diffuse: Color$1.linearToSRGB(diffuse), ...this.getAlphaMask(material, index) }));
     const texture = this.getTexture((_a2 = material == null ? void 0 : material.pbrMetallicRoughness) == null ? void 0 : _a2.baseColorTexture);
     if (texture) {
       state.addAttribute(new TextureSet({ diffuse: texture }));
@@ -33928,15 +33965,8 @@ const makeText = () => {
   return lines.join("\n");
 };
 function GpuInfo() {
-  const { palette } = useTheme();
   const [copied, setCopied] = reactExports.useState(false);
   const text = reactExports.useMemo(makeText, []);
-  const panelBackground = reactExports.useMemo(
-    () => {
-      return palette.background.paper + "5";
-    },
-    [palette]
-  );
   const handleCopy = reactExports.useCallback(
     () => {
       const report = `${text}
@@ -33954,54 +33984,46 @@ Browser
     },
     [text]
   );
-  return /* @__PURE__ */ jsxRuntimeExports.jsx(
-    Panel,
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(Panel, { children: /* @__PURE__ */ jsxRuntimeExports.jsxs(
+    "div",
     {
       style: {
-        background: panelBackground
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "flex-start",
+        paddingLeft: "4px",
+        minWidth: "104px"
       },
-      children: /* @__PURE__ */ jsxRuntimeExports.jsxs(
-        "div",
-        {
-          style: {
-            display: "flex",
-            flexDirection: "column",
-            alignItems: "flex-start",
-            paddingLeft: "4px",
-            minWidth: "104px"
-          },
-          children: [
-            /* @__PURE__ */ jsxRuntimeExports.jsx(
-              "div",
+      children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx(
+          "div",
+          {
+            style: {
+              whiteSpace: "pre",
+              fontSize: "12px"
+            },
+            children: text
+          }
+        ),
+        /* @__PURE__ */ jsxRuntimeExports.jsx(
+          "div",
+          {
+            style: {
+              marginTop: "6px"
+            },
+            children: /* @__PURE__ */ jsxRuntimeExports.jsx(
+              Button,
               {
-                style: {
-                  whiteSpace: "pre",
-                  fontSize: "12px"
-                },
-                children: text
-              }
-            ),
-            /* @__PURE__ */ jsxRuntimeExports.jsx(
-              "div",
-              {
-                style: {
-                  marginTop: "6px"
-                },
-                children: /* @__PURE__ */ jsxRuntimeExports.jsx(
-                  Button,
-                  {
-                    outlined: true,
-                    onClick: handleCopy,
-                    children: copied ? "Copied" : "Copy"
-                  }
-                )
+                outlined: true,
+                onClick: handleCopy,
+                children: copied ? "Copied" : "Copy"
               }
             )
-          ]
-        }
-      )
+          }
+        )
+      ]
     }
-  );
+  ) });
 }
 function Initialize({ children }) {
   const [initialized, setInitialized] = reactExports.useState(false);
@@ -34370,7 +34392,6 @@ function RenderStats() {
   const [measured, setMeasured] = reactExports.useState(null);
   const [measuring, setMeasuring] = reactExports.useState(false);
   const [copied, setCopied] = reactExports.useState(false);
-  const { palette } = useTheme();
   const currentViewerId = useViewerStore((store) => store.current);
   const viewerStates = useViewerStore((store) => store.viewers);
   const viewer = reactExports.useMemo(() => {
@@ -34399,12 +34420,6 @@ function RenderStats() {
     });
     return { intF: intF2, decF: decF2 };
   }, []);
-  const panelBackground = reactExports.useMemo(
-    () => {
-      return palette.background.paper + "5";
-    },
-    [palette]
-  );
   const getRenderGraphInfo = reactExports.useCallback(
     () => {
       return viewer ? viewer.cullVisitor.renderGraphInfo : defaultRenderGraphInfo;
@@ -34538,69 +34553,61 @@ ${"submitted" === m.gpuMethod ? "GPU (approx)" : "GPU"} median: ${middle(m.gpu)}
     return null;
   }
   console.log("Rendering stats panel for frame:", getFrameCount());
-  return /* @__PURE__ */ jsxRuntimeExports.jsx(
-    Panel,
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(Panel, { children: /* @__PURE__ */ jsxRuntimeExports.jsxs(
+    "div",
     {
       style: {
-        background: panelBackground
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "flex-start",
+        paddingLeft: "4px",
+        minWidth: "104px"
       },
-      children: /* @__PURE__ */ jsxRuntimeExports.jsxs(
-        "div",
-        {
-          style: {
-            display: "flex",
-            flexDirection: "column",
-            alignItems: "flex-start",
-            paddingLeft: "4px",
-            minWidth: "104px"
-          },
-          children: [
-            /* @__PURE__ */ jsxRuntimeExports.jsx(
-              "div",
-              {
-                style: {
-                  whiteSpace: "pre",
-                  fontSize: "12px"
-                },
-                children: label
-              }
-            ),
-            /* @__PURE__ */ jsxRuntimeExports.jsxs(
-              "div",
-              {
-                style: {
-                  display: "flex",
-                  flexDirection: "row",
-                  gap: "6px",
-                  marginTop: "6px"
-                },
-                children: [
-                  /* @__PURE__ */ jsxRuntimeExports.jsx(
-                    Button,
-                    {
-                      outlined: true,
-                      disabled: measuring,
-                      onClick: handleMeasure,
-                      children: "Measure"
-                    }
-                  ),
-                  /* @__PURE__ */ jsxRuntimeExports.jsx(
-                    Button,
-                    {
-                      outlined: true,
-                      disabled: !measured || measuring,
-                      onClick: handleCopy,
-                      children: copied ? "Copied" : "Copy"
-                    }
-                  )
-                ]
-              }
-            )
-          ]
-        }
-      )
+      children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx(
+          "div",
+          {
+            style: {
+              whiteSpace: "pre",
+              fontSize: "12px"
+            },
+            children: label
+          }
+        ),
+        /* @__PURE__ */ jsxRuntimeExports.jsxs(
+          "div",
+          {
+            style: {
+              display: "flex",
+              flexDirection: "row",
+              gap: "6px",
+              marginTop: "6px"
+            },
+            children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsx(
+                Button,
+                {
+                  outlined: true,
+                  disabled: measuring,
+                  onClick: handleMeasure,
+                  children: "Measure"
+                }
+              ),
+              /* @__PURE__ */ jsxRuntimeExports.jsx(
+                Button,
+                {
+                  outlined: true,
+                  disabled: !measured || measuring,
+                  onClick: handleCopy,
+                  children: copied ? "Copied" : "Copy"
+                }
+              )
+            ]
+          }
+        )
+      ]
     }
-  );
+  ) });
 }
 const FILE_NAME = "screenshot.png";
 const copyScreenshot = async (viewer) => {
@@ -34769,7 +34776,7 @@ const buildSceneTrigSurface = () => {
   }
   for (let k = 0; k < numPoints; ++k) {
     const y = points[k * 3 + 1];
-    const [r2, g, b] = getMapColor((y - minY) / (maxY - minY));
+    const [r2, g, b] = Color$1.sRGBToLinear(getMapColor((y - minY) / (maxY - minY)));
     colors[k * 4] = r2;
     colors[k * 4 + 1] = g;
     colors[k * 4 + 2] = b;
@@ -34831,6 +34838,7 @@ const buildSceneMengerSponge = (level = 3) => {
     const r2 = 0.35 + 0.6 * (cell[0] / n);
     const g = 0.35 + 0.6 * (cell[1] / n);
     const b = 0.35 + 0.6 * (cell[2] / n);
+    const linear = Color$1.sRGBToLinear([r2, g, b]);
     const first = points.length / 3;
     for (const [cu, cv] of corners) {
       const p = [cell[0], cell[1], cell[2]];
@@ -34838,7 +34846,7 @@ const buildSceneMengerSponge = (level = 3) => {
       p[u] += cu;
       p[v] += cv;
       points.push(p[0] * size - 0.5, p[1] * size - 0.5, p[2] * size - 0.5);
-      colors.push(r2, g, b, 1);
+      colors.push(linear[0], linear[1], linear[2], 1);
     }
     indices.push(first, first + 1, first + 2, first, first + 2, first + 3);
   };
@@ -34900,9 +34908,10 @@ class Mesh {
   }
   // Add a point, and return its index.
   addPoint(p, n, c) {
+    const linear = Color$1.sRGBToLinear(c);
     this.points.push(p[0], p[1], p[2]);
     this.normals.push(n[0], n[1], n[2]);
-    this.colors.push(c[0], c[1], c[2], 1);
+    this.colors.push(linear[0], linear[1], linear[2], 1);
     return this.points.length / 3 - 1;
   }
   // Add a tube around the curve. The colors are for each point of the curve.
@@ -35003,6 +35012,7 @@ const buildSceneSierpinskiPyramid = (level = 6) => {
       0.3 + 0.6 * (center[1] / h + 0.25),
       0.45 + 0.5 * (center[2] + 0.3)
     ];
+    const linear = Color$1.sRGBToLinear(color2);
     for (const [a, b, d, opposite] of [[0, 1, 2, 3], [0, 2, 3, 1], [0, 3, 1, 2], [1, 3, 2, 0]]) {
       let face = [c[a], c[b], c[d]];
       const normal = cross(sub(face[1], face[0]), sub(face[2], face[0]));
@@ -35011,7 +35021,7 @@ const buildSceneSierpinskiPyramid = (level = 6) => {
       }
       for (const p of face) {
         points.push(p[0], p[1], p[2]);
-        colors.push(color2[0], color2[1], color2[2], 1);
+        colors.push(linear[0], linear[1], linear[2], 1);
       }
     }
   };
@@ -35114,7 +35124,7 @@ const buildSceneLorenzAttractor = () => {
     points[i * 3] = x / 20;
     points[i * 3 + 1] = (z - 25) / 20;
     points[i * 3 + 2] = y / 20;
-    const [r2, g, b] = getMapColor(i / (numPoints - 1));
+    const [r2, g, b] = Color$1.sRGBToLinear(getMapColor(i / (numPoints - 1)));
     colors[i * 4] = r2;
     colors[i * 4 + 1] = g;
     colors[i * 4 + 2] = b;
@@ -35189,7 +35199,6 @@ function Viewer({ viewerId, style: style2, ...rest }) {
   const setViewerState = useViewerStore((store) => store.setViewerState);
   const viewerStates = useViewerStore((store) => store.viewers);
   const finePointer = useMediaQuery("(pointer: fine)");
-  const { palette } = useTheme();
   const viewer = reactExports.useMemo(() => {
     if (viewerId) {
       const state = viewerStates.get(viewerId);
@@ -35561,9 +35570,8 @@ function Viewer({ viewerId, style: style2, ...rest }) {
       Paper,
       {
         elevation: 0,
+        sx: panelBackground,
         style: {
-          // Like the panel on the left.
-          background: palette.background.paper + "5",
           position: "absolute",
           bottom: "20px",
           left: "50%",
@@ -35579,7 +35587,9 @@ function Viewer({ viewerId, style: style2, ...rest }) {
           fontSize: "small",
           textAlign: "center",
           opacity: visible ? 1 : 0,
-          transition: "opacity 1s",
+          // It fades in and out. The background's transition is
+          // repeated here because this replaces the one in "sx".
+          transition: "opacity 1s, background-color 0.3s",
           pointerEvents: visible ? "auto" : "none"
         },
         children: [
@@ -35620,7 +35630,6 @@ function Viewer({ viewerId, style: style2, ...rest }) {
     );
   }, [
     finePointer,
-    palette,
     viewerId
   ]);
   console.log(`Viewer component ${id} render count ${componentRenderCount++}`);
@@ -35688,15 +35697,9 @@ function App() {
     currentViewerId,
     viewerStates
   ]);
-  const panelBackground = reactExports.useMemo(
-    () => {
-      return palette.background.paper + "5";
-    },
-    [palette]
-  );
   const buildTimeStamp = reactExports.useMemo(
     () => {
-      const date = /* @__PURE__ */ new Date(1797222036674);
+      const date = /* @__PURE__ */ new Date(1797227007458);
       const Y = date.getFullYear();
       const M = String(date.getMonth() + 1).padStart(2, "0");
       const D = String(date.getDate()).padStart(2, "0");
@@ -35941,7 +35944,6 @@ function App() {
       Panel,
       {
         style: {
-          background: panelBackground,
           paddingTop: "10px",
           paddingLeft: "6px",
           overflow: "hidden"
@@ -36214,7 +36216,6 @@ function App() {
     handleViewerReset,
     infoPanel,
     palette,
-    panelBackground,
     sceneName,
     showDeveloperControls,
     showPanel,
@@ -49916,17 +49917,10 @@ function requireClient() {
   return client.exports;
 }
 var clientExports = requireClient();
-const theme = createTheme({
-  colorSchemes: {
-    // Uses system's default color mode.
-    dark: true
-    // This makes dark mode available.
-  }
-});
 clientExports.createRoot(document.getElementById("root")).render(
   /* @__PURE__ */ jsxRuntimeExports.jsx(reactExports.StrictMode, { children: /* @__PURE__ */ jsxRuntimeExports.jsxs(ThemeProvider, { theme, children: [
     /* @__PURE__ */ jsxRuntimeExports.jsx(CssBaseline, {}),
     /* @__PURE__ */ jsxRuntimeExports.jsx(App, {})
   ] }) })
 );
-//# sourceMappingURL=index-C6trFoa8.js.map
+//# sourceMappingURL=index-dZ213DPf.js.map
