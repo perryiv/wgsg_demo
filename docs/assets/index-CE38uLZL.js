@@ -5268,7 +5268,7 @@ function createCssVarsProvider(options) {
     systemMode: void 0
   };
   const ColorSchemeContext = /* @__PURE__ */ reactExports.createContext(void 0);
-  const useColorScheme = () => reactExports.useContext(ColorSchemeContext) || defaultContext;
+  const useColorScheme2 = () => reactExports.useContext(ColorSchemeContext) || defaultContext;
   const defaultColorSchemes = {};
   const defaultComponents = {};
   function CssVarsProvider2(props) {
@@ -5462,7 +5462,7 @@ function createCssVarsProvider(options) {
   });
   return {
     CssVarsProvider: CssVarsProvider2,
-    useColorScheme,
+    useColorScheme: useColorScheme2,
     getInitColorSchemeScript
   };
 }
@@ -6834,7 +6834,8 @@ const defaultConfig = {
   modeStorageKey: "mui-mode"
 };
 const {
-  CssVarsProvider: InternalCssVarsProvider
+  CssVarsProvider: InternalCssVarsProvider,
+  useColorScheme
 } = createCssVarsProvider({
   themeId: THEME_ID,
   // @ts-ignore ignore module augmentation tests
@@ -15694,8 +15695,25 @@ function Button(props) {
 const theme = createTheme({
   colorSchemes: {
     // Uses system's default color mode.
-    dark: true
-    // This makes dark mode available.
+    light: {
+      palette: {
+        viewer: {
+          top: "#DDEEFF",
+          bottom: "#778899",
+          grid: "#000000"
+        }
+      }
+    },
+    dark: {
+      // This makes dark mode available.
+      palette: {
+        viewer: {
+          top: "#2B3440",
+          bottom: "#0B0F14",
+          grid: "#8899AA"
+        }
+      }
+    }
   }
 });
 const panelBackground = (theme2) => ({
@@ -35199,6 +35217,7 @@ function Viewer({ viewerId, style: style2, ...rest }) {
   const setViewerState = useViewerStore((store) => store.setViewerState);
   const viewerStates = useViewerStore((store) => store.viewers);
   const finePointer = useMediaQuery("(pointer: fine)");
+  const { palette } = useTheme();
   const viewer = reactExports.useMemo(() => {
     if (viewerId) {
       const state = viewerStates.get(viewerId);
@@ -35287,6 +35306,21 @@ function Viewer({ viewerId, style: style2, ...rest }) {
     viewer.requestRender();
   }, [
     cullBackFaces,
+    viewer
+  ]);
+  reactExports.useEffect(() => {
+    if (!viewer) {
+      return;
+    }
+    const grid = viewer.getDecorator(Grid.getClassName());
+    if (!(grid instanceof Grid)) {
+      return;
+    }
+    grid.data = { color: [...Color$1.fromHex(palette.viewer.grid)] };
+    grid.dirty = true;
+    viewer.requestRender();
+  }, [
+    palette.viewer.grid,
     viewer
   ]);
   const handleDragOver = reactExports.useCallback((event) => {
@@ -35573,19 +35607,24 @@ function Viewer({ viewerId, style: style2, ...rest }) {
         sx: panelBackground,
         style: {
           position: "absolute",
-          bottom: "20px",
+          // At the top, where the grid doesn't make it hard to read,
+          // and as far from it as the panel on the left is.
+          top: "10px",
           left: "50%",
           transform: "translateX(-50%)",
           width: "max-content",
           maxWidth: "90%",
+          // The button on the left, and the text to its right,
+          // centered on each other vertically.
           display: "flex",
-          flexDirection: "column",
+          flexDirection: "row",
           alignItems: "center",
-          gap: "8px",
-          padding: "10px 30px",
+          gap: "16px",
+          // More on the right for the close button.
+          padding: "10px 30px 10px 16px",
           borderRadius: "5px",
           fontSize: "small",
-          textAlign: "center",
+          textAlign: "left",
           opacity: visible ? 1 : 0,
           // It fades in and out. The background's transition is
           // repeated here because this replaces the one in "sx".
@@ -35593,18 +35632,27 @@ function Viewer({ viewerId, style: style2, ...rest }) {
           pointerEvents: visible ? "auto" : "none"
         },
         children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            "div",
+            {
+              style: {
+                // So the button doesn't get squeezed when the text wraps.
+                flexShrink: 0
+              },
+              children: /* @__PURE__ */ jsxRuntimeExports.jsx(
+                OpenFileButton,
+                {
+                  outlined: true,
+                  viewerId
+                }
+              )
+            }
+          ),
           /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
             finePointer ? "Open or drag and drop an STL, PLY, or glTF file to view it." : "Open an STL, PLY, or glTF file to view it.",
             /* @__PURE__ */ jsxRuntimeExports.jsx("br", {}),
             "There is no server involved; all processing of the file will happen in JavaScript in this browser."
           ] }),
-          /* @__PURE__ */ jsxRuntimeExports.jsx(
-            OpenFileButton,
-            {
-              outlined: true,
-              viewerId
-            }
-          ),
           /* @__PURE__ */ jsxRuntimeExports.jsx(
             IconButton,
             {
@@ -35671,6 +35719,7 @@ function App() {
   const [infoPanel, setInfoPanel] = reactExports.useState(null);
   const [use16BitIndices, setUse16BitIndices] = reactExports.useState(() => PLY.maxVerticesPerGeometry <= PLY_MAX_VERTICES_FOR_16_BIT_INDICES);
   const { palette } = useTheme();
+  const { mode, setMode } = useColorScheme();
   const createViewerState = useViewerStore((store) => store.createViewerState);
   const currentViewerId = useViewerStore((store) => store.current);
   const requestScene = useViewerStore((store) => store.requestScene);
@@ -35699,7 +35748,7 @@ function App() {
   ]);
   const buildTimeStamp = reactExports.useMemo(
     () => {
-      const date = /* @__PURE__ */ new Date(1797227007458);
+      const date = /* @__PURE__ */ new Date(1797230345859);
       const Y = date.getFullYear();
       const M = String(date.getMonth() + 1).padStart(2, "0");
       const D = String(date.getDate()).padStart(2, "0");
@@ -35760,6 +35809,24 @@ function App() {
       }
     },
     [count, viewer]
+  );
+  const handleLightTheme = reactExports.useCallback(
+    () => {
+      setMode("light");
+    },
+    [setMode]
+  );
+  const handleDarkTheme = reactExports.useCallback(
+    () => {
+      setMode("dark");
+    },
+    [setMode]
+  );
+  const handleSystemTheme = reactExports.useCallback(
+    () => {
+      setMode("system");
+    },
+    [setMode]
   );
   const handleViewerRender = reactExports.useCallback(
     () => {
@@ -36101,6 +36168,34 @@ function App() {
               /* @__PURE__ */ jsxRuntimeExports.jsx(
                 Button,
                 {
+                  onClick: handleLightTheme,
+                  value: "light" === mode,
+                  radio: true,
+                  children: "Light theme"
+                }
+              ),
+              /* @__PURE__ */ jsxRuntimeExports.jsx(
+                Button,
+                {
+                  onClick: handleDarkTheme,
+                  value: "dark" === mode,
+                  radio: true,
+                  children: "Dark theme"
+                }
+              ),
+              /* @__PURE__ */ jsxRuntimeExports.jsx(
+                Button,
+                {
+                  onClick: handleSystemTheme,
+                  value: "system" === mode,
+                  radio: true,
+                  children: "System theme"
+                }
+              ),
+              verticalSpace(),
+              /* @__PURE__ */ jsxRuntimeExports.jsx(
+                Button,
+                {
                   onClick: handleShowDeveloperControls,
                   value: showDeveloperControls,
                   children: "Show developer controls"
@@ -36198,7 +36293,9 @@ function App() {
     handleAllowAnimations,
     handleCopyScreenshot,
     handleCullBackFaces,
+    handleDarkTheme,
     handleFrustumCulling,
+    handleLightTheme,
     handleSaveScreenshot,
     handleSceneChange,
     handleShowBoundingBoxes,
@@ -36208,6 +36305,7 @@ function App() {
     handleShowStats,
     handleShowTriangleEdges,
     handleSimulateDeviceLost,
+    handleSystemTheme,
     handleTrackballMode,
     handleTurntableMode,
     handleUse16BitIndices,
@@ -36215,6 +36313,7 @@ function App() {
     handleViewerRender,
     handleViewerReset,
     infoPanel,
+    mode,
     palette,
     sceneName,
     showDeveloperControls,
@@ -36269,7 +36368,8 @@ function App() {
       style: {
         height: "100vh",
         overflow: "hidden",
-        background: "linear-gradient(#DDEEFF,#778899)"
+        // The viewer's background, which changes with the theme.
+        background: `linear-gradient(${palette.viewer.top}, ${palette.viewer.bottom})`
       },
       children: [
         /* @__PURE__ */ jsxRuntimeExports.jsxs(
@@ -49923,4 +50023,4 @@ clientExports.createRoot(document.getElementById("root")).render(
     /* @__PURE__ */ jsxRuntimeExports.jsx(App, {})
   ] }) })
 );
-//# sourceMappingURL=index-dZ213DPf.js.map
+//# sourceMappingURL=index-CE38uLZL.js.map
