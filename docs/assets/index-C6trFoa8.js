@@ -16,7 +16,7 @@ var __privateWrapper = (obj, member, setter, getter) => ({
     return __privateGet(obj, member, getter);
   }
 });
-var _id, _refCount, _a, _instance, _isInitializing, _options, _onLost, _autoRecover, _recovering, _recoveredCallbacks, _destroyedOnPurpose, _device, _preferredFormat, _adapterInfo, _adapterLimits, _adapterFeatures, _totalBufferBytes, _values, _buffer, _device2, _b, _black, _blue, _gray, _green, _magenta, _orange, _red, _transparent, _white, _yellow, _min, _max, _c2, _planes, _p0, _p1, _c3, _r, _c, _state, _shapes, _matrices, _matrix, _stateGroupMap, _shader, _options2, _projMatrixMap, _device3, _querySet, _resolveBuffer, _freeBuffers, _numBuffers, _current, _destroyed, _code, _module, _pipelines, _device4, _buffer2, _bindGroup, _values2, _capacity, _count, _stride, _device5, _totalBytes, _image, _srgb, _mipmaps, _sampler, _texture, _view, _device6, _purgeFrames, _label, _layout, _size, _numTextures, _items, _index, _frame, _recent, _projMatrix, _camera, _material, _diffuseTexture, _emissiveTexture, _pipelineLayout, _ambient, _diffuse, _specular, _emission, _shininess, _alphaCutoff, _clearcoat, _clearcoatShininess, _twoSidedLight, _lightDir, _ambientLight, _camera2, _material2, _edgeColor, _edgeWidth, _verticesLayout, _pulled, _warned, _state2, _parents, _flags, _userData, _d, _children, _sphere, _outsideBounds, _matrix2, _topology, _first, _count2, _indices, _points, _normals, _colors, _texCoords, _primitives, _box, _center, _radius, _numSubdivisions, _ambient2, _diffuse2, _specular2, _emission2, _shininess2, _alphaMask, _alphaCutoff2, _clearcoat2, _clearcoatShininess2, _color, _mode, _write, _diffuse3, _emissive, _value, _name, _layer, _bin, _binSort, _shader2, _apply, _reset, _attributes, _singleton, _singleton2, _singleton3, _singleton4, _singleton5, _diffuse4, _alphaCutoff3, _camera3, _material3, _pipelines2, _sort, _sorted, _bins, _layers, _matrices2, _numMatrices, _viewMatrix, _projMatrix2, _projMatrixKey, _root, _defaultState, _currentState, _info, _matrix3, _frustum, _topFrustum, _frustums, _depth, _allInside, _context, _texture2, _depthTexture, _clearColor, _renderPassEncoder, _commandEncoder, _geometry, _shader3, _vertexArrays, _texCoords2, _topology2, _stripIndexFormat, _info2, _keepPerformanceInfo, _device7, _frame2, _gpuTimer, _onGpuTime, _objects, _offsets, _boundMatrix, _wasDirty, _shapeColor, _groupColor, _indices2, _points2, _colors2, _geom, _boxes, _scene, _viewer, _dirty, _data, _progress, _data2, _onProgress, _nodes, _meshes, _floats, _texCoords3, _colors3, _indices3, _flipped, _triangles, _lines, _states, _transparentStates, _building, _numPrimitives, _numPrimitivesDone, _lastYield, _meshesDone, _skipped, _decoder, _textures, _images, _warnings, _topology3, _name2, _points3, _normals2, _colors4, _numVertices, _maxVertices, _localPoints, _localNormals, _localColors, _localIndices, _localToGlobal, _numLocalVertices, _numLocalIndices, _globalToLocal, _onGeometry, _maxVerticesPerGeometry, _points4, _normals3, _colors5, _numVertices2, _colorConverters, _faceColorConverters, _edgeColorConverters, _partColor, _maxVertices2, _maxVerticesWithCopies, _maxPrimitives, _triangles2, _lines2, _seeThroughTriangles, _seeThroughLines, _gotFacesOrEdges, _someVertexSeeThrough, _scene2, _hasNormals, _triangleColor, _lineColor, _pointColor, _triangleState, _lineState, _pointState, _seeThroughTriangleStates, _seeThroughLineState, _seeThroughPointState, _color2, _near, _far, _onUpdateNearFar, _fov, _aspect, _matrix4, _inverse, _mode2, _localUp, _state3, _fun, _name3, _startTime, _duration, _axis, _angle, _space, _resetRotation, _scaleIn, _scaleOut, _scale, _scale2, _firstStart, _lastStart, _interval, _update, _cull, _draw, _cpu, _gpu, _gpuMethod, _samples, _window, _maxInterval, _lastStart2, _gpuMethod2, _update2, _cull2, _draw2, _cpu2, _gpu2, _interval2, _canvas, _texture3, _context2, _observer, _viewport, _scene3, _projection, _handles, _frame3, _visitors, _root2, _defaultState2, _clearColor2, _info3, _flags2, _frameTimes, _renderContinuously, _frustumCulling, _keepPerformanceInfo2, _device8, _onDeviceRecovered, _measurement, _recorder, _eventListeners, _e, _mouse, _navBase, _eventHandlers, _keyboardListeners, _mouseListeners, _clientListeners, _branches, _keysDown, _animations, _options3, _decorators, _f, _commands, _inputToCommand;
+var _id, _refCount, _a, _instance, _isInitializing, _options, _onLost, _autoRecover, _recovering, _recoveredCallbacks, _destroyedOnPurpose, _device, _preferredFormat, _adapterInfo, _adapterLimits, _adapterFeatures, _totalBufferBytes, _values, _buffer, _device2, _b, _black, _blue, _gray, _green, _magenta, _orange, _red, _transparent, _white, _yellow, _min, _max, _c2, _planes, _p0, _p1, _c3, _r, _c, _state, _shapes, _matrices, _matrix, _stateGroupMap, _shader, _options2, _projMatrixMap, _device3, _querySet, _resolveBuffer, _freeBuffers, _numBuffers, _current, _destroyed, _code, _module, _pipelines, _device4, _buffer2, _bindGroup, _values2, _capacity, _count, _stride, _device5, _totalBytes, _image, _srgb, _mipmaps, _sampler, _texture, _view, _device6, _purgeFrames, _label, _layout, _size, _numTextures, _items, _index, _frame, _recent, _projMatrix, _camera, _material, _diffuseTexture, _emissiveTexture, _pipelineLayout, _ambient, _diffuse, _specular, _emission, _shininess, _alphaCutoff, _clearcoat, _clearcoatShininess, _twoSidedLight, _lightDir, _ambientLight, _camera2, _material2, _edgeColor, _edgeWidth, _verticesLayout, _pulled, _warned, _state2, _parents, _flags, _userData, _d, _children, _sphere, _outsideBounds, _matrix2, _topology, _first, _count2, _indices, _points, _normals, _colors, _texCoords, _primitives, _box, _center, _radius, _numSubdivisions, _ambient2, _diffuse2, _specular2, _emission2, _shininess2, _alphaMask, _alphaCutoff2, _clearcoat2, _clearcoatShininess2, _color, _mode, _write, _diffuse3, _emissive, _value, _name, _layer, _bin, _binSort, _shader2, _apply, _reset, _attributes, _singleton, _singleton2, _singleton3, _singleton4, _singleton5, _diffuse4, _alphaCutoff3, _camera3, _material3, _pipelines2, _sort, _sorted, _bins, _layers, _matrices2, _numMatrices, _viewMatrix, _projMatrix2, _projMatrixKey, _root, _defaultState, _currentState, _info, _theme, _matrix3, _frustum, _topFrustum, _frustums, _depth, _allInside, _context, _texture2, _depthTexture, _clearColor, _renderPassEncoder, _commandEncoder, _geometry, _shader3, _vertexArrays, _texCoords2, _topology2, _stripIndexFormat, _info2, _keepPerformanceInfo, _device7, _frame2, _gpuTimer, _onGpuTime, _objects, _offsets, _boundMatrix, _wasDirty, _shapeColor, _groupColor, _indices2, _points2, _colors2, _geom, _boxes, _scene, _viewer, _dirty, _data, _progress, _data2, _onProgress, _nodes, _meshes, _floats, _texCoords3, _colors3, _indices3, _flipped, _triangles, _lines, _states, _transparentStates, _building, _numPrimitives, _numPrimitivesDone, _lastYield, _meshesDone, _skipped, _decoder, _textures, _images, _warnings, _topology3, _name2, _points3, _normals2, _colors4, _numVertices, _maxVertices, _localPoints, _localNormals, _localColors, _localIndices, _localToGlobal, _numLocalVertices, _numLocalIndices, _globalToLocal, _onGeometry, _maxVerticesPerGeometry, _points4, _normals3, _colors5, _numVertices2, _colorConverters, _faceColorConverters, _edgeColorConverters, _partColor, _maxVertices2, _maxVerticesWithCopies, _maxPrimitives, _triangles2, _lines2, _seeThroughTriangles, _seeThroughLines, _gotFacesOrEdges, _someVertexSeeThrough, _scene2, _hasNormals, _triangleColor, _lineColor, _pointColor, _triangleState, _lineState, _pointState, _seeThroughTriangleStates, _seeThroughLineState, _seeThroughPointState, _color2, _near, _far, _onUpdateNearFar, _fov, _aspect, _matrix4, _inverse, _mode2, _localUp, _state3, _fun, _name3, _startTime, _duration, _axis, _angle, _space, _resetRotation, _scaleIn, _scaleOut, _scale, _scale2, _firstStart, _lastStart, _interval, _update, _cull, _draw, _cpu, _gpu, _gpuMethod, _samples, _window, _maxInterval, _lastStart2, _gpuMethod2, _update2, _cull2, _draw2, _cpu2, _gpu2, _interval2, _canvas, _texture3, _context2, _observer, _viewport, _scene3, _projection, _handles, _frame3, _visitors, _root2, _defaultState2, _clearColor2, _info3, _flags2, _frameTimes, _renderContinuously, _frustumCulling, _theme2, _keepPerformanceInfo2, _device8, _onDeviceRecovered, _measurement, _recorder, _eventListeners, _e, _mouse, _navBase, _eventHandlers, _keyboardListeners, _mouseListeners, _clientListeners, _branches, _keysDown, _animations, _options3, _decorators, _f, _commands, _inputToCommand;
 function _mergeNamespaces(n, m) {
   for (var i = 0; i < m.length; i++) {
     const e = m[i];
@@ -92,21 +92,21 @@ function requireReactJsxRuntime_production() {
   if (hasRequiredReactJsxRuntime_production) return reactJsxRuntime_production;
   hasRequiredReactJsxRuntime_production = 1;
   var REACT_ELEMENT_TYPE = Symbol.for("react.transitional.element"), REACT_FRAGMENT_TYPE = Symbol.for("react.fragment");
-  function jsxProd(type, config, maybeKey) {
+  function jsxProd(type, config2, maybeKey) {
     var key = null;
     void 0 !== maybeKey && (key = "" + maybeKey);
-    void 0 !== config.key && (key = "" + config.key);
-    if ("key" in config) {
+    void 0 !== config2.key && (key = "" + config2.key);
+    if ("key" in config2) {
       maybeKey = {};
-      for (var propName in config)
-        "key" !== propName && (maybeKey[propName] = config[propName]);
-    } else maybeKey = config;
-    config = maybeKey.ref;
+      for (var propName in config2)
+        "key" !== propName && (maybeKey[propName] = config2[propName]);
+    } else maybeKey = config2;
+    config2 = maybeKey.ref;
     return {
       $$typeof: REACT_ELEMENT_TYPE,
       type,
       key,
-      ref: void 0 !== config ? config : null,
+      ref: void 0 !== config2 ? config2 : null,
       props: maybeKey
     };
   }
@@ -432,15 +432,15 @@ function requireReact_production() {
   react_production.cacheSignal = function() {
     return null;
   };
-  react_production.cloneElement = function(element, config, children) {
+  react_production.cloneElement = function(element, config2, children) {
     if (null === element || void 0 === element)
       throw Error(
         "The argument must be a React element, but you passed " + element + "."
       );
     var props = assign2({}, element.props), key = element.key;
-    if (null != config)
-      for (propName in void 0 !== config.key && (key = "" + config.key), config)
-        !hasOwnProperty.call(config, propName) || "key" === propName || "__self" === propName || "__source" === propName || "ref" === propName && void 0 === config.ref || (props[propName] = config[propName]);
+    if (null != config2)
+      for (propName in void 0 !== config2.key && (key = "" + config2.key), config2)
+        !hasOwnProperty.call(config2, propName) || "key" === propName || "__self" === propName || "__source" === propName || "ref" === propName && void 0 === config2.ref || (props[propName] = config2[propName]);
     var propName = arguments.length - 2;
     if (1 === propName) props.children = children;
     else if (1 < propName) {
@@ -466,11 +466,11 @@ function requireReact_production() {
     };
     return defaultValue;
   };
-  react_production.createElement = function(type, config, children) {
+  react_production.createElement = function(type, config2, children) {
     var propName, props = {}, key = null;
-    if (null != config)
-      for (propName in void 0 !== config.key && (key = "" + config.key), config)
-        hasOwnProperty.call(config, propName) && "key" !== propName && "__self" !== propName && "__source" !== propName && (props[propName] = config[propName]);
+    if (null != config2)
+      for (propName in void 0 !== config2.key && (key = "" + config2.key), config2)
+        hasOwnProperty.call(config2, propName) && "key" !== propName && "__self" !== propName && "__source" !== propName && (props[propName] = config2[propName]);
     var childrenLength = arguments.length - 2;
     if (1 === childrenLength) props.children = children;
     else if (1 < childrenLength) {
@@ -2368,7 +2368,7 @@ var styled$2 = createStyled$1.bind(null);
 tags.forEach(function(tagName) {
   styled$2[tagName] = styled$2(tagName);
 });
-function isEmpty(obj) {
+function isEmpty$2(obj) {
   return obj === void 0 || obj === null || Object.keys(obj).length === 0;
 }
 function GlobalStyles$3(props) {
@@ -2376,7 +2376,7 @@ function GlobalStyles$3(props) {
     styles: styles2,
     defaultTheme: defaultTheme2 = {}
   } = props;
-  const globalStyles = typeof styles2 === "function" ? (themeInput) => styles2(isEmpty(themeInput) ? defaultTheme2 : themeInput) : styles2;
+  const globalStyles = typeof styles2 === "function" ? (themeInput) => styles2(isEmpty$2(themeInput) ? defaultTheme2 : themeInput) : styles2;
   return /* @__PURE__ */ jsxRuntimeExports.jsx(Global, {
     styles: globalStyles
   });
@@ -2799,7 +2799,7 @@ function getPath(obj, path, checkVars = true) {
     return null;
   }, obj);
 }
-function getStyleValue(themeMapping, transform, propValueFinal, userValue = propValueFinal) {
+function getStyleValue$1(themeMapping, transform, propValueFinal, userValue = propValueFinal) {
   let value;
   if (typeof themeMapping === "function") {
     value = themeMapping(propValueFinal);
@@ -2828,9 +2828,9 @@ function style$1(options) {
     const theme2 = props.theme;
     const themeMapping = getPath(theme2, themeKey) || {};
     const styleFromPropValue = (propValueFinal) => {
-      let value = getStyleValue(themeMapping, transform, propValueFinal);
+      let value = getStyleValue$1(themeMapping, transform, propValueFinal);
       if (propValueFinal === value && typeof propValueFinal === "string") {
-        value = getStyleValue(themeMapping, transform, `${prop}${propValueFinal === "default" ? "" : capitalize(propValueFinal)}`, propValueFinal);
+        value = getStyleValue$1(themeMapping, transform, `${prop}${propValueFinal === "default" ? "" : capitalize(propValueFinal)}`, propValueFinal);
       }
       if (cssProperty === false) {
         return value;
@@ -3478,12 +3478,12 @@ function callIfFn(maybeFn, arg2) {
   return typeof maybeFn === "function" ? maybeFn(arg2) : maybeFn;
 }
 function unstable_createStyleFunctionSx() {
-  function getThemeValue(prop, val, theme2, config) {
+  function getThemeValue(prop, val, theme2, config2) {
     const props = {
       [prop]: val,
       theme: theme2
     };
-    const options = config[prop];
+    const options = config2[prop];
     if (!options) {
       return {
         [prop]: val
@@ -3508,9 +3508,9 @@ function unstable_createStyleFunctionSx() {
       return style2(props);
     }
     const styleFromPropValue = (propValueFinal) => {
-      let value = getStyleValue(themeMapping, transform, propValueFinal);
+      let value = getStyleValue$1(themeMapping, transform, propValueFinal);
       if (propValueFinal === value && typeof propValueFinal === "string") {
-        value = getStyleValue(themeMapping, transform, `${prop}${propValueFinal === "default" ? "" : capitalize(propValueFinal)}`, propValueFinal);
+        value = getStyleValue$1(themeMapping, transform, `${prop}${propValueFinal === "default" ? "" : capitalize(propValueFinal)}`, propValueFinal);
       }
       if (cssProperty === false) {
         return value;
@@ -3530,7 +3530,7 @@ function unstable_createStyleFunctionSx() {
     if (!sx) {
       return null;
     }
-    const config = theme2.unstable_sxConfig ?? defaultSxConfig;
+    const config2 = theme2.unstable_sxConfig ?? defaultSxConfig;
     function traverse(sxInput) {
       let sxObject = sxInput;
       if (typeof sxInput === "function") {
@@ -3548,8 +3548,8 @@ function unstable_createStyleFunctionSx() {
         const value = callIfFn(sxObject[styleKey], theme2);
         if (value !== null && value !== void 0) {
           if (typeof value === "object") {
-            if (config[styleKey]) {
-              css2 = merge(css2, getThemeValue(styleKey, value, theme2, config));
+            if (config2[styleKey]) {
+              css2 = merge(css2, getThemeValue(styleKey, value, theme2, config2));
             } else {
               const breakpointsValues = handleBreakpoints({
                 theme: theme2
@@ -3567,7 +3567,7 @@ function unstable_createStyleFunctionSx() {
               }
             }
           } else {
-            css2 = merge(css2, getThemeValue(styleKey, value, theme2, config));
+            css2 = merge(css2, getThemeValue(styleKey, value, theme2, config2));
           }
         }
       });
@@ -3647,12 +3647,12 @@ function createTheme$1(options = {}, ...args) {
   };
   return muiTheme;
 }
-function isObjectEmpty$1(obj) {
+function isObjectEmpty$2(obj) {
   return Object.keys(obj).length === 0;
 }
 function useTheme$3(defaultTheme2 = null) {
   const contextTheme = reactExports.useContext(ThemeContext$1);
-  return !contextTheme || isObjectEmpty$1(contextTheme) ? defaultTheme2 : contextTheme;
+  return !contextTheme || isObjectEmpty$2(contextTheme) ? defaultTheme2 : contextTheme;
 }
 const systemDefaultTheme$1 = createTheme$1();
 function useTheme$2(defaultTheme2 = systemDefaultTheme$1) {
@@ -3698,9 +3698,9 @@ const splitProps = (props) => {
     systemProps: {},
     otherProps: {}
   };
-  const config = ((_a2 = props == null ? void 0 : props.theme) == null ? void 0 : _a2.unstable_sxConfig) ?? defaultSxConfig;
+  const config2 = ((_a2 = props == null ? void 0 : props.theme) == null ? void 0 : _a2.unstable_sxConfig) ?? defaultSxConfig;
   Object.keys(props).forEach((prop) => {
-    if (config[prop]) {
+    if (config2[prop]) {
       result.systemProps[prop] = props[prop];
     } else {
       result.otherProps[prop] = props[prop];
@@ -3835,7 +3835,7 @@ function defaultOverridesResolver(slot) {
   return (_props, styles2) => styles2[slot];
 }
 function attachTheme(props, themeId, defaultTheme2) {
-  props.theme = isObjectEmpty(props.theme) ? defaultTheme2 : props.theme[themeId] || props.theme;
+  props.theme = isObjectEmpty$1(props.theme) ? defaultTheme2 : props.theme[themeId] || props.theme;
 }
 function processStyle(props, style2, layerName) {
   const resolvedStyle = typeof style2 === "function" ? style2(props) : style2;
@@ -3913,7 +3913,7 @@ function createStyled2(input = {}) {
       skipSx: inputSkipSx,
       // TODO v6: remove `lowercaseFirstLetter()` in the next major release
       // For more details: https://github.com/mui/material-ui/pull/37908
-      overridesResolver = defaultOverridesResolver(lowercaseFirstLetter(componentSlot)),
+      overridesResolver: overridesResolver2 = defaultOverridesResolver(lowercaseFirstLetter(componentSlot)),
       ...options
     } = inputOptions;
     const layerName = componentName && componentName.startsWith("Mui") || !!componentSlot ? "components" : "custom";
@@ -3961,7 +3961,7 @@ function createStyled2(input = {}) {
       const expressionsBody = expressionsInput.map(transformStyle);
       const expressionsTail = [];
       expressionsHead.push(styleAttachTheme);
-      if (componentName && overridesResolver) {
+      if (componentName && overridesResolver2) {
         expressionsTail.push(function styleThemeOverrides(props) {
           var _a2, _b2;
           const theme2 = props.theme;
@@ -3973,7 +3973,7 @@ function createStyled2(input = {}) {
           for (const slotKey in styleOverrides) {
             resolvedStyleOverrides[slotKey] = processStyle(props, styleOverrides[slotKey], props.theme.modularCssLayers ? "theme" : void 0);
           }
-          return overridesResolver(props, resolvedStyleOverrides);
+          return overridesResolver2(props, resolvedStyleOverrides);
         });
       }
       if (componentName && !skipVariantsResolver) {
@@ -4019,7 +4019,7 @@ function generateStyledLabel(componentName, componentSlot) {
   let label;
   return label;
 }
-function isObjectEmpty(object) {
+function isObjectEmpty$1(object) {
   for (const _ in object) {
     return false;
   }
@@ -4074,7 +4074,109 @@ function resolveProps(defaultProps2, props) {
   }
   return output;
 }
+function getThemeProps$1(params) {
+  const {
+    theme: theme2,
+    name,
+    props
+  } = params;
+  if (!theme2 || !theme2.components || !theme2.components[name] || !theme2.components[name].defaultProps) {
+    return props;
+  }
+  return resolveProps(theme2.components[name].defaultProps, props);
+}
 const useEnhancedEffect = typeof window !== "undefined" ? reactExports.useLayoutEffect : reactExports.useEffect;
+function useMediaQueryOld(query, defaultMatches, matchMedia2, ssrMatchMedia, noSsr) {
+  const [match2, setMatch] = reactExports.useState(() => {
+    if (noSsr && matchMedia2) {
+      return matchMedia2(query).matches;
+    }
+    if (ssrMatchMedia) {
+      return ssrMatchMedia(query).matches;
+    }
+    return defaultMatches;
+  });
+  useEnhancedEffect(() => {
+    if (!matchMedia2) {
+      return void 0;
+    }
+    const queryList = matchMedia2(query);
+    const updateMatch = () => {
+      setMatch(queryList.matches);
+    };
+    updateMatch();
+    queryList.addEventListener("change", updateMatch);
+    return () => {
+      queryList.removeEventListener("change", updateMatch);
+    };
+  }, [query, matchMedia2]);
+  return match2;
+}
+const safeReact$1 = {
+  ...React$1
+};
+const maybeReactUseSyncExternalStore = safeReact$1.useSyncExternalStore;
+function useMediaQueryNew(query, defaultMatches, matchMedia2, ssrMatchMedia, noSsr) {
+  const getDefaultSnapshot = reactExports.useCallback(() => defaultMatches, [defaultMatches]);
+  const getServerSnapshot = reactExports.useMemo(() => {
+    if (noSsr && matchMedia2) {
+      return () => matchMedia2(query).matches;
+    }
+    if (ssrMatchMedia !== null) {
+      const {
+        matches
+      } = ssrMatchMedia(query);
+      return () => matches;
+    }
+    return getDefaultSnapshot;
+  }, [getDefaultSnapshot, query, ssrMatchMedia, noSsr, matchMedia2]);
+  const [getSnapshot, subscribe] = reactExports.useMemo(() => {
+    if (matchMedia2 === null) {
+      return [getDefaultSnapshot, () => () => {
+      }];
+    }
+    const mediaQueryList = matchMedia2(query);
+    return [() => mediaQueryList.matches, (notify) => {
+      mediaQueryList.addEventListener("change", notify);
+      return () => {
+        mediaQueryList.removeEventListener("change", notify);
+      };
+    }];
+  }, [getDefaultSnapshot, matchMedia2, query]);
+  const match2 = maybeReactUseSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
+  return match2;
+}
+function unstable_createUseMediaQuery(params = {}) {
+  const {
+    themeId
+  } = params;
+  return function useMediaQuery2(queryInput, options = {}) {
+    let theme2 = useTheme$3();
+    if (theme2 && themeId) {
+      theme2 = theme2[themeId] || theme2;
+    }
+    const supportMatchMedia = typeof window !== "undefined" && typeof window.matchMedia !== "undefined";
+    const {
+      defaultMatches = false,
+      matchMedia: matchMedia2 = supportMatchMedia ? window.matchMedia : null,
+      ssrMatchMedia = null,
+      noSsr = false
+    } = getThemeProps$1({
+      name: "MuiUseMediaQuery",
+      props: options,
+      theme: theme2
+    });
+    let query = typeof queryInput === "function" ? queryInput(theme2) : queryInput;
+    query = query.replace(/^@media( ?)/m, "");
+    if (query.includes("print")) {
+      console.warn([`MUI: You have provided a \`print\` query to the \`useMediaQuery\` hook.`, "Using the print media query to modify print styles can lead to unexpected results.", "Consider using the `displayPrint` field in the `sx` prop instead.", "More information about `displayPrint` on our docs: https://mui.com/system/display/#display-in-print."].join("\n"));
+    }
+    const useMediaQueryImplementation = maybeReactUseSyncExternalStore !== void 0 ? useMediaQueryNew : useMediaQueryOld;
+    const match2 = useMediaQueryImplementation(query, defaultMatches, matchMedia2, ssrMatchMedia, noSsr);
+    return match2;
+  };
+}
+unstable_createUseMediaQuery();
 function clamp(val, min = Number.MIN_SAFE_INTEGER, max = Number.MAX_SAFE_INTEGER) {
   return Math.max(min, Math.min(val, max));
 }
@@ -4278,6 +4380,34 @@ function createChainedFunction(...funcs) {
   }, () => {
   });
 }
+function debounce(func, wait = 166) {
+  let timeout;
+  function debounced(...args) {
+    const later = () => {
+      func.apply(this, args);
+    };
+    clearTimeout(timeout);
+    timeout = setTimeout(later, wait);
+  }
+  debounced.clear = () => {
+    clearTimeout(timeout);
+  };
+  return debounced;
+}
+function ownerDocument(node2) {
+  return node2 && node2.ownerDocument || document;
+}
+function ownerWindow(node2) {
+  const doc = ownerDocument(node2);
+  return doc.defaultView || window;
+}
+function setRef(ref, value) {
+  if (typeof ref === "function") {
+    ref(value);
+  } else if (ref) {
+    ref.current = value;
+  }
+}
 let globalId = 0;
 function useGlobalId(idOverride) {
   const [defaultId, setDefaultId] = reactExports.useState(idOverride);
@@ -4418,6 +4548,10 @@ function isFocusVisible(element) {
   }
   return false;
 }
+function getScrollbarSize(win = window) {
+  const documentWidth = win.document.documentElement.clientWidth;
+  return win.innerWidth - documentWidth;
+}
 function composeClasses(slots, getUtilityClass, classes = void 0) {
   const output = {};
   for (const slotName in slots) {
@@ -4438,11 +4572,11 @@ function composeClasses(slots, getUtilityClass, classes = void 0) {
   }
   return output;
 }
-function isHostComponent(element) {
+function isHostComponent$1(element) {
   return typeof element === "string";
 }
 function appendOwnerState(elementType, otherProps, ownerState) {
-  if (elementType === void 0 || isHostComponent(elementType)) {
+  if (elementType === void 0 || isHostComponent$1(elementType)) {
     return otherProps;
   }
   return {
@@ -4541,6 +4675,37 @@ function resolveComponentProps(componentProps, ownerState, slotState) {
   }
   return componentProps;
 }
+function useSlotProps(parameters) {
+  var _a2;
+  const {
+    elementType,
+    externalSlotProps,
+    ownerState,
+    skipResolvingSlotProps = false,
+    ...other
+  } = parameters;
+  const resolvedComponentsProps = skipResolvingSlotProps ? {} : resolveComponentProps(externalSlotProps, ownerState);
+  const {
+    props: mergedProps,
+    internalRef
+  } = mergeSlotProps$1({
+    ...other,
+    externalSlotProps: resolvedComponentsProps
+  });
+  const ref = useForkRef(internalRef, resolvedComponentsProps == null ? void 0 : resolvedComponentsProps.ref, (_a2 = parameters.additionalProps) == null ? void 0 : _a2.ref);
+  const props = appendOwnerState(elementType, {
+    ...mergedProps,
+    ref
+  }, ownerState);
+  return props;
+}
+function getReactElementRef(element) {
+  var _a2;
+  if (parseInt(reactExports.version, 10) >= 19) {
+    return ((_a2 = element == null ? void 0 : element.props) == null ? void 0 : _a2.ref) || null;
+  }
+  return (element == null ? void 0 : element.ref) || null;
+}
 const ThemeContext = /* @__PURE__ */ reactExports.createContext(null);
 function useTheme$1() {
   const theme2 = reactExports.useContext(ThemeContext);
@@ -4611,12 +4776,12 @@ function getThemeProps(params) {
   if (!theme2 || !theme2.components || !theme2.components[name]) {
     return props;
   }
-  const config = theme2.components[name];
-  if (config.defaultProps) {
-    return resolveProps(config.defaultProps, props);
+  const config2 = theme2.components[name];
+  if (config2.defaultProps) {
+    return resolveProps(config2.defaultProps, props);
   }
-  if (!config.styleOverrides && !config.variants) {
-    return resolveProps(config, props);
+  if (!config2.styleOverrides && !config2.variants) {
+    return resolveProps(config2, props);
   }
   return props;
 }
@@ -4811,7 +4976,7 @@ try {
     }
   }, "mui-color-scheme-init");
 }
-function noop$1() {
+function noop$3() {
 }
 const localStorageManager = ({
   key,
@@ -4845,7 +5010,7 @@ const localStorageManager = ({
     },
     subscribe: (handler) => {
       if (!storageWindow) {
-        return noop$1;
+        return noop$3;
       }
       const listener = (event) => {
         const value = event.newValue;
@@ -4860,7 +5025,7 @@ const localStorageManager = ({
     }
   };
 };
-function noop() {
+function noop$2() {
 }
 function getSystemMode(mode) {
   if (typeof window !== "undefined" && typeof window.matchMedia === "function" && mode === "system") {
@@ -5041,21 +5206,21 @@ function useCurrentColorScheme(options) {
         if (!value || ["light", "dark", "system"].includes(value)) {
           setMode(value || defaultMode);
         }
-      })) || noop;
+      })) || noop$2;
       const unsubscribeLight = (lightStorage == null ? void 0 : lightStorage.subscribe((value) => {
         if (!value || joinedColorSchemes.match(value)) {
           setColorScheme({
             light: value
           });
         }
-      })) || noop;
+      })) || noop$2;
       const unsubscribeDark = (darkStorage == null ? void 0 : darkStorage.subscribe((value) => {
         if (!value || joinedColorSchemes.match(value)) {
           setColorScheme({
             dark: value
           });
         }
-      })) || noop;
+      })) || noop$2;
       return () => {
         unsubscribeMode();
         unsubscribeLight();
@@ -6759,7 +6924,7 @@ function getSvgIconUtilityClass(slot) {
   return generateUtilityClass("MuiSvgIcon", slot);
 }
 generateUtilityClasses("MuiSvgIcon", ["root", "colorPrimary", "colorSecondary", "colorAction", "colorError", "colorDisabled", "fontSizeInherit", "fontSizeSmall", "fontSizeMedium", "fontSizeLarge"]);
-const useUtilityClasses$c = (ownerState) => {
+const useUtilityClasses$p = (ownerState) => {
   const {
     color: color2,
     fontSize,
@@ -6904,7 +7069,7 @@ const SvgIcon = /* @__PURE__ */ reactExports.forwardRef(function SvgIcon2(inProp
   if (!inheritViewBox) {
     more.viewBox = viewBox;
   }
-  const classes = useUtilityClasses$c(ownerState);
+  const classes = useUtilityClasses$p(ownerState);
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(SvgIconRoot, {
     as: component,
     className: clsx(classes.root, className),
@@ -7185,7 +7350,268 @@ function requireReactDom() {
   }
   return reactDom.exports;
 }
+var reactDomExports = requireReactDom();
+const ReactDOM = /* @__PURE__ */ getDefaultExportFromCjs(reactDomExports);
+const config = {
+  disabled: false
+};
 const TransitionGroupContext = React.createContext(null);
+var forceReflow = function forceReflow2(node2) {
+  return node2.scrollTop;
+};
+var UNMOUNTED = "unmounted";
+var EXITED = "exited";
+var ENTERING = "entering";
+var ENTERED = "entered";
+var EXITING = "exiting";
+var Transition = /* @__PURE__ */ (function(_React$Component) {
+  _inheritsLoose(Transition2, _React$Component);
+  function Transition2(props, context) {
+    var _this;
+    _this = _React$Component.call(this, props, context) || this;
+    var parentGroup = context;
+    var appear = parentGroup && !parentGroup.isMounting ? props.enter : props.appear;
+    var initialStatus;
+    _this.appearStatus = null;
+    if (props.in) {
+      if (appear) {
+        initialStatus = EXITED;
+        _this.appearStatus = ENTERING;
+      } else {
+        initialStatus = ENTERED;
+      }
+    } else {
+      if (props.unmountOnExit || props.mountOnEnter) {
+        initialStatus = UNMOUNTED;
+      } else {
+        initialStatus = EXITED;
+      }
+    }
+    _this.state = {
+      status: initialStatus
+    };
+    _this.nextCallback = null;
+    return _this;
+  }
+  Transition2.getDerivedStateFromProps = function getDerivedStateFromProps(_ref, prevState) {
+    var nextIn = _ref.in;
+    if (nextIn && prevState.status === UNMOUNTED) {
+      return {
+        status: EXITED
+      };
+    }
+    return null;
+  };
+  var _proto = Transition2.prototype;
+  _proto.componentDidMount = function componentDidMount() {
+    this.updateStatus(true, this.appearStatus);
+  };
+  _proto.componentDidUpdate = function componentDidUpdate(prevProps) {
+    var nextStatus = null;
+    if (prevProps !== this.props) {
+      var status = this.state.status;
+      if (this.props.in) {
+        if (status !== ENTERING && status !== ENTERED) {
+          nextStatus = ENTERING;
+        }
+      } else {
+        if (status === ENTERING || status === ENTERED) {
+          nextStatus = EXITING;
+        }
+      }
+    }
+    this.updateStatus(false, nextStatus);
+  };
+  _proto.componentWillUnmount = function componentWillUnmount() {
+    this.cancelNextCallback();
+  };
+  _proto.getTimeouts = function getTimeouts() {
+    var timeout2 = this.props.timeout;
+    var exit, enter, appear;
+    exit = enter = appear = timeout2;
+    if (timeout2 != null && typeof timeout2 !== "number") {
+      exit = timeout2.exit;
+      enter = timeout2.enter;
+      appear = timeout2.appear !== void 0 ? timeout2.appear : enter;
+    }
+    return {
+      exit,
+      enter,
+      appear
+    };
+  };
+  _proto.updateStatus = function updateStatus(mounting, nextStatus) {
+    if (mounting === void 0) {
+      mounting = false;
+    }
+    if (nextStatus !== null) {
+      this.cancelNextCallback();
+      if (nextStatus === ENTERING) {
+        if (this.props.unmountOnExit || this.props.mountOnEnter) {
+          var node2 = this.props.nodeRef ? this.props.nodeRef.current : ReactDOM.findDOMNode(this);
+          if (node2) forceReflow(node2);
+        }
+        this.performEnter(mounting);
+      } else {
+        this.performExit();
+      }
+    } else if (this.props.unmountOnExit && this.state.status === EXITED) {
+      this.setState({
+        status: UNMOUNTED
+      });
+    }
+  };
+  _proto.performEnter = function performEnter(mounting) {
+    var _this2 = this;
+    var enter = this.props.enter;
+    var appearing = this.context ? this.context.isMounting : mounting;
+    var _ref2 = this.props.nodeRef ? [appearing] : [ReactDOM.findDOMNode(this), appearing], maybeNode = _ref2[0], maybeAppearing = _ref2[1];
+    var timeouts = this.getTimeouts();
+    var enterTimeout = appearing ? timeouts.appear : timeouts.enter;
+    if (!mounting && !enter || config.disabled) {
+      this.safeSetState({
+        status: ENTERED
+      }, function() {
+        _this2.props.onEntered(maybeNode);
+      });
+      return;
+    }
+    this.props.onEnter(maybeNode, maybeAppearing);
+    this.safeSetState({
+      status: ENTERING
+    }, function() {
+      _this2.props.onEntering(maybeNode, maybeAppearing);
+      _this2.onTransitionEnd(enterTimeout, function() {
+        _this2.safeSetState({
+          status: ENTERED
+        }, function() {
+          _this2.props.onEntered(maybeNode, maybeAppearing);
+        });
+      });
+    });
+  };
+  _proto.performExit = function performExit() {
+    var _this3 = this;
+    var exit = this.props.exit;
+    var timeouts = this.getTimeouts();
+    var maybeNode = this.props.nodeRef ? void 0 : ReactDOM.findDOMNode(this);
+    if (!exit || config.disabled) {
+      this.safeSetState({
+        status: EXITED
+      }, function() {
+        _this3.props.onExited(maybeNode);
+      });
+      return;
+    }
+    this.props.onExit(maybeNode);
+    this.safeSetState({
+      status: EXITING
+    }, function() {
+      _this3.props.onExiting(maybeNode);
+      _this3.onTransitionEnd(timeouts.exit, function() {
+        _this3.safeSetState({
+          status: EXITED
+        }, function() {
+          _this3.props.onExited(maybeNode);
+        });
+      });
+    });
+  };
+  _proto.cancelNextCallback = function cancelNextCallback() {
+    if (this.nextCallback !== null) {
+      this.nextCallback.cancel();
+      this.nextCallback = null;
+    }
+  };
+  _proto.safeSetState = function safeSetState(nextState, callback) {
+    callback = this.setNextCallback(callback);
+    this.setState(nextState, callback);
+  };
+  _proto.setNextCallback = function setNextCallback(callback) {
+    var _this4 = this;
+    var active = true;
+    this.nextCallback = function(event) {
+      if (active) {
+        active = false;
+        _this4.nextCallback = null;
+        callback(event);
+      }
+    };
+    this.nextCallback.cancel = function() {
+      active = false;
+    };
+    return this.nextCallback;
+  };
+  _proto.onTransitionEnd = function onTransitionEnd(timeout2, handler) {
+    this.setNextCallback(handler);
+    var node2 = this.props.nodeRef ? this.props.nodeRef.current : ReactDOM.findDOMNode(this);
+    var doesNotHaveTimeoutOrListener = timeout2 == null && !this.props.addEndListener;
+    if (!node2 || doesNotHaveTimeoutOrListener) {
+      setTimeout(this.nextCallback, 0);
+      return;
+    }
+    if (this.props.addEndListener) {
+      var _ref3 = this.props.nodeRef ? [this.nextCallback] : [node2, this.nextCallback], maybeNode = _ref3[0], maybeNextCallback = _ref3[1];
+      this.props.addEndListener(maybeNode, maybeNextCallback);
+    }
+    if (timeout2 != null) {
+      setTimeout(this.nextCallback, timeout2);
+    }
+  };
+  _proto.render = function render() {
+    var status = this.state.status;
+    if (status === UNMOUNTED) {
+      return null;
+    }
+    var _this$props = this.props, children = _this$props.children;
+    _this$props.in;
+    _this$props.mountOnEnter;
+    _this$props.unmountOnExit;
+    _this$props.appear;
+    _this$props.enter;
+    _this$props.exit;
+    _this$props.timeout;
+    _this$props.addEndListener;
+    _this$props.onEnter;
+    _this$props.onEntering;
+    _this$props.onEntered;
+    _this$props.onExit;
+    _this$props.onExiting;
+    _this$props.onExited;
+    _this$props.nodeRef;
+    var childProps = _objectWithoutPropertiesLoose(_this$props, ["children", "in", "mountOnEnter", "unmountOnExit", "appear", "enter", "exit", "timeout", "addEndListener", "onEnter", "onEntering", "onEntered", "onExit", "onExiting", "onExited", "nodeRef"]);
+    return (
+      // allows for nested Transitions
+      /* @__PURE__ */ React.createElement(TransitionGroupContext.Provider, {
+        value: null
+      }, typeof children === "function" ? children(status, childProps) : React.cloneElement(React.Children.only(children), childProps))
+    );
+  };
+  return Transition2;
+})(React.Component);
+Transition.contextType = TransitionGroupContext;
+Transition.propTypes = {};
+function noop$1() {
+}
+Transition.defaultProps = {
+  in: false,
+  mountOnEnter: false,
+  unmountOnExit: false,
+  appear: false,
+  enter: true,
+  exit: true,
+  onEnter: noop$1,
+  onEntering: noop$1,
+  onEntered: noop$1,
+  onExit: noop$1,
+  onExiting: noop$1,
+  onExited: noop$1
+};
+Transition.UNMOUNTED = UNMOUNTED;
+Transition.EXITED = EXITED;
+Transition.ENTERING = ENTERING;
+Transition.ENTERED = ENTERED;
+Transition.EXITING = EXITING;
 function _assertThisInitialized(e) {
   if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called");
   return e;
@@ -7363,11 +7789,24 @@ var TransitionGroup = /* @__PURE__ */ (function(_React$Component) {
 })(React.Component);
 TransitionGroup.propTypes = {};
 TransitionGroup.defaultProps = defaultProps;
+const reflow = (node2) => node2.scrollTop;
+function getTransitionProps(props, options) {
+  const {
+    timeout,
+    easing: easing2,
+    style: style2 = {}
+  } = props;
+  return {
+    duration: style2.transitionDuration ?? (typeof timeout === "number" ? timeout : timeout[options.mode] || 0),
+    easing: style2.transitionTimingFunction ?? (typeof easing2 === "object" ? easing2[options.mode] : easing2),
+    delay: style2.transitionDelay
+  };
+}
 function getPaperUtilityClass(slot) {
   return generateUtilityClass("MuiPaper", slot);
 }
 generateUtilityClasses("MuiPaper", ["root", "rounded", "outlined", "elevation", "elevation0", "elevation1", "elevation2", "elevation3", "elevation4", "elevation5", "elevation6", "elevation7", "elevation8", "elevation9", "elevation10", "elevation11", "elevation12", "elevation13", "elevation14", "elevation15", "elevation16", "elevation17", "elevation18", "elevation19", "elevation20", "elevation21", "elevation22", "elevation23", "elevation24"]);
-const useUtilityClasses$b = (ownerState) => {
+const useUtilityClasses$o = (ownerState) => {
   const {
     square,
     elevation,
@@ -7440,7 +7879,7 @@ const Paper = /* @__PURE__ */ reactExports.forwardRef(function Paper2(inProps, r
     square,
     variant
   };
-  const classes = useUtilityClasses$b(ownerState);
+  const classes = useUtilityClasses$o(ownerState);
   return /* @__PURE__ */ jsxRuntimeExports.jsx(PaperRoot, {
     as: component,
     ownerState,
@@ -7901,7 +8340,7 @@ function getButtonBaseUtilityClass(slot) {
   return generateUtilityClass("MuiButtonBase", slot);
 }
 const buttonBaseClasses = generateUtilityClasses("MuiButtonBase", ["root", "disabled", "focusVisible"]);
-const useUtilityClasses$a = (ownerState) => {
+const useUtilityClasses$n = (ownerState) => {
   const {
     disabled,
     focusVisible,
@@ -8118,7 +8557,7 @@ const ButtonBase = /* @__PURE__ */ reactExports.forwardRef(function ButtonBase2(
     tabIndex,
     focusVisible
   };
-  const classes = useUtilityClasses$a(ownerState);
+  const classes = useUtilityClasses$n(ownerState);
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(ButtonBaseRoot, {
     as: ComponentProp,
     className: clsx(classes.root, className),
@@ -8212,7 +8651,7 @@ const rotateAnimation = typeof circularRotateKeyframe !== "string" ? css`
 const dashAnimation = typeof circularDashKeyframe !== "string" ? css`
         animation: ${circularDashKeyframe} 1.4s ease-in-out infinite;
       ` : null;
-const useUtilityClasses$9 = (ownerState) => {
+const useUtilityClasses$m = (ownerState) => {
   const {
     classes,
     variant,
@@ -8335,7 +8774,7 @@ const CircularProgress = /* @__PURE__ */ reactExports.forwardRef(function Circul
     value,
     variant
   };
-  const classes = useUtilityClasses$9(ownerState);
+  const classes = useUtilityClasses$m(ownerState);
   const circleStyle = {};
   const rootStyle = {};
   const rootProps = {};
@@ -8380,7 +8819,7 @@ function getIconButtonUtilityClass(slot) {
   return generateUtilityClass("MuiIconButton", slot);
 }
 const iconButtonClasses = generateUtilityClasses("MuiIconButton", ["root", "disabled", "colorInherit", "colorPrimary", "colorSecondary", "colorError", "colorInfo", "colorSuccess", "colorWarning", "edgeStart", "edgeEnd", "sizeSmall", "sizeMedium", "sizeLarge", "loading", "loadingIndicator", "loadingWrapper"]);
-const useUtilityClasses$8 = (ownerState) => {
+const useUtilityClasses$l = (ownerState) => {
   const {
     classes,
     disabled,
@@ -8566,7 +9005,7 @@ const IconButton = /* @__PURE__ */ reactExports.forwardRef(function IconButton2(
     loadingIndicator,
     size
   };
-  const classes = useUtilityClasses$8(ownerState);
+  const classes = useUtilityClasses$l(ownerState);
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(IconButtonRoot, {
     id: loading ? loadingId : idProp,
     className: clsx(classes.root, className),
@@ -8606,7 +9045,7 @@ const v6Colors = {
   textDisabled: true
 };
 const extendSxProp = internal_createExtendSxProp();
-const useUtilityClasses$7 = (ownerState) => {
+const useUtilityClasses$k = (ownerState) => {
   const {
     align,
     gutterBottom,
@@ -8749,7 +9188,7 @@ const Typography = /* @__PURE__ */ reactExports.forwardRef(function Typography2(
     variantMapping
   };
   const Component = component || (paragraph ? "p" : variantMapping[variant] || defaultVariantMapping[variant]) || "span";
-  const classes = useUtilityClasses$7(ownerState);
+  const classes = useUtilityClasses$k(ownerState);
   return /* @__PURE__ */ jsxRuntimeExports.jsx(TypographyRoot, {
     as: Component,
     ref,
@@ -8764,6 +9203,216 @@ const Typography = /* @__PURE__ */ reactExports.forwardRef(function Typography2(
     }
   });
 });
+function getContainer$1(container) {
+  return typeof container === "function" ? container() : container;
+}
+const Portal = /* @__PURE__ */ reactExports.forwardRef(function Portal2(props, forwardedRef) {
+  const {
+    children,
+    container,
+    disablePortal = false
+  } = props;
+  const [mountNode, setMountNode] = reactExports.useState(null);
+  const handleRef = useForkRef(/* @__PURE__ */ reactExports.isValidElement(children) ? getReactElementRef(children) : null, forwardedRef);
+  useEnhancedEffect(() => {
+    if (!disablePortal) {
+      setMountNode(getContainer$1(container) || document.body);
+    }
+  }, [container, disablePortal]);
+  useEnhancedEffect(() => {
+    if (mountNode && !disablePortal) {
+      setRef(forwardedRef, mountNode);
+      return () => {
+        setRef(forwardedRef, null);
+      };
+    }
+    return void 0;
+  }, [forwardedRef, mountNode, disablePortal]);
+  if (disablePortal) {
+    if (/* @__PURE__ */ reactExports.isValidElement(children)) {
+      const newProps = {
+        ref: handleRef
+      };
+      return /* @__PURE__ */ reactExports.cloneElement(children, newProps);
+    }
+    return children;
+  }
+  return mountNode ? /* @__PURE__ */ reactDomExports.createPortal(children, mountNode) : mountNode;
+});
+function getStyleValue(value) {
+  return parseInt(value, 10) || 0;
+}
+const styles$3 = {
+  shadow: {
+    // Visibility needed to hide the extra text area on iPads
+    visibility: "hidden",
+    // Remove from the content flow
+    position: "absolute",
+    // Ignore the scrollbar width
+    overflow: "hidden",
+    height: 0,
+    top: 0,
+    left: 0,
+    // Create a new layer, increase the isolation of the computed values
+    transform: "translateZ(0)"
+  }
+};
+function isObjectEmpty(object) {
+  for (const _ in object) {
+    return false;
+  }
+  return true;
+}
+function isEmpty$1(obj) {
+  return isObjectEmpty(obj) || obj.outerHeightStyle === 0 && !obj.overflowing;
+}
+const TextareaAutosize = /* @__PURE__ */ reactExports.forwardRef(function TextareaAutosize2(props, forwardedRef) {
+  const {
+    onChange,
+    maxRows,
+    minRows = 1,
+    style: style2,
+    value,
+    ...other
+  } = props;
+  const {
+    current: isControlled
+  } = reactExports.useRef(value != null);
+  const textareaRef = reactExports.useRef(null);
+  const handleRef = useForkRef(forwardedRef, textareaRef);
+  const heightRef = reactExports.useRef(null);
+  const hiddenTextareaRef = reactExports.useRef(null);
+  const calculateTextareaStyles = reactExports.useCallback(() => {
+    const textarea = textareaRef.current;
+    const hiddenTextarea = hiddenTextareaRef.current;
+    if (!textarea || !hiddenTextarea) {
+      return void 0;
+    }
+    const containerWindow = ownerWindow(textarea);
+    const computedStyle = containerWindow.getComputedStyle(textarea);
+    if (computedStyle.width === "0px") {
+      return {
+        outerHeightStyle: 0,
+        overflowing: false
+      };
+    }
+    hiddenTextarea.style.width = computedStyle.width;
+    hiddenTextarea.value = textarea.value || props.placeholder || "x";
+    if (hiddenTextarea.value.slice(-1) === "\n") {
+      hiddenTextarea.value += " ";
+    }
+    const boxSizing2 = computedStyle.boxSizing;
+    const padding2 = getStyleValue(computedStyle.paddingBottom) + getStyleValue(computedStyle.paddingTop);
+    const border2 = getStyleValue(computedStyle.borderBottomWidth) + getStyleValue(computedStyle.borderTopWidth);
+    const innerHeight = hiddenTextarea.scrollHeight;
+    hiddenTextarea.value = "x";
+    const singleRowHeight = hiddenTextarea.scrollHeight;
+    let outerHeight = innerHeight;
+    if (minRows) {
+      outerHeight = Math.max(Number(minRows) * singleRowHeight, outerHeight);
+    }
+    if (maxRows) {
+      outerHeight = Math.min(Number(maxRows) * singleRowHeight, outerHeight);
+    }
+    outerHeight = Math.max(outerHeight, singleRowHeight);
+    const outerHeightStyle = outerHeight + (boxSizing2 === "border-box" ? padding2 + border2 : 0);
+    const overflowing = Math.abs(outerHeight - innerHeight) <= 1;
+    return {
+      outerHeightStyle,
+      overflowing
+    };
+  }, [maxRows, minRows, props.placeholder]);
+  const didHeightChange = useEventCallback(() => {
+    const textarea = textareaRef.current;
+    const textareaStyles = calculateTextareaStyles();
+    if (!textarea || !textareaStyles || isEmpty$1(textareaStyles)) {
+      return false;
+    }
+    const outerHeightStyle = textareaStyles.outerHeightStyle;
+    return heightRef.current != null && heightRef.current !== outerHeightStyle;
+  });
+  const syncHeight = reactExports.useCallback(() => {
+    const textarea = textareaRef.current;
+    const textareaStyles = calculateTextareaStyles();
+    if (!textarea || !textareaStyles || isEmpty$1(textareaStyles)) {
+      return;
+    }
+    const outerHeightStyle = textareaStyles.outerHeightStyle;
+    if (heightRef.current !== outerHeightStyle) {
+      heightRef.current = outerHeightStyle;
+      textarea.style.height = `${outerHeightStyle}px`;
+    }
+    textarea.style.overflow = textareaStyles.overflowing ? "hidden" : "";
+  }, [calculateTextareaStyles]);
+  const frameRef = reactExports.useRef(-1);
+  useEnhancedEffect(() => {
+    const debouncedHandleResize = debounce(syncHeight);
+    const textarea = textareaRef == null ? void 0 : textareaRef.current;
+    if (!textarea) {
+      return void 0;
+    }
+    const containerWindow = ownerWindow(textarea);
+    containerWindow.addEventListener("resize", debouncedHandleResize);
+    let resizeObserver;
+    if (typeof ResizeObserver !== "undefined") {
+      resizeObserver = new ResizeObserver(() => {
+        if (didHeightChange()) {
+          resizeObserver.unobserve(textarea);
+          cancelAnimationFrame(frameRef.current);
+          syncHeight();
+          frameRef.current = requestAnimationFrame(() => {
+            resizeObserver.observe(textarea);
+          });
+        }
+      });
+      resizeObserver.observe(textarea);
+    }
+    return () => {
+      debouncedHandleResize.clear();
+      cancelAnimationFrame(frameRef.current);
+      containerWindow.removeEventListener("resize", debouncedHandleResize);
+      if (resizeObserver) {
+        resizeObserver.disconnect();
+      }
+    };
+  }, [calculateTextareaStyles, syncHeight, didHeightChange]);
+  useEnhancedEffect(() => {
+    syncHeight();
+  });
+  const handleChange = (event) => {
+    if (!isControlled) {
+      syncHeight();
+    }
+    if (onChange) {
+      onChange(event);
+    }
+  };
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs(reactExports.Fragment, {
+    children: [/* @__PURE__ */ jsxRuntimeExports.jsx("textarea", {
+      value,
+      onChange: handleChange,
+      ref: handleRef,
+      rows: minRows,
+      style: style2,
+      ...other
+    }), /* @__PURE__ */ jsxRuntimeExports.jsx("textarea", {
+      "aria-hidden": true,
+      className: props.className,
+      readOnly: true,
+      ref: hiddenTextareaRef,
+      tabIndex: -1,
+      style: {
+        ...styles$3.shadow,
+        ...style2,
+        paddingTop: 0,
+        paddingBottom: 0
+      }
+    })]
+  });
+});
+function isHostComponent(element) {
+  return typeof element === "string";
+}
 function formControlState({
   props,
   states,
@@ -8783,13 +9432,729 @@ const FormControlContext = /* @__PURE__ */ reactExports.createContext(void 0);
 function useFormControl() {
   return reactExports.useContext(FormControlContext);
 }
+function hasValue(value) {
+  return value != null && !(Array.isArray(value) && value.length === 0);
+}
+function isFilled(obj, SSR = false) {
+  return obj && (hasValue(obj.value) && obj.value !== "" || SSR && hasValue(obj.defaultValue) && obj.defaultValue !== "");
+}
+function getInputBaseUtilityClass(slot) {
+  return generateUtilityClass("MuiInputBase", slot);
+}
+const inputBaseClasses = generateUtilityClasses("MuiInputBase", ["root", "formControl", "focused", "disabled", "adornedStart", "adornedEnd", "error", "sizeSmall", "multiline", "colorSecondary", "fullWidth", "hiddenLabel", "readOnly", "input", "inputSizeSmall", "inputMultiline", "inputTypeSearch", "inputAdornedStart", "inputAdornedEnd", "inputHiddenLabel"]);
+var _InputGlobalStyles;
+const rootOverridesResolver = (props, styles2) => {
+  const {
+    ownerState
+  } = props;
+  return [styles2.root, ownerState.formControl && styles2.formControl, ownerState.startAdornment && styles2.adornedStart, ownerState.endAdornment && styles2.adornedEnd, ownerState.error && styles2.error, ownerState.size === "small" && styles2.sizeSmall, ownerState.multiline && styles2.multiline, ownerState.color && styles2[`color${capitalize(ownerState.color)}`], ownerState.fullWidth && styles2.fullWidth, ownerState.hiddenLabel && styles2.hiddenLabel];
+};
+const inputOverridesResolver = (props, styles2) => {
+  const {
+    ownerState
+  } = props;
+  return [styles2.input, ownerState.size === "small" && styles2.inputSizeSmall, ownerState.multiline && styles2.inputMultiline, ownerState.type === "search" && styles2.inputTypeSearch, ownerState.startAdornment && styles2.inputAdornedStart, ownerState.endAdornment && styles2.inputAdornedEnd, ownerState.hiddenLabel && styles2.inputHiddenLabel];
+};
+const useUtilityClasses$j = (ownerState) => {
+  const {
+    classes,
+    color: color2,
+    disabled,
+    error,
+    endAdornment,
+    focused,
+    formControl,
+    fullWidth,
+    hiddenLabel,
+    multiline,
+    readOnly,
+    size,
+    startAdornment,
+    type
+  } = ownerState;
+  const slots = {
+    root: ["root", `color${capitalize(color2)}`, disabled && "disabled", error && "error", fullWidth && "fullWidth", focused && "focused", formControl && "formControl", size && size !== "medium" && `size${capitalize(size)}`, multiline && "multiline", startAdornment && "adornedStart", endAdornment && "adornedEnd", hiddenLabel && "hiddenLabel", readOnly && "readOnly"],
+    input: ["input", disabled && "disabled", type === "search" && "inputTypeSearch", multiline && "inputMultiline", size === "small" && "inputSizeSmall", hiddenLabel && "inputHiddenLabel", startAdornment && "inputAdornedStart", endAdornment && "inputAdornedEnd", readOnly && "readOnly"]
+  };
+  return composeClasses(slots, getInputBaseUtilityClass, classes);
+};
+const InputBaseRoot = styled("div", {
+  name: "MuiInputBase",
+  slot: "Root",
+  overridesResolver: rootOverridesResolver
+})(memoTheme(({
+  theme: theme2
+}) => ({
+  ...theme2.typography.body1,
+  color: (theme2.vars || theme2).palette.text.primary,
+  lineHeight: "1.4375em",
+  // 23px
+  boxSizing: "border-box",
+  // Prevent padding issue with fullWidth.
+  position: "relative",
+  cursor: "text",
+  display: "inline-flex",
+  alignItems: "center",
+  [`&.${inputBaseClasses.disabled}`]: {
+    color: (theme2.vars || theme2).palette.text.disabled,
+    cursor: "default"
+  },
+  variants: [{
+    props: ({
+      ownerState
+    }) => ownerState.multiline,
+    style: {
+      padding: "4px 0 5px"
+    }
+  }, {
+    props: ({
+      ownerState,
+      size
+    }) => ownerState.multiline && size === "small",
+    style: {
+      paddingTop: 1
+    }
+  }, {
+    props: ({
+      ownerState
+    }) => ownerState.fullWidth,
+    style: {
+      width: "100%"
+    }
+  }]
+})));
+const InputBaseInput = styled("input", {
+  name: "MuiInputBase",
+  slot: "Input",
+  overridesResolver: inputOverridesResolver
+})(memoTheme(({
+  theme: theme2
+}) => {
+  const light2 = theme2.palette.mode === "light";
+  const placeholder = {
+    color: "currentColor",
+    ...theme2.vars ? {
+      opacity: theme2.vars.opacity.inputPlaceholder
+    } : {
+      opacity: light2 ? 0.42 : 0.5
+    },
+    transition: theme2.transitions.create("opacity", {
+      duration: theme2.transitions.duration.shorter
+    })
+  };
+  const placeholderHidden = {
+    opacity: "0 !important"
+  };
+  const placeholderVisible = theme2.vars ? {
+    opacity: theme2.vars.opacity.inputPlaceholder
+  } : {
+    opacity: light2 ? 0.42 : 0.5
+  };
+  return {
+    font: "inherit",
+    letterSpacing: "inherit",
+    color: "currentColor",
+    padding: "4px 0 5px",
+    border: 0,
+    boxSizing: "content-box",
+    background: "none",
+    height: "1.4375em",
+    // Reset 23pxthe native input line-height
+    margin: 0,
+    // Reset for Safari
+    WebkitTapHighlightColor: "transparent",
+    display: "block",
+    // Make the flex item shrink with Firefox
+    minWidth: 0,
+    width: "100%",
+    "&::-webkit-input-placeholder": placeholder,
+    "&::-moz-placeholder": placeholder,
+    // Firefox 19+
+    "&::-ms-input-placeholder": placeholder,
+    // Edge
+    "&:focus": {
+      outline: 0
+    },
+    // Reset Firefox invalid required input style
+    "&:invalid": {
+      boxShadow: "none"
+    },
+    "&::-webkit-search-decoration": {
+      // Remove the padding when type=search.
+      WebkitAppearance: "none"
+    },
+    // Show and hide the placeholder logic
+    [`label[data-shrink=false] + .${inputBaseClasses.formControl} &`]: {
+      "&::-webkit-input-placeholder": placeholderHidden,
+      "&::-moz-placeholder": placeholderHidden,
+      // Firefox 19+
+      "&::-ms-input-placeholder": placeholderHidden,
+      // Edge
+      "&:focus::-webkit-input-placeholder": placeholderVisible,
+      "&:focus::-moz-placeholder": placeholderVisible,
+      // Firefox 19+
+      "&:focus::-ms-input-placeholder": placeholderVisible
+      // Edge
+    },
+    [`&.${inputBaseClasses.disabled}`]: {
+      opacity: 1,
+      // Reset iOS opacity
+      WebkitTextFillColor: (theme2.vars || theme2).palette.text.disabled
+      // Fix opacity Safari bug
+    },
+    variants: [{
+      props: ({
+        ownerState
+      }) => !ownerState.disableInjectingGlobalStyles,
+      style: {
+        animationName: "mui-auto-fill-cancel",
+        animationDuration: "10ms",
+        "&:-webkit-autofill": {
+          animationDuration: "5000s",
+          animationName: "mui-auto-fill"
+        }
+      }
+    }, {
+      props: {
+        size: "small"
+      },
+      style: {
+        paddingTop: 1
+      }
+    }, {
+      props: ({
+        ownerState
+      }) => ownerState.multiline,
+      style: {
+        height: "auto",
+        resize: "none",
+        padding: 0,
+        paddingTop: 0
+      }
+    }, {
+      props: {
+        type: "search"
+      },
+      style: {
+        MozAppearance: "textfield"
+        // Improve type search style.
+      }
+    }]
+  };
+}));
+const InputGlobalStyles = globalCss({
+  "@keyframes mui-auto-fill": {
+    from: {
+      display: "block"
+    }
+  },
+  "@keyframes mui-auto-fill-cancel": {
+    from: {
+      display: "block"
+    }
+  }
+});
+const InputBase = /* @__PURE__ */ reactExports.forwardRef(function InputBase2(inProps, ref) {
+  const props = useDefaultProps({
+    props: inProps,
+    name: "MuiInputBase"
+  });
+  const {
+    "aria-describedby": ariaDescribedby,
+    autoComplete,
+    autoFocus,
+    className,
+    color: color2,
+    components = {},
+    componentsProps = {},
+    defaultValue,
+    disabled,
+    disableInjectingGlobalStyles,
+    endAdornment,
+    error,
+    fullWidth = false,
+    id,
+    inputComponent = "input",
+    inputProps: inputPropsProp = {},
+    inputRef: inputRefProp,
+    margin: margin2,
+    maxRows,
+    minRows,
+    multiline = false,
+    name,
+    onBlur,
+    onChange,
+    onClick,
+    onFocus,
+    onKeyDown,
+    onKeyUp,
+    placeholder,
+    readOnly,
+    renderSuffix,
+    rows,
+    size,
+    slotProps = {},
+    slots = {},
+    startAdornment,
+    type = "text",
+    value: valueProp,
+    ...other
+  } = props;
+  const value = inputPropsProp.value != null ? inputPropsProp.value : valueProp;
+  const {
+    current: isControlled
+  } = reactExports.useRef(value != null);
+  const inputRef = reactExports.useRef();
+  const handleInputRefWarning = reactExports.useCallback((instance) => {
+  }, []);
+  const handleInputRef = useForkRef(inputRef, inputRefProp, inputPropsProp.ref, handleInputRefWarning);
+  const [focused, setFocused] = reactExports.useState(false);
+  const muiFormControl = useFormControl();
+  const fcs = formControlState({
+    props,
+    muiFormControl,
+    states: ["color", "disabled", "error", "hiddenLabel", "size", "required", "filled"]
+  });
+  fcs.focused = muiFormControl ? muiFormControl.focused : focused;
+  reactExports.useEffect(() => {
+    if (!muiFormControl && disabled && focused) {
+      setFocused(false);
+      if (onBlur) {
+        onBlur();
+      }
+    }
+  }, [muiFormControl, disabled, focused, onBlur]);
+  const onFilled = muiFormControl && muiFormControl.onFilled;
+  const onEmpty = muiFormControl && muiFormControl.onEmpty;
+  const checkDirty = reactExports.useCallback((obj) => {
+    if (isFilled(obj)) {
+      if (onFilled) {
+        onFilled();
+      }
+    } else if (onEmpty) {
+      onEmpty();
+    }
+  }, [onFilled, onEmpty]);
+  useEnhancedEffect(() => {
+    if (isControlled) {
+      checkDirty({
+        value
+      });
+    }
+  }, [value, checkDirty, isControlled]);
+  const handleFocus = (event) => {
+    if (onFocus) {
+      onFocus(event);
+    }
+    if (inputPropsProp.onFocus) {
+      inputPropsProp.onFocus(event);
+    }
+    if (muiFormControl && muiFormControl.onFocus) {
+      muiFormControl.onFocus(event);
+    } else {
+      setFocused(true);
+    }
+  };
+  const handleBlur = (event) => {
+    if (onBlur) {
+      onBlur(event);
+    }
+    if (inputPropsProp.onBlur) {
+      inputPropsProp.onBlur(event);
+    }
+    if (muiFormControl && muiFormControl.onBlur) {
+      muiFormControl.onBlur(event);
+    } else {
+      setFocused(false);
+    }
+  };
+  const handleChange = (event, ...args) => {
+    if (!isControlled) {
+      const element = event.target || inputRef.current;
+      if (element == null) {
+        throw new Error(formatMuiErrorMessage(1));
+      }
+      checkDirty({
+        value: element.value
+      });
+    }
+    if (inputPropsProp.onChange) {
+      inputPropsProp.onChange(event, ...args);
+    }
+    if (onChange) {
+      onChange(event, ...args);
+    }
+  };
+  reactExports.useEffect(() => {
+    checkDirty(inputRef.current);
+  }, []);
+  const handleClick = (event) => {
+    if (inputRef.current && event.currentTarget === event.target) {
+      inputRef.current.focus();
+    }
+    if (onClick) {
+      onClick(event);
+    }
+  };
+  let InputComponent = inputComponent;
+  let inputProps = inputPropsProp;
+  if (multiline && InputComponent === "input") {
+    if (rows) {
+      inputProps = {
+        type: void 0,
+        minRows: rows,
+        maxRows: rows,
+        ...inputProps
+      };
+    } else {
+      inputProps = {
+        type: void 0,
+        maxRows,
+        minRows,
+        ...inputProps
+      };
+    }
+    InputComponent = TextareaAutosize;
+  }
+  const handleAutoFill = (event) => {
+    checkDirty(event.animationName === "mui-auto-fill-cancel" ? inputRef.current : {
+      value: "x"
+    });
+  };
+  reactExports.useEffect(() => {
+    if (muiFormControl) {
+      muiFormControl.setAdornedStart(Boolean(startAdornment));
+    }
+  }, [muiFormControl, startAdornment]);
+  const ownerState = {
+    ...props,
+    color: fcs.color || "primary",
+    disabled: fcs.disabled,
+    endAdornment,
+    error: fcs.error,
+    focused: fcs.focused,
+    formControl: muiFormControl,
+    fullWidth,
+    hiddenLabel: fcs.hiddenLabel,
+    multiline,
+    size: fcs.size,
+    startAdornment,
+    type
+  };
+  const classes = useUtilityClasses$j(ownerState);
+  const Root2 = slots.root || components.Root || InputBaseRoot;
+  const rootProps = slotProps.root || componentsProps.root || {};
+  const Input3 = slots.input || components.Input || InputBaseInput;
+  inputProps = {
+    ...inputProps,
+    ...slotProps.input ?? componentsProps.input
+  };
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs(reactExports.Fragment, {
+    children: [!disableInjectingGlobalStyles && typeof InputGlobalStyles === "function" && // For Emotion/Styled-components, InputGlobalStyles will be a function
+    // For Pigment CSS, this has no effect because the InputGlobalStyles will be null.
+    (_InputGlobalStyles || (_InputGlobalStyles = /* @__PURE__ */ jsxRuntimeExports.jsx(InputGlobalStyles, {}))), /* @__PURE__ */ jsxRuntimeExports.jsxs(Root2, {
+      ...rootProps,
+      ref,
+      onClick: handleClick,
+      ...other,
+      ...!isHostComponent(Root2) && {
+        ownerState: {
+          ...ownerState,
+          ...rootProps.ownerState
+        }
+      },
+      className: clsx(classes.root, rootProps.className, className, readOnly && "MuiInputBase-readOnly"),
+      children: [startAdornment, /* @__PURE__ */ jsxRuntimeExports.jsx(FormControlContext.Provider, {
+        value: null,
+        children: /* @__PURE__ */ jsxRuntimeExports.jsx(Input3, {
+          "aria-invalid": fcs.error,
+          "aria-describedby": ariaDescribedby,
+          autoComplete,
+          autoFocus,
+          defaultValue,
+          disabled: fcs.disabled,
+          id,
+          onAnimationStart: handleAutoFill,
+          name,
+          placeholder,
+          readOnly,
+          required: fcs.required,
+          rows,
+          value,
+          onKeyDown,
+          onKeyUp,
+          type,
+          ...inputProps,
+          ...!isHostComponent(Input3) && {
+            as: InputComponent,
+            ownerState: {
+              ...ownerState,
+              ...inputProps.ownerState
+            }
+          },
+          ref: handleInputRef,
+          className: clsx(classes.input, inputProps.className, readOnly && "MuiInputBase-readOnly"),
+          onBlur: handleBlur,
+          onChange: handleChange,
+          onFocus: handleFocus
+        })
+      }), endAdornment, renderSuffix ? renderSuffix({
+        ...fcs,
+        startAdornment
+      }) : null]
+    })]
+  });
+});
+function getInputUtilityClass(slot) {
+  return generateUtilityClass("MuiInput", slot);
+}
+const inputClasses = {
+  ...inputBaseClasses,
+  ...generateUtilityClasses("MuiInput", ["root", "underline", "input"])
+};
+function getOutlinedInputUtilityClass(slot) {
+  return generateUtilityClass("MuiOutlinedInput", slot);
+}
+const outlinedInputClasses = {
+  ...inputBaseClasses,
+  ...generateUtilityClasses("MuiOutlinedInput", ["root", "notchedOutline", "input"])
+};
+function getFilledInputUtilityClass(slot) {
+  return generateUtilityClass("MuiFilledInput", slot);
+}
+const filledInputClasses = {
+  ...inputBaseClasses,
+  ...generateUtilityClasses("MuiFilledInput", ["root", "underline", "input", "adornedStart", "adornedEnd", "sizeSmall", "multiline", "hiddenLabel"])
+};
+const ArrowDropDownIcon = createSvgIcon(/* @__PURE__ */ jsxRuntimeExports.jsx("path", {
+  d: "M7 10l5 5 5-5z"
+}), "ArrowDropDown");
+const styles$2 = {
+  entering: {
+    opacity: 1
+  },
+  entered: {
+    opacity: 1
+  }
+};
+const Fade = /* @__PURE__ */ reactExports.forwardRef(function Fade2(props, ref) {
+  const theme2 = useTheme();
+  const defaultTimeout = {
+    enter: theme2.transitions.duration.enteringScreen,
+    exit: theme2.transitions.duration.leavingScreen
+  };
+  const {
+    addEndListener,
+    appear = true,
+    children,
+    easing: easing2,
+    in: inProp,
+    onEnter,
+    onEntered,
+    onEntering,
+    onExit,
+    onExited,
+    onExiting,
+    style: style2,
+    timeout = defaultTimeout,
+    // eslint-disable-next-line react/prop-types
+    TransitionComponent = Transition,
+    ...other
+  } = props;
+  const nodeRef = reactExports.useRef(null);
+  const handleRef = useForkRef(nodeRef, getReactElementRef(children), ref);
+  const normalizedTransitionCallback = (callback) => (maybeIsAppearing) => {
+    if (callback) {
+      const node2 = nodeRef.current;
+      if (maybeIsAppearing === void 0) {
+        callback(node2);
+      } else {
+        callback(node2, maybeIsAppearing);
+      }
+    }
+  };
+  const handleEntering = normalizedTransitionCallback(onEntering);
+  const handleEnter = normalizedTransitionCallback((node2, isAppearing) => {
+    reflow(node2);
+    const transitionProps = getTransitionProps({
+      style: style2,
+      timeout,
+      easing: easing2
+    }, {
+      mode: "enter"
+    });
+    node2.style.webkitTransition = theme2.transitions.create("opacity", transitionProps);
+    node2.style.transition = theme2.transitions.create("opacity", transitionProps);
+    if (onEnter) {
+      onEnter(node2, isAppearing);
+    }
+  });
+  const handleEntered = normalizedTransitionCallback(onEntered);
+  const handleExiting = normalizedTransitionCallback(onExiting);
+  const handleExit = normalizedTransitionCallback((node2) => {
+    const transitionProps = getTransitionProps({
+      style: style2,
+      timeout,
+      easing: easing2
+    }, {
+      mode: "exit"
+    });
+    node2.style.webkitTransition = theme2.transitions.create("opacity", transitionProps);
+    node2.style.transition = theme2.transitions.create("opacity", transitionProps);
+    if (onExit) {
+      onExit(node2);
+    }
+  });
+  const handleExited = normalizedTransitionCallback(onExited);
+  const handleAddEndListener = (next2) => {
+    if (addEndListener) {
+      addEndListener(nodeRef.current, next2);
+    }
+  };
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(TransitionComponent, {
+    appear,
+    in: inProp,
+    nodeRef,
+    onEnter: handleEnter,
+    onEntered: handleEntered,
+    onEntering: handleEntering,
+    onExit: handleExit,
+    onExited: handleExited,
+    onExiting: handleExiting,
+    addEndListener: handleAddEndListener,
+    timeout,
+    ...other,
+    children: (state, {
+      ownerState,
+      ...restChildProps
+    }) => {
+      return /* @__PURE__ */ reactExports.cloneElement(children, {
+        style: {
+          opacity: 0,
+          visibility: state === "exited" && !inProp ? "hidden" : void 0,
+          ...styles$2[state],
+          ...style2,
+          ...children.props.style
+        },
+        ref: handleRef,
+        ...restChildProps
+      });
+    }
+  });
+});
+function getBackdropUtilityClass(slot) {
+  return generateUtilityClass("MuiBackdrop", slot);
+}
+generateUtilityClasses("MuiBackdrop", ["root", "invisible"]);
+const useUtilityClasses$i = (ownerState) => {
+  const {
+    classes,
+    invisible
+  } = ownerState;
+  const slots = {
+    root: ["root", invisible && "invisible"]
+  };
+  return composeClasses(slots, getBackdropUtilityClass, classes);
+};
+const BackdropRoot = styled("div", {
+  name: "MuiBackdrop",
+  slot: "Root",
+  overridesResolver: (props, styles2) => {
+    const {
+      ownerState
+    } = props;
+    return [styles2.root, ownerState.invisible && styles2.invisible];
+  }
+})({
+  position: "fixed",
+  display: "flex",
+  alignItems: "center",
+  justifyContent: "center",
+  right: 0,
+  bottom: 0,
+  top: 0,
+  left: 0,
+  backgroundColor: "rgba(0, 0, 0, 0.5)",
+  WebkitTapHighlightColor: "transparent",
+  variants: [{
+    props: {
+      invisible: true
+    },
+    style: {
+      backgroundColor: "transparent"
+    }
+  }]
+});
+const Backdrop = /* @__PURE__ */ reactExports.forwardRef(function Backdrop2(inProps, ref) {
+  const props = useDefaultProps({
+    props: inProps,
+    name: "MuiBackdrop"
+  });
+  const {
+    children,
+    className,
+    component = "div",
+    invisible = false,
+    open,
+    components = {},
+    componentsProps = {},
+    slotProps = {},
+    slots = {},
+    TransitionComponent: TransitionComponentProp,
+    transitionDuration,
+    ...other
+  } = props;
+  const ownerState = {
+    ...props,
+    component,
+    invisible
+  };
+  const classes = useUtilityClasses$i(ownerState);
+  const backwardCompatibleSlots = {
+    transition: TransitionComponentProp,
+    root: components.Root,
+    ...slots
+  };
+  const backwardCompatibleSlotProps = {
+    ...componentsProps,
+    ...slotProps
+  };
+  const externalForwardedProps = {
+    slots: backwardCompatibleSlots,
+    slotProps: backwardCompatibleSlotProps
+  };
+  const [RootSlot, rootProps] = useSlot("root", {
+    elementType: BackdropRoot,
+    externalForwardedProps,
+    className: clsx(classes.root, className),
+    ownerState
+  });
+  const [TransitionSlot, transitionProps] = useSlot("transition", {
+    elementType: Fade,
+    externalForwardedProps,
+    ownerState
+  });
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(TransitionSlot, {
+    in: open,
+    timeout: transitionDuration,
+    ...other,
+    ...transitionProps,
+    children: /* @__PURE__ */ jsxRuntimeExports.jsx(RootSlot, {
+      "aria-hidden": true,
+      ...rootProps,
+      classes,
+      ref,
+      children
+    })
+  });
+});
 function getButtonUtilityClass(slot) {
   return generateUtilityClass("MuiButton", slot);
 }
 const buttonClasses = generateUtilityClasses("MuiButton", ["root", "text", "textInherit", "textPrimary", "textSecondary", "textSuccess", "textError", "textInfo", "textWarning", "outlined", "outlinedInherit", "outlinedPrimary", "outlinedSecondary", "outlinedSuccess", "outlinedError", "outlinedInfo", "outlinedWarning", "contained", "containedInherit", "containedPrimary", "containedSecondary", "containedSuccess", "containedError", "containedInfo", "containedWarning", "disableElevation", "focusVisible", "disabled", "colorInherit", "colorPrimary", "colorSecondary", "colorSuccess", "colorError", "colorInfo", "colorWarning", "textSizeSmall", "textSizeMedium", "textSizeLarge", "outlinedSizeSmall", "outlinedSizeMedium", "outlinedSizeLarge", "containedSizeSmall", "containedSizeMedium", "containedSizeLarge", "sizeMedium", "sizeSmall", "sizeLarge", "fullWidth", "startIcon", "endIcon", "icon", "iconSizeSmall", "iconSizeMedium", "iconSizeLarge", "loading", "loadingWrapper", "loadingIconPlaceholder", "loadingIndicator", "loadingPositionCenter", "loadingPositionStart", "loadingPositionEnd"]);
 const ButtonGroupContext = /* @__PURE__ */ reactExports.createContext({});
 const ButtonGroupButtonContext = /* @__PURE__ */ reactExports.createContext(void 0);
-const useUtilityClasses$6 = (ownerState) => {
+const useUtilityClasses$h = (ownerState) => {
   const {
     color: color2,
     disableElevation,
@@ -9291,7 +10656,7 @@ const Button$1 = /* @__PURE__ */ reactExports.forwardRef(function Button2(inProp
     type,
     variant
   };
-  const classes = useUtilityClasses$6(ownerState);
+  const classes = useUtilityClasses$h(ownerState);
   const startIcon = (startIconProp || loading && loadingPosition === "start") && /* @__PURE__ */ jsxRuntimeExports.jsx(ButtonStartIcon, {
     className: classes.startIcon,
     ownerState,
@@ -9342,7 +10707,7 @@ function getCardUtilityClass(slot) {
   return generateUtilityClass("MuiCard", slot);
 }
 generateUtilityClasses("MuiCard", ["root"]);
-const useUtilityClasses$5 = (ownerState) => {
+const useUtilityClasses$g = (ownerState) => {
   const {
     classes
   } = ownerState;
@@ -9372,7 +10737,7 @@ const Card = /* @__PURE__ */ reactExports.forwardRef(function Card2(inProps, ref
     ...props,
     raised
   };
-  const classes = useUtilityClasses$5(ownerState);
+  const classes = useUtilityClasses$g(ownerState);
   return /* @__PURE__ */ jsxRuntimeExports.jsx(CardRoot, {
     className: clsx(classes.root, className),
     elevation: raised ? 8 : void 0,
@@ -9385,7 +10750,7 @@ function getSwitchBaseUtilityClass(slot) {
   return generateUtilityClass("PrivateSwitchBase", slot);
 }
 generateUtilityClasses("PrivateSwitchBase", ["root", "checked", "disabled", "input", "edgeStart", "edgeEnd"]);
-const useUtilityClasses$4 = (ownerState) => {
+const useUtilityClasses$f = (ownerState) => {
   const {
     classes,
     checked,
@@ -9525,7 +10890,7 @@ const SwitchBase = /* @__PURE__ */ reactExports.forwardRef(function SwitchBase2(
     disableFocusRipple,
     edge
   };
-  const classes = useUtilityClasses$4(ownerState);
+  const classes = useUtilityClasses$f(ownerState);
   const externalForwardedProps = {
     slots,
     slotProps: {
@@ -9614,7 +10979,7 @@ function getCheckboxUtilityClass(slot) {
   return generateUtilityClass("MuiCheckbox", slot);
 }
 const checkboxClasses = generateUtilityClasses("MuiCheckbox", ["root", "checked", "disabled", "indeterminate", "colorPrimary", "colorSecondary", "sizeSmall", "sizeMedium"]);
-const useUtilityClasses$3 = (ownerState) => {
+const useUtilityClasses$e = (ownerState) => {
   const {
     classes,
     indeterminate,
@@ -9723,7 +11088,7 @@ const Checkbox = /* @__PURE__ */ reactExports.forwardRef(function Checkbox2(inPr
     indeterminate,
     size
   };
-  const classes = useUtilityClasses$3(ownerState);
+  const classes = useUtilityClasses$e(ownerState);
   const externalInputProps = slotProps.input ?? inputProps;
   const [RootSlot, rootSlotProps] = useSlot("root", {
     ref,
@@ -9783,7 +11148,7 @@ const body = (theme2) => ({
     backgroundColor: (theme2.vars || theme2).palette.common.white
   }
 });
-const styles = (theme2, enableColorScheme = false) => {
+const styles$1 = (theme2, enableColorScheme = false) => {
   var _a2, _b2;
   const colorSchemeStyles = {};
   if (enableColorScheme && theme2.colorSchemes && typeof theme2.getColorSchemeSelector === "function") {
@@ -9831,7 +11196,7 @@ const styles = (theme2, enableColorScheme = false) => {
 };
 const SELECTOR = "mui-ecs";
 const staticStyles = (theme2) => {
-  const result = styles(theme2, false);
+  const result = styles$1(theme2, false);
   const baseStyles = Array.isArray(result) ? result[0] : result;
   if (!theme2.vars && baseStyles) {
     baseStyles.html[`:root:has(${SELECTOR})`] = {
@@ -9862,7 +11227,7 @@ const staticStyles = (theme2) => {
 const GlobalStyles = globalCss(isDynamicSupport ? ({
   theme: theme2,
   enableColorScheme
-}) => styles(theme2, enableColorScheme) : ({
+}) => styles$1(theme2, enableColorScheme) : ({
   theme: theme2
 }) => staticStyles(theme2));
 function CssBaseline(inProps) {
@@ -9885,11 +11250,1072 @@ function CssBaseline(inProps) {
     }), children]
   });
 }
+function isOverflowing(container) {
+  const doc = ownerDocument(container);
+  if (doc.body === container) {
+    return ownerWindow(container).innerWidth > doc.documentElement.clientWidth;
+  }
+  return container.scrollHeight > container.clientHeight;
+}
+function ariaHidden(element, hide) {
+  if (hide) {
+    element.setAttribute("aria-hidden", "true");
+  } else {
+    element.removeAttribute("aria-hidden");
+  }
+}
+function getPaddingRight(element) {
+  return parseInt(ownerWindow(element).getComputedStyle(element).paddingRight, 10) || 0;
+}
+function isAriaHiddenForbiddenOnElement(element) {
+  const forbiddenTagNames = ["TEMPLATE", "SCRIPT", "STYLE", "LINK", "MAP", "META", "NOSCRIPT", "PICTURE", "COL", "COLGROUP", "PARAM", "SLOT", "SOURCE", "TRACK"];
+  const isForbiddenTagName = forbiddenTagNames.includes(element.tagName);
+  const isInputHidden = element.tagName === "INPUT" && element.getAttribute("type") === "hidden";
+  return isForbiddenTagName || isInputHidden;
+}
+function ariaHiddenSiblings(container, mountElement, currentElement, elementsToExclude, hide) {
+  const blacklist = [mountElement, currentElement, ...elementsToExclude];
+  [].forEach.call(container.children, (element) => {
+    const isNotExcludedElement = !blacklist.includes(element);
+    const isNotForbiddenElement = !isAriaHiddenForbiddenOnElement(element);
+    if (isNotExcludedElement && isNotForbiddenElement) {
+      ariaHidden(element, hide);
+    }
+  });
+}
+function findIndexOf(items, callback) {
+  let idx = -1;
+  items.some((item, index) => {
+    if (callback(item)) {
+      idx = index;
+      return true;
+    }
+    return false;
+  });
+  return idx;
+}
+function handleContainer(containerInfo, props) {
+  const restoreStyle = [];
+  const container = containerInfo.container;
+  if (!props.disableScrollLock) {
+    if (isOverflowing(container)) {
+      const scrollbarSize = getScrollbarSize(ownerWindow(container));
+      restoreStyle.push({
+        value: container.style.paddingRight,
+        property: "padding-right",
+        el: container
+      });
+      container.style.paddingRight = `${getPaddingRight(container) + scrollbarSize}px`;
+      const fixedElements2 = ownerDocument(container).querySelectorAll(".mui-fixed");
+      [].forEach.call(fixedElements2, (element) => {
+        restoreStyle.push({
+          value: element.style.paddingRight,
+          property: "padding-right",
+          el: element
+        });
+        element.style.paddingRight = `${getPaddingRight(element) + scrollbarSize}px`;
+      });
+    }
+    let scrollContainer;
+    if (container.parentNode instanceof DocumentFragment) {
+      scrollContainer = ownerDocument(container).body;
+    } else {
+      const parent = container.parentElement;
+      const containerWindow = ownerWindow(container);
+      scrollContainer = (parent == null ? void 0 : parent.nodeName) === "HTML" && containerWindow.getComputedStyle(parent).overflowY === "scroll" ? parent : container;
+    }
+    restoreStyle.push({
+      value: scrollContainer.style.overflow,
+      property: "overflow",
+      el: scrollContainer
+    }, {
+      value: scrollContainer.style.overflowX,
+      property: "overflow-x",
+      el: scrollContainer
+    }, {
+      value: scrollContainer.style.overflowY,
+      property: "overflow-y",
+      el: scrollContainer
+    });
+    scrollContainer.style.overflow = "hidden";
+  }
+  const restore = () => {
+    restoreStyle.forEach(({
+      value,
+      el,
+      property
+    }) => {
+      if (value) {
+        el.style.setProperty(property, value);
+      } else {
+        el.style.removeProperty(property);
+      }
+    });
+  };
+  return restore;
+}
+function getHiddenSiblings(container) {
+  const hiddenSiblings = [];
+  [].forEach.call(container.children, (element) => {
+    if (element.getAttribute("aria-hidden") === "true") {
+      hiddenSiblings.push(element);
+    }
+  });
+  return hiddenSiblings;
+}
+class ModalManager {
+  constructor() {
+    this.modals = [];
+    this.containers = [];
+  }
+  add(modal, container) {
+    let modalIndex = this.modals.indexOf(modal);
+    if (modalIndex !== -1) {
+      return modalIndex;
+    }
+    modalIndex = this.modals.length;
+    this.modals.push(modal);
+    if (modal.modalRef) {
+      ariaHidden(modal.modalRef, false);
+    }
+    const hiddenSiblings = getHiddenSiblings(container);
+    ariaHiddenSiblings(container, modal.mount, modal.modalRef, hiddenSiblings, true);
+    const containerIndex = findIndexOf(this.containers, (item) => item.container === container);
+    if (containerIndex !== -1) {
+      this.containers[containerIndex].modals.push(modal);
+      return modalIndex;
+    }
+    this.containers.push({
+      modals: [modal],
+      container,
+      restore: null,
+      hiddenSiblings
+    });
+    return modalIndex;
+  }
+  mount(modal, props) {
+    const containerIndex = findIndexOf(this.containers, (item) => item.modals.includes(modal));
+    const containerInfo = this.containers[containerIndex];
+    if (!containerInfo.restore) {
+      containerInfo.restore = handleContainer(containerInfo, props);
+    }
+  }
+  remove(modal, ariaHiddenState = true) {
+    const modalIndex = this.modals.indexOf(modal);
+    if (modalIndex === -1) {
+      return modalIndex;
+    }
+    const containerIndex = findIndexOf(this.containers, (item) => item.modals.includes(modal));
+    const containerInfo = this.containers[containerIndex];
+    containerInfo.modals.splice(containerInfo.modals.indexOf(modal), 1);
+    this.modals.splice(modalIndex, 1);
+    if (containerInfo.modals.length === 0) {
+      if (containerInfo.restore) {
+        containerInfo.restore();
+      }
+      if (modal.modalRef) {
+        ariaHidden(modal.modalRef, ariaHiddenState);
+      }
+      ariaHiddenSiblings(containerInfo.container, modal.mount, modal.modalRef, containerInfo.hiddenSiblings, false);
+      this.containers.splice(containerIndex, 1);
+    } else {
+      const nextTop = containerInfo.modals[containerInfo.modals.length - 1];
+      if (nextTop.modalRef) {
+        ariaHidden(nextTop.modalRef, false);
+      }
+    }
+    return modalIndex;
+  }
+  isTopModal(modal) {
+    return this.modals.length > 0 && this.modals[this.modals.length - 1] === modal;
+  }
+}
+const candidatesSelector = ["input", "select", "textarea", "a[href]", "button", "[tabindex]", "audio[controls]", "video[controls]", '[contenteditable]:not([contenteditable="false"])'].join(",");
+function getTabIndex(node2) {
+  const tabindexAttr = parseInt(node2.getAttribute("tabindex") || "", 10);
+  if (!Number.isNaN(tabindexAttr)) {
+    return tabindexAttr;
+  }
+  if (node2.contentEditable === "true" || (node2.nodeName === "AUDIO" || node2.nodeName === "VIDEO" || node2.nodeName === "DETAILS") && node2.getAttribute("tabindex") === null) {
+    return 0;
+  }
+  return node2.tabIndex;
+}
+function isNonTabbableRadio(node2) {
+  if (node2.tagName !== "INPUT" || node2.type !== "radio") {
+    return false;
+  }
+  if (!node2.name) {
+    return false;
+  }
+  const getRadio = (selector) => node2.ownerDocument.querySelector(`input[type="radio"]${selector}`);
+  let roving = getRadio(`[name="${node2.name}"]:checked`);
+  if (!roving) {
+    roving = getRadio(`[name="${node2.name}"]`);
+  }
+  return roving !== node2;
+}
+function isNodeMatchingSelectorFocusable(node2) {
+  if (node2.disabled || node2.tagName === "INPUT" && node2.type === "hidden" || isNonTabbableRadio(node2)) {
+    return false;
+  }
+  return true;
+}
+function defaultGetTabbable(root) {
+  const regularTabNodes = [];
+  const orderedTabNodes = [];
+  Array.from(root.querySelectorAll(candidatesSelector)).forEach((node2, i) => {
+    const nodeTabIndex = getTabIndex(node2);
+    if (nodeTabIndex === -1 || !isNodeMatchingSelectorFocusable(node2)) {
+      return;
+    }
+    if (nodeTabIndex === 0) {
+      regularTabNodes.push(node2);
+    } else {
+      orderedTabNodes.push({
+        documentOrder: i,
+        tabIndex: nodeTabIndex,
+        node: node2
+      });
+    }
+  });
+  return orderedTabNodes.sort((a, b) => a.tabIndex === b.tabIndex ? a.documentOrder - b.documentOrder : a.tabIndex - b.tabIndex).map((a) => a.node).concat(regularTabNodes);
+}
+function defaultIsEnabled() {
+  return true;
+}
+function FocusTrap(props) {
+  const {
+    children,
+    disableAutoFocus = false,
+    disableEnforceFocus = false,
+    disableRestoreFocus = false,
+    getTabbable = defaultGetTabbable,
+    isEnabled = defaultIsEnabled,
+    open
+  } = props;
+  const ignoreNextEnforceFocus = reactExports.useRef(false);
+  const sentinelStart = reactExports.useRef(null);
+  const sentinelEnd = reactExports.useRef(null);
+  const nodeToRestore = reactExports.useRef(null);
+  const reactFocusEventTarget = reactExports.useRef(null);
+  const activated = reactExports.useRef(false);
+  const rootRef = reactExports.useRef(null);
+  const handleRef = useForkRef(getReactElementRef(children), rootRef);
+  const lastKeydown = reactExports.useRef(null);
+  reactExports.useEffect(() => {
+    if (!open || !rootRef.current) {
+      return;
+    }
+    activated.current = !disableAutoFocus;
+  }, [disableAutoFocus, open]);
+  reactExports.useEffect(() => {
+    if (!open || !rootRef.current) {
+      return;
+    }
+    const doc = ownerDocument(rootRef.current);
+    if (!rootRef.current.contains(doc.activeElement)) {
+      if (!rootRef.current.hasAttribute("tabIndex")) {
+        rootRef.current.setAttribute("tabIndex", "-1");
+      }
+      if (activated.current) {
+        rootRef.current.focus();
+      }
+    }
+    return () => {
+      if (!disableRestoreFocus) {
+        if (nodeToRestore.current && nodeToRestore.current.focus) {
+          ignoreNextEnforceFocus.current = true;
+          nodeToRestore.current.focus();
+        }
+        nodeToRestore.current = null;
+      }
+    };
+  }, [open]);
+  reactExports.useEffect(() => {
+    if (!open || !rootRef.current) {
+      return;
+    }
+    const doc = ownerDocument(rootRef.current);
+    const loopFocus = (nativeEvent) => {
+      lastKeydown.current = nativeEvent;
+      if (disableEnforceFocus || !isEnabled() || nativeEvent.key !== "Tab") {
+        return;
+      }
+      if (doc.activeElement === rootRef.current && nativeEvent.shiftKey) {
+        ignoreNextEnforceFocus.current = true;
+        if (sentinelEnd.current) {
+          sentinelEnd.current.focus();
+        }
+      }
+    };
+    const contain = () => {
+      var _a2, _b2;
+      const rootElement = rootRef.current;
+      if (rootElement === null) {
+        return;
+      }
+      if (!doc.hasFocus() || !isEnabled() || ignoreNextEnforceFocus.current) {
+        ignoreNextEnforceFocus.current = false;
+        return;
+      }
+      if (rootElement.contains(doc.activeElement)) {
+        return;
+      }
+      if (disableEnforceFocus && doc.activeElement !== sentinelStart.current && doc.activeElement !== sentinelEnd.current) {
+        return;
+      }
+      if (doc.activeElement !== reactFocusEventTarget.current) {
+        reactFocusEventTarget.current = null;
+      } else if (reactFocusEventTarget.current !== null) {
+        return;
+      }
+      if (!activated.current) {
+        return;
+      }
+      let tabbable = [];
+      if (doc.activeElement === sentinelStart.current || doc.activeElement === sentinelEnd.current) {
+        tabbable = getTabbable(rootRef.current);
+      }
+      if (tabbable.length > 0) {
+        const isShiftTab = Boolean(((_a2 = lastKeydown.current) == null ? void 0 : _a2.shiftKey) && ((_b2 = lastKeydown.current) == null ? void 0 : _b2.key) === "Tab");
+        const focusNext = tabbable[0];
+        const focusPrevious = tabbable[tabbable.length - 1];
+        if (typeof focusNext !== "string" && typeof focusPrevious !== "string") {
+          if (isShiftTab) {
+            focusPrevious.focus();
+          } else {
+            focusNext.focus();
+          }
+        }
+      } else {
+        rootElement.focus();
+      }
+    };
+    doc.addEventListener("focusin", contain);
+    doc.addEventListener("keydown", loopFocus, true);
+    const interval = setInterval(() => {
+      if (doc.activeElement && doc.activeElement.tagName === "BODY") {
+        contain();
+      }
+    }, 50);
+    return () => {
+      clearInterval(interval);
+      doc.removeEventListener("focusin", contain);
+      doc.removeEventListener("keydown", loopFocus, true);
+    };
+  }, [disableAutoFocus, disableEnforceFocus, disableRestoreFocus, isEnabled, open, getTabbable]);
+  const onFocus = (event) => {
+    if (nodeToRestore.current === null) {
+      nodeToRestore.current = event.relatedTarget;
+    }
+    activated.current = true;
+    reactFocusEventTarget.current = event.target;
+    const childrenPropsHandler = children.props.onFocus;
+    if (childrenPropsHandler) {
+      childrenPropsHandler(event);
+    }
+  };
+  const handleFocusSentinel = (event) => {
+    if (nodeToRestore.current === null) {
+      nodeToRestore.current = event.relatedTarget;
+    }
+    activated.current = true;
+  };
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs(reactExports.Fragment, {
+    children: [/* @__PURE__ */ jsxRuntimeExports.jsx("div", {
+      tabIndex: open ? 0 : -1,
+      onFocus: handleFocusSentinel,
+      ref: sentinelStart,
+      "data-testid": "sentinelStart"
+    }), /* @__PURE__ */ reactExports.cloneElement(children, {
+      ref: handleRef,
+      onFocus
+    }), /* @__PURE__ */ jsxRuntimeExports.jsx("div", {
+      tabIndex: open ? 0 : -1,
+      onFocus: handleFocusSentinel,
+      ref: sentinelEnd,
+      "data-testid": "sentinelEnd"
+    })]
+  });
+}
+function getContainer(container) {
+  return typeof container === "function" ? container() : container;
+}
+function getHasTransition(children) {
+  return children ? children.props.hasOwnProperty("in") : false;
+}
+const noop = () => {
+};
+const manager = new ModalManager();
+function useModal(parameters) {
+  const {
+    container,
+    disableEscapeKeyDown = false,
+    disableScrollLock = false,
+    closeAfterTransition = false,
+    onTransitionEnter,
+    onTransitionExited,
+    children,
+    onClose,
+    open,
+    rootRef
+  } = parameters;
+  const modal = reactExports.useRef({});
+  const mountNodeRef = reactExports.useRef(null);
+  const modalRef = reactExports.useRef(null);
+  const handleRef = useForkRef(modalRef, rootRef);
+  const [exited, setExited] = reactExports.useState(!open);
+  const hasTransition = getHasTransition(children);
+  let ariaHiddenProp = true;
+  if (parameters["aria-hidden"] === "false" || parameters["aria-hidden"] === false) {
+    ariaHiddenProp = false;
+  }
+  const getDoc = () => ownerDocument(mountNodeRef.current);
+  const getModal = () => {
+    modal.current.modalRef = modalRef.current;
+    modal.current.mount = mountNodeRef.current;
+    return modal.current;
+  };
+  const handleMounted = () => {
+    manager.mount(getModal(), {
+      disableScrollLock
+    });
+    if (modalRef.current) {
+      modalRef.current.scrollTop = 0;
+    }
+  };
+  const handleOpen = useEventCallback(() => {
+    const resolvedContainer = getContainer(container) || getDoc().body;
+    manager.add(getModal(), resolvedContainer);
+    if (modalRef.current) {
+      handleMounted();
+    }
+  });
+  const isTopModal = () => manager.isTopModal(getModal());
+  const handlePortalRef = useEventCallback((node2) => {
+    mountNodeRef.current = node2;
+    if (!node2) {
+      return;
+    }
+    if (open && isTopModal()) {
+      handleMounted();
+    } else if (modalRef.current) {
+      ariaHidden(modalRef.current, ariaHiddenProp);
+    }
+  });
+  const handleClose = reactExports.useCallback(() => {
+    manager.remove(getModal(), ariaHiddenProp);
+  }, [ariaHiddenProp]);
+  reactExports.useEffect(() => {
+    return () => {
+      handleClose();
+    };
+  }, [handleClose]);
+  reactExports.useEffect(() => {
+    if (open) {
+      handleOpen();
+    } else if (!hasTransition || !closeAfterTransition) {
+      handleClose();
+    }
+  }, [open, handleClose, hasTransition, closeAfterTransition, handleOpen]);
+  const createHandleKeyDown = (otherHandlers) => (event) => {
+    var _a2;
+    (_a2 = otherHandlers.onKeyDown) == null ? void 0 : _a2.call(otherHandlers, event);
+    if (event.key !== "Escape" || event.which === 229 || // Wait until IME is settled.
+    !isTopModal()) {
+      return;
+    }
+    if (!disableEscapeKeyDown) {
+      event.stopPropagation();
+      if (onClose) {
+        onClose(event, "escapeKeyDown");
+      }
+    }
+  };
+  const createHandleBackdropClick = (otherHandlers) => (event) => {
+    var _a2;
+    (_a2 = otherHandlers.onClick) == null ? void 0 : _a2.call(otherHandlers, event);
+    if (event.target !== event.currentTarget) {
+      return;
+    }
+    if (onClose) {
+      onClose(event, "backdropClick");
+    }
+  };
+  const getRootProps = (otherHandlers = {}) => {
+    const propsEventHandlers = extractEventHandlers(parameters);
+    delete propsEventHandlers.onTransitionEnter;
+    delete propsEventHandlers.onTransitionExited;
+    const externalEventHandlers = {
+      ...propsEventHandlers,
+      ...otherHandlers
+    };
+    return {
+      /*
+       * Marking an element with the role presentation indicates to assistive technology
+       * that this element should be ignored; it exists to support the web application and
+       * is not meant for humans to interact with directly.
+       * https://github.com/evcohen/eslint-plugin-jsx-a11y/blob/master/docs/rules/no-static-element-interactions.md
+       */
+      role: "presentation",
+      ...externalEventHandlers,
+      onKeyDown: createHandleKeyDown(externalEventHandlers),
+      ref: handleRef
+    };
+  };
+  const getBackdropProps = (otherHandlers = {}) => {
+    const externalEventHandlers = otherHandlers;
+    return {
+      "aria-hidden": true,
+      ...externalEventHandlers,
+      onClick: createHandleBackdropClick(externalEventHandlers),
+      open
+    };
+  };
+  const getTransitionProps2 = () => {
+    const handleEnter = () => {
+      setExited(false);
+      if (onTransitionEnter) {
+        onTransitionEnter();
+      }
+    };
+    const handleExited = () => {
+      setExited(true);
+      if (onTransitionExited) {
+        onTransitionExited();
+      }
+      if (closeAfterTransition) {
+        handleClose();
+      }
+    };
+    return {
+      onEnter: createChainedFunction(handleEnter, (children == null ? void 0 : children.props.onEnter) ?? noop),
+      onExited: createChainedFunction(handleExited, (children == null ? void 0 : children.props.onExited) ?? noop)
+    };
+  };
+  return {
+    getRootProps,
+    getBackdropProps,
+    getTransitionProps: getTransitionProps2,
+    rootRef: handleRef,
+    portalRef: handlePortalRef,
+    isTopModal,
+    exited,
+    hasTransition
+  };
+}
+function getModalUtilityClass(slot) {
+  return generateUtilityClass("MuiModal", slot);
+}
+generateUtilityClasses("MuiModal", ["root", "hidden", "backdrop"]);
+const useUtilityClasses$d = (ownerState) => {
+  const {
+    open,
+    exited,
+    classes
+  } = ownerState;
+  const slots = {
+    root: ["root", !open && exited && "hidden"],
+    backdrop: ["backdrop"]
+  };
+  return composeClasses(slots, getModalUtilityClass, classes);
+};
+const ModalRoot = styled("div", {
+  name: "MuiModal",
+  slot: "Root",
+  overridesResolver: (props, styles2) => {
+    const {
+      ownerState
+    } = props;
+    return [styles2.root, !ownerState.open && ownerState.exited && styles2.hidden];
+  }
+})(memoTheme(({
+  theme: theme2
+}) => ({
+  position: "fixed",
+  zIndex: (theme2.vars || theme2).zIndex.modal,
+  right: 0,
+  bottom: 0,
+  top: 0,
+  left: 0,
+  variants: [{
+    props: ({
+      ownerState
+    }) => !ownerState.open && ownerState.exited,
+    style: {
+      visibility: "hidden"
+    }
+  }]
+})));
+const ModalBackdrop = styled(Backdrop, {
+  name: "MuiModal",
+  slot: "Backdrop",
+  overridesResolver: (props, styles2) => {
+    return styles2.backdrop;
+  }
+})({
+  zIndex: -1
+});
+const Modal = /* @__PURE__ */ reactExports.forwardRef(function Modal2(inProps, ref) {
+  const props = useDefaultProps({
+    name: "MuiModal",
+    props: inProps
+  });
+  const {
+    BackdropComponent = ModalBackdrop,
+    BackdropProps,
+    classes: classesProp,
+    className,
+    closeAfterTransition = false,
+    children,
+    container,
+    component,
+    components = {},
+    componentsProps = {},
+    disableAutoFocus = false,
+    disableEnforceFocus = false,
+    disableEscapeKeyDown = false,
+    disablePortal = false,
+    disableRestoreFocus = false,
+    disableScrollLock = false,
+    hideBackdrop = false,
+    keepMounted = false,
+    onBackdropClick,
+    onClose,
+    onTransitionEnter,
+    onTransitionExited,
+    open,
+    slotProps = {},
+    slots = {},
+    // eslint-disable-next-line react/prop-types
+    theme: theme2,
+    ...other
+  } = props;
+  const propsWithDefaults = {
+    ...props,
+    closeAfterTransition,
+    disableAutoFocus,
+    disableEnforceFocus,
+    disableEscapeKeyDown,
+    disablePortal,
+    disableRestoreFocus,
+    disableScrollLock,
+    hideBackdrop,
+    keepMounted
+  };
+  const {
+    getRootProps,
+    getBackdropProps,
+    getTransitionProps: getTransitionProps2,
+    portalRef,
+    isTopModal,
+    exited,
+    hasTransition
+  } = useModal({
+    ...propsWithDefaults,
+    rootRef: ref
+  });
+  const ownerState = {
+    ...propsWithDefaults,
+    exited
+  };
+  const classes = useUtilityClasses$d(ownerState);
+  const childProps = {};
+  if (children.props.tabIndex === void 0) {
+    childProps.tabIndex = "-1";
+  }
+  if (hasTransition) {
+    const {
+      onEnter,
+      onExited
+    } = getTransitionProps2();
+    childProps.onEnter = onEnter;
+    childProps.onExited = onExited;
+  }
+  const externalForwardedProps = {
+    slots: {
+      root: components.Root,
+      backdrop: components.Backdrop,
+      ...slots
+    },
+    slotProps: {
+      ...componentsProps,
+      ...slotProps
+    }
+  };
+  const [RootSlot, rootProps] = useSlot("root", {
+    ref,
+    elementType: ModalRoot,
+    externalForwardedProps: {
+      ...externalForwardedProps,
+      ...other,
+      component
+    },
+    getSlotProps: getRootProps,
+    ownerState,
+    className: clsx(className, classes == null ? void 0 : classes.root, !ownerState.open && ownerState.exited && (classes == null ? void 0 : classes.hidden))
+  });
+  const [BackdropSlot, backdropProps] = useSlot("backdrop", {
+    ref: BackdropProps == null ? void 0 : BackdropProps.ref,
+    elementType: BackdropComponent,
+    externalForwardedProps,
+    shouldForwardComponentProp: true,
+    additionalProps: BackdropProps,
+    getSlotProps: (otherHandlers) => {
+      return getBackdropProps({
+        ...otherHandlers,
+        onClick: (event) => {
+          if (onBackdropClick) {
+            onBackdropClick(event);
+          }
+          if (otherHandlers == null ? void 0 : otherHandlers.onClick) {
+            otherHandlers.onClick(event);
+          }
+        }
+      });
+    },
+    className: clsx(BackdropProps == null ? void 0 : BackdropProps.className, classes == null ? void 0 : classes.backdrop),
+    ownerState
+  });
+  if (!keepMounted && !open && (!hasTransition || exited)) {
+    return null;
+  }
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(Portal, {
+    ref: portalRef,
+    container,
+    disablePortal,
+    children: /* @__PURE__ */ jsxRuntimeExports.jsxs(RootSlot, {
+      ...rootProps,
+      children: [!hideBackdrop && BackdropComponent ? /* @__PURE__ */ jsxRuntimeExports.jsx(BackdropSlot, {
+        ...backdropProps
+      }) : null, /* @__PURE__ */ jsxRuntimeExports.jsx(FocusTrap, {
+        disableEnforceFocus,
+        disableAutoFocus,
+        disableRestoreFocus,
+        isEnabled: isTopModal,
+        open,
+        children: /* @__PURE__ */ reactExports.cloneElement(children, childProps)
+      })]
+    })
+  });
+});
+const dividerClasses = generateUtilityClasses("MuiDivider", ["root", "absolute", "fullWidth", "inset", "middle", "flexItem", "light", "vertical", "withChildren", "withChildrenVertical", "textAlignRight", "textAlignLeft", "wrapper", "wrapperVertical"]);
+const useUtilityClasses$c = (ownerState) => {
+  const {
+    classes,
+    disableUnderline,
+    startAdornment,
+    endAdornment,
+    size,
+    hiddenLabel,
+    multiline
+  } = ownerState;
+  const slots = {
+    root: ["root", !disableUnderline && "underline", startAdornment && "adornedStart", endAdornment && "adornedEnd", size === "small" && `size${capitalize(size)}`, hiddenLabel && "hiddenLabel", multiline && "multiline"],
+    input: ["input"]
+  };
+  const composedClasses = composeClasses(slots, getFilledInputUtilityClass, classes);
+  return {
+    ...classes,
+    // forward classes to the InputBase
+    ...composedClasses
+  };
+};
+const FilledInputRoot = styled(InputBaseRoot, {
+  shouldForwardProp: (prop) => rootShouldForwardProp(prop) || prop === "classes",
+  name: "MuiFilledInput",
+  slot: "Root",
+  overridesResolver: (props, styles2) => {
+    const {
+      ownerState
+    } = props;
+    return [...rootOverridesResolver(props, styles2), !ownerState.disableUnderline && styles2.underline];
+  }
+})(memoTheme(({
+  theme: theme2
+}) => {
+  const light2 = theme2.palette.mode === "light";
+  const bottomLineColor = light2 ? "rgba(0, 0, 0, 0.42)" : "rgba(255, 255, 255, 0.7)";
+  const backgroundColor2 = light2 ? "rgba(0, 0, 0, 0.06)" : "rgba(255, 255, 255, 0.09)";
+  const hoverBackground = light2 ? "rgba(0, 0, 0, 0.09)" : "rgba(255, 255, 255, 0.13)";
+  const disabledBackground = light2 ? "rgba(0, 0, 0, 0.12)" : "rgba(255, 255, 255, 0.12)";
+  return {
+    position: "relative",
+    backgroundColor: theme2.vars ? theme2.vars.palette.FilledInput.bg : backgroundColor2,
+    borderTopLeftRadius: (theme2.vars || theme2).shape.borderRadius,
+    borderTopRightRadius: (theme2.vars || theme2).shape.borderRadius,
+    transition: theme2.transitions.create("background-color", {
+      duration: theme2.transitions.duration.shorter,
+      easing: theme2.transitions.easing.easeOut
+    }),
+    "&:hover": {
+      backgroundColor: theme2.vars ? theme2.vars.palette.FilledInput.hoverBg : hoverBackground,
+      // Reset on touch devices, it doesn't add specificity
+      "@media (hover: none)": {
+        backgroundColor: theme2.vars ? theme2.vars.palette.FilledInput.bg : backgroundColor2
+      }
+    },
+    [`&.${filledInputClasses.focused}`]: {
+      backgroundColor: theme2.vars ? theme2.vars.palette.FilledInput.bg : backgroundColor2
+    },
+    [`&.${filledInputClasses.disabled}`]: {
+      backgroundColor: theme2.vars ? theme2.vars.palette.FilledInput.disabledBg : disabledBackground
+    },
+    variants: [{
+      props: ({
+        ownerState
+      }) => !ownerState.disableUnderline,
+      style: {
+        "&::after": {
+          left: 0,
+          bottom: 0,
+          content: '""',
+          position: "absolute",
+          right: 0,
+          transform: "scaleX(0)",
+          transition: theme2.transitions.create("transform", {
+            duration: theme2.transitions.duration.shorter,
+            easing: theme2.transitions.easing.easeOut
+          }),
+          pointerEvents: "none"
+          // Transparent to the hover style.
+        },
+        [`&.${filledInputClasses.focused}:after`]: {
+          // translateX(0) is a workaround for Safari transform scale bug
+          // See https://github.com/mui/material-ui/issues/31766
+          transform: "scaleX(1) translateX(0)"
+        },
+        [`&.${filledInputClasses.error}`]: {
+          "&::before, &::after": {
+            borderBottomColor: (theme2.vars || theme2).palette.error.main
+          }
+        },
+        "&::before": {
+          borderBottom: `1px solid ${theme2.vars ? `rgba(${theme2.vars.palette.common.onBackgroundChannel} / ${theme2.vars.opacity.inputUnderline})` : bottomLineColor}`,
+          left: 0,
+          bottom: 0,
+          content: '"\\00a0"',
+          position: "absolute",
+          right: 0,
+          transition: theme2.transitions.create("border-bottom-color", {
+            duration: theme2.transitions.duration.shorter
+          }),
+          pointerEvents: "none"
+          // Transparent to the hover style.
+        },
+        [`&:hover:not(.${filledInputClasses.disabled}, .${filledInputClasses.error}):before`]: {
+          borderBottom: `1px solid ${(theme2.vars || theme2).palette.text.primary}`
+        },
+        [`&.${filledInputClasses.disabled}:before`]: {
+          borderBottomStyle: "dotted"
+        }
+      }
+    }, ...Object.entries(theme2.palette).filter(createSimplePaletteValueFilter()).map(([color2]) => {
+      var _a2;
+      return {
+        props: {
+          disableUnderline: false,
+          color: color2
+        },
+        style: {
+          "&::after": {
+            borderBottom: `2px solid ${(_a2 = (theme2.vars || theme2).palette[color2]) == null ? void 0 : _a2.main}`
+          }
+        }
+      };
+    }), {
+      props: ({
+        ownerState
+      }) => ownerState.startAdornment,
+      style: {
+        paddingLeft: 12
+      }
+    }, {
+      props: ({
+        ownerState
+      }) => ownerState.endAdornment,
+      style: {
+        paddingRight: 12
+      }
+    }, {
+      props: ({
+        ownerState
+      }) => ownerState.multiline,
+      style: {
+        padding: "25px 12px 8px"
+      }
+    }, {
+      props: ({
+        ownerState,
+        size
+      }) => ownerState.multiline && size === "small",
+      style: {
+        paddingTop: 21,
+        paddingBottom: 4
+      }
+    }, {
+      props: ({
+        ownerState
+      }) => ownerState.multiline && ownerState.hiddenLabel,
+      style: {
+        paddingTop: 16,
+        paddingBottom: 17
+      }
+    }, {
+      props: ({
+        ownerState
+      }) => ownerState.multiline && ownerState.hiddenLabel && ownerState.size === "small",
+      style: {
+        paddingTop: 8,
+        paddingBottom: 9
+      }
+    }]
+  };
+}));
+const FilledInputInput = styled(InputBaseInput, {
+  name: "MuiFilledInput",
+  slot: "Input",
+  overridesResolver: inputOverridesResolver
+})(memoTheme(({
+  theme: theme2
+}) => ({
+  paddingTop: 25,
+  paddingRight: 12,
+  paddingBottom: 8,
+  paddingLeft: 12,
+  ...!theme2.vars && {
+    "&:-webkit-autofill": {
+      WebkitBoxShadow: theme2.palette.mode === "light" ? null : "0 0 0 100px #266798 inset",
+      WebkitTextFillColor: theme2.palette.mode === "light" ? null : "#fff",
+      caretColor: theme2.palette.mode === "light" ? null : "#fff",
+      borderTopLeftRadius: "inherit",
+      borderTopRightRadius: "inherit"
+    }
+  },
+  ...theme2.vars && {
+    "&:-webkit-autofill": {
+      borderTopLeftRadius: "inherit",
+      borderTopRightRadius: "inherit"
+    },
+    [theme2.getColorSchemeSelector("dark")]: {
+      "&:-webkit-autofill": {
+        WebkitBoxShadow: "0 0 0 100px #266798 inset",
+        WebkitTextFillColor: "#fff",
+        caretColor: "#fff"
+      }
+    }
+  },
+  variants: [{
+    props: {
+      size: "small"
+    },
+    style: {
+      paddingTop: 21,
+      paddingBottom: 4
+    }
+  }, {
+    props: ({
+      ownerState
+    }) => ownerState.hiddenLabel,
+    style: {
+      paddingTop: 16,
+      paddingBottom: 17
+    }
+  }, {
+    props: ({
+      ownerState
+    }) => ownerState.startAdornment,
+    style: {
+      paddingLeft: 0
+    }
+  }, {
+    props: ({
+      ownerState
+    }) => ownerState.endAdornment,
+    style: {
+      paddingRight: 0
+    }
+  }, {
+    props: ({
+      ownerState
+    }) => ownerState.hiddenLabel && ownerState.size === "small",
+    style: {
+      paddingTop: 8,
+      paddingBottom: 9
+    }
+  }, {
+    props: ({
+      ownerState
+    }) => ownerState.multiline,
+    style: {
+      paddingTop: 0,
+      paddingBottom: 0,
+      paddingLeft: 0,
+      paddingRight: 0
+    }
+  }]
+})));
+const FilledInput = /* @__PURE__ */ reactExports.forwardRef(function FilledInput2(inProps, ref) {
+  const props = useDefaultProps({
+    props: inProps,
+    name: "MuiFilledInput"
+  });
+  const {
+    disableUnderline = false,
+    components = {},
+    componentsProps: componentsPropsProp,
+    fullWidth = false,
+    hiddenLabel,
+    // declare here to prevent spreading to DOM
+    inputComponent = "input",
+    multiline = false,
+    slotProps,
+    slots = {},
+    type = "text",
+    ...other
+  } = props;
+  const ownerState = {
+    ...props,
+    disableUnderline,
+    fullWidth,
+    inputComponent,
+    multiline,
+    type
+  };
+  const classes = useUtilityClasses$c(props);
+  const filledInputComponentsProps = {
+    root: {
+      ownerState
+    },
+    input: {
+      ownerState
+    }
+  };
+  const componentsProps = slotProps ?? componentsPropsProp ? deepmerge(filledInputComponentsProps, slotProps ?? componentsPropsProp) : filledInputComponentsProps;
+  const RootSlot = slots.root ?? components.Root ?? FilledInputRoot;
+  const InputSlot = slots.input ?? components.Input ?? FilledInputInput;
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(InputBase, {
+    slots: {
+      root: RootSlot,
+      input: InputSlot
+    },
+    slotProps: componentsProps,
+    fullWidth,
+    inputComponent,
+    multiline,
+    ref,
+    type,
+    ...other,
+    classes
+  });
+});
+FilledInput.muiName = "Input";
 function getFormControlLabelUtilityClasses(slot) {
   return generateUtilityClass("MuiFormControlLabel", slot);
 }
 const formControlLabelClasses = generateUtilityClasses("MuiFormControlLabel", ["root", "labelPlacementStart", "labelPlacementTop", "labelPlacementBottom", "disabled", "label", "error", "required", "asterisk"]);
-const useUtilityClasses$2 = (ownerState) => {
+const useUtilityClasses$b = (ownerState) => {
   const {
     classes,
     disabled,
@@ -10025,7 +12451,7 @@ const FormControlLabel = /* @__PURE__ */ reactExports.forwardRef(function FormCo
     required,
     error: fcs.error
   };
-  const classes = useUtilityClasses$2(ownerState);
+  const classes = useUtilityClasses$b(ownerState);
   const externalForwardedProps = {
     slots,
     slotProps: {
@@ -10062,6 +12488,330 @@ const FormControlLabel = /* @__PURE__ */ reactExports.forwardRef(function FormCo
     }) : label]
   });
 });
+function getScale(value) {
+  return `scale(${value}, ${value ** 2})`;
+}
+const styles = {
+  entering: {
+    opacity: 1,
+    transform: getScale(1)
+  },
+  entered: {
+    opacity: 1,
+    transform: "none"
+  }
+};
+const isWebKit154 = typeof navigator !== "undefined" && /^((?!chrome|android).)*(safari|mobile)/i.test(navigator.userAgent) && /(os |version\/)15(.|_)4/i.test(navigator.userAgent);
+const Grow = /* @__PURE__ */ reactExports.forwardRef(function Grow2(props, ref) {
+  const {
+    addEndListener,
+    appear = true,
+    children,
+    easing: easing2,
+    in: inProp,
+    onEnter,
+    onEntered,
+    onEntering,
+    onExit,
+    onExited,
+    onExiting,
+    style: style2,
+    timeout = "auto",
+    // eslint-disable-next-line react/prop-types
+    TransitionComponent = Transition,
+    ...other
+  } = props;
+  const timer = useTimeout();
+  const autoTimeout = reactExports.useRef();
+  const theme2 = useTheme();
+  const nodeRef = reactExports.useRef(null);
+  const handleRef = useForkRef(nodeRef, getReactElementRef(children), ref);
+  const normalizedTransitionCallback = (callback) => (maybeIsAppearing) => {
+    if (callback) {
+      const node2 = nodeRef.current;
+      if (maybeIsAppearing === void 0) {
+        callback(node2);
+      } else {
+        callback(node2, maybeIsAppearing);
+      }
+    }
+  };
+  const handleEntering = normalizedTransitionCallback(onEntering);
+  const handleEnter = normalizedTransitionCallback((node2, isAppearing) => {
+    reflow(node2);
+    const {
+      duration: transitionDuration,
+      delay,
+      easing: transitionTimingFunction
+    } = getTransitionProps({
+      style: style2,
+      timeout,
+      easing: easing2
+    }, {
+      mode: "enter"
+    });
+    let duration2;
+    if (timeout === "auto") {
+      duration2 = theme2.transitions.getAutoHeightDuration(node2.clientHeight);
+      autoTimeout.current = duration2;
+    } else {
+      duration2 = transitionDuration;
+    }
+    node2.style.transition = [theme2.transitions.create("opacity", {
+      duration: duration2,
+      delay
+    }), theme2.transitions.create("transform", {
+      duration: isWebKit154 ? duration2 : duration2 * 0.666,
+      delay,
+      easing: transitionTimingFunction
+    })].join(",");
+    if (onEnter) {
+      onEnter(node2, isAppearing);
+    }
+  });
+  const handleEntered = normalizedTransitionCallback(onEntered);
+  const handleExiting = normalizedTransitionCallback(onExiting);
+  const handleExit = normalizedTransitionCallback((node2) => {
+    const {
+      duration: transitionDuration,
+      delay,
+      easing: transitionTimingFunction
+    } = getTransitionProps({
+      style: style2,
+      timeout,
+      easing: easing2
+    }, {
+      mode: "exit"
+    });
+    let duration2;
+    if (timeout === "auto") {
+      duration2 = theme2.transitions.getAutoHeightDuration(node2.clientHeight);
+      autoTimeout.current = duration2;
+    } else {
+      duration2 = transitionDuration;
+    }
+    node2.style.transition = [theme2.transitions.create("opacity", {
+      duration: duration2,
+      delay
+    }), theme2.transitions.create("transform", {
+      duration: isWebKit154 ? duration2 : duration2 * 0.666,
+      delay: isWebKit154 ? delay : delay || duration2 * 0.333,
+      easing: transitionTimingFunction
+    })].join(",");
+    node2.style.opacity = 0;
+    node2.style.transform = getScale(0.75);
+    if (onExit) {
+      onExit(node2);
+    }
+  });
+  const handleExited = normalizedTransitionCallback(onExited);
+  const handleAddEndListener = (next2) => {
+    if (timeout === "auto") {
+      timer.start(autoTimeout.current || 0, next2);
+    }
+    if (addEndListener) {
+      addEndListener(nodeRef.current, next2);
+    }
+  };
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(TransitionComponent, {
+    appear,
+    in: inProp,
+    nodeRef,
+    onEnter: handleEnter,
+    onEntered: handleEntered,
+    onEntering: handleEntering,
+    onExit: handleExit,
+    onExited: handleExited,
+    onExiting: handleExiting,
+    addEndListener: handleAddEndListener,
+    timeout: timeout === "auto" ? null : timeout,
+    ...other,
+    children: (state, {
+      ownerState,
+      ...restChildProps
+    }) => {
+      return /* @__PURE__ */ reactExports.cloneElement(children, {
+        style: {
+          opacity: 0,
+          transform: getScale(0.75),
+          visibility: state === "exited" && !inProp ? "hidden" : void 0,
+          ...styles[state],
+          ...style2,
+          ...children.props.style
+        },
+        ref: handleRef,
+        ...restChildProps
+      });
+    }
+  });
+});
+if (Grow) {
+  Grow.muiSupportAuto = true;
+}
+const useMediaQuery = unstable_createUseMediaQuery({
+  themeId: THEME_ID
+});
+const useUtilityClasses$a = (ownerState) => {
+  const {
+    classes,
+    disableUnderline
+  } = ownerState;
+  const slots = {
+    root: ["root", !disableUnderline && "underline"],
+    input: ["input"]
+  };
+  const composedClasses = composeClasses(slots, getInputUtilityClass, classes);
+  return {
+    ...classes,
+    // forward classes to the InputBase
+    ...composedClasses
+  };
+};
+const InputRoot = styled(InputBaseRoot, {
+  shouldForwardProp: (prop) => rootShouldForwardProp(prop) || prop === "classes",
+  name: "MuiInput",
+  slot: "Root",
+  overridesResolver: (props, styles2) => {
+    const {
+      ownerState
+    } = props;
+    return [...rootOverridesResolver(props, styles2), !ownerState.disableUnderline && styles2.underline];
+  }
+})(memoTheme(({
+  theme: theme2
+}) => {
+  const light2 = theme2.palette.mode === "light";
+  let bottomLineColor = light2 ? "rgba(0, 0, 0, 0.42)" : "rgba(255, 255, 255, 0.7)";
+  if (theme2.vars) {
+    bottomLineColor = `rgba(${theme2.vars.palette.common.onBackgroundChannel} / ${theme2.vars.opacity.inputUnderline})`;
+  }
+  return {
+    position: "relative",
+    variants: [{
+      props: ({
+        ownerState
+      }) => ownerState.formControl,
+      style: {
+        "label + &": {
+          marginTop: 16
+        }
+      }
+    }, {
+      props: ({
+        ownerState
+      }) => !ownerState.disableUnderline,
+      style: {
+        "&::after": {
+          left: 0,
+          bottom: 0,
+          content: '""',
+          position: "absolute",
+          right: 0,
+          transform: "scaleX(0)",
+          transition: theme2.transitions.create("transform", {
+            duration: theme2.transitions.duration.shorter,
+            easing: theme2.transitions.easing.easeOut
+          }),
+          pointerEvents: "none"
+          // Transparent to the hover style.
+        },
+        [`&.${inputClasses.focused}:after`]: {
+          // translateX(0) is a workaround for Safari transform scale bug
+          // See https://github.com/mui/material-ui/issues/31766
+          transform: "scaleX(1) translateX(0)"
+        },
+        [`&.${inputClasses.error}`]: {
+          "&::before, &::after": {
+            borderBottomColor: (theme2.vars || theme2).palette.error.main
+          }
+        },
+        "&::before": {
+          borderBottom: `1px solid ${bottomLineColor}`,
+          left: 0,
+          bottom: 0,
+          content: '"\\00a0"',
+          position: "absolute",
+          right: 0,
+          transition: theme2.transitions.create("border-bottom-color", {
+            duration: theme2.transitions.duration.shorter
+          }),
+          pointerEvents: "none"
+          // Transparent to the hover style.
+        },
+        [`&:hover:not(.${inputClasses.disabled}, .${inputClasses.error}):before`]: {
+          borderBottom: `2px solid ${(theme2.vars || theme2).palette.text.primary}`,
+          // Reset on touch devices, it doesn't add specificity
+          "@media (hover: none)": {
+            borderBottom: `1px solid ${bottomLineColor}`
+          }
+        },
+        [`&.${inputClasses.disabled}:before`]: {
+          borderBottomStyle: "dotted"
+        }
+      }
+    }, ...Object.entries(theme2.palette).filter(createSimplePaletteValueFilter()).map(([color2]) => ({
+      props: {
+        color: color2,
+        disableUnderline: false
+      },
+      style: {
+        "&::after": {
+          borderBottom: `2px solid ${(theme2.vars || theme2).palette[color2].main}`
+        }
+      }
+    }))]
+  };
+}));
+const InputInput = styled(InputBaseInput, {
+  name: "MuiInput",
+  slot: "Input",
+  overridesResolver: inputOverridesResolver
+})({});
+const Input = /* @__PURE__ */ reactExports.forwardRef(function Input2(inProps, ref) {
+  const props = useDefaultProps({
+    props: inProps,
+    name: "MuiInput"
+  });
+  const {
+    disableUnderline = false,
+    components = {},
+    componentsProps: componentsPropsProp,
+    fullWidth = false,
+    inputComponent = "input",
+    multiline = false,
+    slotProps,
+    slots = {},
+    type = "text",
+    ...other
+  } = props;
+  const classes = useUtilityClasses$a(props);
+  const ownerState = {
+    disableUnderline
+  };
+  const inputComponentsProps = {
+    root: {
+      ownerState
+    }
+  };
+  const componentsProps = slotProps ?? componentsPropsProp ? deepmerge(slotProps ?? componentsPropsProp, inputComponentsProps) : inputComponentsProps;
+  const RootSlot = slots.root ?? components.Root ?? InputRoot;
+  const InputSlot = slots.input ?? components.Input ?? InputInput;
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(InputBase, {
+    slots: {
+      root: RootSlot,
+      input: InputSlot
+    },
+    slotProps: componentsProps,
+    fullWidth,
+    inputComponent,
+    multiline,
+    ref,
+    type,
+    ...other,
+    classes
+  });
+});
+Input.muiName = "Input";
 function getLinearProgressUtilityClass(slot) {
   return generateUtilityClass("MuiLinearProgress", slot);
 }
@@ -10124,7 +12874,7 @@ const bufferKeyframe = keyframes`
 const bufferAnimation = typeof bufferKeyframe !== "string" ? css`
         animation: ${bufferKeyframe} 3s infinite linear;
       ` : null;
-const useUtilityClasses$1 = (ownerState) => {
+const useUtilityClasses$9 = (ownerState) => {
   const {
     classes,
     variant,
@@ -10399,7 +13149,7 @@ const LinearProgress = /* @__PURE__ */ reactExports.forwardRef(function LinearPr
     color: color2,
     variant
   };
-  const classes = useUtilityClasses$1(ownerState);
+  const classes = useUtilityClasses$9(ownerState);
   const isRtl = useRtl();
   const rootProps = {};
   const inlineStyles = {
@@ -10448,6 +13198,1538 @@ const LinearProgress = /* @__PURE__ */ reactExports.forwardRef(function LinearPr
     })]
   });
 });
+const ListContext = /* @__PURE__ */ reactExports.createContext({});
+function getListUtilityClass(slot) {
+  return generateUtilityClass("MuiList", slot);
+}
+generateUtilityClasses("MuiList", ["root", "padding", "dense", "subheader"]);
+const useUtilityClasses$8 = (ownerState) => {
+  const {
+    classes,
+    disablePadding,
+    dense,
+    subheader
+  } = ownerState;
+  const slots = {
+    root: ["root", !disablePadding && "padding", dense && "dense", subheader && "subheader"]
+  };
+  return composeClasses(slots, getListUtilityClass, classes);
+};
+const ListRoot = styled("ul", {
+  name: "MuiList",
+  slot: "Root",
+  overridesResolver: (props, styles2) => {
+    const {
+      ownerState
+    } = props;
+    return [styles2.root, !ownerState.disablePadding && styles2.padding, ownerState.dense && styles2.dense, ownerState.subheader && styles2.subheader];
+  }
+})({
+  listStyle: "none",
+  margin: 0,
+  padding: 0,
+  position: "relative",
+  variants: [{
+    props: ({
+      ownerState
+    }) => !ownerState.disablePadding,
+    style: {
+      paddingTop: 8,
+      paddingBottom: 8
+    }
+  }, {
+    props: ({
+      ownerState
+    }) => ownerState.subheader,
+    style: {
+      paddingTop: 0
+    }
+  }]
+});
+const List = /* @__PURE__ */ reactExports.forwardRef(function List2(inProps, ref) {
+  const props = useDefaultProps({
+    props: inProps,
+    name: "MuiList"
+  });
+  const {
+    children,
+    className,
+    component = "ul",
+    dense = false,
+    disablePadding = false,
+    subheader,
+    ...other
+  } = props;
+  const context = reactExports.useMemo(() => ({
+    dense
+  }), [dense]);
+  const ownerState = {
+    ...props,
+    component,
+    dense,
+    disablePadding
+  };
+  const classes = useUtilityClasses$8(ownerState);
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(ListContext.Provider, {
+    value: context,
+    children: /* @__PURE__ */ jsxRuntimeExports.jsxs(ListRoot, {
+      as: component,
+      className: clsx(classes.root, className),
+      ref,
+      ownerState,
+      ...other,
+      children: [subheader, children]
+    })
+  });
+});
+const listItemIconClasses = generateUtilityClasses("MuiListItemIcon", ["root", "alignItemsFlexStart"]);
+const listItemTextClasses = generateUtilityClasses("MuiListItemText", ["root", "multiline", "dense", "inset", "primary", "secondary"]);
+function nextItem(list, item, disableListWrap) {
+  if (list === item) {
+    return list.firstChild;
+  }
+  if (item && item.nextElementSibling) {
+    return item.nextElementSibling;
+  }
+  return disableListWrap ? null : list.firstChild;
+}
+function previousItem(list, item, disableListWrap) {
+  if (list === item) {
+    return disableListWrap ? list.firstChild : list.lastChild;
+  }
+  if (item && item.previousElementSibling) {
+    return item.previousElementSibling;
+  }
+  return disableListWrap ? null : list.lastChild;
+}
+function textCriteriaMatches(nextFocus, textCriteria) {
+  if (textCriteria === void 0) {
+    return true;
+  }
+  let text = nextFocus.innerText;
+  if (text === void 0) {
+    text = nextFocus.textContent;
+  }
+  text = text.trim().toLowerCase();
+  if (text.length === 0) {
+    return false;
+  }
+  if (textCriteria.repeating) {
+    return text[0] === textCriteria.keys[0];
+  }
+  return text.startsWith(textCriteria.keys.join(""));
+}
+function moveFocus(list, currentFocus, disableListWrap, disabledItemsFocusable, traversalFunction, textCriteria) {
+  let wrappedOnce = false;
+  let nextFocus = traversalFunction(list, currentFocus, currentFocus ? disableListWrap : false);
+  while (nextFocus) {
+    if (nextFocus === list.firstChild) {
+      if (wrappedOnce) {
+        return false;
+      }
+      wrappedOnce = true;
+    }
+    const nextFocusDisabled = disabledItemsFocusable ? false : nextFocus.disabled || nextFocus.getAttribute("aria-disabled") === "true";
+    if (!nextFocus.hasAttribute("tabindex") || !textCriteriaMatches(nextFocus, textCriteria) || nextFocusDisabled) {
+      nextFocus = traversalFunction(list, nextFocus, disableListWrap);
+    } else {
+      nextFocus.focus();
+      return true;
+    }
+  }
+  return false;
+}
+const MenuList = /* @__PURE__ */ reactExports.forwardRef(function MenuList2(props, ref) {
+  const {
+    // private
+    // eslint-disable-next-line react/prop-types
+    actions,
+    autoFocus = false,
+    autoFocusItem = false,
+    children,
+    className,
+    disabledItemsFocusable = false,
+    disableListWrap = false,
+    onKeyDown,
+    variant = "selectedMenu",
+    ...other
+  } = props;
+  const listRef = reactExports.useRef(null);
+  const textCriteriaRef = reactExports.useRef({
+    keys: [],
+    repeating: true,
+    previousKeyMatched: true,
+    lastTime: null
+  });
+  useEnhancedEffect(() => {
+    if (autoFocus) {
+      listRef.current.focus();
+    }
+  }, [autoFocus]);
+  reactExports.useImperativeHandle(actions, () => ({
+    adjustStyleForScrollbar: (containerElement, {
+      direction
+    }) => {
+      const noExplicitWidth = !listRef.current.style.width;
+      if (containerElement.clientHeight < listRef.current.clientHeight && noExplicitWidth) {
+        const scrollbarSize = `${getScrollbarSize(ownerWindow(containerElement))}px`;
+        listRef.current.style[direction === "rtl" ? "paddingLeft" : "paddingRight"] = scrollbarSize;
+        listRef.current.style.width = `calc(100% + ${scrollbarSize})`;
+      }
+      return listRef.current;
+    }
+  }), []);
+  const handleKeyDown = (event) => {
+    const list = listRef.current;
+    const key = event.key;
+    const isModifierKeyPressed = event.ctrlKey || event.metaKey || event.altKey;
+    if (isModifierKeyPressed) {
+      if (onKeyDown) {
+        onKeyDown(event);
+      }
+      return;
+    }
+    const currentFocus = ownerDocument(list).activeElement;
+    if (key === "ArrowDown") {
+      event.preventDefault();
+      moveFocus(list, currentFocus, disableListWrap, disabledItemsFocusable, nextItem);
+    } else if (key === "ArrowUp") {
+      event.preventDefault();
+      moveFocus(list, currentFocus, disableListWrap, disabledItemsFocusable, previousItem);
+    } else if (key === "Home") {
+      event.preventDefault();
+      moveFocus(list, null, disableListWrap, disabledItemsFocusable, nextItem);
+    } else if (key === "End") {
+      event.preventDefault();
+      moveFocus(list, null, disableListWrap, disabledItemsFocusable, previousItem);
+    } else if (key.length === 1) {
+      const criteria = textCriteriaRef.current;
+      const lowerKey = key.toLowerCase();
+      const currTime = performance.now();
+      if (criteria.keys.length > 0) {
+        if (currTime - criteria.lastTime > 500) {
+          criteria.keys = [];
+          criteria.repeating = true;
+          criteria.previousKeyMatched = true;
+        } else if (criteria.repeating && lowerKey !== criteria.keys[0]) {
+          criteria.repeating = false;
+        }
+      }
+      criteria.lastTime = currTime;
+      criteria.keys.push(lowerKey);
+      const keepFocusOnCurrent = currentFocus && !criteria.repeating && textCriteriaMatches(currentFocus, criteria);
+      if (criteria.previousKeyMatched && (keepFocusOnCurrent || moveFocus(list, currentFocus, false, disabledItemsFocusable, nextItem, criteria))) {
+        event.preventDefault();
+      } else {
+        criteria.previousKeyMatched = false;
+      }
+    }
+    if (onKeyDown) {
+      onKeyDown(event);
+    }
+  };
+  const handleRef = useForkRef(listRef, ref);
+  let activeItemIndex = -1;
+  reactExports.Children.forEach(children, (child, index) => {
+    if (!/* @__PURE__ */ reactExports.isValidElement(child)) {
+      if (activeItemIndex === index) {
+        activeItemIndex += 1;
+        if (activeItemIndex >= children.length) {
+          activeItemIndex = -1;
+        }
+      }
+      return;
+    }
+    if (!child.props.disabled) {
+      if (variant === "selectedMenu" && child.props.selected) {
+        activeItemIndex = index;
+      } else if (activeItemIndex === -1) {
+        activeItemIndex = index;
+      }
+    }
+    if (activeItemIndex === index && (child.props.disabled || child.props.muiSkipListHighlight || child.type.muiSkipListHighlight)) {
+      activeItemIndex += 1;
+      if (activeItemIndex >= children.length) {
+        activeItemIndex = -1;
+      }
+    }
+  });
+  const items = reactExports.Children.map(children, (child, index) => {
+    if (index === activeItemIndex) {
+      const newChildProps = {};
+      if (autoFocusItem) {
+        newChildProps.autoFocus = true;
+      }
+      if (child.props.tabIndex === void 0 && variant === "selectedMenu") {
+        newChildProps.tabIndex = 0;
+      }
+      return /* @__PURE__ */ reactExports.cloneElement(child, newChildProps);
+    }
+    return child;
+  });
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(List, {
+    role: "menu",
+    ref: handleRef,
+    className,
+    onKeyDown: handleKeyDown,
+    tabIndex: autoFocus ? 0 : -1,
+    ...other,
+    children: items
+  });
+});
+function getPopoverUtilityClass(slot) {
+  return generateUtilityClass("MuiPopover", slot);
+}
+generateUtilityClasses("MuiPopover", ["root", "paper"]);
+function getOffsetTop(rect, vertical) {
+  let offset = 0;
+  if (typeof vertical === "number") {
+    offset = vertical;
+  } else if (vertical === "center") {
+    offset = rect.height / 2;
+  } else if (vertical === "bottom") {
+    offset = rect.height;
+  }
+  return offset;
+}
+function getOffsetLeft(rect, horizontal) {
+  let offset = 0;
+  if (typeof horizontal === "number") {
+    offset = horizontal;
+  } else if (horizontal === "center") {
+    offset = rect.width / 2;
+  } else if (horizontal === "right") {
+    offset = rect.width;
+  }
+  return offset;
+}
+function getTransformOriginValue(transformOrigin) {
+  return [transformOrigin.horizontal, transformOrigin.vertical].map((n) => typeof n === "number" ? `${n}px` : n).join(" ");
+}
+function resolveAnchorEl(anchorEl) {
+  return typeof anchorEl === "function" ? anchorEl() : anchorEl;
+}
+const useUtilityClasses$7 = (ownerState) => {
+  const {
+    classes
+  } = ownerState;
+  const slots = {
+    root: ["root"],
+    paper: ["paper"]
+  };
+  return composeClasses(slots, getPopoverUtilityClass, classes);
+};
+const PopoverRoot = styled(Modal, {
+  name: "MuiPopover",
+  slot: "Root",
+  overridesResolver: (props, styles2) => styles2.root
+})({});
+const PopoverPaper = styled(Paper, {
+  name: "MuiPopover",
+  slot: "Paper",
+  overridesResolver: (props, styles2) => styles2.paper
+})({
+  position: "absolute",
+  overflowY: "auto",
+  overflowX: "hidden",
+  // So we see the popover when it's empty.
+  // It's most likely on issue on userland.
+  minWidth: 16,
+  minHeight: 16,
+  maxWidth: "calc(100% - 32px)",
+  maxHeight: "calc(100% - 32px)",
+  // We disable the focus ring for mouse, touch and keyboard users.
+  outline: 0
+});
+const Popover = /* @__PURE__ */ reactExports.forwardRef(function Popover2(inProps, ref) {
+  const props = useDefaultProps({
+    props: inProps,
+    name: "MuiPopover"
+  });
+  const {
+    action,
+    anchorEl,
+    anchorOrigin = {
+      vertical: "top",
+      horizontal: "left"
+    },
+    anchorPosition,
+    anchorReference = "anchorEl",
+    children,
+    className,
+    container: containerProp,
+    elevation = 8,
+    marginThreshold = 16,
+    open,
+    PaperProps: PaperPropsProp = {},
+    // TODO: remove in v7
+    slots = {},
+    slotProps = {},
+    transformOrigin = {
+      vertical: "top",
+      horizontal: "left"
+    },
+    TransitionComponent,
+    // TODO: remove in v7
+    transitionDuration: transitionDurationProp = "auto",
+    TransitionProps = {},
+    // TODO: remove in v7
+    disableScrollLock = false,
+    ...other
+  } = props;
+  const paperRef = reactExports.useRef();
+  const ownerState = {
+    ...props,
+    anchorOrigin,
+    anchorReference,
+    elevation,
+    marginThreshold,
+    transformOrigin,
+    TransitionComponent,
+    transitionDuration: transitionDurationProp,
+    TransitionProps
+  };
+  const classes = useUtilityClasses$7(ownerState);
+  const getAnchorOffset = reactExports.useCallback(() => {
+    if (anchorReference === "anchorPosition") {
+      return anchorPosition;
+    }
+    const resolvedAnchorEl = resolveAnchorEl(anchorEl);
+    const anchorElement = resolvedAnchorEl && resolvedAnchorEl.nodeType === 1 ? resolvedAnchorEl : ownerDocument(paperRef.current).body;
+    const anchorRect = anchorElement.getBoundingClientRect();
+    return {
+      top: anchorRect.top + getOffsetTop(anchorRect, anchorOrigin.vertical),
+      left: anchorRect.left + getOffsetLeft(anchorRect, anchorOrigin.horizontal)
+    };
+  }, [anchorEl, anchorOrigin.horizontal, anchorOrigin.vertical, anchorPosition, anchorReference]);
+  const getTransformOrigin = reactExports.useCallback((elemRect) => {
+    return {
+      vertical: getOffsetTop(elemRect, transformOrigin.vertical),
+      horizontal: getOffsetLeft(elemRect, transformOrigin.horizontal)
+    };
+  }, [transformOrigin.horizontal, transformOrigin.vertical]);
+  const getPositioningStyle = reactExports.useCallback((element) => {
+    const elemRect = {
+      width: element.offsetWidth,
+      height: element.offsetHeight
+    };
+    const elemTransformOrigin = getTransformOrigin(elemRect);
+    if (anchorReference === "none") {
+      return {
+        top: null,
+        left: null,
+        transformOrigin: getTransformOriginValue(elemTransformOrigin)
+      };
+    }
+    const anchorOffset = getAnchorOffset();
+    let top = anchorOffset.top - elemTransformOrigin.vertical;
+    let left = anchorOffset.left - elemTransformOrigin.horizontal;
+    const bottom = top + elemRect.height;
+    const right = left + elemRect.width;
+    const containerWindow = ownerWindow(resolveAnchorEl(anchorEl));
+    const heightThreshold = containerWindow.innerHeight - marginThreshold;
+    const widthThreshold = containerWindow.innerWidth - marginThreshold;
+    if (marginThreshold !== null && top < marginThreshold) {
+      const diff = top - marginThreshold;
+      top -= diff;
+      elemTransformOrigin.vertical += diff;
+    } else if (marginThreshold !== null && bottom > heightThreshold) {
+      const diff = bottom - heightThreshold;
+      top -= diff;
+      elemTransformOrigin.vertical += diff;
+    }
+    if (marginThreshold !== null && left < marginThreshold) {
+      const diff = left - marginThreshold;
+      left -= diff;
+      elemTransformOrigin.horizontal += diff;
+    } else if (right > widthThreshold) {
+      const diff = right - widthThreshold;
+      left -= diff;
+      elemTransformOrigin.horizontal += diff;
+    }
+    return {
+      top: `${Math.round(top)}px`,
+      left: `${Math.round(left)}px`,
+      transformOrigin: getTransformOriginValue(elemTransformOrigin)
+    };
+  }, [anchorEl, anchorReference, getAnchorOffset, getTransformOrigin, marginThreshold]);
+  const [isPositioned, setIsPositioned] = reactExports.useState(open);
+  const setPositioningStyles = reactExports.useCallback(() => {
+    const element = paperRef.current;
+    if (!element) {
+      return;
+    }
+    const positioning = getPositioningStyle(element);
+    if (positioning.top !== null) {
+      element.style.setProperty("top", positioning.top);
+    }
+    if (positioning.left !== null) {
+      element.style.left = positioning.left;
+    }
+    element.style.transformOrigin = positioning.transformOrigin;
+    setIsPositioned(true);
+  }, [getPositioningStyle]);
+  reactExports.useEffect(() => {
+    if (disableScrollLock) {
+      window.addEventListener("scroll", setPositioningStyles);
+    }
+    return () => window.removeEventListener("scroll", setPositioningStyles);
+  }, [anchorEl, disableScrollLock, setPositioningStyles]);
+  const handleEntering = () => {
+    setPositioningStyles();
+  };
+  const handleExited = () => {
+    setIsPositioned(false);
+  };
+  reactExports.useEffect(() => {
+    if (open) {
+      setPositioningStyles();
+    }
+  });
+  reactExports.useImperativeHandle(action, () => open ? {
+    updatePosition: () => {
+      setPositioningStyles();
+    }
+  } : null, [open, setPositioningStyles]);
+  reactExports.useEffect(() => {
+    if (!open) {
+      return void 0;
+    }
+    const handleResize = debounce(() => {
+      setPositioningStyles();
+    });
+    const containerWindow = ownerWindow(resolveAnchorEl(anchorEl));
+    containerWindow.addEventListener("resize", handleResize);
+    return () => {
+      handleResize.clear();
+      containerWindow.removeEventListener("resize", handleResize);
+    };
+  }, [anchorEl, open, setPositioningStyles]);
+  let transitionDuration = transitionDurationProp;
+  const externalForwardedProps = {
+    slots: {
+      transition: TransitionComponent,
+      ...slots
+    },
+    slotProps: {
+      transition: TransitionProps,
+      paper: PaperPropsProp,
+      ...slotProps
+    }
+  };
+  const [TransitionSlot, transitionSlotProps] = useSlot("transition", {
+    elementType: Grow,
+    externalForwardedProps,
+    ownerState,
+    getSlotProps: (handlers) => ({
+      ...handlers,
+      onEntering: (element, isAppearing) => {
+        var _a2;
+        (_a2 = handlers.onEntering) == null ? void 0 : _a2.call(handlers, element, isAppearing);
+        handleEntering();
+      },
+      onExited: (element) => {
+        var _a2;
+        (_a2 = handlers.onExited) == null ? void 0 : _a2.call(handlers, element);
+        handleExited();
+      }
+    }),
+    additionalProps: {
+      appear: true,
+      in: open
+    }
+  });
+  if (transitionDurationProp === "auto" && !TransitionSlot.muiSupportAuto) {
+    transitionDuration = void 0;
+  }
+  const container = containerProp || (anchorEl ? ownerDocument(resolveAnchorEl(anchorEl)).body : void 0);
+  const [RootSlot, {
+    slots: rootSlotsProp,
+    slotProps: rootSlotPropsProp,
+    ...rootProps
+  }] = useSlot("root", {
+    ref,
+    elementType: PopoverRoot,
+    externalForwardedProps: {
+      ...externalForwardedProps,
+      ...other
+    },
+    shouldForwardComponentProp: true,
+    additionalProps: {
+      slots: {
+        backdrop: slots.backdrop
+      },
+      slotProps: {
+        backdrop: mergeSlotProps(typeof slotProps.backdrop === "function" ? slotProps.backdrop(ownerState) : slotProps.backdrop, {
+          invisible: true
+        })
+      },
+      container,
+      open
+    },
+    ownerState,
+    className: clsx(classes.root, className)
+  });
+  const [PaperSlot, paperProps] = useSlot("paper", {
+    ref: paperRef,
+    className: classes.paper,
+    elementType: PopoverPaper,
+    externalForwardedProps,
+    shouldForwardComponentProp: true,
+    additionalProps: {
+      elevation,
+      style: isPositioned ? void 0 : {
+        opacity: 0
+      }
+    },
+    ownerState
+  });
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(RootSlot, {
+    ...rootProps,
+    ...!isHostComponent(RootSlot) && {
+      slots: rootSlotsProp,
+      slotProps: rootSlotPropsProp,
+      disableScrollLock
+    },
+    children: /* @__PURE__ */ jsxRuntimeExports.jsx(TransitionSlot, {
+      ...transitionSlotProps,
+      timeout: transitionDuration,
+      children: /* @__PURE__ */ jsxRuntimeExports.jsx(PaperSlot, {
+        ...paperProps,
+        children
+      })
+    })
+  });
+});
+function getMenuUtilityClass(slot) {
+  return generateUtilityClass("MuiMenu", slot);
+}
+generateUtilityClasses("MuiMenu", ["root", "paper", "list"]);
+const RTL_ORIGIN = {
+  vertical: "top",
+  horizontal: "right"
+};
+const LTR_ORIGIN = {
+  vertical: "top",
+  horizontal: "left"
+};
+const useUtilityClasses$6 = (ownerState) => {
+  const {
+    classes
+  } = ownerState;
+  const slots = {
+    root: ["root"],
+    paper: ["paper"],
+    list: ["list"]
+  };
+  return composeClasses(slots, getMenuUtilityClass, classes);
+};
+const MenuRoot = styled(Popover, {
+  shouldForwardProp: (prop) => rootShouldForwardProp(prop) || prop === "classes",
+  name: "MuiMenu",
+  slot: "Root",
+  overridesResolver: (props, styles2) => styles2.root
+})({});
+const MenuPaper = styled(PopoverPaper, {
+  name: "MuiMenu",
+  slot: "Paper",
+  overridesResolver: (props, styles2) => styles2.paper
+})({
+  // specZ: The maximum height of a simple menu should be one or more rows less than the view
+  // height. This ensures a tappable area outside of the simple menu with which to dismiss
+  // the menu.
+  maxHeight: "calc(100% - 96px)",
+  // Add iOS momentum scrolling for iOS < 13.0
+  WebkitOverflowScrolling: "touch"
+});
+const MenuMenuList = styled(MenuList, {
+  name: "MuiMenu",
+  slot: "List",
+  overridesResolver: (props, styles2) => styles2.list
+})({
+  // We disable the focus ring for mouse, touch and keyboard users.
+  outline: 0
+});
+const Menu = /* @__PURE__ */ reactExports.forwardRef(function Menu2(inProps, ref) {
+  const props = useDefaultProps({
+    props: inProps,
+    name: "MuiMenu"
+  });
+  const {
+    autoFocus = true,
+    children,
+    className,
+    disableAutoFocusItem = false,
+    MenuListProps = {},
+    onClose,
+    open,
+    PaperProps = {},
+    PopoverClasses,
+    transitionDuration = "auto",
+    TransitionProps: {
+      onEntering,
+      ...TransitionProps
+    } = {},
+    variant = "selectedMenu",
+    slots = {},
+    slotProps = {},
+    ...other
+  } = props;
+  const isRtl = useRtl();
+  const ownerState = {
+    ...props,
+    autoFocus,
+    disableAutoFocusItem,
+    MenuListProps,
+    onEntering,
+    PaperProps,
+    transitionDuration,
+    TransitionProps,
+    variant
+  };
+  const classes = useUtilityClasses$6(ownerState);
+  const autoFocusItem = autoFocus && !disableAutoFocusItem && open;
+  const menuListActionsRef = reactExports.useRef(null);
+  const handleEntering = (element, isAppearing) => {
+    if (menuListActionsRef.current) {
+      menuListActionsRef.current.adjustStyleForScrollbar(element, {
+        direction: isRtl ? "rtl" : "ltr"
+      });
+    }
+    if (onEntering) {
+      onEntering(element, isAppearing);
+    }
+  };
+  const handleListKeyDown = (event) => {
+    if (event.key === "Tab") {
+      event.preventDefault();
+      if (onClose) {
+        onClose(event, "tabKeyDown");
+      }
+    }
+  };
+  let activeItemIndex = -1;
+  reactExports.Children.map(children, (child, index) => {
+    if (!/* @__PURE__ */ reactExports.isValidElement(child)) {
+      return;
+    }
+    if (!child.props.disabled) {
+      if (variant === "selectedMenu" && child.props.selected) {
+        activeItemIndex = index;
+      } else if (activeItemIndex === -1) {
+        activeItemIndex = index;
+      }
+    }
+  });
+  const externalForwardedProps = {
+    slots,
+    slotProps: {
+      list: MenuListProps,
+      transition: TransitionProps,
+      paper: PaperProps,
+      ...slotProps
+    }
+  };
+  const rootSlotProps = useSlotProps({
+    elementType: slots.root,
+    externalSlotProps: slotProps.root,
+    ownerState,
+    className: [classes.root, className]
+  });
+  const [PaperSlot, paperSlotProps] = useSlot("paper", {
+    className: classes.paper,
+    elementType: MenuPaper,
+    externalForwardedProps,
+    shouldForwardComponentProp: true,
+    ownerState
+  });
+  const [ListSlot, listSlotProps] = useSlot("list", {
+    className: clsx(classes.list, MenuListProps.className),
+    elementType: MenuMenuList,
+    shouldForwardComponentProp: true,
+    externalForwardedProps,
+    getSlotProps: (handlers) => ({
+      ...handlers,
+      onKeyDown: (event) => {
+        var _a2;
+        handleListKeyDown(event);
+        (_a2 = handlers.onKeyDown) == null ? void 0 : _a2.call(handlers, event);
+      }
+    }),
+    ownerState
+  });
+  const resolvedTransitionProps = typeof externalForwardedProps.slotProps.transition === "function" ? externalForwardedProps.slotProps.transition(ownerState) : externalForwardedProps.slotProps.transition;
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(MenuRoot, {
+    onClose,
+    anchorOrigin: {
+      vertical: "bottom",
+      horizontal: isRtl ? "right" : "left"
+    },
+    transformOrigin: isRtl ? RTL_ORIGIN : LTR_ORIGIN,
+    slots: {
+      root: slots.root,
+      paper: PaperSlot,
+      backdrop: slots.backdrop,
+      ...slots.transition && {
+        // TODO: pass `slots.transition` directly once `TransitionComponent` is removed from Popover
+        transition: slots.transition
+      }
+    },
+    slotProps: {
+      root: rootSlotProps,
+      paper: paperSlotProps,
+      backdrop: typeof slotProps.backdrop === "function" ? slotProps.backdrop(ownerState) : slotProps.backdrop,
+      transition: {
+        ...resolvedTransitionProps,
+        onEntering: (...args) => {
+          var _a2;
+          handleEntering(...args);
+          (_a2 = resolvedTransitionProps == null ? void 0 : resolvedTransitionProps.onEntering) == null ? void 0 : _a2.call(resolvedTransitionProps, ...args);
+        }
+      }
+    },
+    open,
+    ref,
+    transitionDuration,
+    ownerState,
+    ...other,
+    classes: PopoverClasses,
+    children: /* @__PURE__ */ jsxRuntimeExports.jsx(ListSlot, {
+      actions: menuListActionsRef,
+      autoFocus: autoFocus && (activeItemIndex === -1 || disableAutoFocusItem),
+      autoFocusItem,
+      variant,
+      ...listSlotProps,
+      children
+    })
+  });
+});
+function getMenuItemUtilityClass(slot) {
+  return generateUtilityClass("MuiMenuItem", slot);
+}
+const menuItemClasses = generateUtilityClasses("MuiMenuItem", ["root", "focusVisible", "dense", "disabled", "divider", "gutters", "selected"]);
+const overridesResolver = (props, styles2) => {
+  const {
+    ownerState
+  } = props;
+  return [styles2.root, ownerState.dense && styles2.dense, ownerState.divider && styles2.divider, !ownerState.disableGutters && styles2.gutters];
+};
+const useUtilityClasses$5 = (ownerState) => {
+  const {
+    disabled,
+    dense,
+    divider,
+    disableGutters,
+    selected,
+    classes
+  } = ownerState;
+  const slots = {
+    root: ["root", dense && "dense", disabled && "disabled", !disableGutters && "gutters", divider && "divider", selected && "selected"]
+  };
+  const composedClasses = composeClasses(slots, getMenuItemUtilityClass, classes);
+  return {
+    ...classes,
+    ...composedClasses
+  };
+};
+const MenuItemRoot = styled(ButtonBase, {
+  shouldForwardProp: (prop) => rootShouldForwardProp(prop) || prop === "classes",
+  name: "MuiMenuItem",
+  slot: "Root",
+  overridesResolver
+})(memoTheme(({
+  theme: theme2
+}) => ({
+  ...theme2.typography.body1,
+  display: "flex",
+  justifyContent: "flex-start",
+  alignItems: "center",
+  position: "relative",
+  textDecoration: "none",
+  minHeight: 48,
+  paddingTop: 6,
+  paddingBottom: 6,
+  boxSizing: "border-box",
+  whiteSpace: "nowrap",
+  "&:hover": {
+    textDecoration: "none",
+    backgroundColor: (theme2.vars || theme2).palette.action.hover,
+    // Reset on touch devices, it doesn't add specificity
+    "@media (hover: none)": {
+      backgroundColor: "transparent"
+    }
+  },
+  [`&.${menuItemClasses.selected}`]: {
+    backgroundColor: theme2.vars ? `rgba(${theme2.vars.palette.primary.mainChannel} / ${theme2.vars.palette.action.selectedOpacity})` : alpha(theme2.palette.primary.main, theme2.palette.action.selectedOpacity),
+    [`&.${menuItemClasses.focusVisible}`]: {
+      backgroundColor: theme2.vars ? `rgba(${theme2.vars.palette.primary.mainChannel} / calc(${theme2.vars.palette.action.selectedOpacity} + ${theme2.vars.palette.action.focusOpacity}))` : alpha(theme2.palette.primary.main, theme2.palette.action.selectedOpacity + theme2.palette.action.focusOpacity)
+    }
+  },
+  [`&.${menuItemClasses.selected}:hover`]: {
+    backgroundColor: theme2.vars ? `rgba(${theme2.vars.palette.primary.mainChannel} / calc(${theme2.vars.palette.action.selectedOpacity} + ${theme2.vars.palette.action.hoverOpacity}))` : alpha(theme2.palette.primary.main, theme2.palette.action.selectedOpacity + theme2.palette.action.hoverOpacity),
+    // Reset on touch devices, it doesn't add specificity
+    "@media (hover: none)": {
+      backgroundColor: theme2.vars ? `rgba(${theme2.vars.palette.primary.mainChannel} / ${theme2.vars.palette.action.selectedOpacity})` : alpha(theme2.palette.primary.main, theme2.palette.action.selectedOpacity)
+    }
+  },
+  [`&.${menuItemClasses.focusVisible}`]: {
+    backgroundColor: (theme2.vars || theme2).palette.action.focus
+  },
+  [`&.${menuItemClasses.disabled}`]: {
+    opacity: (theme2.vars || theme2).palette.action.disabledOpacity
+  },
+  [`& + .${dividerClasses.root}`]: {
+    marginTop: theme2.spacing(1),
+    marginBottom: theme2.spacing(1)
+  },
+  [`& + .${dividerClasses.inset}`]: {
+    marginLeft: 52
+  },
+  [`& .${listItemTextClasses.root}`]: {
+    marginTop: 0,
+    marginBottom: 0
+  },
+  [`& .${listItemTextClasses.inset}`]: {
+    paddingLeft: 36
+  },
+  [`& .${listItemIconClasses.root}`]: {
+    minWidth: 36
+  },
+  variants: [{
+    props: ({
+      ownerState
+    }) => !ownerState.disableGutters,
+    style: {
+      paddingLeft: 16,
+      paddingRight: 16
+    }
+  }, {
+    props: ({
+      ownerState
+    }) => ownerState.divider,
+    style: {
+      borderBottom: `1px solid ${(theme2.vars || theme2).palette.divider}`,
+      backgroundClip: "padding-box"
+    }
+  }, {
+    props: ({
+      ownerState
+    }) => !ownerState.dense,
+    style: {
+      [theme2.breakpoints.up("sm")]: {
+        minHeight: "auto"
+      }
+    }
+  }, {
+    props: ({
+      ownerState
+    }) => ownerState.dense,
+    style: {
+      minHeight: 32,
+      // https://m2.material.io/components/menus#specs > Dense
+      paddingTop: 4,
+      paddingBottom: 4,
+      ...theme2.typography.body2,
+      [`& .${listItemIconClasses.root} svg`]: {
+        fontSize: "1.25rem"
+      }
+    }
+  }]
+})));
+const MenuItem = /* @__PURE__ */ reactExports.forwardRef(function MenuItem2(inProps, ref) {
+  const props = useDefaultProps({
+    props: inProps,
+    name: "MuiMenuItem"
+  });
+  const {
+    autoFocus = false,
+    component = "li",
+    dense = false,
+    divider = false,
+    disableGutters = false,
+    focusVisibleClassName,
+    role = "menuitem",
+    tabIndex: tabIndexProp,
+    className,
+    ...other
+  } = props;
+  const context = reactExports.useContext(ListContext);
+  const childContext = reactExports.useMemo(() => ({
+    dense: dense || context.dense || false,
+    disableGutters
+  }), [context.dense, dense, disableGutters]);
+  const menuItemRef = reactExports.useRef(null);
+  useEnhancedEffect(() => {
+    if (autoFocus) {
+      if (menuItemRef.current) {
+        menuItemRef.current.focus();
+      }
+    }
+  }, [autoFocus]);
+  const ownerState = {
+    ...props,
+    dense: childContext.dense,
+    divider,
+    disableGutters
+  };
+  const classes = useUtilityClasses$5(props);
+  const handleRef = useForkRef(menuItemRef, ref);
+  let tabIndex;
+  if (!props.disabled) {
+    tabIndex = tabIndexProp !== void 0 ? tabIndexProp : -1;
+  }
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(ListContext.Provider, {
+    value: childContext,
+    children: /* @__PURE__ */ jsxRuntimeExports.jsx(MenuItemRoot, {
+      ref: handleRef,
+      role,
+      tabIndex,
+      component,
+      focusVisibleClassName: clsx(classes.focusVisible, focusVisibleClassName),
+      className: clsx(classes.root, className),
+      ...other,
+      ownerState,
+      classes
+    })
+  });
+});
+function getNativeSelectUtilityClasses(slot) {
+  return generateUtilityClass("MuiNativeSelect", slot);
+}
+const nativeSelectClasses = generateUtilityClasses("MuiNativeSelect", ["root", "select", "multiple", "filled", "outlined", "standard", "disabled", "icon", "iconOpen", "iconFilled", "iconOutlined", "iconStandard", "nativeInput", "error"]);
+const useUtilityClasses$4 = (ownerState) => {
+  const {
+    classes,
+    variant,
+    disabled,
+    multiple,
+    open,
+    error
+  } = ownerState;
+  const slots = {
+    select: ["select", variant, disabled && "disabled", multiple && "multiple", error && "error"],
+    icon: ["icon", `icon${capitalize(variant)}`, open && "iconOpen", disabled && "disabled"]
+  };
+  return composeClasses(slots, getNativeSelectUtilityClasses, classes);
+};
+const StyledSelectSelect = styled("select", {
+  name: "MuiNativeSelect"
+})(({
+  theme: theme2
+}) => ({
+  // Reset
+  MozAppearance: "none",
+  // Reset
+  WebkitAppearance: "none",
+  // When interacting quickly, the text can end up selected.
+  // Native select can't be selected either.
+  userSelect: "none",
+  // Reset
+  borderRadius: 0,
+  cursor: "pointer",
+  "&:focus": {
+    // Reset Chrome style
+    borderRadius: 0
+  },
+  [`&.${nativeSelectClasses.disabled}`]: {
+    cursor: "default"
+  },
+  "&[multiple]": {
+    height: "auto"
+  },
+  "&:not([multiple]) option, &:not([multiple]) optgroup": {
+    backgroundColor: (theme2.vars || theme2).palette.background.paper
+  },
+  variants: [{
+    props: ({
+      ownerState
+    }) => ownerState.variant !== "filled" && ownerState.variant !== "outlined",
+    style: {
+      // Bump specificity to allow extending custom inputs
+      "&&&": {
+        paddingRight: 24,
+        minWidth: 16
+        // So it doesn't collapse.
+      }
+    }
+  }, {
+    props: {
+      variant: "filled"
+    },
+    style: {
+      "&&&": {
+        paddingRight: 32
+      }
+    }
+  }, {
+    props: {
+      variant: "outlined"
+    },
+    style: {
+      borderRadius: (theme2.vars || theme2).shape.borderRadius,
+      "&:focus": {
+        borderRadius: (theme2.vars || theme2).shape.borderRadius
+        // Reset the reset for Chrome style
+      },
+      "&&&": {
+        paddingRight: 32
+      }
+    }
+  }]
+}));
+const NativeSelectSelect = styled(StyledSelectSelect, {
+  name: "MuiNativeSelect",
+  slot: "Select",
+  shouldForwardProp: rootShouldForwardProp,
+  overridesResolver: (props, styles2) => {
+    const {
+      ownerState
+    } = props;
+    return [styles2.select, styles2[ownerState.variant], ownerState.error && styles2.error, {
+      [`&.${nativeSelectClasses.multiple}`]: styles2.multiple
+    }];
+  }
+})({});
+const StyledSelectIcon = styled("svg", {
+  name: "MuiNativeSelect"
+})(({
+  theme: theme2
+}) => ({
+  // We use a position absolute over a flexbox in order to forward the pointer events
+  // to the input and to support wrapping tags..
+  position: "absolute",
+  right: 0,
+  // Center vertically, height is 1em
+  top: "calc(50% - .5em)",
+  // Don't block pointer events on the select under the icon.
+  pointerEvents: "none",
+  color: (theme2.vars || theme2).palette.action.active,
+  [`&.${nativeSelectClasses.disabled}`]: {
+    color: (theme2.vars || theme2).palette.action.disabled
+  },
+  variants: [{
+    props: ({
+      ownerState
+    }) => ownerState.open,
+    style: {
+      transform: "rotate(180deg)"
+    }
+  }, {
+    props: {
+      variant: "filled"
+    },
+    style: {
+      right: 7
+    }
+  }, {
+    props: {
+      variant: "outlined"
+    },
+    style: {
+      right: 7
+    }
+  }]
+}));
+const NativeSelectIcon = styled(StyledSelectIcon, {
+  name: "MuiNativeSelect",
+  slot: "Icon",
+  overridesResolver: (props, styles2) => {
+    const {
+      ownerState
+    } = props;
+    return [styles2.icon, ownerState.variant && styles2[`icon${capitalize(ownerState.variant)}`], ownerState.open && styles2.iconOpen];
+  }
+})({});
+const NativeSelectInput = /* @__PURE__ */ reactExports.forwardRef(function NativeSelectInput2(props, ref) {
+  const {
+    className,
+    disabled,
+    error,
+    IconComponent,
+    inputRef,
+    variant = "standard",
+    ...other
+  } = props;
+  const ownerState = {
+    ...props,
+    disabled,
+    variant,
+    error
+  };
+  const classes = useUtilityClasses$4(ownerState);
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs(reactExports.Fragment, {
+    children: [/* @__PURE__ */ jsxRuntimeExports.jsx(NativeSelectSelect, {
+      ownerState,
+      className: clsx(classes.select, className),
+      disabled,
+      ref: inputRef || ref,
+      ...other
+    }), props.multiple ? null : /* @__PURE__ */ jsxRuntimeExports.jsx(NativeSelectIcon, {
+      as: IconComponent,
+      ownerState,
+      className: classes.icon
+    })]
+  });
+});
+var _span$1;
+const NotchedOutlineRoot$1 = styled("fieldset", {
+  name: "MuiNotchedOutlined",
+  shouldForwardProp: rootShouldForwardProp
+})({
+  textAlign: "left",
+  position: "absolute",
+  bottom: 0,
+  right: 0,
+  top: -5,
+  left: 0,
+  margin: 0,
+  padding: "0 8px",
+  pointerEvents: "none",
+  borderRadius: "inherit",
+  borderStyle: "solid",
+  borderWidth: 1,
+  overflow: "hidden",
+  minWidth: "0%"
+});
+const NotchedOutlineLegend = styled("legend", {
+  name: "MuiNotchedOutlined",
+  shouldForwardProp: rootShouldForwardProp
+})(memoTheme(({
+  theme: theme2
+}) => ({
+  float: "unset",
+  // Fix conflict with bootstrap
+  width: "auto",
+  // Fix conflict with bootstrap
+  overflow: "hidden",
+  // Fix Horizontal scroll when label too long
+  variants: [{
+    props: ({
+      ownerState
+    }) => !ownerState.withLabel,
+    style: {
+      padding: 0,
+      lineHeight: "11px",
+      // sync with `height` in `legend` styles
+      transition: theme2.transitions.create("width", {
+        duration: 150,
+        easing: theme2.transitions.easing.easeOut
+      })
+    }
+  }, {
+    props: ({
+      ownerState
+    }) => ownerState.withLabel,
+    style: {
+      display: "block",
+      // Fix conflict with normalize.css and sanitize.css
+      padding: 0,
+      height: 11,
+      // sync with `lineHeight` in `legend` styles
+      fontSize: "0.75em",
+      visibility: "hidden",
+      maxWidth: 0.01,
+      transition: theme2.transitions.create("max-width", {
+        duration: 50,
+        easing: theme2.transitions.easing.easeOut
+      }),
+      whiteSpace: "nowrap",
+      "& > span": {
+        paddingLeft: 5,
+        paddingRight: 5,
+        display: "inline-block",
+        opacity: 0,
+        visibility: "visible"
+      }
+    }
+  }, {
+    props: ({
+      ownerState
+    }) => ownerState.withLabel && ownerState.notched,
+    style: {
+      maxWidth: "100%",
+      transition: theme2.transitions.create("max-width", {
+        duration: 100,
+        easing: theme2.transitions.easing.easeOut,
+        delay: 50
+      })
+    }
+  }]
+})));
+function NotchedOutline(props) {
+  const {
+    children,
+    classes,
+    className,
+    label,
+    notched,
+    ...other
+  } = props;
+  const withLabel = label != null && label !== "";
+  const ownerState = {
+    ...props,
+    notched,
+    withLabel
+  };
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(NotchedOutlineRoot$1, {
+    "aria-hidden": true,
+    className,
+    ownerState,
+    ...other,
+    children: /* @__PURE__ */ jsxRuntimeExports.jsx(NotchedOutlineLegend, {
+      ownerState,
+      children: withLabel ? /* @__PURE__ */ jsxRuntimeExports.jsx("span", {
+        children: label
+      }) : (
+        // notranslate needed while Google Translate will not fix zero-width space issue
+        _span$1 || (_span$1 = /* @__PURE__ */ jsxRuntimeExports.jsx("span", {
+          className: "notranslate",
+          "aria-hidden": true,
+          children: "​"
+        }))
+      )
+    })
+  });
+}
+const useUtilityClasses$3 = (ownerState) => {
+  const {
+    classes
+  } = ownerState;
+  const slots = {
+    root: ["root"],
+    notchedOutline: ["notchedOutline"],
+    input: ["input"]
+  };
+  const composedClasses = composeClasses(slots, getOutlinedInputUtilityClass, classes);
+  return {
+    ...classes,
+    // forward classes to the InputBase
+    ...composedClasses
+  };
+};
+const OutlinedInputRoot = styled(InputBaseRoot, {
+  shouldForwardProp: (prop) => rootShouldForwardProp(prop) || prop === "classes",
+  name: "MuiOutlinedInput",
+  slot: "Root",
+  overridesResolver: rootOverridesResolver
+})(memoTheme(({
+  theme: theme2
+}) => {
+  const borderColor2 = theme2.palette.mode === "light" ? "rgba(0, 0, 0, 0.23)" : "rgba(255, 255, 255, 0.23)";
+  return {
+    position: "relative",
+    borderRadius: (theme2.vars || theme2).shape.borderRadius,
+    [`&:hover .${outlinedInputClasses.notchedOutline}`]: {
+      borderColor: (theme2.vars || theme2).palette.text.primary
+    },
+    // Reset on touch devices, it doesn't add specificity
+    "@media (hover: none)": {
+      [`&:hover .${outlinedInputClasses.notchedOutline}`]: {
+        borderColor: theme2.vars ? `rgba(${theme2.vars.palette.common.onBackgroundChannel} / 0.23)` : borderColor2
+      }
+    },
+    [`&.${outlinedInputClasses.focused} .${outlinedInputClasses.notchedOutline}`]: {
+      borderWidth: 2
+    },
+    variants: [...Object.entries(theme2.palette).filter(createSimplePaletteValueFilter()).map(([color2]) => ({
+      props: {
+        color: color2
+      },
+      style: {
+        [`&.${outlinedInputClasses.focused} .${outlinedInputClasses.notchedOutline}`]: {
+          borderColor: (theme2.vars || theme2).palette[color2].main
+        }
+      }
+    })), {
+      props: {},
+      // to overide the above style
+      style: {
+        [`&.${outlinedInputClasses.error} .${outlinedInputClasses.notchedOutline}`]: {
+          borderColor: (theme2.vars || theme2).palette.error.main
+        },
+        [`&.${outlinedInputClasses.disabled} .${outlinedInputClasses.notchedOutline}`]: {
+          borderColor: (theme2.vars || theme2).palette.action.disabled
+        }
+      }
+    }, {
+      props: ({
+        ownerState
+      }) => ownerState.startAdornment,
+      style: {
+        paddingLeft: 14
+      }
+    }, {
+      props: ({
+        ownerState
+      }) => ownerState.endAdornment,
+      style: {
+        paddingRight: 14
+      }
+    }, {
+      props: ({
+        ownerState
+      }) => ownerState.multiline,
+      style: {
+        padding: "16.5px 14px"
+      }
+    }, {
+      props: ({
+        ownerState,
+        size
+      }) => ownerState.multiline && size === "small",
+      style: {
+        padding: "8.5px 14px"
+      }
+    }]
+  };
+}));
+const NotchedOutlineRoot = styled(NotchedOutline, {
+  name: "MuiOutlinedInput",
+  slot: "NotchedOutline",
+  overridesResolver: (props, styles2) => styles2.notchedOutline
+})(memoTheme(({
+  theme: theme2
+}) => {
+  const borderColor2 = theme2.palette.mode === "light" ? "rgba(0, 0, 0, 0.23)" : "rgba(255, 255, 255, 0.23)";
+  return {
+    borderColor: theme2.vars ? `rgba(${theme2.vars.palette.common.onBackgroundChannel} / 0.23)` : borderColor2
+  };
+}));
+const OutlinedInputInput = styled(InputBaseInput, {
+  name: "MuiOutlinedInput",
+  slot: "Input",
+  overridesResolver: inputOverridesResolver
+})(memoTheme(({
+  theme: theme2
+}) => ({
+  padding: "16.5px 14px",
+  ...!theme2.vars && {
+    "&:-webkit-autofill": {
+      WebkitBoxShadow: theme2.palette.mode === "light" ? null : "0 0 0 100px #266798 inset",
+      WebkitTextFillColor: theme2.palette.mode === "light" ? null : "#fff",
+      caretColor: theme2.palette.mode === "light" ? null : "#fff",
+      borderRadius: "inherit"
+    }
+  },
+  ...theme2.vars && {
+    "&:-webkit-autofill": {
+      borderRadius: "inherit"
+    },
+    [theme2.getColorSchemeSelector("dark")]: {
+      "&:-webkit-autofill": {
+        WebkitBoxShadow: "0 0 0 100px #266798 inset",
+        WebkitTextFillColor: "#fff",
+        caretColor: "#fff"
+      }
+    }
+  },
+  variants: [{
+    props: {
+      size: "small"
+    },
+    style: {
+      padding: "8.5px 14px"
+    }
+  }, {
+    props: ({
+      ownerState
+    }) => ownerState.multiline,
+    style: {
+      padding: 0
+    }
+  }, {
+    props: ({
+      ownerState
+    }) => ownerState.startAdornment,
+    style: {
+      paddingLeft: 0
+    }
+  }, {
+    props: ({
+      ownerState
+    }) => ownerState.endAdornment,
+    style: {
+      paddingRight: 0
+    }
+  }]
+})));
+const OutlinedInput = /* @__PURE__ */ reactExports.forwardRef(function OutlinedInput2(inProps, ref) {
+  const props = useDefaultProps({
+    props: inProps,
+    name: "MuiOutlinedInput"
+  });
+  const {
+    components = {},
+    fullWidth = false,
+    inputComponent = "input",
+    label,
+    multiline = false,
+    notched,
+    slots = {},
+    slotProps = {},
+    type = "text",
+    ...other
+  } = props;
+  const classes = useUtilityClasses$3(props);
+  const muiFormControl = useFormControl();
+  const fcs = formControlState({
+    props,
+    muiFormControl,
+    states: ["color", "disabled", "error", "focused", "hiddenLabel", "size", "required"]
+  });
+  const ownerState = {
+    ...props,
+    color: fcs.color || "primary",
+    disabled: fcs.disabled,
+    error: fcs.error,
+    focused: fcs.focused,
+    formControl: muiFormControl,
+    fullWidth,
+    hiddenLabel: fcs.hiddenLabel,
+    multiline,
+    size: fcs.size,
+    type
+  };
+  const RootSlot = slots.root ?? components.Root ?? OutlinedInputRoot;
+  const InputSlot = slots.input ?? components.Input ?? OutlinedInputInput;
+  const [NotchedSlot, notchedProps] = useSlot("notchedOutline", {
+    elementType: NotchedOutlineRoot,
+    className: classes.notchedOutline,
+    shouldForwardComponentProp: true,
+    ownerState,
+    externalForwardedProps: {
+      slots,
+      slotProps
+    },
+    additionalProps: {
+      label: label != null && label !== "" && fcs.required ? /* @__PURE__ */ jsxRuntimeExports.jsxs(reactExports.Fragment, {
+        children: [label, " ", "*"]
+      }) : label
+    }
+  });
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(InputBase, {
+    slots: {
+      root: RootSlot,
+      input: InputSlot
+    },
+    slotProps,
+    renderSuffix: (state) => /* @__PURE__ */ jsxRuntimeExports.jsx(NotchedSlot, {
+      ...notchedProps,
+      notched: typeof notched !== "undefined" ? notched : Boolean(state.startAdornment || state.filled || state.focused)
+    }),
+    fullWidth,
+    inputComponent,
+    multiline,
+    ref,
+    type,
+    ...other,
+    classes: {
+      ...classes,
+      notchedOutline: null
+    }
+  });
+});
+OutlinedInput.muiName = "Input";
 const RadioButtonUncheckedIcon = createSvgIcon(/* @__PURE__ */ jsxRuntimeExports.jsx("path", {
   d: "M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"
 }), "RadioButtonUnchecked");
@@ -10524,7 +14806,7 @@ function getRadioUtilityClass(slot) {
   return generateUtilityClass("MuiRadio", slot);
 }
 const radioClasses = generateUtilityClasses("MuiRadio", ["root", "checked", "disabled", "colorPrimary", "colorSecondary", "sizeSmall"]);
-const useUtilityClasses = (ownerState) => {
+const useUtilityClasses$2 = (ownerState) => {
   const {
     classes,
     color: color2,
@@ -10602,7 +14884,7 @@ const RadioRoot = styled(SwitchBase, {
     }
   }]
 })));
-function areEqualValues(a, b) {
+function areEqualValues$1(a, b) {
   if (typeof b === "object" && b !== null) {
     return a === b;
   }
@@ -10648,14 +14930,14 @@ const Radio = /* @__PURE__ */ reactExports.forwardRef(function Radio2(inProps, r
     color: color2,
     size
   };
-  const classes = useUtilityClasses(ownerState);
+  const classes = useUtilityClasses$2(ownerState);
   const radioGroup = useRadioGroup();
   let checked = checkedProp;
   const onChange = createChainedFunction(onChangeProp, radioGroup && radioGroup.onChange);
   let name = nameProp;
   if (radioGroup) {
     if (typeof checked === "undefined") {
-      checked = areEqualValues(radioGroup.value, props.value);
+      checked = areEqualValues$1(radioGroup.value, props.value);
     }
     if (typeof name === "undefined") {
       name = radioGroup.name;
@@ -10704,6 +14986,603 @@ const Radio = /* @__PURE__ */ reactExports.forwardRef(function Radio2(inProps, r
     classes
   });
 });
+function getSelectUtilityClasses(slot) {
+  return generateUtilityClass("MuiSelect", slot);
+}
+const selectClasses = generateUtilityClasses("MuiSelect", ["root", "select", "multiple", "filled", "outlined", "standard", "disabled", "focused", "icon", "iconOpen", "iconFilled", "iconOutlined", "iconStandard", "nativeInput", "error"]);
+var _span;
+const SelectSelect = styled(StyledSelectSelect, {
+  name: "MuiSelect",
+  slot: "Select",
+  overridesResolver: (props, styles2) => {
+    const {
+      ownerState
+    } = props;
+    return [
+      // Win specificity over the input base
+      {
+        [`&.${selectClasses.select}`]: styles2.select
+      },
+      {
+        [`&.${selectClasses.select}`]: styles2[ownerState.variant]
+      },
+      {
+        [`&.${selectClasses.error}`]: styles2.error
+      },
+      {
+        [`&.${selectClasses.multiple}`]: styles2.multiple
+      }
+    ];
+  }
+})({
+  // Win specificity over the input base
+  [`&.${selectClasses.select}`]: {
+    height: "auto",
+    // Resets for multiple select with chips
+    minHeight: "1.4375em",
+    // Required for select\text-field height consistency
+    textOverflow: "ellipsis",
+    whiteSpace: "nowrap",
+    overflow: "hidden"
+  }
+});
+const SelectIcon = styled(StyledSelectIcon, {
+  name: "MuiSelect",
+  slot: "Icon",
+  overridesResolver: (props, styles2) => {
+    const {
+      ownerState
+    } = props;
+    return [styles2.icon, ownerState.variant && styles2[`icon${capitalize(ownerState.variant)}`], ownerState.open && styles2.iconOpen];
+  }
+})({});
+const SelectNativeInput = styled("input", {
+  shouldForwardProp: (prop) => slotShouldForwardProp(prop) && prop !== "classes",
+  name: "MuiSelect",
+  slot: "NativeInput",
+  overridesResolver: (props, styles2) => styles2.nativeInput
+})({
+  bottom: 0,
+  left: 0,
+  position: "absolute",
+  opacity: 0,
+  pointerEvents: "none",
+  width: "100%",
+  boxSizing: "border-box"
+});
+function areEqualValues(a, b) {
+  if (typeof b === "object" && b !== null) {
+    return a === b;
+  }
+  return String(a) === String(b);
+}
+function isEmpty(display) {
+  return display == null || typeof display === "string" && !display.trim();
+}
+const useUtilityClasses$1 = (ownerState) => {
+  const {
+    classes,
+    variant,
+    disabled,
+    multiple,
+    open,
+    error
+  } = ownerState;
+  const slots = {
+    select: ["select", variant, disabled && "disabled", multiple && "multiple", error && "error"],
+    icon: ["icon", `icon${capitalize(variant)}`, open && "iconOpen", disabled && "disabled"],
+    nativeInput: ["nativeInput"]
+  };
+  return composeClasses(slots, getSelectUtilityClasses, classes);
+};
+const SelectInput = /* @__PURE__ */ reactExports.forwardRef(function SelectInput2(props, ref) {
+  var _a2;
+  const {
+    "aria-describedby": ariaDescribedby,
+    "aria-label": ariaLabel,
+    autoFocus,
+    autoWidth,
+    children,
+    className,
+    defaultOpen,
+    defaultValue,
+    disabled,
+    displayEmpty,
+    error = false,
+    IconComponent,
+    inputRef: inputRefProp,
+    labelId,
+    MenuProps = {},
+    multiple,
+    name,
+    onBlur,
+    onChange,
+    onClose,
+    onFocus,
+    onOpen,
+    open: openProp,
+    readOnly,
+    renderValue,
+    required,
+    SelectDisplayProps = {},
+    tabIndex: tabIndexProp,
+    // catching `type` from Input which makes no sense for SelectInput
+    type,
+    value: valueProp,
+    variant = "standard",
+    ...other
+  } = props;
+  const [value, setValueState] = useControlled({
+    controlled: valueProp,
+    default: defaultValue,
+    name: "Select"
+  });
+  const [openState, setOpenState] = useControlled({
+    controlled: openProp,
+    default: defaultOpen,
+    name: "Select"
+  });
+  const inputRef = reactExports.useRef(null);
+  const displayRef = reactExports.useRef(null);
+  const [displayNode, setDisplayNode] = reactExports.useState(null);
+  const {
+    current: isOpenControlled
+  } = reactExports.useRef(openProp != null);
+  const [menuMinWidthState, setMenuMinWidthState] = reactExports.useState();
+  const handleRef = useForkRef(ref, inputRefProp);
+  const handleDisplayRef = reactExports.useCallback((node2) => {
+    displayRef.current = node2;
+    if (node2) {
+      setDisplayNode(node2);
+    }
+  }, []);
+  const anchorElement = displayNode == null ? void 0 : displayNode.parentNode;
+  reactExports.useImperativeHandle(handleRef, () => ({
+    focus: () => {
+      displayRef.current.focus();
+    },
+    node: inputRef.current,
+    value
+  }), [value]);
+  reactExports.useEffect(() => {
+    if (defaultOpen && openState && displayNode && !isOpenControlled) {
+      setMenuMinWidthState(autoWidth ? null : anchorElement.clientWidth);
+      displayRef.current.focus();
+    }
+  }, [displayNode, autoWidth]);
+  reactExports.useEffect(() => {
+    if (autoFocus) {
+      displayRef.current.focus();
+    }
+  }, [autoFocus]);
+  reactExports.useEffect(() => {
+    if (!labelId) {
+      return void 0;
+    }
+    const label = ownerDocument(displayRef.current).getElementById(labelId);
+    if (label) {
+      const handler = () => {
+        if (getSelection().isCollapsed) {
+          displayRef.current.focus();
+        }
+      };
+      label.addEventListener("click", handler);
+      return () => {
+        label.removeEventListener("click", handler);
+      };
+    }
+    return void 0;
+  }, [labelId]);
+  const update = (open2, event) => {
+    if (open2) {
+      if (onOpen) {
+        onOpen(event);
+      }
+    } else if (onClose) {
+      onClose(event);
+    }
+    if (!isOpenControlled) {
+      setMenuMinWidthState(autoWidth ? null : anchorElement.clientWidth);
+      setOpenState(open2);
+    }
+  };
+  const handleMouseDown = (event) => {
+    if (event.button !== 0) {
+      return;
+    }
+    event.preventDefault();
+    displayRef.current.focus();
+    update(true, event);
+  };
+  const handleClose = (event) => {
+    update(false, event);
+  };
+  const childrenArray = reactExports.Children.toArray(children);
+  const handleChange = (event) => {
+    const child = childrenArray.find((childItem) => childItem.props.value === event.target.value);
+    if (child === void 0) {
+      return;
+    }
+    setValueState(child.props.value);
+    if (onChange) {
+      onChange(event, child);
+    }
+  };
+  const handleItemClick = (child) => (event) => {
+    let newValue;
+    if (!event.currentTarget.hasAttribute("tabindex")) {
+      return;
+    }
+    if (multiple) {
+      newValue = Array.isArray(value) ? value.slice() : [];
+      const itemIndex = value.indexOf(child.props.value);
+      if (itemIndex === -1) {
+        newValue.push(child.props.value);
+      } else {
+        newValue.splice(itemIndex, 1);
+      }
+    } else {
+      newValue = child.props.value;
+    }
+    if (child.props.onClick) {
+      child.props.onClick(event);
+    }
+    if (value !== newValue) {
+      setValueState(newValue);
+      if (onChange) {
+        const nativeEvent = event.nativeEvent || event;
+        const clonedEvent = new nativeEvent.constructor(nativeEvent.type, nativeEvent);
+        Object.defineProperty(clonedEvent, "target", {
+          writable: true,
+          value: {
+            value: newValue,
+            name
+          }
+        });
+        onChange(clonedEvent, child);
+      }
+    }
+    if (!multiple) {
+      update(false, event);
+    }
+  };
+  const handleKeyDown = (event) => {
+    if (!readOnly) {
+      const validKeys = [
+        " ",
+        "ArrowUp",
+        "ArrowDown",
+        // The native select doesn't respond to enter on macOS, but it's recommended by
+        // https://www.w3.org/WAI/ARIA/apg/patterns/combobox/examples/combobox-select-only/
+        "Enter"
+      ];
+      if (validKeys.includes(event.key)) {
+        event.preventDefault();
+        update(true, event);
+      }
+    }
+  };
+  const open = displayNode !== null && openState;
+  const handleBlur = (event) => {
+    if (!open && onBlur) {
+      Object.defineProperty(event, "target", {
+        writable: true,
+        value: {
+          value,
+          name
+        }
+      });
+      onBlur(event);
+    }
+  };
+  delete other["aria-invalid"];
+  let display;
+  let displaySingle;
+  const displayMultiple = [];
+  let computeDisplay = false;
+  if (isFilled({
+    value
+  }) || displayEmpty) {
+    if (renderValue) {
+      display = renderValue(value);
+    } else {
+      computeDisplay = true;
+    }
+  }
+  const items = childrenArray.map((child) => {
+    if (!/* @__PURE__ */ reactExports.isValidElement(child)) {
+      return null;
+    }
+    let selected;
+    if (multiple) {
+      if (!Array.isArray(value)) {
+        throw new Error(formatMuiErrorMessage(2));
+      }
+      selected = value.some((v) => areEqualValues(v, child.props.value));
+      if (selected && computeDisplay) {
+        displayMultiple.push(child.props.children);
+      }
+    } else {
+      selected = areEqualValues(value, child.props.value);
+      if (selected && computeDisplay) {
+        displaySingle = child.props.children;
+      }
+    }
+    return /* @__PURE__ */ reactExports.cloneElement(child, {
+      "aria-selected": selected ? "true" : "false",
+      onClick: handleItemClick(child),
+      onKeyUp: (event) => {
+        if (event.key === " ") {
+          event.preventDefault();
+        }
+        if (child.props.onKeyUp) {
+          child.props.onKeyUp(event);
+        }
+      },
+      role: "option",
+      selected,
+      value: void 0,
+      // The value is most likely not a valid HTML attribute.
+      "data-value": child.props.value
+      // Instead, we provide it as a data attribute.
+    });
+  });
+  if (computeDisplay) {
+    if (multiple) {
+      if (displayMultiple.length === 0) {
+        display = null;
+      } else {
+        display = displayMultiple.reduce((output, child, index) => {
+          output.push(child);
+          if (index < displayMultiple.length - 1) {
+            output.push(", ");
+          }
+          return output;
+        }, []);
+      }
+    } else {
+      display = displaySingle;
+    }
+  }
+  let menuMinWidth = menuMinWidthState;
+  if (!autoWidth && isOpenControlled && displayNode) {
+    menuMinWidth = anchorElement.clientWidth;
+  }
+  let tabIndex;
+  if (typeof tabIndexProp !== "undefined") {
+    tabIndex = tabIndexProp;
+  } else {
+    tabIndex = disabled ? null : 0;
+  }
+  const buttonId = SelectDisplayProps.id || (name ? `mui-component-select-${name}` : void 0);
+  const ownerState = {
+    ...props,
+    variant,
+    value,
+    open,
+    error
+  };
+  const classes = useUtilityClasses$1(ownerState);
+  const paperProps = {
+    ...MenuProps.PaperProps,
+    ...(_a2 = MenuProps.slotProps) == null ? void 0 : _a2.paper
+  };
+  const listboxId = useId();
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs(reactExports.Fragment, {
+    children: [/* @__PURE__ */ jsxRuntimeExports.jsx(SelectSelect, {
+      as: "div",
+      ref: handleDisplayRef,
+      tabIndex,
+      role: "combobox",
+      "aria-controls": open ? listboxId : void 0,
+      "aria-disabled": disabled ? "true" : void 0,
+      "aria-expanded": open ? "true" : "false",
+      "aria-haspopup": "listbox",
+      "aria-label": ariaLabel,
+      "aria-labelledby": [labelId, buttonId].filter(Boolean).join(" ") || void 0,
+      "aria-describedby": ariaDescribedby,
+      "aria-required": required ? "true" : void 0,
+      "aria-invalid": error ? "true" : void 0,
+      onKeyDown: handleKeyDown,
+      onMouseDown: disabled || readOnly ? null : handleMouseDown,
+      onBlur: handleBlur,
+      onFocus,
+      ...SelectDisplayProps,
+      ownerState,
+      className: clsx(SelectDisplayProps.className, classes.select, className),
+      id: buttonId,
+      children: isEmpty(display) ? (
+        // notranslate needed while Google Translate will not fix zero-width space issue
+        _span || (_span = /* @__PURE__ */ jsxRuntimeExports.jsx("span", {
+          className: "notranslate",
+          "aria-hidden": true,
+          children: "​"
+        }))
+      ) : display
+    }), /* @__PURE__ */ jsxRuntimeExports.jsx(SelectNativeInput, {
+      "aria-invalid": error,
+      value: Array.isArray(value) ? value.join(",") : value,
+      name,
+      ref: inputRef,
+      "aria-hidden": true,
+      onChange: handleChange,
+      tabIndex: -1,
+      disabled,
+      className: classes.nativeInput,
+      autoFocus,
+      required,
+      ...other,
+      ownerState
+    }), /* @__PURE__ */ jsxRuntimeExports.jsx(SelectIcon, {
+      as: IconComponent,
+      className: classes.icon,
+      ownerState
+    }), /* @__PURE__ */ jsxRuntimeExports.jsx(Menu, {
+      id: `menu-${name || ""}`,
+      anchorEl: anchorElement,
+      open,
+      onClose: handleClose,
+      anchorOrigin: {
+        vertical: "bottom",
+        horizontal: "center"
+      },
+      transformOrigin: {
+        vertical: "top",
+        horizontal: "center"
+      },
+      ...MenuProps,
+      slotProps: {
+        ...MenuProps.slotProps,
+        list: {
+          "aria-labelledby": labelId,
+          role: "listbox",
+          "aria-multiselectable": multiple ? "true" : void 0,
+          disableListWrap: true,
+          id: listboxId,
+          ...MenuProps.MenuListProps
+        },
+        paper: {
+          ...paperProps,
+          style: {
+            minWidth: menuMinWidth,
+            ...paperProps != null ? paperProps.style : null
+          }
+        }
+      },
+      children: items
+    })]
+  });
+});
+const useUtilityClasses = (ownerState) => {
+  const {
+    classes
+  } = ownerState;
+  const slots = {
+    root: ["root"]
+  };
+  const composedClasses = composeClasses(slots, getSelectUtilityClasses, classes);
+  return {
+    ...classes,
+    ...composedClasses
+  };
+};
+const styledRootConfig = {
+  name: "MuiSelect",
+  overridesResolver: (props, styles2) => styles2.root,
+  shouldForwardProp: (prop) => rootShouldForwardProp(prop) && prop !== "variant",
+  slot: "Root"
+};
+const StyledInput = styled(Input, styledRootConfig)("");
+const StyledOutlinedInput = styled(OutlinedInput, styledRootConfig)("");
+const StyledFilledInput = styled(FilledInput, styledRootConfig)("");
+const Select = /* @__PURE__ */ reactExports.forwardRef(function Select2(inProps, ref) {
+  const props = useDefaultProps({
+    name: "MuiSelect",
+    props: inProps
+  });
+  const {
+    autoWidth = false,
+    children,
+    classes: classesProp = {},
+    className,
+    defaultOpen = false,
+    displayEmpty = false,
+    IconComponent = ArrowDropDownIcon,
+    id,
+    input,
+    inputProps,
+    label,
+    labelId,
+    MenuProps,
+    multiple = false,
+    native = false,
+    onClose,
+    onOpen,
+    open,
+    renderValue,
+    SelectDisplayProps,
+    variant: variantProp = "outlined",
+    ...other
+  } = props;
+  const inputComponent = native ? NativeSelectInput : SelectInput;
+  const muiFormControl = useFormControl();
+  const fcs = formControlState({
+    props,
+    muiFormControl,
+    states: ["variant", "error"]
+  });
+  const variant = fcs.variant || variantProp;
+  const ownerState = {
+    ...props,
+    variant,
+    classes: classesProp
+  };
+  const classes = useUtilityClasses(ownerState);
+  const {
+    root,
+    ...restOfClasses
+  } = classes;
+  const InputComponent = input || {
+    standard: /* @__PURE__ */ jsxRuntimeExports.jsx(StyledInput, {
+      ownerState
+    }),
+    outlined: /* @__PURE__ */ jsxRuntimeExports.jsx(StyledOutlinedInput, {
+      label,
+      ownerState
+    }),
+    filled: /* @__PURE__ */ jsxRuntimeExports.jsx(StyledFilledInput, {
+      ownerState
+    })
+  }[variant];
+  const inputComponentRef = useForkRef(ref, getReactElementRef(InputComponent));
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(reactExports.Fragment, {
+    children: /* @__PURE__ */ reactExports.cloneElement(InputComponent, {
+      // Most of the logic is implemented in `SelectInput`.
+      // The `Select` component is a simple API wrapper to expose something better to play with.
+      inputComponent,
+      inputProps: {
+        children,
+        error: fcs.error,
+        IconComponent,
+        variant,
+        type: void 0,
+        // We render a select. We can ignore the type provided by the `Input`.
+        multiple,
+        ...native ? {
+          id
+        } : {
+          autoWidth,
+          defaultOpen,
+          displayEmpty,
+          labelId,
+          MenuProps,
+          onClose,
+          onOpen,
+          open,
+          renderValue,
+          SelectDisplayProps: {
+            id,
+            ...SelectDisplayProps
+          }
+        },
+        ...inputProps,
+        classes: inputProps ? deepmerge(restOfClasses, inputProps.classes) : restOfClasses,
+        ...input ? input.props.inputProps : {}
+      },
+      ...(multiple && native || displayEmpty) && variant === "outlined" ? {
+        notched: true
+      } : {},
+      ref: inputComponentRef,
+      className: clsx(InputComponent.props.className, className, classes.root),
+      // If a custom input is provided via 'input' prop, do not allow 'variant' to be propagated to it's root element. See https://github.com/mui/material-ui/issues/33894.
+      ...!input && {
+        variant
+      },
+      ...other
+    })
+  });
+});
+Select.muiName = "Select";
 const ignoreChange = () => {
 };
 function Button(props) {
@@ -12249,7 +17128,7 @@ function squaredLength(a) {
   var z = a[2];
   return x * x + y * y + z * z;
 }
-function normalize$2(out, a) {
+function normalize$3(out, a) {
   var x = a[0];
   var y = a[1];
   var z = a[2];
@@ -12262,10 +17141,10 @@ function normalize$2(out, a) {
   out[2] = a[2] * len2;
   return out;
 }
-function dot(a, b) {
+function dot$1(a, b) {
   return a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
 }
-function cross(out, a, b) {
+function cross$1(out, a, b) {
   var ax = a[0], ay = a[1], az = a[2];
   var bx = b[0], by = b[1], bz = b[2];
   out[0] = ay * bz - az * by;
@@ -12305,7 +17184,7 @@ function rotateX(out, a, b, rad) {
   return out;
 }
 function angle(a, b) {
-  var ax = a[0], ay = a[1], az = a[2], bx = b[0], by = b[1], bz = b[2], mag = Math.sqrt((ax * ax + ay * ay + az * az) * (bx * bx + by * by + bz * bz)), cosine = mag && dot(a, b) / mag;
+  var ax = a[0], ay = a[1], az = a[2], bx = b[0], by = b[1], bz = b[2], mag = Math.sqrt((ax * ax + ay * ay + az * az) * (bx * bx + by * by + bz * bz)), cosine = mag && dot$1(a, b) / mag;
   return Math.acos(Math.min(Math.max(cosine, -1), 1));
 }
 function exactEquals$1(a, b) {
@@ -12375,7 +17254,7 @@ function scale$1(out, a, b) {
   out[3] = a[3] * b;
   return out;
 }
-function normalize$1(out, a) {
+function normalize$2(out, a) {
   var x = a[0];
   var y = a[1];
   var z = a[2];
@@ -12510,32 +17389,32 @@ function fromMat3(out, m) {
   }
   return out;
 }
-var normalize = normalize$1;
+var normalize$1 = normalize$2;
 (function() {
   var tmpvec3 = create$4();
   var xUnitVec3 = fromValues(1, 0, 0);
   var yUnitVec3 = fromValues(0, 1, 0);
   return function(out, a, b) {
-    var dot$1 = dot(a, b);
-    if (dot$1 < -0.999999) {
-      cross(tmpvec3, xUnitVec3, a);
-      if (len(tmpvec3) < 1e-6) cross(tmpvec3, yUnitVec3, a);
-      normalize$2(tmpvec3, tmpvec3);
+    var dot2 = dot$1(a, b);
+    if (dot2 < -0.999999) {
+      cross$1(tmpvec3, xUnitVec3, a);
+      if (len(tmpvec3) < 1e-6) cross$1(tmpvec3, yUnitVec3, a);
+      normalize$3(tmpvec3, tmpvec3);
       setAxisAngle(out, tmpvec3, Math.PI);
       return out;
-    } else if (dot$1 > 0.999999) {
+    } else if (dot2 > 0.999999) {
       out[0] = 0;
       out[1] = 0;
       out[2] = 0;
       out[3] = 1;
       return out;
     } else {
-      cross(tmpvec3, a, b);
+      cross$1(tmpvec3, a, b);
       out[0] = tmpvec3[0];
       out[1] = tmpvec3[1];
       out[2] = tmpvec3[2];
-      out[3] = 1 + dot$1;
-      return normalize(out, out);
+      out[3] = 1 + dot2;
+      return normalize$1(out, out);
     }
   };
 })();
@@ -12561,7 +17440,7 @@ var normalize = normalize$1;
     matr[2] = -view[0];
     matr[5] = -view[1];
     matr[8] = -view[2];
-    return normalize(out, fromMat3(out, matr));
+    return normalize$1(out, fromMat3(out, matr));
   };
 })();
 function create$1() {
@@ -12627,12 +17506,12 @@ const clampVec4 = (v, mn, mx) => {
 };
 const normalizeVec3 = (input) => {
   const answer = [0, 0, 0];
-  normalize$2(answer, input);
+  normalize$3(answer, input);
   return answer;
 };
 const normalizeQuat = (input) => {
   const answer = [0, 0, 0, 0];
-  normalize(answer, input);
+  normalize$1(answer, input);
   return answer;
 };
 const midPoint = (out, a, b) => {
@@ -13862,7 +18741,7 @@ const _Line = class _Line {
   get unitDirection() {
     let dir = this.direction;
     dir = [dir[0], dir[1], dir[2]];
-    normalize$2(dir, dir);
+    normalize$3(dir, dir);
     return dir;
   }
   /**
@@ -14204,7 +19083,7 @@ let Sphere$1 = (_c = class {
     if (dist <= r2) {
       return;
     }
-    normalize$2(dir, dir);
+    normalize$3(dir, dir);
     const p1 = [0, 0, 0];
     scaleAndAdd(p1, c, dir, -r2);
     const c2 = [0, 0, 0];
@@ -14274,7 +19153,7 @@ let Sphere$1 = (_c = class {
       this.radius = r2;
       return;
     }
-    normalize$2(d12, d12);
+    normalize$3(d12, d12);
     const p1 = [0, 0, 0];
     const p2 = [0, 0, 0];
     scaleAndAdd(p1, c1, d12, -r1);
@@ -20055,6 +24934,88 @@ class Multiply extends Visitor {
 _viewMatrix = new WeakMap();
 _projMatrix2 = new WeakMap();
 _projMatrixKey = new WeakMap();
+class Theme extends Base$1 {
+  /**
+   * Construct the class.
+   * @class
+   */
+  constructor() {
+    super();
+  }
+  /**
+   * Return the class name.
+   * @returns {string} The class name.
+   */
+  getClassName() {
+    return "Viewers.Theme";
+  }
+  /**
+   * Get the state to use for the node.
+   * @param {SceneNode} node - The node.
+   * @returns {State | null} The node's state.
+   */
+  getNodeState(node2) {
+    return node2.state;
+  }
+  /**
+   * Get the state to use for the group.
+   * @param {Group} group - The group.
+   * @returns {State | null} The group's state.
+   */
+  getGroupState(group) {
+    return this.getNodeState(group);
+  }
+  /**
+   * Get the state to use for the transform.
+   * @param {Transform} tr - The transform.
+   * @returns {State | null} The transform's state.
+   */
+  getTransformState(tr) {
+    return this.getNodeState(tr);
+  }
+  /**
+   * Get the state to use for the projection.
+   * @param {Projection} proj - The projection.
+   * @returns {State | null} The projection's state.
+   */
+  getProjectionState(proj) {
+    return this.getNodeState(proj);
+  }
+  /**
+   * Get the state to use for the geometry.
+   * @param {Geometry} geom - The geometry.
+   * @returns {State | null} The geometry's state.
+   */
+  getGeometryState(geom) {
+    return this.getNodeState(geom);
+  }
+  /**
+   * Get the state to use for the shape.
+   * @param {Shape} shape - The shape.
+   * @returns {State | null} The shape's state.
+   */
+  getShapeState(shape2) {
+    return this.getNodeState(shape2);
+  }
+  /**
+   * Get the state to use for the given primitives.
+   * @param {Shape} shape - The shape.
+   * @param {IPrimitiveList} prims - The primitives.
+   * @returns {State | null} The primitives' state.
+   */
+  getPrimitiveListState(shape2, prims) {
+    return this.getShapeState(shape2);
+  }
+  /**
+   * Get the state to use for the given primitives.
+   * @param {Shape} shape - The shape.
+   * @param {GPUPrimitiveTopology} topology - The topology.
+   * @returns {State | null} The primitives' state.
+   */
+  getTopologyState(shape2, topology) {
+    return this.getShapeState(shape2);
+  }
+}
 const makeDefaultState = () => {
   return new State({
     name: "Cull visitor default state",
@@ -20085,6 +25046,7 @@ class Cull extends Multiply {
     __privateAdd(this, _defaultState);
     __privateAdd(this, _currentState, null);
     __privateAdd(this, _info, null);
+    __privateAdd(this, _theme, new Theme());
     __privateAdd(this, _matrix3, -1);
     // The index of the current matrix in the render graph, or -1.
     __privateAdd(this, _frustum, null);
@@ -20146,6 +25108,21 @@ class Cull extends Multiply {
    */
   set renderGraphInfo(info) {
     __privateSet(this, _info, info);
+  }
+  /**
+   * Get the theme, which decides the state each node is drawn with.
+   * @returns {Theme} The theme.
+   */
+  get theme() {
+    return __privateGet(this, _theme);
+  }
+  /**
+   * Set the theme, which decides the state each node is drawn with.
+   * @param {Theme | null} theme - The theme, or null for one that uses
+   * each node's own state.
+   */
+  set theme(theme2) {
+    __privateSet(this, _theme, theme2 ?? new Theme());
   }
   /**
    * Get the frustum that nodes are culled with.
@@ -20264,7 +25241,7 @@ class Cull extends Multiply {
       return;
     }
     const original = this.currentState;
-    this.maybeSetCurrentState(group.state);
+    this.maybeSetCurrentState(this.theme.getGroupState(group));
     super.visitGroup(group);
     this.alwaysSetCurrentState(original);
     __privateSet(this, _allInside, allInside);
@@ -20282,7 +25259,7 @@ class Cull extends Multiply {
       return;
     }
     const original = this.currentState;
-    this.maybeSetCurrentState(tr.state);
+    this.maybeSetCurrentState(this.theme.getTransformState(tr));
     const matrix = __privateGet(this, _matrix3);
     __privateSet(this, _matrix3, -1);
     const frustum = __privateGet(this, _frustum);
@@ -20323,7 +25300,7 @@ class Cull extends Multiply {
       __privateSet(this, _allInside, false);
     }
     const original = this.currentState;
-    this.maybeSetCurrentState(proj.state);
+    this.maybeSetCurrentState(this.theme.getProjectionState(proj));
     super.visitProjection(proj);
     __privateSet(this, _frustum, frustum);
     __privateSet(this, _allInside, allInside);
@@ -20353,7 +25330,7 @@ class Cull extends Multiply {
     }
     __privateSet(this, _allInside, allInside);
     const original = this.currentState;
-    this.maybeSetCurrentState(shape2.state);
+    this.maybeSetCurrentState(this.theme.getShapeState(shape2));
     const root = this.root;
     const state = this.currentState;
     const { shader } = state;
@@ -20372,13 +25349,18 @@ class Cull extends Multiply {
     const depth = bin.sorted ? this.getDepth(shape2) : 0;
     let added = false;
     const add2 = (topology, stripIndexFormat) => {
-      if (!shader.supportsTopology(topology)) {
-        warnUnsupported(shader, topology);
+      const drawn = this.theme.getTopologyState(shape2, topology) ?? state;
+      const drawnShader = drawn.shader;
+      if (!drawnShader) {
+        throw new Error(`Shape ${shape2.id} has no shader for its ${topology} primitives`);
+      }
+      if (!drawnShader.supportsTopology(topology)) {
+        warnUnsupported(drawnShader, topology);
         return;
       }
-      const pipeline = bin.getPipeline(info, state, { topology, stripIndexFormat, vertexColors, texCoords });
+      const pipeline = bin.getPipeline(info, drawn, { topology, stripIndexFormat, vertexColors, texCoords });
       const pmg = pipeline.getProjMatrixGroup(info, this.projMatrix, this.projMatrixKey);
-      const sg = pmg.getStateGroup(info, state);
+      const sg = pmg.getStateGroup(info, drawn);
       bin.addShape({ pipeline, pmg, sg, shape: shape2, matrix: __privateGet(this, _matrix3), depth });
       added = true;
     };
@@ -20441,6 +25423,7 @@ _root = new WeakMap();
 _defaultState = new WeakMap();
 _currentState = new WeakMap();
 _info = new WeakMap();
+_theme = new WeakMap();
 _matrix3 = new WeakMap();
 _frustum = new WeakMap();
 _topFrustum = new WeakMap();
@@ -25905,12 +30888,12 @@ const _Trackball = class _Trackball extends NavBase {
     const nz = [0, 0, -1];
     const yAxis = [0, 1, 0];
     const dotProducts = [
-      { dot: dot(_Trackball.rotateVector(rm, px), yAxis), axis: px },
-      { dot: dot(_Trackball.rotateVector(rm, py), yAxis), axis: py },
-      { dot: dot(_Trackball.rotateVector(rm, pz), yAxis), axis: pz },
-      { dot: dot(_Trackball.rotateVector(rm, nx), yAxis), axis: nx },
-      { dot: dot(_Trackball.rotateVector(rm, ny), yAxis), axis: ny },
-      { dot: dot(_Trackball.rotateVector(rm, nz), yAxis), axis: nz }
+      { dot: dot$1(_Trackball.rotateVector(rm, px), yAxis), axis: px },
+      { dot: dot$1(_Trackball.rotateVector(rm, py), yAxis), axis: py },
+      { dot: dot$1(_Trackball.rotateVector(rm, pz), yAxis), axis: pz },
+      { dot: dot$1(_Trackball.rotateVector(rm, nx), yAxis), axis: nx },
+      { dot: dot$1(_Trackball.rotateVector(rm, ny), yAxis), axis: ny },
+      { dot: dot$1(_Trackball.rotateVector(rm, nz), yAxis), axis: nz }
     ];
     dotProducts.sort((a, b) => {
       return b.dot - a.dot;
@@ -26272,7 +31255,7 @@ const _Trackball = class _Trackball extends NavBase {
     subtract$1(v1, p1, sphere.center);
     v1 = normalizeVec3(v1);
     let axis = [0, 0, 0];
-    cross(axis, v0, v1);
+    cross$1(axis, v0, v1);
     axis = normalizeVec3(axis);
     let angle$1 = angle(v0, v1);
     angle$1 *= scale2;
@@ -26315,7 +31298,7 @@ const _Trackball = class _Trackball extends NavBase {
         const angle2 = (cm[1] - pm[1]) * DEG_TO_RAD * sensitivity[0] * scale2 * fraction;
         const globalUp = [0, 0, 0];
         transformMat4$1(globalUp, this.getLocalUp(), this.rotationMatrix);
-        normalize$2(globalUp, globalUp);
+        normalize$3(globalUp, globalUp);
         rotateX(globalUp, globalUp, [0, 0, 0], angle2);
         if (globalUp[1] >= 0) {
           this.rotateAxisAngle([1, 0, 0], angle2, "global");
@@ -27163,6 +32146,7 @@ class Surface extends Base$1 {
     __privateAdd(this, _frameTimes, new FrameTimes());
     __privateAdd(this, _renderContinuously, false);
     __privateAdd(this, _frustumCulling, true);
+    __privateAdd(this, _theme2, new Theme());
     __privateAdd(this, _keepPerformanceInfo2, true);
     __privateAdd(this, _device8, 0);
     // The id of the device the context and draw visitor use.
@@ -27645,6 +32629,7 @@ class Surface extends Base$1 {
     cv.defaultState = this.defaultState;
     cv.projMatrix = [...this.projection.matrix];
     cv.frustum = __privateGet(this, _frustumCulling) ? new ViewFrustum(cv.projMatrix) : null;
+    cv.theme = __privateGet(this, _theme2);
     cv.reset();
     scene.accept(cv);
   }
@@ -27726,6 +32711,21 @@ class Surface extends Base$1 {
    */
   set frustumCulling(state) {
     __privateSet(this, _frustumCulling, state);
+  }
+  /**
+   * Get the theme.
+   * @returns {Theme} The theme.
+   */
+  get theme() {
+    return __privateGet(this, _theme2);
+  }
+  /**
+   * Set the theme.
+   * @param {Theme | null} theme - The theme, or null for one that uses
+   * each node's own state.
+   */
+  set theme(theme2) {
+    __privateSet(this, _theme2, theme2 ?? new Theme());
   }
   /**
    * See if the draw calls, and the triangles, lines, and points they draw,
@@ -27941,6 +32941,7 @@ _flags2 = new WeakMap();
 _frameTimes = new WeakMap();
 _renderContinuously = new WeakMap();
 _frustumCulling = new WeakMap();
+_theme2 = new WeakMap();
 _keepPerformanceInfo2 = new WeakMap();
 _device8 = new WeakMap();
 _onDeviceRecovered = new WeakMap();
@@ -29199,6 +34200,42 @@ const modelNames = /* @__PURE__ */ new WeakMap();
 const useViewerStore = create()((set2, get) => ({
   viewers: /* @__PURE__ */ new Map(),
   current: null,
+  openRequest: null,
+  sceneRequest: null,
+  // Ask the viewer to open the file. Without a viewer, it's the current one.
+  // The viewer component watches for this and reads the file.
+  requestOpenFile: (file, viewerId) => {
+    const id = viewerId ?? get().current;
+    if (!id) {
+      console.warn(`No viewer to open file: ${file.name}`);
+      return;
+    }
+    set2(() => {
+      return { openRequest: { viewerId: id, file } };
+    });
+  },
+  clearOpenRequest: () => {
+    set2(() => {
+      return { openRequest: null };
+    });
+  },
+  // Ask the viewer to show the scene made in code. Without a viewer, it's
+  // the current one. The viewer component watches for this.
+  requestScene: (name, viewerId) => {
+    const id = viewerId ?? get().current;
+    if (!id) {
+      console.warn(`No viewer to show scene: ${name}`);
+      return;
+    }
+    set2(() => {
+      return { sceneRequest: { viewerId: id, name } };
+    });
+  },
+  clearSceneRequest: () => {
+    set2(() => {
+      return { sceneRequest: null };
+    });
+  },
   setCurrentViewer: (id) => {
     if (id === get().current) {
       return;
@@ -29233,7 +34270,8 @@ const useViewerStore = create()((set2, get) => ({
       boxesVisible: false,
       edgesVisible: false,
       twoSidedLighting: false,
-      cullBackFaces: true
+      cullBackFaces: true,
+      sceneName: null
     };
   },
   removeViewerState: (id) => {
@@ -29251,6 +34289,53 @@ const useViewerStore = create()((set2, get) => ({
     });
   }
 }));
+const FILE_TYPES = ".stl,.ply,.gltf,.glb";
+function OpenFileButton(props) {
+  const { style: style2, disabled = false, outlined = false, viewerId } = props;
+  const input = reactExports.useRef(null);
+  const requestOpenFile = useViewerStore((store) => store.requestOpenFile);
+  const finePointer = useMediaQuery("(pointer: fine)");
+  const handleClick = reactExports.useCallback(
+    () => {
+      var _a2;
+      (_a2 = input.current) == null ? void 0 : _a2.click();
+    },
+    []
+  );
+  const handleChange = reactExports.useCallback(
+    (event) => {
+      var _a2;
+      const file = (_a2 = event.target.files) == null ? void 0 : _a2[0];
+      event.target.value = "";
+      if (file) {
+        requestOpenFile(file, viewerId);
+      }
+    },
+    [requestOpenFile, viewerId]
+  );
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsx(
+      Button,
+      {
+        style: style2,
+        disabled,
+        outlined,
+        onClick: handleClick,
+        children: "Open file"
+      }
+    ),
+    /* @__PURE__ */ jsxRuntimeExports.jsx(
+      "input",
+      {
+        ref: input,
+        type: "file",
+        accept: finePointer ? FILE_TYPES : void 0,
+        style: { display: "none" },
+        onChange: handleChange
+      }
+    )
+  ] });
+}
 const defaultRenderGraphInfo = {
   numLayers: 0,
   numBins: 0,
@@ -29628,6 +34713,435 @@ const buildSceneFlatSphere = (sphere = new Sphere$1([0, 0, 0], 1), withNormals =
   node2.state = state;
   return node2;
 };
+const COLOR_MAP = [
+  [0.1, 0.2, 0.7],
+  [0.1, 0.7, 0.8],
+  [0.2, 0.75, 0.25],
+  [0.95, 0.85, 0.2],
+  [0.85, 0.2, 0.15]
+];
+const getMapColor = (value) => {
+  const last = COLOR_MAP.length - 1;
+  const scaled = Math.min(Math.max(value, 0), 1) * last;
+  const i = Math.min(Math.floor(scaled), last - 1);
+  const t = scaled - i;
+  const a = COLOR_MAP[i];
+  const b = COLOR_MAP[i + 1];
+  return [
+    a[0] + (b[0] - a[0]) * t,
+    a[1] + (b[1] - a[1]) * t,
+    a[2] + (b[2] - a[2]) * t
+  ];
+};
+const buildSceneTrigSurface = () => {
+  const height2 = (x, z) => {
+    const r2 = Math.sqrt(x * x + z * z);
+    const ripple = 0.25 * Math.cos(12 * r2) * Math.exp(-2.5 * r2 * r2);
+    const wave = 0.05 * Math.sin(4 * x) * Math.cos(4 * z);
+    return ripple + wave;
+  };
+  const n = 201;
+  const numPoints = n * n;
+  const points = new Float32Array(numPoints * 3);
+  const normals = new Float32Array(numPoints * 3);
+  const colors = new Float32Array(numPoints * 4);
+  const h = 1e-3;
+  let minY = Infinity;
+  let maxY = -Infinity;
+  for (let j = 0; j < n; ++j) {
+    const z = 2 * j / (n - 1) - 1;
+    for (let i = 0; i < n; ++i) {
+      const x = 2 * i / (n - 1) - 1;
+      const y = height2(x, z);
+      const k = j * n + i;
+      points[k * 3] = x;
+      points[k * 3 + 1] = y;
+      points[k * 3 + 2] = z;
+      const dx = (height2(x + h, z) - height2(x - h, z)) / (2 * h);
+      const dz = (height2(x, z + h) - height2(x, z - h)) / (2 * h);
+      const length2 = Math.sqrt(dx * dx + 1 + dz * dz);
+      normals[k * 3] = -dx / length2;
+      normals[k * 3 + 1] = 1 / length2;
+      normals[k * 3 + 2] = -dz / length2;
+      minY = Math.min(minY, y);
+      maxY = Math.max(maxY, y);
+    }
+  }
+  for (let k = 0; k < numPoints; ++k) {
+    const y = points[k * 3 + 1];
+    const [r2, g, b] = getMapColor((y - minY) / (maxY - minY));
+    colors[k * 4] = r2;
+    colors[k * 4 + 1] = g;
+    colors[k * 4 + 2] = b;
+    colors[k * 4 + 3] = 1;
+  }
+  const indices = new Uint32Array((n - 1) * (n - 1) * 6);
+  let m = 0;
+  for (let j = 0; j < n - 1; ++j) {
+    for (let i = 0; i < n - 1; ++i) {
+      const a = j * n + i;
+      const b = a + 1;
+      const c = a + n;
+      const d = c + 1;
+      indices[m++] = a;
+      indices[m++] = c;
+      indices[m++] = b;
+      indices[m++] = b;
+      indices[m++] = c;
+      indices[m++] = d;
+    }
+  }
+  const geom = new Geometry({
+    points,
+    normals,
+    colors,
+    primitives: new Indexed({ topology: "triangle-list", indices })
+  });
+  const state = PhongShading.makeState();
+  state.addAttribute(new Color([1, 1, 1, 1]));
+  state.addAttribute(new TwoSidedLight(true));
+  geom.state = state;
+  return geom;
+};
+const buildSceneMengerSponge = (level = 3) => {
+  const n = Math.pow(3, level);
+  const isFilled2 = (i, j, k) => {
+    if (i < 0 || j < 0 || k < 0 || i >= n || j >= n || k >= n) {
+      return false;
+    }
+    while (i > 0 || j > 0 || k > 0) {
+      const middles = (i % 3 === 1 ? 1 : 0) + (j % 3 === 1 ? 1 : 0) + (k % 3 === 1 ? 1 : 0);
+      if (middles >= 2) {
+        return false;
+      }
+      i = Math.floor(i / 3);
+      j = Math.floor(j / 3);
+      k = Math.floor(k / 3);
+    }
+    return true;
+  };
+  const points = [];
+  const colors = [];
+  const indices = [];
+  const size = 1 / n;
+  const addFace = (cell, axis, positive) => {
+    const u = (axis + 1) % 3;
+    const v = (axis + 2) % 3;
+    const corners = positive ? [[0, 0], [1, 0], [1, 1], [0, 1]] : [[0, 0], [0, 1], [1, 1], [1, 0]];
+    const r2 = 0.35 + 0.6 * (cell[0] / n);
+    const g = 0.35 + 0.6 * (cell[1] / n);
+    const b = 0.35 + 0.6 * (cell[2] / n);
+    const first = points.length / 3;
+    for (const [cu, cv] of corners) {
+      const p = [cell[0], cell[1], cell[2]];
+      p[axis] += positive ? 1 : 0;
+      p[u] += cu;
+      p[v] += cv;
+      points.push(p[0] * size - 0.5, p[1] * size - 0.5, p[2] * size - 0.5);
+      colors.push(r2, g, b, 1);
+    }
+    indices.push(first, first + 1, first + 2, first, first + 2, first + 3);
+  };
+  for (let k = 0; k < n; ++k) {
+    for (let j = 0; j < n; ++j) {
+      for (let i = 0; i < n; ++i) {
+        if (!isFilled2(i, j, k)) {
+          continue;
+        }
+        const cell = [i, j, k];
+        for (let axis = 0; axis < 3; ++axis) {
+          for (const positive of [true, false]) {
+            const next2 = [i, j, k];
+            next2[axis] += positive ? 1 : -1;
+            if (!isFilled2(next2[0], next2[1], next2[2])) {
+              addFace(cell, axis, positive);
+            }
+          }
+        }
+      }
+    }
+  }
+  const geom = new Geometry({
+    points: new Float32Array(points),
+    colors: new Float32Array(colors),
+    primitives: new Indexed({ topology: "triangle-list", indices: new Uint32Array(indices) })
+  });
+  const state = FlatShading.makeState();
+  state.addAttribute(new Color([1, 1, 1, 1]));
+  state.addAttribute(new TwoSidedLight(false));
+  geom.state = state;
+  return geom;
+};
+const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
+const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+const cross = (a, b) => [
+  a[1] * b[2] - a[2] * b[1],
+  a[2] * b[0] - a[0] * b[2],
+  a[0] * b[1] - a[1] * b[0]
+];
+const normalize = (a) => {
+  const length2 = Math.sqrt(dot(a, a));
+  return length2 > 0 ? [a[0] / length2, a[1] / length2, a[2] / length2] : [0, 0, 0];
+};
+const getCycleColor = (value) => {
+  const a = 2 * Math.PI * value;
+  return [
+    0.55 + 0.4 * Math.cos(a),
+    0.55 + 0.4 * Math.cos(a - 2 * Math.PI / 3),
+    0.55 + 0.4 * Math.cos(a + 2 * Math.PI / 3)
+  ];
+};
+class Mesh {
+  constructor() {
+    __publicField(this, "points", []);
+    __publicField(this, "normals", []);
+    __publicField(this, "colors", []);
+    __publicField(this, "indices", []);
+  }
+  // Add a point, and return its index.
+  addPoint(p, n, c) {
+    this.points.push(p[0], p[1], p[2]);
+    this.normals.push(n[0], n[1], n[2]);
+    this.colors.push(c[0], c[1], c[2], 1);
+    return this.points.length / 3 - 1;
+  }
+  // Add a tube around the curve. The colors are for each point of the curve.
+  // A closed curve's last point connects to its first.
+  addTube(curve, radius, sides, colors, closed) {
+    const n = curve.length;
+    const tangents = curve.map((_, i) => {
+      const prev2 = closed ? curve[(i - 1 + n) % n] : curve[Math.max(i - 1, 0)];
+      const next2 = closed ? curve[(i + 1) % n] : curve[Math.min(i + 1, n - 1)];
+      return normalize(sub(next2, prev2));
+    });
+    const t0 = tangents[0];
+    const other = Math.abs(t0[0]) < 0.9 ? [1, 0, 0] : [0, 1, 0];
+    const across = [normalize(cross(t0, other))];
+    for (let i = 1; i < n; ++i) {
+      const a = across[i - 1];
+      const t = tangents[i];
+      const d = dot(a, t);
+      across.push(normalize([a[0] - d * t[0], a[1] - d * t[1], a[2] - d * t[2]]));
+    }
+    let turn = 0;
+    if (closed) {
+      const a = across[n - 1];
+      const d = dot(a, t0);
+      const carried = normalize([a[0] - d * t0[0], a[1] - d * t0[1], a[2] - d * t0[2]]);
+      turn = Math.atan2(dot(cross(carried, across[0]), t0), dot(carried, across[0]));
+    }
+    const rings = [];
+    for (let i = 0; i < n; ++i) {
+      const t = tangents[i];
+      const u = across[i];
+      const v = cross(t, u);
+      const offset = turn * i / n;
+      const ring = [];
+      for (let j = 0; j < sides; ++j) {
+        const a = 2 * Math.PI * j / sides + offset;
+        const ca = Math.cos(a);
+        const sa = Math.sin(a);
+        const dir = [
+          ca * u[0] + sa * v[0],
+          ca * u[1] + sa * v[1],
+          ca * u[2] + sa * v[2]
+        ];
+        const c = curve[i];
+        ring.push(this.addPoint(
+          [c[0] + radius * dir[0], c[1] + radius * dir[1], c[2] + radius * dir[2]],
+          dir,
+          colors[i]
+        ));
+      }
+      rings.push(ring);
+    }
+    const numSegments = closed ? n : n - 1;
+    for (let i = 0; i < numSegments; ++i) {
+      const r0 = rings[i];
+      const r1 = rings[(i + 1) % n];
+      for (let j = 0; j < sides; ++j) {
+        const k = (j + 1) % sides;
+        this.indices.push(r0[j], r0[k], r1[j]);
+        this.indices.push(r0[k], r1[k], r1[j]);
+      }
+    }
+  }
+  // Make the geometry, smooth shaded and lit on both sides, colored by the
+  // vertex colors.
+  makeGeometry() {
+    const geom = new Geometry({
+      points: new Float32Array(this.points),
+      normals: new Float32Array(this.normals),
+      colors: new Float32Array(this.colors),
+      primitives: new Indexed({ topology: "triangle-list", indices: new Uint32Array(this.indices) })
+    });
+    const state = PhongShading.makeState();
+    state.addAttribute(new Color([1, 1, 1, 1]));
+    state.addAttribute(new TwoSidedLight(true));
+    geom.state = state;
+    return geom;
+  }
+}
+const buildSceneSierpinskiPyramid = (level = 6) => {
+  const points = [];
+  const colors = [];
+  const h = Math.sqrt(2 / 3);
+  const corners = [
+    [0, h * 0.75, 0],
+    [-0.5, -h * 0.25, -Math.sqrt(3) / 6],
+    [0.5, -h * 0.25, -Math.sqrt(3) / 6],
+    [0, -h * 0.25, Math.sqrt(3) / 3]
+  ];
+  const addTetrahedron = (c) => {
+    const center = [
+      (c[0][0] + c[1][0] + c[2][0] + c[3][0]) / 4,
+      (c[0][1] + c[1][1] + c[2][1] + c[3][1]) / 4,
+      (c[0][2] + c[1][2] + c[2][2] + c[3][2]) / 4
+    ];
+    const color2 = [
+      0.45 + 0.5 * (center[0] + 0.5),
+      0.3 + 0.6 * (center[1] / h + 0.25),
+      0.45 + 0.5 * (center[2] + 0.3)
+    ];
+    for (const [a, b, d, opposite] of [[0, 1, 2, 3], [0, 2, 3, 1], [0, 3, 1, 2], [1, 3, 2, 0]]) {
+      let face = [c[a], c[b], c[d]];
+      const normal = cross(sub(face[1], face[0]), sub(face[2], face[0]));
+      if (dot(normal, sub(face[0], c[opposite])) < 0) {
+        face = [face[0], face[2], face[1]];
+      }
+      for (const p of face) {
+        points.push(p[0], p[1], p[2]);
+        colors.push(color2[0], color2[1], color2[2], 1);
+      }
+    }
+  };
+  const split = (c, depth) => {
+    if (depth <= 0) {
+      addTetrahedron(c);
+      return;
+    }
+    const mid = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2];
+    for (let i = 0; i < 4; ++i) {
+      split(c.map((p) => mid(c[i], p)), depth - 1);
+    }
+  };
+  split(corners, level);
+  const geom = new Geometry({
+    points: new Float32Array(points),
+    colors: new Float32Array(colors),
+    primitives: new Arrays({ topology: "triangle-list", count: points.length / 3 })
+  });
+  const state = FlatShading.makeState();
+  state.addAttribute(new Color([1, 1, 1, 1]));
+  state.addAttribute(new TwoSidedLight(false));
+  geom.state = state;
+  return geom;
+};
+const buildSceneDnaHelix = () => {
+  const mesh = new Mesh();
+  const turns = 3;
+  const height2 = 3.4;
+  const radius = 1;
+  const groove = 0.75 * Math.PI;
+  const rungsPerTurn = 10;
+  const backbone = (t, start) => {
+    const a = start + 2 * Math.PI * turns * t;
+    return [radius * Math.cos(a), height2 * t - height2 / 2, radius * Math.sin(a)];
+  };
+  const numPoints = 300;
+  for (const [start, color2] of [[0, [0.85, 0.85, 0.8]], [groove, [0.65, 0.7, 0.85]]]) {
+    const curve = [];
+    for (let i = 0; i <= numPoints; ++i) {
+      curve.push(backbone(i / numPoints, start));
+    }
+    mesh.addTube(curve, 0.12, 16, curve.map(() => color2), false);
+  }
+  const bases = [
+    [[0.85, 0.25, 0.25], [0.25, 0.45, 0.85]],
+    // A and T.
+    [[0.25, 0.7, 0.3], [0.95, 0.8, 0.2]]
+    // G and C.
+  ];
+  const numRungs = turns * rungsPerTurn;
+  for (let i = 0; i < numRungs; ++i) {
+    const t = (i + 0.5) / numRungs;
+    const a = backbone(t, 0);
+    const b = backbone(t, groove);
+    const m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2];
+    const pair = bases[i % 2];
+    const [first, second] = i * 7 % 3 === 0 ? [pair[1], pair[0]] : pair;
+    mesh.addTube([a, m], 0.05, 10, [first, first], false);
+    mesh.addTube([m, b], 0.05, 10, [second, second], false);
+  }
+  return mesh.makeGeometry();
+};
+const buildSceneTorusKnot = (p = 3, q = 7) => {
+  const mesh = new Mesh();
+  const numPoints = 1200;
+  const curve = [];
+  const colors = [];
+  for (let i = 0; i < numPoints; ++i) {
+    const t = i / numPoints;
+    const a = 2 * Math.PI * t;
+    const r2 = 2 + Math.cos(q * a);
+    curve.push([r2 * Math.cos(p * a), Math.sin(q * a), r2 * Math.sin(p * a)]);
+    colors.push(getCycleColor(t));
+  }
+  mesh.addTube(curve, 0.25, 20, colors, true);
+  return mesh.makeGeometry();
+};
+const buildSceneLorenzAttractor = () => {
+  const sigma = 10;
+  const rho = 28;
+  const beta = 8 / 3;
+  const dt = 4e-3;
+  const numPoints = 2e4;
+  const points = new Float32Array(numPoints * 3);
+  const colors = new Float32Array(numPoints * 4);
+  let x = 0.1;
+  let y = 0;
+  let z = 0;
+  for (let i = 0; i < numPoints; ++i) {
+    const fx = (ax, ay) => sigma * (ay - ax);
+    const fy = (ax, ay, az) => ax * (rho - az) - ay;
+    const fz = (ax, ay, az) => ax * ay - beta * az;
+    const mx = x + 0.5 * dt * fx(x, y);
+    const my = y + 0.5 * dt * fy(x, y, z);
+    const mz = z + 0.5 * dt * fz(x, y, z);
+    x += dt * fx(mx, my);
+    y += dt * fy(mx, my, mz);
+    z += dt * fz(mx, my, mz);
+    points[i * 3] = x / 20;
+    points[i * 3 + 1] = (z - 25) / 20;
+    points[i * 3 + 2] = y / 20;
+    const [r2, g, b] = getMapColor(i / (numPoints - 1));
+    colors[i * 4] = r2;
+    colors[i * 4 + 1] = g;
+    colors[i * 4 + 2] = b;
+    colors[i * 4 + 3] = 1;
+  }
+  const geom = new Geometry({
+    points,
+    colors,
+    primitives: new Arrays({ topology: "line-strip", count: numPoints })
+  });
+  const state = SolidColor.makeState();
+  state.addAttribute(new Color([1, 1, 1, 1]));
+  geom.state = state;
+  return geom;
+};
+const SAMPLE_SCENES = [
+  { name: "Menger sponge", build: buildSceneMengerSponge },
+  { name: "Sierpinski pyramid", build: buildSceneSierpinskiPyramid },
+  { name: "Ripple surface", build: buildSceneTrigSurface },
+  { name: "DNA helix", build: buildSceneDnaHelix },
+  { name: "Torus knot", build: buildSceneTorusKnot },
+  { name: "Lorenz attractor", build: buildSceneLorenzAttractor },
+  { name: "Simple scene", build: buildSceneSpheres, developer: true }
+];
+const getSampleScene = (name) => {
+  return SAMPLE_SCENES.find((scene) => scene.name === name) ?? null;
+};
 const CloseIcon = createSvgIcon(/* @__PURE__ */ jsxRuntimeExports.jsx("path", {
   d: "M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
 }), "Close");
@@ -29658,16 +35172,24 @@ const setCullBackFaces = (scene, on) => {
     }
   });
 };
-function Viewer({ viewerId, ...rest }) {
+function Viewer({ viewerId, style: style2, ...rest }) {
   const [boxesScene, setBoxesScene] = reactExports.useState(null);
+  const [hasModel, setHasModel] = reactExports.useState(false);
+  const [hintClosed, setHintClosed] = reactExports.useState(false);
   const [id] = reactExports.useState(getNextId("Viewer Component"));
   const [progress, setProgress] = reactExports.useState(0);
   const canvas = reactExports.useRef(null);
   const loader = reactExports.useRef(null);
+  const clearOpenRequest = useViewerStore((store) => store.clearOpenRequest);
+  const clearSceneRequest = useViewerStore((store) => store.clearSceneRequest);
   const createViewerState = useViewerStore((store) => store.createViewerState);
+  const openRequest = useViewerStore((store) => store.openRequest);
+  const sceneRequest = useViewerStore((store) => store.sceneRequest);
   const setCurrentViewer = useViewerStore((store) => store.setCurrentViewer);
   const setViewerState = useViewerStore((store) => store.setViewerState);
   const viewerStates = useViewerStore((store) => store.viewers);
+  const finePointer = useMediaQuery("(pointer: fine)");
+  const { palette } = useTheme();
   const viewer = reactExports.useMemo(() => {
     if (viewerId) {
       const state = viewerStates.get(viewerId);
@@ -29688,12 +35210,6 @@ function Viewer({ viewerId, ...rest }) {
     viewerId,
     viewerStates
   ]);
-  const buildTestScene = reactExports.useCallback(
-    () => {
-      return buildSceneSpheres();
-    },
-    []
-  );
   reactExports.useEffect(() => {
     if (!viewer) {
       return;
@@ -29768,6 +35284,43 @@ function Viewer({ viewerId, ...rest }) {
     event.preventDefault();
     event.stopPropagation();
   }, []);
+  const showModel = reactExports.useCallback((model, name, isSample) => {
+    if (!viewer) {
+      console.warn(`No viewer found with id: ${viewerId}`);
+      return;
+    }
+    void model.bounds;
+    if (edgesVisible) {
+      showTriangleEdges(model, true);
+    }
+    if (twoSidedLighting) {
+      setTwoSidedLighting(model, true);
+    }
+    if (false === cullBackFaces) {
+      setCullBackFaces(model, false);
+    }
+    modelNames.set(model, name);
+    viewer.modelScene = model;
+    const state = viewerStates.get(viewerId);
+    if (state) {
+      setViewerState(viewerId, { ...state, sceneName: isSample ? name : null });
+    }
+    const extraScene = viewer.extraScene;
+    extraScene.removeChild(extraScene.indexOf(boxesScene));
+    setBoxesScene(null);
+    viewer.viewAll({ animate: false });
+    viewer.dirtyDecorators();
+    viewer.requestRender();
+  }, [
+    boxesScene,
+    cullBackFaces,
+    edgesVisible,
+    setViewerState,
+    twoSidedLighting,
+    viewer,
+    viewerId,
+    viewerStates
+  ]);
   const handleFileRead = reactExports.useCallback(async (file) => {
     const ext = (file.name.split(".").pop() ?? "").toLowerCase();
     const factory2 = getReader(ext);
@@ -29807,6 +35360,9 @@ function Viewer({ viewerId, ...rest }) {
       } else {
         console.error(`Error reading file ${file.name}:`, error);
       }
+      if (reader === loader.current) {
+        setProgress(0);
+      }
       return;
     }
     setProgress(0);
@@ -29814,35 +35370,10 @@ function Viewer({ viewerId, ...rest }) {
       console.warn(`Reader returned null model for file: ${file.name}`);
       return;
     }
-    if (!viewer) {
-      console.warn(`No viewer found with id: ${viewerId}`);
-      return;
-    }
-    void model.bounds;
-    if (edgesVisible) {
-      showTriangleEdges(model, true);
-    }
-    if (twoSidedLighting) {
-      setTwoSidedLighting(model, true);
-    }
-    if (false === cullBackFaces) {
-      setCullBackFaces(model, false);
-    }
-    modelNames.set(model, file.name);
-    viewer.modelScene = model;
-    const extraScene = viewer.extraScene;
-    extraScene.removeChild(extraScene.indexOf(boxesScene));
-    setBoxesScene(null);
-    viewer.viewAll({ animate: false });
-    viewer.dirtyDecorators();
-    viewer.requestRender();
+    showModel(model, file.name, false);
+    setHasModel(true);
   }, [
-    boxesScene,
-    cullBackFaces,
-    edgesVisible,
-    twoSidedLighting,
-    viewer,
-    viewerId
+    showModel
   ]);
   const handleDroppedFiles = reactExports.useCallback((event) => {
     event.preventDefault();
@@ -29857,6 +35388,39 @@ function Viewer({ viewerId, ...rest }) {
     void handleFileRead(file);
   }, [
     handleFileRead
+  ]);
+  reactExports.useEffect(() => {
+    if ((openRequest == null ? void 0 : openRequest.viewerId) !== viewerId) {
+      return;
+    }
+    clearOpenRequest();
+    loader.current = null;
+    console.log("Opened file name:", openRequest.file.name);
+    void handleFileRead(openRequest.file);
+  }, [
+    clearOpenRequest,
+    handleFileRead,
+    openRequest,
+    viewerId
+  ]);
+  reactExports.useEffect(() => {
+    if ((sceneRequest == null ? void 0 : sceneRequest.viewerId) !== viewerId) {
+      return;
+    }
+    clearSceneRequest();
+    loader.current = null;
+    setProgress(0);
+    const scene = getSampleScene(sceneRequest.name);
+    if (!scene) {
+      console.warn(`No scene named: ${sceneRequest.name}`);
+      return;
+    }
+    showModel(scene.build(), scene.name, true);
+  }, [
+    clearSceneRequest,
+    sceneRequest,
+    showModel,
+    viewerId
   ]);
   const handleProgressBarClose = reactExports.useCallback(
     () => {
@@ -29878,16 +35442,19 @@ function Viewer({ viewerId, ...rest }) {
     }
     const newViewer = new Viewer$1({ canvas: canvas.current });
     console.log(`Internal viewer ${newViewer.id} created`);
-    newViewer.modelScene = buildTestScene();
+    const scene = SAMPLE_SCENES[0];
+    const model = scene.build();
+    modelNames.set(model, scene.name);
+    newViewer.modelScene = model;
     newViewer.viewAll({ animate: false });
     const newState = createViewerState();
     newState.viewer = newViewer;
+    newState.sceneName = scene.name;
     setViewerState(viewerId, newState);
     viewerStates.set(viewerId, newState);
     setCurrentViewer(viewerId);
     return newViewer;
   }, [
-    buildTestScene,
     createViewerState,
     setCurrentViewer,
     setViewerState,
@@ -29986,11 +35553,88 @@ function Viewer({ viewerId, ...rest }) {
       }
     );
   }, [handleProgressBarClose]);
+  const renderHint = reactExports.useCallback((visible) => {
+    const handleClose = () => {
+      setHintClosed(true);
+    };
+    return /* @__PURE__ */ jsxRuntimeExports.jsxs(
+      Paper,
+      {
+        elevation: 0,
+        style: {
+          // Like the panel on the left.
+          background: palette.background.paper + "5",
+          position: "absolute",
+          bottom: "20px",
+          left: "50%",
+          transform: "translateX(-50%)",
+          width: "max-content",
+          maxWidth: "90%",
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "center",
+          gap: "8px",
+          padding: "10px 30px",
+          borderRadius: "5px",
+          fontSize: "small",
+          textAlign: "center",
+          opacity: visible ? 1 : 0,
+          transition: "opacity 1s",
+          pointerEvents: visible ? "auto" : "none"
+        },
+        children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
+            finePointer ? "Open or drag and drop an STL, PLY, or glTF file to view it." : "Open an STL, PLY, or glTF file to view it.",
+            /* @__PURE__ */ jsxRuntimeExports.jsx("br", {}),
+            "There is no server involved; all processing of the file will happen in JavaScript in this browser."
+          ] }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            OpenFileButton,
+            {
+              outlined: true,
+              viewerId
+            }
+          ),
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            IconButton,
+            {
+              size: "small",
+              onClick: handleClose,
+              style: {
+                position: "absolute",
+                top: "2px",
+                right: "2px"
+              },
+              children: /* @__PURE__ */ jsxRuntimeExports.jsx(
+                CloseIcon,
+                {
+                  style: {
+                    fontSize: "small"
+                  }
+                }
+              )
+            }
+          )
+        ]
+      }
+    );
+  }, [
+    finePointer,
+    palette,
+    viewerId
+  ]);
   console.log(`Viewer component ${id} render count ${componentRenderCount++}`);
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(
     "div",
     {
       ...rest,
+      style: {
+        // So that the hint and progress bar are placed in this viewer.
+        position: "relative",
+        ...style2
+      },
+      onDragOver: handleDragOver,
+      onDrop: handleDroppedFiles,
       children: [
         /* @__PURE__ */ jsxRuntimeExports.jsx(
           "canvas",
@@ -29999,11 +35643,10 @@ function Viewer({ viewerId, ...rest }) {
               width: "100%",
               height: "100%"
             },
-            ref: canvas,
-            onDragOver: handleDragOver,
-            onDrop: handleDroppedFiles
+            ref: canvas
           }
         ),
+        renderHint(!hasModel && !hintClosed && progress <= 0),
         renderProgressBar(progress)
       ]
     }
@@ -30012,15 +35655,16 @@ function Viewer({ viewerId, ...rest }) {
 let renderCount = 0;
 const LEFT_VIEWER = "left_viewer";
 const RIGHT_VIEWER = "right_viewer";
-const NUM_VIEWERS = DEVELOPER_BUILD ? 2 : 1;
 function App() {
   const [count, setCount] = reactExports.useState(0);
   const [showPanel, setShowPanel] = reactExports.useState(true);
+  const [showDeveloperControls, setShowDeveloperControls] = reactExports.useState(DEVELOPER_BUILD);
   const [infoPanel, setInfoPanel] = reactExports.useState(null);
   const [use16BitIndices, setUse16BitIndices] = reactExports.useState(() => PLY.maxVerticesPerGeometry <= PLY_MAX_VERTICES_FOR_16_BIT_INDICES);
   const { palette } = useTheme();
   const createViewerState = useViewerStore((store) => store.createViewerState);
   const currentViewerId = useViewerStore((store) => store.current);
+  const requestScene = useViewerStore((store) => store.requestScene);
   const setCurrentViewer = useViewerStore((store) => store.setCurrentViewer);
   const setViewerState = useViewerStore((store) => store.setViewerState);
   const viewerStates = useViewerStore((store) => store.viewers);
@@ -30036,7 +35680,7 @@ function App() {
     currentViewerId,
     viewerStates
   ]);
-  const { boxesVisible, cullBackFaces, edgesVisible, twoSidedLighting } = reactExports.useMemo(() => {
+  const { boxesVisible, cullBackFaces, edgesVisible, sceneName, twoSidedLighting } = reactExports.useMemo(() => {
     const state = currentViewerId ? viewerStates.get(currentViewerId) : null;
     return state ?? createViewerState();
   }, [
@@ -30052,7 +35696,7 @@ function App() {
   );
   const buildTimeStamp = reactExports.useMemo(
     () => {
-      const date = /* @__PURE__ */ new Date(1796009108801);
+      const date = /* @__PURE__ */ new Date(1797222036674);
       const Y = date.getFullYear();
       const M = String(date.getMonth() + 1).padStart(2, "0");
       const D = String(date.getDate()).padStart(2, "0");
@@ -30245,6 +35889,18 @@ function App() {
     setViewerState,
     viewerStates
   ]);
+  const handleSceneChange = reactExports.useCallback(
+    (event) => {
+      requestScene(event.target.value);
+    },
+    [requestScene]
+  );
+  const handleShowDeveloperControls = reactExports.useCallback(
+    () => {
+      setShowDeveloperControls((show) => !show);
+    },
+    []
+  );
   const verticalSpace = reactExports.useCallback(
     (height2) => {
       height2 ?? (height2 = 10);
@@ -30280,6 +35936,7 @@ function App() {
       return null;
     }
     const disabled = !viewer;
+    const listedScenes = SAMPLE_SCENES.filter((scene) => showDeveloperControls || !scene.developer);
     return /* @__PURE__ */ jsxRuntimeExports.jsx(
       Panel,
       {
@@ -30298,6 +35955,51 @@ function App() {
               alignItems: "flex-start"
             },
             children: [
+              /* @__PURE__ */ jsxRuntimeExports.jsx(
+                OpenFileButton,
+                {
+                  disabled
+                }
+              ),
+              /* @__PURE__ */ jsxRuntimeExports.jsx(
+                Select,
+                {
+                  variant: "standard",
+                  disableUnderline: true,
+                  disabled,
+                  displayEmpty: true,
+                  value: sceneName && listedScenes.some((scene) => scene.name === sceneName) ? sceneName : "",
+                  onChange: handleSceneChange,
+                  renderValue: () => "Load samples",
+                  sx: {
+                    marginLeft: "38px",
+                    fontSize: "14px",
+                    color: palette.text.primary
+                  },
+                  children: listedScenes.map(
+                    (scene) => /* @__PURE__ */ jsxRuntimeExports.jsxs(
+                      MenuItem,
+                      {
+                        value: scene.name,
+                        sx: { fontSize: "14px", paddingLeft: "6px" },
+                        children: [
+                          /* @__PURE__ */ jsxRuntimeExports.jsx(
+                            Radio,
+                            {
+                              checked: scene.name === sceneName,
+                              size: "small",
+                              sx: { padding: "0px 6px 0px 0px" }
+                            }
+                          ),
+                          scene.name
+                        ]
+                      },
+                      scene.name
+                    )
+                  )
+                }
+              ),
+              verticalSpace(),
               /* @__PURE__ */ jsxRuntimeExports.jsx(
                 Button,
                 {
@@ -30323,34 +36025,8 @@ function App() {
                 Button,
                 {
                   disabled,
-                  onClick: handleAllowAnimations,
-                  value: viewer ? viewer.options.animations.allow : false,
-                  children: "Allow animations"
-                }
-              ),
-              verticalSpace(),
-              /* @__PURE__ */ jsxRuntimeExports.jsx(
-                Button,
-                {
-                  disabled,
-                  onClick: handleViewerRender,
-                  children: "Render viewer"
-                }
-              ),
-              /* @__PURE__ */ jsxRuntimeExports.jsx(
-                Button,
-                {
-                  disabled,
                   onClick: handleViewerReset,
                   children: "Reset navigation"
-                }
-              ),
-              /* @__PURE__ */ jsxRuntimeExports.jsx(
-                Button,
-                {
-                  disabled,
-                  onClick: handleSimulateDeviceLost,
-                  children: "Simulate device lost"
                 }
               ),
               verticalSpace(),
@@ -30396,27 +36072,9 @@ function App() {
                 Button,
                 {
                   disabled,
-                  onClick: handleFrustumCulling,
-                  value: viewer ? viewer.frustumCulling : true,
-                  children: "Frustum culling"
-                }
-              ),
-              /* @__PURE__ */ jsxRuntimeExports.jsx(
-                Button,
-                {
-                  disabled,
                   onClick: handleShowGrid,
                   value: viewer ? (_a2 = viewer.getDecorator(Grid.getClassName())) == null ? void 0 : _a2.visible : false,
                   children: "Grid"
-                }
-              ),
-              /* @__PURE__ */ jsxRuntimeExports.jsx(
-                Button,
-                {
-                  disabled,
-                  onClick: handleShowBoundingBoxes,
-                  value: boxesVisible,
-                  children: "Bounding boxes"
                 }
               ),
               /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -30437,24 +36095,81 @@ function App() {
                   children: "Two-sided lighting"
                 }
               ),
+              verticalSpace(),
               /* @__PURE__ */ jsxRuntimeExports.jsx(
                 Button,
                 {
-                  disabled,
-                  onClick: handleCullBackFaces,
-                  value: cullBackFaces,
-                  children: "Cull back faces"
+                  onClick: handleShowDeveloperControls,
+                  value: showDeveloperControls,
+                  children: "Show developer controls"
                 }
               ),
-              /* @__PURE__ */ jsxRuntimeExports.jsx(
-                Button,
-                {
-                  disabled,
-                  onClick: handleUse16BitIndices,
-                  value: use16BitIndices,
-                  children: "16-bit indices"
-                }
-              ),
+              showDeveloperControls ? /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
+                verticalSpace(),
+                /* @__PURE__ */ jsxRuntimeExports.jsx(
+                  Button,
+                  {
+                    disabled,
+                    onClick: handleAllowAnimations,
+                    value: viewer ? viewer.options.animations.allow : false,
+                    children: "Allow animations"
+                  }
+                ),
+                verticalSpace(),
+                /* @__PURE__ */ jsxRuntimeExports.jsx(
+                  Button,
+                  {
+                    disabled,
+                    onClick: handleViewerRender,
+                    children: "Render viewer"
+                  }
+                ),
+                /* @__PURE__ */ jsxRuntimeExports.jsx(
+                  Button,
+                  {
+                    disabled,
+                    onClick: handleSimulateDeviceLost,
+                    children: "Simulate device lost"
+                  }
+                ),
+                verticalSpace(),
+                /* @__PURE__ */ jsxRuntimeExports.jsx(
+                  Button,
+                  {
+                    disabled,
+                    onClick: handleFrustumCulling,
+                    value: viewer ? viewer.frustumCulling : true,
+                    children: "Frustum culling"
+                  }
+                ),
+                /* @__PURE__ */ jsxRuntimeExports.jsx(
+                  Button,
+                  {
+                    disabled,
+                    onClick: handleShowBoundingBoxes,
+                    value: boxesVisible,
+                    children: "Bounding boxes"
+                  }
+                ),
+                /* @__PURE__ */ jsxRuntimeExports.jsx(
+                  Button,
+                  {
+                    disabled,
+                    onClick: handleCullBackFaces,
+                    value: cullBackFaces,
+                    children: "Cull back faces"
+                  }
+                ),
+                /* @__PURE__ */ jsxRuntimeExports.jsx(
+                  Button,
+                  {
+                    disabled,
+                    onClick: handleUse16BitIndices,
+                    value: use16BitIndices,
+                    children: "16-bit indices"
+                  }
+                )
+              ] }) : null,
               verticalSpace(),
               /* @__PURE__ */ jsxRuntimeExports.jsx(
                 "div",
@@ -30483,7 +36198,9 @@ function App() {
     handleCullBackFaces,
     handleFrustumCulling,
     handleSaveScreenshot,
+    handleSceneChange,
     handleShowBoundingBoxes,
+    handleShowDeveloperControls,
     handleShowGpuInfo,
     handleShowGrid,
     handleShowStats,
@@ -30496,7 +36213,10 @@ function App() {
     handleViewerRender,
     handleViewerReset,
     infoPanel,
+    palette,
     panelBackground,
+    sceneName,
+    showDeveloperControls,
     showPanel,
     twoSidedLighting,
     use16BitIndices,
@@ -30504,7 +36224,7 @@ function App() {
     viewer
   ]);
   const renderViewer = reactExports.useCallback((viewerId) => {
-    const border2 = NUM_VIEWERS > 1 ? `1px ${viewerId === currentViewerId ? "solid red" : "solid transparent"}` : "none";
+    const border2 = "none";
     return /* @__PURE__ */ jsxRuntimeExports.jsx(
       "div",
       {
@@ -30536,7 +36256,7 @@ function App() {
   }, [
     renderViewer
   ]);
-  const rightViewer = reactExports.useMemo(() => {
+  reactExports.useMemo(() => {
     return renderViewer(RIGHT_VIEWER);
   }, [
     renderViewer
@@ -30558,6 +36278,8 @@ function App() {
               position: "absolute",
               top: "10px",
               left: "10px",
+              zIndex: 1,
+              // Over the viewers, which are positioned too.
               display: "flex",
               flexDirection: "row",
               gap: "10px"
@@ -30596,7 +36318,7 @@ function App() {
             },
             children: [
               leftViewer,
-              NUM_VIEWERS > 1 ? rightViewer : null
+              null
             ]
           }
         ) })
@@ -30894,7 +36616,7 @@ var hasRequiredReactDomClient_production;
 function requireReactDomClient_production() {
   if (hasRequiredReactDomClient_production) return reactDomClient_production;
   hasRequiredReactDomClient_production = 1;
-  var Scheduler = requireScheduler(), React2 = requireReact(), ReactDOM = requireReactDom();
+  var Scheduler = requireScheduler(), React2 = requireReact(), ReactDOM2 = requireReactDom();
   function formatProdErrorMessage(code2) {
     var url = "https://react.dev/errors/" + code2;
     if (1 < arguments.length) {
@@ -31165,7 +36887,7 @@ function requireReactDomClient_production() {
       }
     return null;
   }
-  var isArrayImpl = Array.isArray, ReactSharedInternals = React2.__CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE, ReactDOMSharedInternals = ReactDOM.__DOM_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE, sharedNotPendingObject = {
+  var isArrayImpl = Array.isArray, ReactSharedInternals = React2.__CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE, ReactDOMSharedInternals = ReactDOM2.__DOM_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE, sharedNotPendingObject = {
     pending: false,
     data: null,
     method: null,
@@ -36919,18 +42641,18 @@ function requireReactDomClient_production() {
           if (popHydrationState(workInProgress2))
             prepareToHydrateHostInstance(workInProgress2);
           else {
-            var ownerDocument = getOwnerDocumentFromRootContainer(
+            var ownerDocument2 = getOwnerDocumentFromRootContainer(
               rootInstanceStackCursor.current
             );
             switch (nextResource) {
               case 1:
-                nextResource = ownerDocument.createElementNS(
+                nextResource = ownerDocument2.createElementNS(
                   "http://www.w3.org/2000/svg",
                   type
                 );
                 break;
               case 2:
-                nextResource = ownerDocument.createElementNS(
+                nextResource = ownerDocument2.createElementNS(
                   "http://www.w3.org/1998/Math/MathML",
                   type
                 );
@@ -36938,52 +42660,52 @@ function requireReactDomClient_production() {
               default:
                 switch (type) {
                   case "svg":
-                    nextResource = ownerDocument.createElementNS(
+                    nextResource = ownerDocument2.createElementNS(
                       "http://www.w3.org/2000/svg",
                       type
                     );
                     break;
                   case "math":
-                    nextResource = ownerDocument.createElementNS(
+                    nextResource = ownerDocument2.createElementNS(
                       "http://www.w3.org/1998/Math/MathML",
                       type
                     );
                     break;
                   case "script":
-                    nextResource = ownerDocument.createElement("div");
+                    nextResource = ownerDocument2.createElement("div");
                     nextResource.innerHTML = "<script><\/script>";
                     nextResource = nextResource.removeChild(
                       nextResource.firstChild
                     );
                     break;
                   case "select":
-                    nextResource = "string" === typeof newProps.is ? ownerDocument.createElement("select", {
+                    nextResource = "string" === typeof newProps.is ? ownerDocument2.createElement("select", {
                       is: newProps.is
-                    }) : ownerDocument.createElement("select");
+                    }) : ownerDocument2.createElement("select");
                     newProps.multiple ? nextResource.multiple = true : newProps.size && (nextResource.size = newProps.size);
                     break;
                   default:
-                    nextResource = "string" === typeof newProps.is ? ownerDocument.createElement(type, { is: newProps.is }) : ownerDocument.createElement(type);
+                    nextResource = "string" === typeof newProps.is ? ownerDocument2.createElement(type, { is: newProps.is }) : ownerDocument2.createElement(type);
                 }
             }
             nextResource[internalInstanceKey] = workInProgress2;
             nextResource[internalPropsKey] = newProps;
-            a: for (ownerDocument = workInProgress2.child; null !== ownerDocument; ) {
-              if (5 === ownerDocument.tag || 6 === ownerDocument.tag)
-                nextResource.appendChild(ownerDocument.stateNode);
-              else if (4 !== ownerDocument.tag && 27 !== ownerDocument.tag && null !== ownerDocument.child) {
-                ownerDocument.child.return = ownerDocument;
-                ownerDocument = ownerDocument.child;
+            a: for (ownerDocument2 = workInProgress2.child; null !== ownerDocument2; ) {
+              if (5 === ownerDocument2.tag || 6 === ownerDocument2.tag)
+                nextResource.appendChild(ownerDocument2.stateNode);
+              else if (4 !== ownerDocument2.tag && 27 !== ownerDocument2.tag && null !== ownerDocument2.child) {
+                ownerDocument2.child.return = ownerDocument2;
+                ownerDocument2 = ownerDocument2.child;
                 continue;
               }
-              if (ownerDocument === workInProgress2) break a;
-              for (; null === ownerDocument.sibling; ) {
-                if (null === ownerDocument.return || ownerDocument.return === workInProgress2)
+              if (ownerDocument2 === workInProgress2) break a;
+              for (; null === ownerDocument2.sibling; ) {
+                if (null === ownerDocument2.return || ownerDocument2.return === workInProgress2)
                   break a;
-                ownerDocument = ownerDocument.return;
+                ownerDocument2 = ownerDocument2.return;
               }
-              ownerDocument.sibling.return = ownerDocument.return;
-              ownerDocument = ownerDocument.sibling;
+              ownerDocument2.sibling.return = ownerDocument2.return;
+              ownerDocument2 = ownerDocument2.sibling;
             }
             workInProgress2.stateNode = nextResource;
             a: switch (setInitialProperties(nextResource, type, newProps), type) {
@@ -40745,8 +46467,8 @@ function requireReactDomClient_production() {
       allNativeEvents.forEach(function(domEventName) {
         "selectionchange" !== domEventName && (nonDelegatedEvents.has(domEventName) || listenToNativeEvent(domEventName, false, rootContainerElement), listenToNativeEvent(domEventName, true, rootContainerElement));
       });
-      var ownerDocument = 9 === rootContainerElement.nodeType ? rootContainerElement : rootContainerElement.ownerDocument;
-      null === ownerDocument || ownerDocument[listeningMarker] || (ownerDocument[listeningMarker] = true, listenToNativeEvent("selectionchange", false, ownerDocument));
+      var ownerDocument2 = 9 === rootContainerElement.nodeType ? rootContainerElement : rootContainerElement.ownerDocument;
+      null === ownerDocument2 || ownerDocument2[listeningMarker] || (ownerDocument2[listeningMarker] = true, listenToNativeEvent("selectionchange", false, ownerDocument2));
     }
   }
   function addTrappedEventListener(targetContainer, domEventName, eventSystemFlags, isCapturePhaseListener) {
@@ -42093,29 +47815,29 @@ function requireReactDomClient_production() {
     var rect = instance.getBoundingClientRect(), computedStyle = getComputedStyle(instance);
     return createMeasurement(rect, computedStyle, instance);
   }
-  function forceLayout(ownerDocument) {
-    return ownerDocument.documentElement.clientHeight;
+  function forceLayout(ownerDocument2) {
+    return ownerDocument2.documentElement.clientHeight;
   }
   function waitForImageToLoad(resolve) {
     this.addEventListener("load", resolve);
     this.addEventListener("error", resolve);
   }
   function startViewTransition(suspendedState, rootContainer, transitionTypes, mutationCallback, layoutCallback, afterMutationCallback, spawnedWorkCallback, passiveCallback, errorCallback) {
-    var ownerDocument = 9 === rootContainer.nodeType ? rootContainer : rootContainer.ownerDocument;
+    var ownerDocument2 = 9 === rootContainer.nodeType ? rootContainer : rootContainer.ownerDocument;
     try {
-      var transition = ownerDocument.startViewTransition({
+      var transition = ownerDocument2.startViewTransition({
         update: function() {
-          var ownerWindow = ownerDocument.defaultView, pendingNavigation = ownerWindow.navigation && ownerWindow.navigation.transition, previousFontLoadingStatus = ownerDocument.fonts.status;
+          var ownerWindow2 = ownerDocument2.defaultView, pendingNavigation = ownerWindow2.navigation && ownerWindow2.navigation.transition, previousFontLoadingStatus = ownerDocument2.fonts.status;
           mutationCallback();
           var blockingPromises = [];
-          "loaded" === previousFontLoadingStatus && (forceLayout(ownerDocument), "loading" === ownerDocument.fonts.status && blockingPromises.push(ownerDocument.fonts.ready));
+          "loaded" === previousFontLoadingStatus && (forceLayout(ownerDocument2), "loading" === ownerDocument2.fonts.status && blockingPromises.push(ownerDocument2.fonts.ready));
           previousFontLoadingStatus = blockingPromises.length;
           if (null !== suspendedState)
             for (var suspenseyImages = suspendedState.suspenseyImages, imgBytes = 0, i = 0; i < suspenseyImages.length; i++) {
               var suspenseyImage = suspenseyImages[i];
               if (!suspenseyImage.complete) {
                 var rect = suspenseyImage.getBoundingClientRect();
-                if (0 < rect.bottom && 0 < rect.right && rect.top < ownerWindow.innerHeight && rect.left < ownerWindow.innerWidth) {
+                if (0 < rect.bottom && 0 < rect.right && rect.top < ownerWindow2.innerHeight && rect.left < ownerWindow2.innerWidth) {
                   imgBytes += estimateImageBytes(suspenseyImage);
                   if (imgBytes > estimatedBytesWithinLimit) {
                     blockingPromises.length = previousFontLoadingStatus;
@@ -42129,12 +47851,12 @@ function requireReactDomClient_production() {
               }
             }
           if (0 < blockingPromises.length)
-            return ownerWindow = Promise.race([
+            return ownerWindow2 = Promise.race([
               Promise.all(blockingPromises),
               new Promise(function(resolve) {
                 return setTimeout(resolve, 500);
               })
-            ]).then(layoutCallback, layoutCallback), (pendingNavigation ? Promise.allSettled([pendingNavigation.finished, ownerWindow]) : ownerWindow).then(afterMutationCallback, afterMutationCallback);
+            ]).then(layoutCallback, layoutCallback), (pendingNavigation ? Promise.allSettled([pendingNavigation.finished, ownerWindow2]) : ownerWindow2).then(afterMutationCallback, afterMutationCallback);
           layoutCallback();
           if (pendingNavigation)
             return pendingNavigation.finished.then(
@@ -42145,11 +47867,11 @@ function requireReactDomClient_production() {
         },
         types: transitionTypes
       });
-      ownerDocument.__reactViewTransition = transition;
+      ownerDocument2.__reactViewTransition = transition;
       var viewTransitionAnimations = [];
       transition.ready.then(
         function() {
-          for (var animations = ownerDocument.documentElement.getAnimations({
+          for (var animations = ownerDocument2.documentElement.getAnimations({
             subtree: true
           }), i = 0; i < animations.length; i++) {
             var animation = animations[i], effect = animation.effect, pseudoElement = effect.pseudoElement;
@@ -42182,7 +47904,7 @@ function requireReactDomClient_production() {
           spawnedWorkCallback();
         },
         function(error) {
-          ownerDocument.__reactViewTransition === transition && (ownerDocument.__reactViewTransition = null);
+          ownerDocument2.__reactViewTransition === transition && (ownerDocument2.__reactViewTransition = null);
           try {
             if ("object" === typeof error && null !== error)
               switch (error.name) {
@@ -42199,7 +47921,7 @@ function requireReactDomClient_production() {
       transition.finished.finally(function() {
         for (var i = 0; i < viewTransitionAnimations.length; i++)
           viewTransitionAnimations[i].cancel();
-        ownerDocument.__reactViewTransition === transition && (ownerDocument.__reactViewTransition = null);
+        ownerDocument2.__reactViewTransition === transition && (ownerDocument2.__reactViewTransition = null);
         passiveCallback();
       });
       return transition;
@@ -42801,16 +48523,16 @@ function requireReactDomClient_production() {
     return "$!" === instance.data || "$?" === instance.data && "loading" !== instance.ownerDocument.readyState;
   }
   function registerSuspenseInstanceRetry(instance, callback) {
-    var ownerDocument = instance.ownerDocument;
+    var ownerDocument2 = instance.ownerDocument;
     if ("$~" === instance.data) instance._reactRetry = callback;
-    else if ("$?" !== instance.data || "loading" !== ownerDocument.readyState)
+    else if ("$?" !== instance.data || "loading" !== ownerDocument2.readyState)
       callback();
     else {
       var listener = function() {
         callback();
-        ownerDocument.removeEventListener("DOMContentLoaded", listener);
+        ownerDocument2.removeEventListener("DOMContentLoaded", listener);
       };
-      ownerDocument.addEventListener("DOMContentLoaded", listener);
+      ownerDocument2.addEventListener("DOMContentLoaded", listener);
       instance._reactRetry = listener;
     }
   }
@@ -42941,12 +48663,12 @@ function requireReactDomClient_production() {
   }
   var globalDocument = "undefined" === typeof document ? null : document;
   function preconnectAs(rel, href, crossOrigin) {
-    var ownerDocument = globalDocument;
-    if (ownerDocument && "string" === typeof href && href) {
+    var ownerDocument2 = globalDocument;
+    if (ownerDocument2 && "string" === typeof href && href) {
       var limitedEscapedHref = escapeSelectorAttributeValueInsideDoubleQuotes(href);
       limitedEscapedHref = 'link[rel="' + rel + '"][href="' + limitedEscapedHref + '"]';
       "string" === typeof crossOrigin && (limitedEscapedHref += '[crossorigin="' + crossOrigin + '"]');
-      preconnectsSet.has(limitedEscapedHref) || (preconnectsSet.add(limitedEscapedHref), rel = { rel, crossOrigin, href }, null === ownerDocument.querySelector(limitedEscapedHref) && (href = ownerDocument.createElement("link"), setInitialProperties(href, "link", rel), markNodeAsHoistable(href), ownerDocument.head.appendChild(href)));
+      preconnectsSet.has(limitedEscapedHref) || (preconnectsSet.add(limitedEscapedHref), rel = { rel, crossOrigin, href }, null === ownerDocument2.querySelector(limitedEscapedHref) && (href = ownerDocument2.createElement("link"), setInitialProperties(href, "link", rel), markNodeAsHoistable(href), ownerDocument2.head.appendChild(href)));
     }
   }
   function prefetchDNS(href) {
@@ -42959,8 +48681,8 @@ function requireReactDomClient_production() {
   }
   function preload(href, as, options2) {
     previousDispatcher.L(href, as, options2);
-    var ownerDocument = globalDocument;
-    if (ownerDocument && href && as) {
+    var ownerDocument2 = globalDocument;
+    if (ownerDocument2 && href && as) {
       var preloadSelector = 'link[rel="preload"][as="' + escapeSelectorAttributeValueInsideDoubleQuotes(as) + '"]';
       "image" === as ? options2 && options2.imageSrcSet ? (preloadSelector += '[imagesrcset="' + escapeSelectorAttributeValueInsideDoubleQuotes(
         options2.imageSrcSet
@@ -42982,21 +48704,21 @@ function requireReactDomClient_production() {
           as
         },
         options2
-      ), preloadPropsMap.set(key, href), null !== ownerDocument.querySelector(preloadSelector) || "style" === as && ownerDocument.querySelector(getStylesheetSelectorFromKey(key)) || "script" === as && ownerDocument.querySelector(getScriptSelectorFromKey(key))))) {
-        var instance = ownerDocument.createElement("link");
+      ), preloadPropsMap.set(key, href), null !== ownerDocument2.querySelector(preloadSelector) || "style" === as && ownerDocument2.querySelector(getStylesheetSelectorFromKey(key)) || "script" === as && ownerDocument2.querySelector(getScriptSelectorFromKey(key))))) {
+        var instance = ownerDocument2.createElement("link");
         setInitialProperties(instance, "link", href);
         "style" === as && (instance[internalLoadPendingKey] = true, instance.onload = instance.onerror = function() {
           clearPendingLoadOnNode(instance);
         });
         markNodeAsHoistable(instance);
-        ownerDocument.head.appendChild(instance);
+        ownerDocument2.head.appendChild(instance);
       }
     }
   }
   function preloadModule(href, options2) {
     previousDispatcher.m(href, options2);
-    var ownerDocument = globalDocument;
-    if (ownerDocument && href) {
+    var ownerDocument2 = globalDocument;
+    if (ownerDocument2 && href) {
       var as = options2 && "string" === typeof options2.as ? options2.as : "script", preloadSelector = 'link[rel="modulepreload"][as="' + escapeSelectorAttributeValueInsideDoubleQuotes(as) + '"][href="' + escapeSelectorAttributeValueInsideDoubleQuotes(href) + '"]', key = preloadSelector;
       switch (as) {
         case "audioworklet":
@@ -43007,7 +48729,7 @@ function requireReactDomClient_production() {
         case "script":
           key = getScriptKey(href);
       }
-      if (!preloadPropsMap.has(key) && (href = assign2({ rel: "modulepreload", href }, options2), preloadPropsMap.set(key, href), null === ownerDocument.querySelector(preloadSelector))) {
+      if (!preloadPropsMap.has(key) && (href = assign2({ rel: "modulepreload", href }, options2), preloadPropsMap.set(key, href), null === ownerDocument2.querySelector(preloadSelector))) {
         switch (as) {
           case "audioworklet":
           case "paintworklet":
@@ -43015,26 +48737,26 @@ function requireReactDomClient_production() {
           case "sharedworker":
           case "worker":
           case "script":
-            if (ownerDocument.querySelector(getScriptSelectorFromKey(key)))
+            if (ownerDocument2.querySelector(getScriptSelectorFromKey(key)))
               return;
         }
-        as = ownerDocument.createElement("link");
+        as = ownerDocument2.createElement("link");
         setInitialProperties(as, "link", href);
         markNodeAsHoistable(as);
-        ownerDocument.head.appendChild(as);
+        ownerDocument2.head.appendChild(as);
       }
     }
   }
   function preinitStyle(href, precedence, options2) {
     previousDispatcher.S(href, precedence, options2);
-    var ownerDocument = globalDocument;
-    if (ownerDocument && href) {
-      var styles2 = getResourcesFromRoot(ownerDocument).hoistableStyles, key = getStyleKey(href);
+    var ownerDocument2 = globalDocument;
+    if (ownerDocument2 && href) {
+      var styles2 = getResourcesFromRoot(ownerDocument2).hoistableStyles, key = getStyleKey(href);
       precedence = precedence || "default";
       var resource = styles2.get(key);
       if (!resource) {
         var state = { loading: 0, preload: null };
-        if (resource = ownerDocument.querySelector(
+        if (resource = ownerDocument2.querySelector(
           getStylesheetSelectorFromKey(key)
         ))
           state.loading = 5;
@@ -43044,7 +48766,7 @@ function requireReactDomClient_production() {
             options2
           );
           (options2 = preloadPropsMap.get(key)) && adoptPreloadPropsForStylesheet(href, options2);
-          var link = resource = ownerDocument.createElement("link");
+          var link = resource = ownerDocument2.createElement("link");
           markNodeAsHoistable(link);
           setInitialProperties(link, "link", href);
           link._p = new Promise(function(resolve, reject) {
@@ -43058,7 +48780,7 @@ function requireReactDomClient_production() {
             state.loading |= 2;
           });
           state.loading |= 4;
-          insertStylesheet(resource, precedence, ownerDocument);
+          insertStylesheet(resource, precedence, ownerDocument2);
         }
         resource = {
           type: "stylesheet",
@@ -43072,10 +48794,10 @@ function requireReactDomClient_production() {
   }
   function preinitScript(src, options2) {
     previousDispatcher.X(src, options2);
-    var ownerDocument = globalDocument;
-    if (ownerDocument && src) {
-      var scripts = getResourcesFromRoot(ownerDocument).hoistableScripts, key = getScriptKey(src), resource = scripts.get(key);
-      resource || (resource = ownerDocument.querySelector(getScriptSelectorFromKey(key)), resource || (src = assign2({ src, async: true }, options2), (options2 = preloadPropsMap.get(key)) && adoptPreloadPropsForScript(src, options2), resource = ownerDocument.createElement("script"), markNodeAsHoistable(resource), setInitialProperties(resource, "link", src), ownerDocument.head.appendChild(resource)), resource = {
+    var ownerDocument2 = globalDocument;
+    if (ownerDocument2 && src) {
+      var scripts = getResourcesFromRoot(ownerDocument2).hoistableScripts, key = getScriptKey(src), resource = scripts.get(key);
+      resource || (resource = ownerDocument2.querySelector(getScriptSelectorFromKey(key)), resource || (src = assign2({ src, async: true }, options2), (options2 = preloadPropsMap.get(key)) && adoptPreloadPropsForScript(src, options2), resource = ownerDocument2.createElement("script"), markNodeAsHoistable(resource), setInitialProperties(resource, "link", src), ownerDocument2.head.appendChild(resource)), resource = {
         type: "script",
         instance: resource,
         count: 1,
@@ -43085,10 +48807,10 @@ function requireReactDomClient_production() {
   }
   function preinitModuleScript(src, options2) {
     previousDispatcher.M(src, options2);
-    var ownerDocument = globalDocument;
-    if (ownerDocument && src) {
-      var scripts = getResourcesFromRoot(ownerDocument).hoistableScripts, key = getScriptKey(src), resource = scripts.get(key);
-      resource || (resource = ownerDocument.querySelector(getScriptSelectorFromKey(key)), resource || (src = assign2({ src, async: true, type: "module" }, options2), (options2 = preloadPropsMap.get(key)) && adoptPreloadPropsForScript(src, options2), resource = ownerDocument.createElement("script"), markNodeAsHoistable(resource), setInitialProperties(resource, "link", src), ownerDocument.head.appendChild(resource)), resource = {
+    var ownerDocument2 = globalDocument;
+    if (ownerDocument2 && src) {
+      var scripts = getResourcesFromRoot(ownerDocument2).hoistableScripts, key = getScriptKey(src), resource = scripts.get(key);
+      resource || (resource = ownerDocument2.querySelector(getScriptSelectorFromKey(key)), resource || (src = assign2({ src, async: true, type: "module" }, options2), (options2 = preloadPropsMap.get(key)) && adoptPreloadPropsForScript(src, options2), resource = ownerDocument2.createElement("script"), markNodeAsHoistable(resource), setInitialProperties(resource, "link", src), ownerDocument2.head.appendChild(resource)), resource = {
         type: "script",
         instance: resource,
         count: 1,
@@ -43172,8 +48894,8 @@ function requireReactDomClient_production() {
       precedence: null
     });
   }
-  function preloadStylesheet(ownerDocument, key, preloadProps, state) {
-    if (key = ownerDocument.querySelector(
+  function preloadStylesheet(ownerDocument2, key, preloadProps, state) {
+    if (key = ownerDocument2.querySelector(
       'link[rel="preload"][as="style"][' + key + "]"
     )) {
       if (true !== key[internalLoadPendingKey]) {
@@ -43181,7 +48903,7 @@ function requireReactDomClient_production() {
         return;
       }
     } else
-      key = ownerDocument.createElement("link"), key[internalLoadPendingKey] = true, key.onload = key.onerror = clearPendingLoadOnNode.bind(null, key), setInitialProperties(key, "link", preloadProps), markNodeAsHoistable(key), ownerDocument.head.appendChild(key);
+      key = ownerDocument2.createElement("link"), key[internalLoadPendingKey] = true, key.onload = key.onerror = clearPendingLoadOnNode.bind(null, key), setInitialProperties(key, "link", preloadProps), markNodeAsHoistable(key), ownerDocument2.head.appendChild(key);
     state.preload = key;
     key.addEventListener("load", function() {
       return state.loading |= 1;
@@ -43284,18 +49006,18 @@ function requireReactDomClient_production() {
     null == scriptProps.integrity && (scriptProps.integrity = preloadProps.integrity);
   }
   var tagCaches = null;
-  function getHydratableHoistableCache(type, keyAttribute, ownerDocument) {
+  function getHydratableHoistableCache(type, keyAttribute, ownerDocument2) {
     if (null === tagCaches) {
       var cache = /* @__PURE__ */ new Map();
       var caches = tagCaches = /* @__PURE__ */ new Map();
-      caches.set(ownerDocument, cache);
+      caches.set(ownerDocument2, cache);
     } else
-      caches = tagCaches, cache = caches.get(ownerDocument), cache || (cache = /* @__PURE__ */ new Map(), caches.set(ownerDocument, cache));
+      caches = tagCaches, cache = caches.get(ownerDocument2), cache || (cache = /* @__PURE__ */ new Map(), caches.set(ownerDocument2, cache));
     if (cache.has(type)) return cache;
     cache.set(type, null);
-    ownerDocument = ownerDocument.getElementsByTagName(type);
-    for (caches = 0; caches < ownerDocument.length; caches++) {
-      var node2 = ownerDocument[caches];
+    ownerDocument2 = ownerDocument2.getElementsByTagName(type);
+    for (caches = 0; caches < ownerDocument2.length; caches++) {
+      var node2 = ownerDocument2[caches];
       if (!(node2[internalHoistableMarker] || node2[internalInstanceKey] || "link" === type && "stylesheet" === node2.getAttribute("rel")) && "http://www.w3.org/2000/svg" !== node2.namespaceURI) {
         var nodeKey = node2.getAttribute(keyAttribute) || "";
         nodeKey = type + nodeKey;
@@ -44207,4 +49929,4 @@ clientExports.createRoot(document.getElementById("root")).render(
     /* @__PURE__ */ jsxRuntimeExports.jsx(App, {})
   ] }) })
 );
-//# sourceMappingURL=index-BiGfmQSq.js.map
+//# sourceMappingURL=index-C6trFoa8.js.map
