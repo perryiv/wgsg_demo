@@ -15692,26 +15692,74 @@ function Button(props) {
     );
   }
 }
+const VIEWER_PALETTES = {
+  light: [
+    // Cool, with the default first.
+    { name: "Sky", top: "#DDEEFF", bottom: "#778899", grid: "#000000" },
+    { name: "Mist", top: "#EEF3F8", bottom: "#A7B4C2", grid: "#000000" },
+    { name: "Steel", top: "#E1E7ED", bottom: "#7D8B99", grid: "#000000" },
+    { name: "Glacier", top: "#E6F4F8", bottom: "#8AA8B2", grid: "#000000" },
+    // Neutrals.
+    { name: "White", top: "#FFFFFF", bottom: "#FFFFFF", grid: "#000000" },
+    { name: "Paper", top: "#FFFFFF", bottom: "#D9DCDF", grid: "#000000" },
+    { name: "Silver", top: "#F2F2F2", bottom: "#B4B4B4", grid: "#000000" },
+    { name: "Gray", top: "#E2E2E2", bottom: "#8C8C8C", grid: "#000000" },
+    // Warm.
+    { name: "Linen", top: "#FAF5EE", bottom: "#CFC4B4", grid: "#000000" },
+    { name: "Sand", top: "#F6EFE4", bottom: "#B3A58F", grid: "#000000" },
+    { name: "Stone", top: "#EEEBE6", bottom: "#9C968D", grid: "#000000" },
+    { name: "Taupe", top: "#E9E2DC", bottom: "#968A80", grid: "#000000" },
+    // Soft tints.
+    { name: "Sage", top: "#EEF3EA", bottom: "#9AA892", grid: "#000000" },
+    { name: "Seafoam", top: "#EAF5F2", bottom: "#8FAFA6", grid: "#000000" },
+    { name: "Rose", top: "#F8ECEE", bottom: "#B8A0A5", grid: "#000000" },
+    { name: "Lavender", top: "#F0EDF6", bottom: "#A49EB6", grid: "#000000" },
+    // Stronger colors.
+    { name: "Ocean", top: "#CFE6F7", bottom: "#6890B0", grid: "#000000" },
+    { name: "Meadow", top: "#DCEFD2", bottom: "#76996A", grid: "#000000" },
+    { name: "Sunset", top: "#FCE3CC", bottom: "#C08A6A", grid: "#000000" },
+    { name: "Orchid", top: "#EEDDF2", bottom: "#9A80A8", grid: "#000000" }
+  ],
+  dark: [
+    // Cool, with the default first.
+    { name: "Slate", top: "#2B3440", bottom: "#0B0F14", grid: "#8899AA" },
+    { name: "Midnight", top: "#1F2A3A", bottom: "#080C12", grid: "#8899AA" },
+    { name: "Steel", top: "#333B44", bottom: "#101316", grid: "#8899AA" },
+    { name: "Deep sea", top: "#1A3038", bottom: "#061015", grid: "#8899AA" },
+    // Neutrals.
+    { name: "Charcoal", top: "#3C3C3C", bottom: "#121212", grid: "#8899AA" },
+    { name: "Graphite", top: "#2E2F31", bottom: "#0E0E0F", grid: "#8899AA" },
+    { name: "Smoke", top: "#262626", bottom: "#050505", grid: "#8899AA" },
+    { name: "Black", top: "#000000", bottom: "#000000", grid: "#8899AA" },
+    // Warm.
+    { name: "Espresso", top: "#3A2F28", bottom: "#100C09", grid: "#8899AA" },
+    { name: "Bronze", top: "#3E3426", bottom: "#141008", grid: "#8899AA" },
+    { name: "Clay", top: "#40302C", bottom: "#140E0C", grid: "#8899AA" },
+    { name: "Mocha", top: "#362E2E", bottom: "#0F0C0C", grid: "#8899AA" },
+    // Soft tints.
+    { name: "Forest", top: "#24332A", bottom: "#0A100C", grid: "#8899AA" },
+    { name: "Teal", top: "#1F3536", bottom: "#081011", grid: "#8899AA" },
+    { name: "Wine", top: "#3D262C", bottom: "#12090C", grid: "#8899AA" },
+    { name: "Plum", top: "#33293D", bottom: "#0E0A12", grid: "#8899AA" },
+    // Stronger colors.
+    { name: "Navy", top: "#1E2C55", bottom: "#060A18", grid: "#8899AA" },
+    { name: "Emerald", top: "#1C3F31", bottom: "#06120D", grid: "#8899AA" },
+    { name: "Burgundy", top: "#4A1E2A", bottom: "#14060A", grid: "#8899AA" },
+    { name: "Indigo", top: "#2E2A60", bottom: "#0A0918", grid: "#8899AA" }
+  ]
+};
 const theme = createTheme({
   colorSchemes: {
     // Uses system's default color mode.
     light: {
       palette: {
-        viewer: {
-          top: "#DDEEFF",
-          bottom: "#778899",
-          grid: "#000000"
-        }
+        viewer: VIEWER_PALETTES.light[0]
       }
     },
     dark: {
       // This makes dark mode available.
       palette: {
-        viewer: {
-          top: "#2B3440",
-          bottom: "#0B0F14",
-          grid: "#8899AA"
-        }
+        viewer: VIEWER_PALETTES.dark[0]
       }
     }
   }
@@ -34329,6 +34377,224 @@ const useViewerStore = create()((set2, get) => ({
     });
   }
 }));
+function createJSONStorage(getStorage, options) {
+  let storage;
+  try {
+    storage = getStorage();
+  } catch (e) {
+    return;
+  }
+  const persistStorage = {
+    getItem: (name) => {
+      var _a2;
+      const parse2 = (str2) => {
+        if (str2 === null) {
+          return null;
+        }
+        return JSON.parse(str2, void 0);
+      };
+      const str = (_a2 = storage.getItem(name)) != null ? _a2 : null;
+      if (isPromiseLike(str)) {
+        return str.then(parse2);
+      }
+      return parse2(str);
+    },
+    setItem: (name, newValue) => storage.setItem(name, JSON.stringify(newValue, void 0)),
+    removeItem: (name) => storage.removeItem(name)
+  };
+  return persistStorage;
+}
+const isPromiseLike = (value) => typeof (value == null ? void 0 : value.then) === "function";
+const toSyncThenable = (value) => ({
+  then(onFulfilled) {
+    return onFulfilled ? toThenable(onFulfilled)(value) : this;
+  }
+});
+const toThenable = (fn) => (input) => {
+  try {
+    const result = fn(input);
+    return isPromiseLike(result) ? result : toSyncThenable(result);
+  } catch (error) {
+    return {
+      then(_onFulfilled, onRejected) {
+        return onRejected ? toThenable(onRejected)(error) : this;
+      }
+    };
+  }
+};
+const persistImpl = (config2, baseOptions) => (set2, get, api) => {
+  let options = {
+    storage: createJSONStorage(() => window.localStorage),
+    partialize: (state) => state,
+    version: 0,
+    merge: (persistedState, currentState) => ({
+      ...currentState,
+      ...persistedState
+    }),
+    ...baseOptions
+  };
+  let hasHydrated = false;
+  let hydrationVersion = 0;
+  const hydrationListeners = /* @__PURE__ */ new Set();
+  const finishHydrationListeners = /* @__PURE__ */ new Set();
+  let storage = options.storage;
+  if (!storage) {
+    return config2(
+      (...args) => {
+        console.warn(
+          `[zustand persist middleware] Unable to update item '${options.name}', the given storage is currently unavailable.`
+        );
+        set2(...args);
+      },
+      get,
+      api
+    );
+  }
+  const setItem = () => {
+    const state = options.partialize({ ...get() });
+    return storage.setItem(options.name, {
+      state,
+      version: options.version
+    });
+  };
+  const savedSetState = api.setState;
+  api.setState = (...args) => {
+    savedSetState(...args);
+    return setItem();
+  };
+  const configResult = config2(
+    (...args) => {
+      set2(...args);
+      return setItem();
+    },
+    get,
+    api
+  );
+  api.getInitialState = () => configResult;
+  let stateFromStorage;
+  const hydrate = () => {
+    var _a2, _b2;
+    if (!storage) return;
+    const currentVersion = ++hydrationVersion;
+    hasHydrated = false;
+    hydrationListeners.forEach((cb) => {
+      var _a22;
+      return cb((_a22 = get()) != null ? _a22 : configResult);
+    });
+    const postRehydrationCallback = ((_b2 = options.onRehydrateStorage) == null ? void 0 : _b2.call(options, (_a2 = get()) != null ? _a2 : configResult)) || void 0;
+    return toThenable(storage.getItem.bind(storage))(options.name).then((deserializedStorageValue) => {
+      if (deserializedStorageValue) {
+        if (typeof deserializedStorageValue.version === "number" && deserializedStorageValue.version !== options.version) {
+          if (options.migrate) {
+            const migration = options.migrate(
+              deserializedStorageValue.state,
+              deserializedStorageValue.version
+            );
+            if (isPromiseLike(migration)) {
+              return migration.then((result) => [true, result]);
+            }
+            return [true, migration];
+          }
+          console.error(
+            `State loaded from storage couldn't be migrated since no migrate function was provided`
+          );
+        } else {
+          return [false, deserializedStorageValue.state];
+        }
+      }
+      return [false, void 0];
+    }).then((migrationResult) => {
+      var _a22;
+      if (currentVersion !== hydrationVersion) {
+        return;
+      }
+      const [migrated, migratedState] = migrationResult;
+      stateFromStorage = options.merge(
+        migratedState,
+        (_a22 = get()) != null ? _a22 : configResult
+      );
+      set2(stateFromStorage, true);
+      if (migrated) {
+        return setItem();
+      }
+    }).then(() => {
+      if (currentVersion !== hydrationVersion) {
+        return;
+      }
+      postRehydrationCallback == null ? void 0 : postRehydrationCallback(get(), void 0);
+      stateFromStorage = get();
+      hasHydrated = true;
+      finishHydrationListeners.forEach((cb) => cb(stateFromStorage));
+    }).then(
+      () => void 0,
+      (e) => {
+        if (currentVersion !== hydrationVersion) {
+          return;
+        }
+        postRehydrationCallback == null ? void 0 : postRehydrationCallback(void 0, e);
+      }
+    );
+  };
+  api.persist = {
+    setOptions: (newOptions) => {
+      options = {
+        ...options,
+        ...newOptions
+      };
+      if (newOptions.storage) {
+        storage = newOptions.storage;
+      }
+    },
+    clearStorage: () => {
+      ++hydrationVersion;
+      storage == null ? void 0 : storage.removeItem(options.name);
+    },
+    getOptions: () => options,
+    rehydrate: () => {
+      try {
+        return Promise.resolve(hydrate());
+      } catch (error) {
+        return Promise.reject(error);
+      }
+    },
+    hasHydrated: () => hasHydrated,
+    onHydrate: (cb) => {
+      hydrationListeners.add(cb);
+      return () => {
+        hydrationListeners.delete(cb);
+      };
+    },
+    onFinishHydration: (cb) => {
+      finishHydrationListeners.add(cb);
+      return () => {
+        finishHydrationListeners.delete(cb);
+      };
+    }
+  };
+  if (!options.skipHydration) {
+    hydrate();
+  }
+  return stateFromStorage || configResult;
+};
+const persist = persistImpl;
+const useViewerPaletteStore = create()(persist(
+  (set2) => ({
+    names: { light: null, dark: null },
+    setName: (mode, name) => {
+      set2((current) => ({ names: { ...current.names, [mode]: name } }));
+    }
+  }),
+  {
+    // The key in the browser's local storage.
+    name: "wgsg-viewer-palette"
+  }
+));
+const useViewerPalette = () => {
+  const { palette } = useTheme();
+  const name = useViewerPaletteStore((store) => store.names[palette.mode]);
+  const picked = VIEWER_PALETTES[palette.mode].find((item) => item.name === name);
+  return picked ?? palette.viewer;
+};
 const FILE_TYPES = ".stl,.ply,.gltf,.glb";
 function OpenFileButton(props) {
   const { style: style2, disabled = false, outlined = false, viewerId } = props;
@@ -35217,7 +35483,7 @@ function Viewer({ viewerId, style: style2, ...rest }) {
   const setViewerState = useViewerStore((store) => store.setViewerState);
   const viewerStates = useViewerStore((store) => store.viewers);
   const finePointer = useMediaQuery("(pointer: fine)");
-  const { palette } = useTheme();
+  const viewerPalette = useViewerPalette();
   const viewer = reactExports.useMemo(() => {
     if (viewerId) {
       const state = viewerStates.get(viewerId);
@@ -35316,12 +35582,12 @@ function Viewer({ viewerId, style: style2, ...rest }) {
     if (!(grid instanceof Grid)) {
       return;
     }
-    grid.data = { color: [...Color$1.fromHex(palette.viewer.grid)] };
+    grid.data = { color: [...Color$1.fromHex(viewerPalette.grid)] };
     grid.dirty = true;
     viewer.requestRender();
   }, [
-    palette.viewer.grid,
-    viewer
+    viewer,
+    viewerPalette.grid
   ]);
   const handleDragOver = reactExports.useCallback((event) => {
     event.preventDefault();
@@ -35709,6 +35975,109 @@ function Viewer({ viewerId, style: style2, ...rest }) {
     }
   );
 }
+const CheckIcon = createSvgIcon(/* @__PURE__ */ jsxRuntimeExports.jsx("path", {
+  d: "M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+}), "Check");
+const WIDTH = 48;
+const HEIGHT = 36;
+const COLUMNS = 4;
+function ViewerPalettes() {
+  const { palette } = useTheme();
+  const current = useViewerPalette();
+  const setName = useViewerPaletteStore((store) => store.setName);
+  const [open, setOpen] = reactExports.useState(false);
+  const picked = reactExports.useRef(false);
+  const { mode } = palette;
+  const palettes = VIEWER_PALETTES[mode];
+  const defaultName = palette.viewer.name;
+  const handleChange = reactExports.useCallback(
+    (event) => {
+      setName(mode, event.target.value);
+    },
+    [mode, setName]
+  );
+  const handleOpen = reactExports.useCallback(
+    () => {
+      setOpen(true);
+    },
+    []
+  );
+  const handlePick = reactExports.useCallback(
+    () => {
+      picked.current = true;
+    },
+    []
+  );
+  const handleClose = reactExports.useCallback(
+    () => {
+      if (picked.current) {
+        picked.current = false;
+        return;
+      }
+      setOpen(false);
+    },
+    []
+  );
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(
+    Select,
+    {
+      variant: "standard",
+      disableUnderline: true,
+      value: current.name,
+      open,
+      onOpen: handleOpen,
+      onClose: handleClose,
+      onChange: handleChange,
+      renderValue: () => "Background",
+      sx: {
+        // Like the "Load samples" drop-down.
+        marginLeft: "38px",
+        fontSize: "14px",
+        color: palette.text.primary
+      },
+      MenuProps: {
+        MenuListProps: {
+          sx: {
+            display: "grid",
+            gridTemplateColumns: `repeat(${COLUMNS}, ${WIDTH}px)`,
+            gap: "6px",
+            padding: "8px"
+          }
+        }
+      },
+      children: palettes.map(
+        (item) => /* @__PURE__ */ jsxRuntimeExports.jsx(
+          MenuItem,
+          {
+            value: item.name,
+            onClick: handlePick,
+            title: item.name,
+            "aria-label": `${item.name} background`,
+            sx: {
+              width: `${WIDTH}px`,
+              height: `${HEIGHT}px`,
+              minHeight: 0,
+              padding: 0,
+              borderRadius: "4px",
+              border: `1px solid ${palette.divider}`,
+              backgroundImage: `linear-gradient(${item.top}, ${item.bottom})`,
+              display: "flex",
+              justifyContent: "center",
+              alignItems: "center",
+              // The grid color shows up on the background, like the
+              // grid's lines do.
+              color: item.grid,
+              fontSize: "10px",
+              ":hover": { borderColor: palette.secondary.main }
+            },
+            children: item.name === current.name ? /* @__PURE__ */ jsxRuntimeExports.jsx(CheckIcon, { style: { fontSize: "20px" } }) : item.name === defaultName ? "Default" : null
+          },
+          item.name
+        )
+      )
+    }
+  );
+}
 let renderCount = 0;
 const LEFT_VIEWER = "left_viewer";
 const RIGHT_VIEWER = "right_viewer";
@@ -35720,6 +36089,7 @@ function App() {
   const [use16BitIndices, setUse16BitIndices] = reactExports.useState(() => PLY.maxVerticesPerGeometry <= PLY_MAX_VERTICES_FOR_16_BIT_INDICES);
   const { palette } = useTheme();
   const { mode, setMode } = useColorScheme();
+  const viewerPalette = useViewerPalette();
   const createViewerState = useViewerStore((store) => store.createViewerState);
   const currentViewerId = useViewerStore((store) => store.current);
   const requestScene = useViewerStore((store) => store.requestScene);
@@ -35748,7 +36118,7 @@ function App() {
   ]);
   const buildTimeStamp = reactExports.useMemo(
     () => {
-      const date = /* @__PURE__ */ new Date(1797230345859);
+      const date = /* @__PURE__ */ new Date(1797392948042);
       const Y = date.getFullYear();
       const M = String(date.getMonth() + 1).padStart(2, "0");
       const D = String(date.getDate()).padStart(2, "0");
@@ -36192,6 +36562,7 @@ function App() {
                   children: "System theme"
                 }
               ),
+              /* @__PURE__ */ jsxRuntimeExports.jsx(ViewerPalettes, {}),
               verticalSpace(),
               /* @__PURE__ */ jsxRuntimeExports.jsx(
                 Button,
@@ -36368,8 +36739,9 @@ function App() {
       style: {
         height: "100vh",
         overflow: "hidden",
-        // The viewer's background, which changes with the theme.
-        background: `linear-gradient(${palette.viewer.top}, ${palette.viewer.bottom})`
+        // The viewer's background, from the palette picked for the
+        // theme's mode.
+        background: `linear-gradient(${viewerPalette.top}, ${viewerPalette.bottom})`
       },
       children: [
         /* @__PURE__ */ jsxRuntimeExports.jsxs(
@@ -50023,4 +50395,4 @@ clientExports.createRoot(document.getElementById("root")).render(
     /* @__PURE__ */ jsxRuntimeExports.jsx(App, {})
   ] }) })
 );
-//# sourceMappingURL=index-CE38uLZL.js.map
+//# sourceMappingURL=index-CvDPrbrn.js.map
