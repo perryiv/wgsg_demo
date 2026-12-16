@@ -9927,7 +9927,7 @@ const filledInputClasses = {
   ...inputBaseClasses,
   ...generateUtilityClasses("MuiFilledInput", ["root", "underline", "input", "adornedStart", "adornedEnd", "sizeSmall", "multiline", "hiddenLabel"])
 };
-const ArrowDropDownIcon = createSvgIcon(/* @__PURE__ */ jsxRuntimeExports.jsx("path", {
+const ArrowDropDownIcon$1 = createSvgIcon(/* @__PURE__ */ jsxRuntimeExports.jsx("path", {
   d: "M7 10l5 5 5-5z"
 }), "ArrowDropDown");
 const styles$2 = {
@@ -15488,7 +15488,7 @@ const Select = /* @__PURE__ */ reactExports.forwardRef(function Select2(inProps,
     className,
     defaultOpen = false,
     displayEmpty = false,
-    IconComponent = ArrowDropDownIcon,
+    IconComponent = ArrowDropDownIcon$1,
     id,
     input,
     inputProps,
@@ -31360,8 +31360,7 @@ const _Trackball = class _Trackball extends NavBase {
     let axis = [0, 0, 0];
     cross$1(axis, v0, v1);
     axis = normalizeVec3(axis);
-    let angle$1 = angle(v0, v1);
-    angle$1 *= scale2;
+    const angle$1 = angle(v0, v1);
     if (false === isFiniteNumber(angle$1)) {
       return null;
     }
@@ -34577,11 +34576,20 @@ const persistImpl = (config2, baseOptions) => (set2, get, api) => {
   return stateFromStorage || configResult;
 };
 const persist = persistImpl;
+const CUSTOM_PALETTE_NAME = "Custom";
 const useViewerPaletteStore = create()(persist(
   (set2) => ({
     names: { light: null, dark: null },
+    customs: { light: null, dark: null },
     setName: (mode, name) => {
       set2((current) => ({ names: { ...current.names, [mode]: name } }));
+    },
+    setCustom: (mode, colors) => {
+      const custom = { ...colors, name: CUSTOM_PALETTE_NAME };
+      set2((current) => ({
+        names: { ...current.names, [mode]: CUSTOM_PALETTE_NAME },
+        customs: { ...current.customs, [mode]: custom }
+      }));
     }
   }),
   {
@@ -34592,6 +34600,10 @@ const useViewerPaletteStore = create()(persist(
 const useViewerPalette = () => {
   const { palette } = useTheme();
   const name = useViewerPaletteStore((store) => store.names[palette.mode]);
+  const custom = useViewerPaletteStore((store) => store.customs[palette.mode]);
+  if (custom && CUSTOM_PALETTE_NAME === name) {
+    return custom;
+  }
   const picked = VIEWER_PALETTES[palette.mode].find((item) => item.name === name);
   return picked ?? palette.viewer;
 };
@@ -35975,108 +35987,181 @@ function Viewer({ viewerId, style: style2, ...rest }) {
     }
   );
 }
+const ArrowDropDownIcon = createSvgIcon(/* @__PURE__ */ jsxRuntimeExports.jsx("path", {
+  d: "m7 10 5 5 5-5z"
+}), "ArrowDropDown");
 const CheckIcon = createSvgIcon(/* @__PURE__ */ jsxRuntimeExports.jsx("path", {
   d: "M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
 }), "Check");
 const WIDTH = 48;
 const HEIGHT = 36;
-const COLUMNS = 4;
-function ViewerPalettes() {
+const GRID_STYLE = {
+  display: "grid",
+  gridTemplateColumns: `repeat(4, ${WIDTH}px)`,
+  gap: "6px",
+  padding: "8px"
+};
+const COLOR_PICKERS = [
+  { key: "top", label: "Top" },
+  { key: "bottom", label: "Bottom" },
+  { key: "grid", label: "Grid" }
+];
+function Swatch({ item, isCurrent, onClick, children }) {
   const { palette } = useTheme();
-  const current = useViewerPalette();
-  const setName = useViewerPaletteStore((store) => store.setName);
-  const [open, setOpen] = reactExports.useState(false);
-  const picked = reactExports.useRef(false);
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(
+    ButtonBase,
+    {
+      title: item.name,
+      "aria-label": `${item.name} background`,
+      "aria-pressed": isCurrent,
+      onClick,
+      sx: {
+        width: `${WIDTH}px`,
+        height: `${HEIGHT}px`,
+        borderRadius: "4px",
+        border: `1px solid ${palette.divider}`,
+        backgroundImage: `linear-gradient(${item.top}, ${item.bottom})`,
+        color: item.grid,
+        fontSize: "10px",
+        ":hover": { borderColor: palette.secondary.main },
+        "&.Mui-focusVisible": { outline: `2px solid ${palette.primary.main}` }
+      },
+      children: isCurrent ? /* @__PURE__ */ jsxRuntimeExports.jsx(CheckIcon, { style: { fontSize: "20px" } }) : children
+    }
+  );
+}
+function ViewerPalettes() {
+  const { palette, typography } = useTheme();
   const { mode } = palette;
-  const palettes = VIEWER_PALETTES[mode];
-  const defaultName = palette.viewer.name;
-  const handleChange = reactExports.useCallback(
-    (event) => {
-      setName(mode, event.target.value);
-    },
-    [mode, setName]
-  );
+  const current = useViewerPalette();
+  const savedCustom = useViewerPaletteStore((store) => store.customs[mode]);
+  const setCustom = useViewerPaletteStore((store) => store.setCustom);
+  const setName = useViewerPaletteStore((store) => store.setName);
+  const [anchor, setAnchor] = reactExports.useState(null);
+  const custom = savedCustom ?? { ...current, name: CUSTOM_PALETTE_NAME };
   const handleOpen = reactExports.useCallback(
-    () => {
-      setOpen(true);
-    },
-    []
-  );
-  const handlePick = reactExports.useCallback(
-    () => {
-      picked.current = true;
+    (event) => {
+      setAnchor(event.currentTarget);
     },
     []
   );
   const handleClose = reactExports.useCallback(
     () => {
-      if (picked.current) {
-        picked.current = false;
-        return;
-      }
-      setOpen(false);
+      setAnchor(null);
     },
     []
   );
-  return /* @__PURE__ */ jsxRuntimeExports.jsx(
-    Select,
-    {
-      variant: "standard",
-      disableUnderline: true,
-      value: current.name,
-      open,
-      onOpen: handleOpen,
-      onClose: handleClose,
-      onChange: handleChange,
-      renderValue: () => "Background",
-      sx: {
-        // Like the "Load samples" drop-down.
-        marginLeft: "38px",
-        fontSize: "14px",
-        color: palette.text.primary
-      },
-      MenuProps: {
-        MenuListProps: {
-          sx: {
-            display: "grid",
-            gridTemplateColumns: `repeat(${COLUMNS}, ${WIDTH}px)`,
-            gap: "6px",
-            padding: "8px"
-          }
-        }
-      },
-      children: palettes.map(
-        (item) => /* @__PURE__ */ jsxRuntimeExports.jsx(
-          MenuItem,
-          {
-            value: item.name,
-            onClick: handlePick,
-            title: item.name,
-            "aria-label": `${item.name} background`,
-            sx: {
-              width: `${WIDTH}px`,
-              height: `${HEIGHT}px`,
-              minHeight: 0,
-              padding: 0,
-              borderRadius: "4px",
-              border: `1px solid ${palette.divider}`,
-              backgroundImage: `linear-gradient(${item.top}, ${item.bottom})`,
-              display: "flex",
-              justifyContent: "center",
-              alignItems: "center",
-              // The grid color shows up on the background, like the
-              // grid's lines do.
-              color: item.grid,
-              fontSize: "10px",
-              ":hover": { borderColor: palette.secondary.main }
-            },
-            children: item.name === current.name ? /* @__PURE__ */ jsxRuntimeExports.jsx(CheckIcon, { style: { fontSize: "20px" } }) : item.name === defaultName ? "Default" : null
-          },
-          item.name
-        )
-      )
-    }
-  );
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
+    /* @__PURE__ */ jsxRuntimeExports.jsxs(
+      ButtonBase,
+      {
+        "aria-haspopup": "dialog",
+        "aria-expanded": null !== anchor,
+        onClick: handleOpen,
+        sx: {
+          // Like the "Load samples" drop-down.
+          ...typography.body1,
+          marginLeft: "38px",
+          padding: "4px 0px 5px 0px",
+          fontSize: "14px",
+          lineHeight: "1.4375em",
+          color: palette.text.primary,
+          "&.Mui-focusVisible": { outline: `2px solid ${palette.primary.main}` }
+        },
+        children: [
+          "Background",
+          /* @__PURE__ */ jsxRuntimeExports.jsx(
+            ArrowDropDownIcon,
+            {
+              style: {
+                // So the icon doesn't make the button taller.
+                margin: "-4px 0px",
+                color: palette.action.active,
+                transform: anchor ? "rotate(180deg)" : "none"
+              }
+            }
+          )
+        ]
+      }
+    ),
+    /* @__PURE__ */ jsxRuntimeExports.jsxs(
+      Popover,
+      {
+        open: null !== anchor,
+        anchorEl: anchor,
+        onClose: handleClose,
+        anchorOrigin: { vertical: "bottom", horizontal: "left" },
+        children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsx("div", { style: GRID_STYLE, children: VIEWER_PALETTES[mode].map(
+            (item) => /* @__PURE__ */ jsxRuntimeExports.jsx(
+              Swatch,
+              {
+                item,
+                isCurrent: item.name === current.name,
+                onClick: () => {
+                  setName(mode, item.name);
+                },
+                children: item.name === palette.viewer.name ? "Default" : null
+              },
+              item.name
+            )
+          ) }),
+          /* @__PURE__ */ jsxRuntimeExports.jsxs(
+            "div",
+            {
+              style: {
+                ...GRID_STYLE,
+                borderTop: `1px solid ${palette.divider}`,
+                fontSize: "11px",
+                textAlign: "center"
+              },
+              children: [
+                /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { children: [
+                  /* @__PURE__ */ jsxRuntimeExports.jsx(
+                    Swatch,
+                    {
+                      item: custom,
+                      isCurrent: CUSTOM_PALETTE_NAME === current.name,
+                      onClick: () => {
+                        setCustom(mode, custom);
+                      }
+                    }
+                  ),
+                  /* @__PURE__ */ jsxRuntimeExports.jsx("div", { children: CUSTOM_PALETTE_NAME })
+                ] }),
+                COLOR_PICKERS.map(
+                  ({ key, label }) => (
+                    // These show the current colors, so changing one of them
+                    // starts from the palette in use.
+                    /* @__PURE__ */ jsxRuntimeExports.jsxs("label", { children: [
+                      /* @__PURE__ */ jsxRuntimeExports.jsx(
+                        "input",
+                        {
+                          type: "color",
+                          value: current[key].toLowerCase(),
+                          onChange: (event) => {
+                            setCustom(mode, { ...current, [key]: event.target.value });
+                          },
+                          style: {
+                            display: "block",
+                            width: `${WIDTH}px`,
+                            height: `${HEIGHT}px`,
+                            padding: "2px",
+                            cursor: "pointer"
+                          }
+                        }
+                      ),
+                      label
+                    ] }, key)
+                  )
+                )
+              ]
+            }
+          )
+        ]
+      }
+    )
+  ] });
 }
 let renderCount = 0;
 const LEFT_VIEWER = "left_viewer";
@@ -36118,7 +36203,7 @@ function App() {
   ]);
   const buildTimeStamp = reactExports.useMemo(
     () => {
-      const date = /* @__PURE__ */ new Date(1797392948042);
+      const date = /* @__PURE__ */ new Date(1797395529627);
       const Y = date.getFullYear();
       const M = String(date.getMonth() + 1).padStart(2, "0");
       const D = String(date.getDate()).padStart(2, "0");
@@ -50395,4 +50480,4 @@ clientExports.createRoot(document.getElementById("root")).render(
     /* @__PURE__ */ jsxRuntimeExports.jsx(App, {})
   ] }) })
 );
-//# sourceMappingURL=index-CvDPrbrn.js.map
+//# sourceMappingURL=index-DV06eTM2.js.map
